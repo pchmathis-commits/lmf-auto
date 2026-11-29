@@ -478,6 +478,8 @@ def apercu_telegram(e, post):
                              {"text": "🗑 Supprimer", "callback_data": f"s:{post['id']}"}])
         return
     imgs = [u for u in post.get("images", []) if str(u).startswith("http")]
+    if any("/releases/download/" in u for u in imgs):   # Telegram ne lit pas ces adresses : on les remet en ligne
+        imgs = [images.url_publiable(u) for u in imgs]
     if len(imgs) >= 2:
         P.tg("sendMediaGroup", chat_id=e["telegram_chat"], media=[{"type": "photo", "media": u} for u in imgs[:10]])
     elif imgs:
