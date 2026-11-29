@@ -97,6 +97,8 @@ def _publier_conteneur(conteneur, jeton):
 def publier_carrousel(urls, legende):
     if not 2 <= len(urls) <= 10:
         raise ErreurInstagram(f"Un carrousel doit avoir entre 2 et 10 images ({len(urls)} reçues)")
+    from .images import url_publiable
+    urls = [url_publiable(u) for u in urls]
     jeton = _jeton()
     enfants = []
     for url in urls:
@@ -109,6 +111,8 @@ def publier_carrousel(urls, legende):
 
 
 def publier_image(url, legende):
+    from .images import url_publiable
+    url = url_publiable(url)
     jeton = _jeton()
     conteneur = _creer({"image_url": url, "caption": legende, "access_token": jeton})
     return _publier_conteneur(conteneur, jeton)
