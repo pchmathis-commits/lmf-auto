@@ -16,11 +16,14 @@ concurrency:
 jobs:
   paris:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 20
     env:
       SHEET_URL: ${{ secrets.SHEET_URL }}
       SHEET_SECRET: ${{ secrets.SHEET_SECRET }}
       IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
     steps:
       - uses: actions/checkout@v4
