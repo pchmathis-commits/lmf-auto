@@ -259,6 +259,7 @@ def seance(d, forcer=None):
     dire(f"🎙 SÉANCE VOIX — {len(eps)} épisode(s), {total} blocs (≈ {total * 3} min).\n\n"
          "• Réponds à chaque bloc par un vocal (appui long → Répondre), ou envoie simplement les vocaux dans l'ordre.\n"
          "• Pièce calme, téléphone à 15 cm, ton de conteur, pas trop vite. Une respiration entre les phrases.\n"
+         "• Meilleur son : enregistre avec Dictaphone et envoie le fichier en réponse au bloc (📎 → Fichier).\n"
          "• Raté ? Réponds de nouveau au même bloc : le dernier vocal remplace l'ancien.\n"
          "Dès qu'un épisode est complet, le montage part tout seul.")
     for ep in eps:
@@ -345,7 +346,13 @@ def _norm(mot):
 def preparer_voix(src, cible):
     """Nettoie un vocal : coupe les silences du début et de la fin, réduit le souffle, niveau YouTube (-16 LUFS)."""
     tmp1, tmp2 = cible + ".1.wav", cible + ".2.wav"   # en 3 passes : la chaîne complète bloque ffmpeg
-    _run([_ff(), "-v", "error", "-y", "-i", src, "-af", "highpass=f=70,afftdn=nf=-25", "-ar", "48000", "-ac", "1", tmp1])
+    # Pas de débruitage FFT (afftdn) : sur les vocaux Telegram il donnait un son « dans un tube ».
+    # À la place : coupe des basses parasites, un peu de chaleur et de présence, compression douce, dé-essage.
+    _run([_ff(), "-v", "error", "-y", "-i", src, "-af",
+          "highpass=f=75,lowpass=f=15000,"
+          "equalizer=f=180:t=q:w=1:g=2,equalizer=f=400:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=2.5,"
+          "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2,"
+          "deesser=i=0.4", "-ar", "48000", "-ac", "1", tmp1])
     _run([_ff(), "-v", "error", "-y", "-i", tmp1, "-af",
           "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,"
           "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.25,areverse", tmp2])
