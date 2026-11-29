@@ -362,6 +362,10 @@
   "990": {
    "contact": "2026-11-20-5-884",
    "type": "reponse"
+  },
+  "1007": {
+   "contact": "m33556",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -1613,7 +1617,8 @@
   "<4jZDFj3zYkz46RY@mo539.mail-out.ovh.net>",
   "<MRYP264MB6367AFF438EF8A8F4674C732EA422@MRYP264MB6367.FRAP264.PROD.OUTLOOK.COM>",
   "<CAKddns9xLUX+WJh5dbsFDhspPbTmNNubJwo0KVX4hJAyZ+dnoA@mail.gmail.com>",
-  "<AM6PR08MB5237227BB8E575E15C2835A1B7412@AM6PR08MB5237.eurprd08.prod.outlook.com>"
+  "<AM6PR08MB5237227BB8E575E15C2835A1B7412@AM6PR08MB5237.eurprd08.prod.outlook.com>",
+  "<CAJyqc1QkgB-DCsqV6fgfadpJwV51VS8K7Dze-GFVgRtBoi9T7Q@mail.gmail.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -1626,7 +1631,8 @@
   "m37446": "<CAAA1Z10X3Y=xBdFadbezymFkCrtsL2Zz7-+LRcG08=ZbkxUtpQ@mail.gmail.com>",
   "m46359": "<CAAA1Z10XF7s=0c=wJ04--FbU_QgpxLooZA7ezPsUmzRxtROXeg@mail.gmail.com>",
   "m48012": "<CAHOED5zcu=rf8t0pMO0v6vYH1k7nvrZnKPG0KaNMbk0Ww7+65w@mail.gmail.com>",
-  "m43175": "<MRYP264MB6367AFF438EF8A8F4674C732EA422@MRYP264MB6367.FRAP264.PROD.OUTLOOK.COM>"
+  "m43175": "<MRYP264MB6367AFF438EF8A8F4674C732EA422@MRYP264MB6367.FRAP264.PROD.OUTLOOK.COM>",
+  "m33556": "<CAJyqc1QkgB-DCsqV6fgfadpJwV51VS8K7Dze-GFVgRtBoi9T7Q@mail.gmail.com>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
