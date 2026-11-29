@@ -4,6 +4,7 @@ Seules les licences domaine public, CC0 et CC BY sont gardées (pas de CC BY-SA,
 qui imposerait la même licence au post). Jamais de photos d'agences de presse.
 """
 import io
+import os
 import re
 
 import time
@@ -135,8 +136,48 @@ def mettre_en_ligne(chemin):
             except Exception as e:
                 erreur = f"imgbb : {e}"
             time.sleep(3)
-    print(f"{erreur} → hébergement sur GitHub")
+    print(f"{erreur} → hébergement de secours (catbox)")
+    try:
+        return heberger_catbox(chemin)
+    except Exception as e:
+        print(f"catbox : {e} → hébergement sur GitHub")
     return heberger_github(chemin)
+
+
+def heberger_catbox(chemin):
+    """catbox.moe : gratuit, sans clé, renvoie une adresse directe en image/jpeg (lisible par Instagram et Telegram)."""
+    for essai in range(3):
+        try:
+            with open(chemin, "rb") as f:
+                r = requests.post("https://catbox.moe/user/api.php", data={"reqtype": "fileupload"},
+                                  files={"fileToUpload": (os.path.basename(chemin), f, "image/jpeg")}, timeout=120)
+            url = r.text.strip()
+            if r.status_code == 200 and url.startswith("https://"):
+                return url
+            raise RuntimeError(f"{r.status_code} {url[:120]}")
+        except Exception as e:
+            erreur = e
+            time.sleep(3)
+    raise RuntimeError(f"catbox indisponible : {erreur}")
+
+
+def url_publiable(url):
+    """Les adresses de release GitHub sont servies en « octet-stream » : Instagram et Telegram refusent souvent de
+    les lire. On re-télécharge l'image et on la remet sur un hébergeur qui la sert en vraie image."""
+    if "/releases/download/" not in str(url):
+        return url
+    import tempfile
+    try:
+        r = requests.get(url, timeout=120)
+        r.raise_for_status()
+        chemin = os.path.join(tempfile.mkdtemp(), os.path.basename(url.split("?")[0]) or "image.jpg")
+        with open(chemin, "wb") as f:
+            f.write(r.content)
+        nouvelle = mettre_en_ligne(chemin)
+        return nouvelle if "/releases/download/" not in nouvelle else url
+    except Exception as e:
+        print(f"Ré-hébergement impossible ({e}) : on garde {url}")
+        return url
 
 
 def heberger_github(chemin):
