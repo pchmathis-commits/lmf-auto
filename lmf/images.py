@@ -6,6 +6,8 @@ qui imposerait la même licence au post). Jamais de photos d'agences de presse.
 import io
 import re
 
+import time
+
 import requests
 from PIL import Image
 
@@ -115,17 +117,43 @@ def fond_uni():
 
 
 def mettre_en_ligne(chemin):
-    """Envoie un JPEG sur imgbb et renvoie son adresse publique."""
+    """Met un JPEG en ligne et renvoie son adresse publique (Instagram en a besoin).
+    1) imgbb ; 2) si imgbb refuse ou tombe : la release GitHub « images » du dépôt (gratuit, sans limite pratique)."""
     import base64
-    if not C.IMGBB_API_KEY:
-        raise RuntimeError("IMGBB_API_KEY manquant dans les secrets GitHub")
-    with open(chemin, "rb") as f:
-        donnees = base64.b64encode(f.read()).decode()
-    for essai in range(3):
-        try:
-            r = requests.post("https://api.imgbb.com/1/upload", params={"key": C.IMGBB_API_KEY},
-                              data={"image": donnees}, timeout=120)
-            return r.json()["data"]["url"]
-        except Exception as e:
-            erreur = e
-    raise RuntimeError(f"Mise en ligne impossible sur imgbb : {erreur}")
+    erreur = "IMGBB_API_KEY manquant"
+    if C.IMGBB_API_KEY:
+        with open(chemin, "rb") as f:
+            donnees = base64.b64encode(f.read()).decode()
+        for essai in range(3):
+            try:
+                r = requests.post("https://api.imgbb.com/1/upload", params={"key": C.IMGBB_API_KEY},
+                                  data={"image": donnees}, timeout=120)
+                j = r.json()
+                if j.get("data", {}).get("url"):
+                    return j["data"]["url"]
+                erreur = f"imgbb {r.status_code} : {str(j.get('error') or j)[:200]}"
+            except Exception as e:
+                erreur = f"imgbb : {e}"
+            time.sleep(3)
+    print(f"{erreur} → hébergement sur GitHub")
+    return heberger_github(chemin)
+
+
+def heberger_github(chemin):
+    import os
+    import subprocess
+    import uuid
+    depot = os.environ.get("GITHUB_REPOSITORY")
+    if not depot:
+        raise RuntimeError(f"Mise en ligne impossible (imgbb indisponible et pas de GitHub) : {chemin}")
+    nom = f"{uuid.uuid4().hex[:10]}-{os.path.basename(chemin)}"
+    copie = os.path.join(os.path.dirname(chemin) or ".", nom)
+    import shutil
+    shutil.copy(chemin, copie)
+    if subprocess.run(["gh", "release", "view", "images", "--repo", depot], capture_output=True).returncode != 0:
+        subprocess.run(["gh", "release", "create", "images", "--repo", depot, "--title", "Images (hébergement automatique)",
+                        "--notes", "Images publiées sur Instagram.", "--latest=false"], capture_output=True, check=True)
+    r = subprocess.run(["gh", "release", "upload", "images", copie, "--clobber", "--repo", depot], capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"Mise en ligne impossible sur GitHub : {r.stderr[-300:]}")
+    return f"https://github.com/{depot}/releases/download/images/{nom}"
