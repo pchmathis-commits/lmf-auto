@@ -386,6 +386,10 @@
   "1068": {
    "contact": "2026-11-30-5-325",
    "type": "apercu"
+  },
+  "1072": {
+   "contact": "2026-11-30-4-515",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -1192,7 +1196,7 @@
    "email": "contact@mmll.fr",
    "contexte_adresse": "us Conditions d'utilisation Mentions légales MMLL MMLL la marque L'Atelier MMLL Il était une fois sitemap Mon compte Mes commandes Mes avoirs Mes adresses Mes informations personnelles Informations sur votre boutique MMLL ®, 43 rue Montaigne 13012 Marseille Appelez-nous au : 06 13 45 43 51 E-mail : contact@mmll.fr",
    "cree_le": "2026-11-22T21:18+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français (@lemediafrancais), un média sur la France, son histoire et son actualité. J'ai remarqué votre marque dans la liste des exposants du salon MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et attaché aux produits conçus sur notre territoire correspond tout à fait aux acheteurs de vos tongs et sandales en cuir artisanales.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi réaliser un contenu axé sur votre savoir-faire de fabricant.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -1200,7 +1204,9 @@
    "repondre_a": "contact@mmll.fr",
    "jeton": "05daf005ccc4",
    "message_id": "<179544251766.2230.10139752910275958659@lemediafrancais.fr>",
-   "envoye_le": "2026-11-23T15:02+01:00"
+   "envoye_le": "2026-11-23T15:02+01:00",
+   "relance_id": "<179604733716.2420.14307048803463283605@lemediafrancais.fr>",
+   "relance_le": "2026-11-30T15:02+01:00"
   },
   {
    "id": "2026-11-24-1-769",
@@ -1682,7 +1688,7 @@
    "email": "contact@lestoilesdularge.com",
    "contexte_adresse": " RECYCLée depuis 2005 Unique et robuste Fabrication Française échange sous 30 jours Envoi rapide sous 24 H Collections PERSONNALISATION Nous Nos Valeurs Notre histoire Recyclage des Voiles Actualité Presse Connexion / S'inscrire Fermer Chercher Wishlist 0 Cart ( 0 ) 0 / $0.00 Nous Contacter E-Mail: contact@lestoilesdularge.com L'Armement, 46 Quai F. Mitterrand 13 600 LA CIOTAT, FRANCE Tel: +33(0) ",
    "cree_le": "2026-11-29T22:28+01:00",
-   "statut": "envoyé",
+   "statut": "répondu",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai repéré votre travail dans la liste des exposants du salon MIF Expo.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public est particulièrement sensible aux créations durables et à la fabrication française de vos sacs et accessoires en voile recyclée.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi concevoir un contenu sur votre savoir-faire de confection maritime.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -1690,7 +1696,18 @@
    "repondre_a": "contact@lestoilesdularge.com",
    "jeton": "49ab015cd5b0",
    "message_id": "<179604371623.2461.10544970210157683191@lemediafrancais.fr>",
-   "envoye_le": "2026-11-30T14:01+01:00"
+   "envoye_le": "2026-11-30T14:01+01:00",
+   "reponse_id": "<45A37480-F667-6044-9A22-0AA9906D5297@hxcore.ol>",
+   "objet_reponse": "Re: Proposition de collaboration – Le Média Français",
+   "derniere_reponse": "Bonjour Mathis,     Merci pour votre mail !     Oui je serai disponible la semaine prochaine pour un appel afin de présenter nos activités respectives et imaginer ensemble une potentielle collaboration.  Par contre nous ne faisons ni partenariat rémunéré, ni code promo.        Dans l’attente de votre retour,  Bonne journée,              21 ans de savoir-faire artisanal français, de démarche éthique et durable                                                                                                 Mathis Couderc   Chargé de développement  +33 (0) 757 128 063    mathis@lestoilesdularge.com      https://www.lestoilesdularge.com    L’Armement, 46 Quai F. Mitterrand, 13600 - La Ciotat, France                                                              Le 30/11/2026 14:01, « Mathis Pouchol – Le Média Français » <mathis@lemediafrancais.fr> a écrit :   Bonjour,     Je m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai repéré votre travail dans la liste des exposants du salon MIF Expo.     Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public est particulièrement sensible aux créations durables et à la fabrication française de vos sacs et accessoires en voile recyclée.     Nous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.     Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi concevoir un contenu sur votre savoir-faire de confection maritime.     Seriez-vous disponible pour un appel la semaine prochaine ?     Bien cordialement,     Mathis Pouchol  Fondateur – Le Média Français  lemediafrancais.fr · instagram.com/lemediafrancais",
+   "echanges": [
+    {
+     "le": "2026-11-30T15:02+01:00",
+     "sens": "reçu",
+     "id": "<45A37480-F667-6044-9A22-0AA9906D5297@hxcore.ol>"
+    }
+   ],
+   "brouillon": "Bonjour Mathis,\n\nMerci pour votre retour et pour votre disponibilité la semaine prochaine.\n\nJe comprends votre position concernant les partenariats rémunérés et les codes promo. Nous pouvons toutefois échanger sur un format éditorial autour de votre savoir-faire artisanal.\n\nSeriez-vous disponible en début de semaine prochaine, après 18 h, pour un appel ? Je vous joins notre media kit.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-11-30-5-325",
@@ -1701,15 +1718,16 @@
    "famille": "mif",
    "email": "contact@lindefrance.fr",
    "contexte_adresse": "nsulter le site de Paypal . Puis-je venir retirer ma commande à l'atelier ? Chez Lin de France, il est possible de retirer gratuitement votre commande directement à notre atelier, situé à 1341 RD6015, 76190 Valliquerville, France . Pour cela : Contactez nous au préalable via ce lien ou par e-mail à contact@lindefrance.fr . Lors du passage de commande, sélectionnez l’option “Retrait à l’atelier” co",
-   "contexte": "Lin de France - Vêtements, Sacs et Accessoires en lin français Ignorer et passer au contenu Votre panier est vide Continuer les achats Vous possédez un compte ? Connectez-vous pour payer plus vite. Votre panier Chargement en cours... Total estimé 0,00€ Taxes incluses. Réductions et frais d’expédition calculés à l’étape du paiement. Procéder au paiement 🚚 Livraison offerte en France dès 180€ d’achat ! ACCUEIL SOUS LE SAPIN NOS CRÉATIONS NOS CRÉATIONS Tout voir Tout voir Tous nos articles Tous nos packs L'Armoire L'Armoire T-shirt Chemise Surchemise Accessoire Accessoire Casquette Chèche Chaussettes Au Quotidien Au Quotidien Pochette plate Trousse à stylos Sac Cabas Sac de voyage Trousse de toilette Maison Maison Tablier de cuisine Linge de lit Linge de table NOTRE HISTOIRE DES QUESTIONS ? DES QUESTIONS ? Articles FAQ Avis clients Facebook Pinterest Instagram Recherche ACCUEIL SOUS LE SAPIN NOS CRÉATIONS Tout voir Tous nos articles Tous nos packs L'Armoire T-shirt Chemise Surchemise Accessoire Casquette Chèche Chaussettes Au Quotidien Pochette plate Trousse à stylos Sac Cabas Sac de voyage Trousse de toilette Maison Tablier de cuisine Linge de lit Linge de table NOTRE HISTOIRE DES QUESTIONS ? Articles FAQ Avis clients Recherche Connexion Panier CÉLÉBRER NOËL EN LIN OFFRIR DU LIN Nos nouveautés T-shirt Gabriel - Marron T-shirt Gabriel - Marron Prix habituel 54,00€ Prix habituel Prix promotionnel 54,00€ Chaussettes Homme - Rayures Blanc Marine Chaussettes Homme - Rayures Blanc Marine Prix habituel 14,90€ Prix habituel Prix promotionnel 14,90€ Nappe Margaux – Naturel Nappe Margaux – Naturel Prix habituel À partir de 70,00€ Prix habituel Prix promotionnel À partir de 70,00€ Mini-socquettes Femme - Bleu Mini-socquettes Femme - Bleu Prix habituel 14,90€ Prix habituel 7,11€ Prix promotionnel 14,90€ 1 / de 4 Qui sommes-nous ? Chez Lin de France, nous sublimons le lin à travers des créations 100% françaises . Nos articles allient élégance, durabilité et savoir-faire artisanal pour une mode engagée et à prix justes . Découvrez nos pièces en lin, conçues pour allier modernité et respect de l’environnement. [...] En savoir plus Collections Tout afficher Collection - Linge de table en lin Linge de table Margaux en 100% lin Chaque pièce de notre linge... Collection - Linge de table en lin Collection - Chèche en lin Collection chèche en lin Découvrez notre collection chèche en lin, un accessoire... Collection - Chèche en lin Collection - Chaussettes en lin La Frenchie x Li\n\nContact Lin de France : une question ? Posez-la nous Ignorer et passer au contenu Votre panier est vide Continuer les achats Vous possédez un compte ? Connectez-vous pour payer plus vite. Votre panier Chargement en cours... Total estimé 0,00€ Taxes incluses. Réductions et frais d’expédition calculés à l’étape du paiement. Procéder au paiement 🚚 Livraison offerte en France dès 180€ d’achat ! ACCUEIL SOUS LE SAPIN NOS CRÉATIONS NOS CRÉATIONS Tout voir Tout voir Tous nos articles Tous nos packs L",
    "cree_le": "2026-11-29T22:36+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du MIF Expo.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un public jeune et sensible aux vêtements et produits de qualité fabriqués en France.\n\nJe vous propose un partenariat de marque incluant des publications et des stories dédiées sur nos trois réseaux, associées à un code promo pour mesurer les retombées. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi publier un contenu sur votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-11-30T14:47+01:00",
    "repondre_a": "contact@lindefrance.fr",
-   "jeton": "c4ccfb8ab322"
+   "jeton": "c4ccfb8ab322",
+   "message_id": "<179604732947.2420.12779188480514405156@lemediafrancais.fr>",
+   "envoye_le": "2026-11-30T15:02+01:00"
   }
  ],
  "mails_traites": [
@@ -1744,7 +1762,8 @@
   "<MRYP264MB6367AFF438EF8A8F4674C732EA422@MRYP264MB6367.FRAP264.PROD.OUTLOOK.COM>",
   "<CAKddns9xLUX+WJh5dbsFDhspPbTmNNubJwo0KVX4hJAyZ+dnoA@mail.gmail.com>",
   "<AM6PR08MB5237227BB8E575E15C2835A1B7412@AM6PR08MB5237.eurprd08.prod.outlook.com>",
-  "<CAJyqc1QkgB-DCsqV6fgfadpJwV51VS8K7Dze-GFVgRtBoi9T7Q@mail.gmail.com>"
+  "<CAJyqc1QkgB-DCsqV6fgfadpJwV51VS8K7Dze-GFVgRtBoi9T7Q@mail.gmail.com>",
+  "<45A37480-F667-6044-9A22-0AA9906D5297@hxcore.ol>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
