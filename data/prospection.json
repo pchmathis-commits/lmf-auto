@@ -1126,7 +1126,7 @@
    "email": "info@lagolight.com",
    "contexte_adresse": "",
    "cree_le": "2026-11-22T21:17+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du salon MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un profil particulièrement adapté à vos gammes d'éclairage portatif et outdoor.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -1134,7 +1134,9 @@
    "repondre_a": "info@lagolight.com",
    "jeton": "86befe1b7466",
    "message_id": "<179542811531.2219.17644208047526247105@lemediafrancais.fr>",
-   "envoye_le": "2026-11-23T11:01+01:00"
+   "envoye_le": "2026-11-23T11:01+01:00",
+   "relance_id": "<179603292751.2230.18146880473058252221@lemediafrancais.fr>",
+   "relance_le": "2026-11-30T11:02+01:00"
   },
   {
    "id": "2026-11-23-3-908",
@@ -1635,15 +1637,16 @@
    "famille": "heritage",
    "email": "a.zerouali@herbelin.com",
    "contexte_adresse": "",
-   "contexte": "⁣⁢French watches since 1947 | Herbelin® Official Site⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Skip to content⁤⁣ Herbelin ⁣⁢Menu⁤⁣ ⁣⁢Menu⁤⁣ ⁣⁢Search⁤⁣ USD $ ⁣⁢Country⁤⁣ ⁣⁢Search⁤⁣ ⁣⁢Sign In⁤⁣ ⁣⁢News Modal⁤⁣ ⁣⁢Delete⁤⁣ ⁣⁢0 item⁤⁣ ⁣⁢Women's Watches⁤⁣ ⁣⁢Men's watches⁤⁣ ⁣⁢Our collections⁤⁣ ⁣⁢Newport, the spirit of the sea⁤⁣ ⁣⁢Antarès, the customizable watch⁤⁣ ⁣⁢Jewelry⁤⁣ ⁣⁢Our World⁤⁣ ⁣⁢Sellers⁤⁣ ⁣⁢International warranty⁤⁣ ⁣⁢Delivery & returns⁤⁣ ⁣⁢Chronicle⁤⁣ ⁣⁢Made in France⁤⁣ ⁣⁢French watchmaking expertise⁤⁣ ⁣⁢International warranty⁤⁣ ⁣⁢Your serenity, everywhere⁤⁣ USD $ ⁣⁢Country⁤⁣ ⁣⁢Account⁤⁣ ⁣⁢Return⁤⁣ ⁣⁢Previous⁤⁣ ⁣⁢Women's Watches⁤⁣ ⁣⁢Shop all women's watches⁤⁣ ⁣⁢Next⁤⁣ ⁣⁢Selections⁤⁣ ⁣⁢New Arrivals⁤⁣ ⁣⁢Jewelry watches⁤⁣ ⁣⁢Moon Phase⁤⁣ ⁣⁢Specifications⁤⁣ ⁣⁢Gold⁤⁣ ⁣⁢Automatics⁤⁣ ⁣⁢Rectangular⁤⁣ ⁣⁢Square⁤⁣ ⁣⁢Leather strap⁤⁣ ⁣⁢Fine⁤⁣ ⁣⁢Return⁤⁣ ⁣⁢Previous⁤⁣ ⁣⁢Men's watches⁤⁣ ⁣⁢Shop all men's watches⁤⁣ ⁣⁢Next⁤⁣ ⁣⁢Selections⁤⁣ ⁣⁢New Arrivals⁤⁣ ⁣⁢Limited Editions⁤⁣ ⁣⁢Chronographs⁤⁣ ⁣⁢Moon Phase⁤⁣ ⁣⁢Diving⁤⁣ ⁣⁢Specifications⁤⁣ ⁣⁢Automatics⁤⁣ ⁣⁢Square⁤⁣ ⁣⁢Leather strap⁤⁣ ⁣⁢Skeleton⁤⁣ ⁣⁢Fine⁤⁣ ⁣⁢Return⁤⁣ ⁣⁢ Explore our complete collections⁤⁣ Newport Cap Camarat Art Déco ⁣⁢The Antarès Watches⁤⁣ Inspiration Luna Voir toutes les collections Fil Galet Octogône Ve Avenue Lady H Perles Equinoxe Epsilon City Classique ⁣⁢Selections⁤⁣ ⁣⁢New Arrivals⁤⁣ ⁣⁢Limited Editions⁤⁣ ⁣⁢Moon Phase⁤⁣ ⁣⁢Diving⁤⁣ ⁣⁢Return⁤⁣ ⁣⁢Previous⁤⁣ ⁣⁢Newport⁤⁣ ⁣⁢Journey through time with the Newport collection, a successful marriage of watchmaking tradition and maritime inspiration⁤⁣ ⁣⁢Men's watches⁤⁣ ⁣⁢Women's Watches⁤⁣ ⁣⁢Next⁤⁣ ⁣⁢ Discover every dimension of NEWPORT ⁤⁣ ⁣⁢Newport Chronograph⁤⁣ ⁣⁢Newport Automatic⁤⁣ ⁣⁢Newport Carbon⁤⁣ Newport Diver ⁣⁢Newport Heritage⁤⁣ Newport Slim Newport Originals ⁣⁢Return⁤⁣ ⁣⁢Previous⁤⁣ ⁣⁢The ANTARÈS Collection⁤⁣ ⁣⁢Women's watches featuring an interchangeable strap system, to reflect your style.⁤⁣ ⁣⁢Discover the model⁤⁣ ⁣⁢Configurator⁤⁣ ⁣⁢Personalize your watch, endlessly vary your style⁤⁣ ⁣⁢Configure my timepiece⁤⁣ ⁣⁢Bracelets⁤⁣ ⁣⁢Discover our interchangeable straps⁤⁣ ⁣⁢Discover the straps⁤⁣ ⁣⁢Next⁤⁣ ⁣⁢Return⁤⁣ ⁣⁢Previous⁤⁣ ⁣⁢CAP CAMARAT⁤⁣ ⁣⁢Discover the Collection⁤⁣ ⁣⁢NEWPORT⁤⁣ ⁣⁢Discover the Collection⁤⁣ ⁣⁢Amarrage⁤⁣ ⁣⁢Discover the Collection⁤⁣ ⁣⁢Next⁤⁣ ⁣⁢Shop all jewelry⁤⁣ ⁣⁢Bracelets⁤⁣ ⁣⁢Rings⁤⁣ ⁣⁢Necklaces⁤⁣ ⁣⁢Return⁤⁣ ⁣⁢Previous⁤⁣ ⁣⁢Our World⁤⁣ ⁣⁢Discover our heritage⁤⁣ ⁣⁢Next⁤⁣ ⁣⁢Our Heritage⁤⁣ ⁣⁢Our Craftsmanship⁤⁣ ⁣⁢Our Commitments⁤⁣ ⁣⁢Our \n\n⁣⁢Our Heritage⁤⁣ | Herbelin ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Close⁤⁣ ⁣⁢Skip to content⁤⁣ Herbelin ⁣⁢Menu⁤⁣ ⁣⁢Menu⁤⁣ ⁣⁢Search⁤⁣ USD $ ⁣⁢Country⁤⁣ ⁣⁢Search⁤⁣ ⁣⁢Sign In⁤⁣ ⁣⁢News Modal⁤⁣ ⁣⁢Delete⁤⁣ ⁣⁢0 item⁤⁣ ⁣⁢Women's Watches⁤⁣ ⁣⁢Men's watches⁤⁣ ⁣⁢Our collections⁤⁣ ⁣⁢Newport, the spirit of the sea⁤⁣ ⁣⁢Antarès, the customizable watch⁤⁣ ⁣⁢Jewelry⁤⁣ ⁣⁢Our World⁤⁣ ⁣⁢Sellers⁤⁣ ⁣⁢International warranty⁤⁣ ⁣⁢Delivery & returns⁤⁣ ⁣⁢Chronicle⁤⁣ ⁣⁢Made in France⁤⁣ ⁣⁢French watchmaking expertise⁤⁣ ⁣",
    "cree_le": "2026-11-29T22:26+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et engagé correspond directement aux amateurs de belle horlogerie française et de pièces durables.\n\nNous aimerions vous proposer un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre maison et votre savoir-faire horloger depuis 1947.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-11-30T10:56+01:00",
    "repondre_a": "a.zerouali@herbelin.com",
-   "jeton": "33c2acafa85e"
+   "jeton": "33c2acafa85e",
+   "message_id": "<179603291860.2230.16475986889878807985@lemediafrancais.fr>",
+   "envoye_le": "2026-11-30T11:02+01:00"
   },
   {
    "id": "2026-11-30-3-203",
