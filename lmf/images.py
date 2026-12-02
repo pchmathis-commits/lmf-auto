@@ -119,7 +119,7 @@ def fond_uni():
 
 def mettre_en_ligne(chemin):
     """Met un JPEG en ligne et renvoie son adresse publique (Instagram en a besoin).
-    1) imgbb ; 2) si imgbb refuse ou tombe : la release GitHub « images » du dépôt (gratuit, sans limite pratique)."""
+    1) imgbb ; 2) branche « images » du dépôt GitHub (raw) ; 3) catbox (Telegram oui, Instagram pas toujours)."""
     import base64
     erreur = "IMGBB_API_KEY manquant"
     if C.IMGBB_API_KEY:
@@ -136,12 +136,44 @@ def mettre_en_ligne(chemin):
             except Exception as e:
                 erreur = f"imgbb : {e}"
             time.sleep(3)
-    print(f"{erreur} → hébergement de secours (catbox)")
+    print(f"{erreur} → hébergement de secours dans le dépôt GitHub (raw)")
     try:
-        return heberger_catbox(chemin)
+        return heberger_github_raw(chemin)
     except Exception as e:
-        print(f"catbox : {e} → hébergement sur GitHub")
-    return heberger_github(chemin)
+        print(f"GitHub raw : {e} → catbox")
+    return heberger_catbox(chemin)
+
+
+def heberger_github_raw(chemin):
+    """Dépose l'image sur la branche « images » du dépôt et renvoie son adresse raw.githubusercontent.com,
+    servie en vraie image (image/jpeg) : lisible par Instagram et Telegram. Gratuit, sans clé à renouveler."""
+    import base64
+    import uuid
+    depot, jeton = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GH_TOKEN")
+    if not depot or not jeton:
+        raise RuntimeError("GITHUB_REPOSITORY / GH_TOKEN absents")
+    api = f"https://api.github.com/repos/{depot}"
+    h = {"Authorization": f"Bearer {jeton}", "Accept": "application/vnd.github+json"}
+    if requests.get(f"{api}/git/ref/heads/images", headers=h, timeout=30).status_code == 404:
+        base = requests.get(f"{api}/git/ref/heads/main", headers=h, timeout=30).json()["object"]["sha"]
+        requests.post(f"{api}/git/refs", headers=h, json={"ref": "refs/heads/images", "sha": base}, timeout=30)
+    nom = f"{time.strftime('%Y-%m')}/{uuid.uuid4().hex[:12]}.jpg"
+    with open(chemin, "rb") as f:
+        contenu = base64.b64encode(f.read()).decode()
+    r = requests.put(f"{api}/contents/img/{nom}", headers=h, timeout=120,
+                     json={"message": "image", "content": contenu, "branch": "images"})
+    if r.status_code not in (200, 201):
+        raise RuntimeError(f"{r.status_code} {r.text[:200]}")
+    url = f"https://raw.githubusercontent.com/{depot}/images/img/{nom}"
+    for _ in range(6):   # le temps que l'adresse soit servie
+        try:
+            t = requests.head(url, timeout=20)
+            if t.status_code == 200 and t.headers.get("Content-Type", "").startswith("image"):
+                return url
+        except Exception:
+            pass
+        time.sleep(5)
+    return url
 
 
 def heberger_catbox(chemin):
@@ -159,6 +191,17 @@ def heberger_catbox(chemin):
             erreur = e
             time.sleep(3)
     raise RuntimeError(f"catbox indisponible : {erreur}")
+
+
+def rehberger(url):
+    """Re-télécharge une image déjà en ligne et la redépose sur la branche GitHub (secours quand Instagram la refuse)."""
+    import tempfile
+    r = requests.get(url, timeout=120)
+    r.raise_for_status()
+    chemin = os.path.join(tempfile.mkdtemp(), "image.jpg")
+    with open(chemin, "wb") as f:
+        f.write(r.content)
+    return heberger_github_raw(chemin)
 
 
 def url_publiable(url):
