@@ -1443,7 +1443,7 @@
    "email": "contact@cezembre-store.fr",
    "contexte_adresse": "aux coloris en avant-première Les éditions limitées avant tout le monde Les coulisses de notre usine à Saint-Malo E-mail Je m'inscris Désinscription en un clic à tout moment. LIVRAISON OFFERTE À PARTIR DE 75€ D'ACHAT EXPÉDITION SOUS 1 À 3 JOURS OUVRÉS PAIEMENT SÉCURISÉ CONTACTEZ-NOUS 02 99 81 89 61 contact@cezembre-store.fr Collections Collections OFFRES COLLECTIONS FEMME HOMME ACCESSOIRES LA MARQ",
    "cree_le": "2026-11-24T21:33+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons remarqué votre marque dans la liste des exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune correspond directement à la cible de vos vêtements et accessoires tricotés en France.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, associées à un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre marque et votre savoir-faire à Saint-Malo.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -1451,7 +1451,9 @@
    "repondre_a": "contact@cezembre-store.fr",
    "jeton": "64561ae8b112",
    "message_id": "<179561172070.2226.16715587064097577770@lemediafrancais.fr>",
-   "envoye_le": "2026-11-25T14:02+01:00"
+   "envoye_le": "2026-11-25T14:02+01:00",
+   "relance_id": "<179622011665.2215.14117841914377474460@lemediafrancais.fr>",
+   "relance_le": "2026-12-02T15:01+01:00"
   },
   {
    "id": "2026-11-25-5-106",
