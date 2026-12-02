@@ -426,6 +426,10 @@
   "1113": {
    "contact": "2026-12-02-3-709",
    "type": "apercu"
+  },
+  "1116": {
+   "contact": "2026-12-01-4-364",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -1856,7 +1860,7 @@
    "email": "leo.moja@909-upcycling.com",
    "contexte_adresse": "",
    "cree_le": "2026-11-30T22:49+01:00",
-   "statut": "envoyé",
+   "statut": "répondu",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Monsieur Moja,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque dans la liste des exposants du MIF Expo. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un public jeune et actif qui correspond bien à vos vêtements et équipements de plein air surcyclés.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire de transformation des toiles de tente.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Moja",
@@ -1864,7 +1868,18 @@
    "repondre_a": "leo.moja@909-upcycling.com",
    "jeton": "28c741edcc5a",
    "message_id": "<179613011921.2521.7565730360541993212@lemediafrancais.fr>",
-   "envoye_le": "2026-12-01T14:02+01:00"
+   "envoye_le": "2026-12-01T14:02+01:00",
+   "reponse_id": "<CA+wUwY2a1sFfX=8kihPSjfqXGp4mZ3mNNWp9UHpzrVboT7B67w@mail.gmail.com>",
+   "objet_reponse": "Re: Proposition de collaboration – Le Média Français",
+   "derniere_reponse": "Salut Mathis,\n\nMerci d'avoir contacté notre équipe et bravo pour ce que tu fais.\nEffectivement, tu pourrais potentiellement avoir un vrai impact sur notre\ninitiative mais nous ne disposons d'aucune politique de paid media.\n\nBonne journée,\n\n++\n\nLéo Moja\n\nFondateur / Founder\n\n@909_upcycling <https://www.909-upcycling.com/>\n\n18 rue Bourgneuf - Saint-Étienne\n\nCe message électronique et tous les fichiers attachés qu'il contient sont\nconfidentiels et destinés exclusivement à l'usage de la personne à laquelle\nils sont adressés. Si vous avez reçu ce message par erreur, merci de le\nretourner à son émetteur. Les idées et opinions présentées dans ce message\nsont celles de son auteur, et ne représentent pas nécessairement celles de\n909. N'imprimez ce message que si nécessaire, pensez à l'environnement.\n\nThis electronic message and all the attached files it contains are\nconfidential and intended exclusively for the use of the person to whom\nthey are addressed. If you have received this message in error, please\nreturn it to its sender. The ideas and opinions presented in this message\nare those of its author, and do not necessarily represent those of 909.  Do\nnot print this message unless it is necessary, consider the environment.\n\nLe mar. 1 déc. 2026 à 14:01, Mathis Pouchol – Le Média Français <\nmathis@lemediafrancais.fr> a écrit :",
+   "echanges": [
+    {
+     "le": "2026-12-02T10:02+01:00",
+     "sens": "reçu",
+     "id": "<CA+wUwY2a1sFfX=8kihPSjfqXGp4mZ3mNNWp9UHpzrVboT7B67w@mail.gmail.com>"
+    }
+   ],
+   "brouillon": "Bonjour Léo,\n\nUn grand merci pour ton retour positif sur Le Média Français et notre travail.\n\nJe comprends tout à fait votre politique concernant le paid media. Si vos priorités ou votre stratégie de communication évoluent à l'avenir, ce sera un vrai plaisir d'échanger à nouveau et d'imaginer une collaboration autour de votre savoir-faire.\n\nJe vous souhaite une excellente continuation avec 909 Upcycling.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-01-5-267",
@@ -1895,15 +1910,16 @@
    "famille": "mif",
    "email": "contact@dephilapat.fr",
    "contexte_adresse": "u mail. Voir tous les avis Ecrire un avis Denim Femme Homme Sur-mesure Accessoires Laine Couette Edition limitée Maison Jean sur-mesure La marque Histoire Développement durable Philosophie Atelier & équipe Panier DePhilàPat 4a Avenue du Maréchal Leclerc 09300 Lavelanet Tél. : 06 72 75 90 32 Mail. : contact@dephilapat.fr Visite de l'atelier Sur réservation : Du Lundi au vendredi, de 11h à 12h Je ré",
-   "contexte": "L’élégance Brute. Tissé et cousu ici, en Occitanie.Fr | DePhilàPat Aller au contenu Carte cadeau Carte cadeau Denim Femme Homme Sur-mesure Accessoires Laine Couette Edition limitée Maison Jean sur-mesure La marque Histoire Développement durable Philosophie Atelier & équipe Rechercher : Rechercher Rechercher Carte cadeau Carte cadeau Rechercher : Rechercher Rechercher congés-jean Jean français Prêt à porter et sur-mesure Jean Bleu Brut Femme coupe droite ou ajusté 155,00 € Jean Caramel Homme coupe droite ou ajusté 155,00 € Jean sur mesure Le jean à options... 230,00 € L’élégance Brute . Tissé et cousu ici, en Occitanie.Fr 8 générations de savoir-faire Nous sommes DePhilàPat, une marque de textile artisanal français d’Occitanie. Nous maîtrisons chaque étape de la fabrication, du premier croquis à la dernière couture. Nous tissons, coupons et cousons pour créer des vêtements authentiques et du linge de maison, durables et personnalisés, ancrés dans notre terroir. Actualités NOUVELLE GAMME DE LINGE DE BAIN NID D’ABEILLE Découvrez la nouvelle création de linge de bain nid d’abeille en fabrication artisanale française 100 % coton. Grâce à son tissage alvéolé, ce linge allie douceur, légèreté et absorption maximale, pour un confort durable et authentique au quotidien. Read More UN LIEN RENFORCÉ AVEC NOTRE TERRITOIRE Notre circuit court occitan n'est pas un argument marketing, c'est notre façon de vivre et de travailler. Nous refusons la facilité de la sous-traitance lointaine. Tout ce qui peut être fait en Occitanie doit être fait en Occitanie. Pas par principe … Read More FABRICATION DE COUETTES EN LAINE DES PYRÉNÉES Plongez dans l’univers d’une couette pure laine des Pyrénées, issue d’une fabrication artisanale française. Garnie de laine vierge, elle allie matières naturelles, confort et savoir-faire local pour des nuits saines et authentiques. Read More Les Avis Aucun titre octobre 2026 Un véritable plaisir de porter un jean fabriqué en Ariège par des personnes exceptionnelles ! Mon jean est personnalisé et parfaitement ajusté à ma taille.Merci infiniment à toute l’équipe. A. Aucun titre mai 2026 Quelle belle découverte. Nous sommes passé à l’improviste dans la boutique et avons été reçu par une dame extèmement sympathique, attentive et de très bon conseil. Nous sommes donc repartis avec des jean’s pour dix ans après une visite de l’atelier de confection des couettes en pure laine des pyrénnées . Je viens de recevoir comme prévu les shorts commandés ce jour là\n\nContact - DePhilàPat Aller au contenu Carte cadeau Carte cadeau Denim Femme Homme Sur-mesure Accessoires Laine Couette Edition limitée Maison Jean sur-mesure La marque Histoire Développement durable Philosophie Atelier & équipe Rechercher : Rechercher Rechercher Carte cadeau Carte cadeau Rechercher : Rechercher Rechercher Contact Pour toutes questions, vous pouvez nous contacter : Par téléphone au : 06.72.75.90.32 ou 05.61.05.84.16 Par mail à : contact@delphilapat.fr ou en complétant le formul",
    "cree_le": "2026-12-01T22:22+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert DePhilàPat parmi les exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, un public jeune et sensible aux vêtements durables et à la confection artisanale locale.\n\nJe souhaite vous proposer une collaboration sous forme de publications et de stories dédiées sur nos trois réseaux, intégrant un lien ou un code promo pour mesurer les retours.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre maison et de vos huit générations de savoir-faire.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-02T09:52+01:00",
    "repondre_a": "contact@dephilapat.fr",
-   "jeton": "6c93ac997b4a"
+   "jeton": "6c93ac997b4a",
+   "message_id": "<179620212333.2231.15467939088100722018@lemediafrancais.fr>",
+   "envoye_le": "2026-12-02T10:02+01:00"
   },
   {
    "id": "2026-12-02-2-687",
@@ -1979,7 +1995,8 @@
   "<CAJyqc1QkgB-DCsqV6fgfadpJwV51VS8K7Dze-GFVgRtBoi9T7Q@mail.gmail.com>",
   "<45A37480-F667-6044-9A22-0AA9906D5297@hxcore.ol>",
   "<4jdvz12vBpz42tG@mo2.mail-out.ovh.net>",
-  "<GYys7jy0Q5q0yg-c2vkvDg@geopod-ismtpd-68>"
+  "<GYys7jy0Q5q0yg-c2vkvDg@geopod-ismtpd-68>",
+  "<CA+wUwY2a1sFfX=8kihPSjfqXGp4mZ3mNNWp9UHpzrVboT7B67w@mail.gmail.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
