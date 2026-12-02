@@ -94,7 +94,23 @@ def _publier_conteneur(conteneur, jeton):
     return _verifier(r).get("permalink", "")
 
 
+def _refuse(ex):
+    return "media type" in str(ex).lower() or "media uri" in str(ex).lower() or "image_url" in str(ex).lower()
+
+
 def publier_carrousel(urls, legende):
+    """Si Instagram refuse les images (« Only photo or video… »), on les redépose sur GitHub et on réessaie une fois."""
+    try:
+        return _publier_carrousel(urls, legende)
+    except ErreurInstagram as ex:
+        if not _refuse(ex):
+            raise
+        from .images import rehberger
+        print(f"{ex} → images redéposées sur GitHub, nouvel essai")
+        return _publier_carrousel([rehberger(u) for u in urls], legende)
+
+
+def _publier_carrousel(urls, legende):
     if not 2 <= len(urls) <= 10:
         raise ErreurInstagram(f"Un carrousel doit avoir entre 2 et 10 images ({len(urls)} reçues)")
     from .images import url_publiable
@@ -111,10 +127,16 @@ def publier_carrousel(urls, legende):
 
 
 def publier_image(url, legende):
-    from .images import url_publiable
+    from .images import rehberger, url_publiable
     url = url_publiable(url)
     jeton = _jeton()
-    conteneur = _creer({"image_url": url, "caption": legende, "access_token": jeton})
+    try:
+        conteneur = _creer({"image_url": url, "caption": legende, "access_token": jeton})
+    except ErreurInstagram as ex:
+        if not _refuse(ex):
+            raise
+        print(f"{ex} → image redéposée sur GitHub, nouvel essai")
+        conteneur = _creer({"image_url": rehberger(url), "caption": legende, "access_token": jeton})
     return _publier_conteneur(conteneur, jeton)
 
 
