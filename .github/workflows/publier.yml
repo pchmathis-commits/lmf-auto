@@ -11,11 +11,15 @@ jobs:
   publier:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write
     env:
       SHEET_URL: ${{ secrets.SHEET_URL }}
       SHEET_SECRET: ${{ secrets.SHEET_SECRET }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
