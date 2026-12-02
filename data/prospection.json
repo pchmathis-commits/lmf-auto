@@ -430,6 +430,26 @@
   "1116": {
    "contact": "2026-12-01-4-364",
    "type": "reponse"
+  },
+  "1135": {
+   "contact": "2026-12-03-1-778",
+   "type": "apercu"
+  },
+  "1136": {
+   "contact": "2026-12-03-2-221",
+   "type": "apercu"
+  },
+  "1137": {
+   "contact": "2026-12-03-3-581",
+   "type": "apercu"
+  },
+  "1138": {
+   "contact": "2026-12-03-4-803",
+   "type": "apercu"
+  },
+  "1139": {
+   "contact": "2026-12-03-5-580",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -450,7 +470,8 @@
   "2026-11-27",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "contacts": [
   {
@@ -1968,6 +1989,101 @@
    "jeton": "ea0b8f0ea9b4",
    "message_id": "<179620932028.2453.7821863727296191848@lemediafrancais.fr>",
    "envoye_le": "2026-12-02T12:02+01:00"
+  },
+  {
+   "id": "2026-12-03-1-778",
+   "organisation": "Maroquinor",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "http://maroquinor.fr",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : produits de maroquinerie pour le transport, le rangement, la protection, la mise en valeur",
+   "famille": "mif",
+   "email": "contact@maroquinor.fr",
+   "contexte_adresse": "ier des charges : qualité du produit, délais de livraison, prix. Alors, n’hésitez plus si vous avez un projet en tête ! Nom * Prénom Nom E-mail * Commentaire ou message * Message Envoyer Contactez nous en direct Adresse : 3 chemin des pilles 07100 Annonay (France) Tél. : (+33) 4.75.32.10.79 Email : contact@maroquinor.fr SUIVEZ-NOUS Facebook-f Linkedin QUI SOMMES-NOUS Nous contacter Mentions légale",
+   "contexte": "Accueil Maroquinor - MAROQUINOR Ouvrir/fermer la navigation Accueil QUI SOMMES-NOUS NOS PRODUITS Gamme Pétanque & autres sports Gamme Cérémonie Gamme Maroquinerie & Merchandising Gamme Rangement Gamme Professionnels Sur-mesure Gamme Lifestyle E-SHOP NOS CATALOGUES Nous contacter Actualité ATELIER DE MAROQUINERIE DEPUIS 1972 MAROQUINERIE TECHNIQUE FRANÇAISE Maroquinor, un savoir-faire français au service des professionnels, associations et institutions. Depuis 1972, nous concevons et fabriquons à Annonay, en Ardèche, des articles de maroquinerie technique, de bagagerie, de rangement et de petite maroquinerie ainsi que les fameuses sacoches de boules de pétanque. Chaque produit est fabriqué dans notre atelier par des maroquiniers qualifiés, avec une attention particulière portée à la qualité des matières, à la solidité et aux finitions. Notre savoir-faire se distingue notamment par la piqûre en angle , une technique caractéristique de Maroquinor qui permet de réaliser des produits structurés, résistants et immédiatement reconnaissables. Du produit standard au développement sur mesure, nous accompagnons nos clients dans la réalisation de petites et moyennes séries. En savoir plus 100% Fabrication française & locale 50+ Ans de savoir-faire maroquinier 1 Savoir-faire unique : piqûre en angle Notre particularité Nous sommes le seul atelier de maroquinerie à industrialiser la piqûre en angle, technique ancestrale qui permet d’assembler deux côtés en angle droit en une fois. Les produits sortant de notre atelier ont donc un design unique , et une solidité sans précédent. NOS PRODUITS Disponible en petite & moyenne série, nos produits sont également personnalisables. PÉTANQUE & AUTRES SPORTS DÉCOUVRIR GAMME CÉRÉMONIE DÉCOUVRIR MAROQUINERIE & MERCHANDISING DÉCOUVRIR GAMME PROFESSIONNELS DÉCOUVRIR GAMME LIFESTYLE DÉCOUVRIR GAMME RANGEMENT DÉCOUVRIR Vous avez un projet ? Nous pouvons fabriquer sur-mesure et en série tout article de maroquinerie technique ou pour la promotion de votre entreprise : housses, sacs, étuis rembourrés, sacoches, mais également pochettes, porte-clés, vide-poches, boîtes sur-mesure etc Nous contacter GAMME SUR-MESURE DÉCOUVRIR Ils nous font confiance QUI SOMMES-NOUS Nous contacter Mentions légales Hestia | Développé par ThemeIsle\n\nQUI SOMMES-NOUS - MAROQUINOR Ouvrir/fermer la navigation Accueil QUI SOMMES-NOUS NOS PRODUITS Gamme Pétanque & autres sports Gamme Cérémonie Gamme Maroquinerie & Merchandising Gamme Rangement Gamme Professionnels Sur-mesure Gamme Lifestyle E-SHOP NOS CATALOGUES Nous contacter Actualité Maroquinor QUI SOMMES-NOUS ? Deux associés au service d’un savoir-faire artisanal unique, pour développer de nouveaux marchés tout en préservant l’ADN d’une entreprise familiale fondée il y a plus de 50 ans. Depuis 1972 , Maroquinor imagine et fabrique en Ardèche (France) des produits de maroquinerie technique conçus pour durer. À la croisée de l’artisanat et de l’industrie, notre équipe s’appuie sur un savoir-faire reposant ",
+   "cree_le": "2026-12-02T22:17+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du salon MIF Expo.\n\nNotre média rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et attaché aux produits français correspond à vos clients pour vos gammes de maroquinerie et d'articles de sport.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal établi en Ardèche.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-03T09:50+01:00",
+   "repondre_a": "contact@maroquinor.fr",
+   "jeton": "2f47b846bd55"
+  },
+  {
+   "id": "2026-12-03-2-221",
+   "organisation": "Mijuin",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://www.mijuin.fr/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : mijuin, en référence à la période où les champs de lin sont en fleurs, est un atelier de c",
+   "famille": "mif",
+   "email": "bonjour@mijuin.fr",
+   "contexte_adresse": "lâche, renvoyez nous votre article Mijuin , on le répare . SERVICE CLIENT Prendre soin de vous est notre priorité ! On vous garantit une réponse sous une journée ouvrée. 1 / de 4 Je découvre le lin 100% made in France 🇫🇷 Menu principal Femme Homme Linge de maison Tissu & DIY À propos Nous contacter bonjour@mijuin.fr 06.31.81.11.97 45 Rue Robert Hooke, 76800 Saint-Étienne-du-Rouvray. Bâtiment Seine",
+   "contexte": "Vêtements en lin made in France – Mijuin Ignorer et passer au contenu Pour les fêtes, échanges et retours prolongés jusqu'au 29/01 🎁 Mijuin sous le sapin : des cadeaux en 100 % lin circuit court 🎄 Chez Mijuin tout le lin est transformé en France : découvrez notre mission 🇫🇷 Tous nos produits sont réparables à vie dans notre propre atelier ! 👌 Femme Femme Vêtements Vêtements Les chemises Les t-shirts Les pantalons Les jupes & shorts Les robes Les vestes Voir tous les vêtements Accessoires Voir tout Homme Homme Vêtements Vêtements Les chemises Les t-shirts Les chinos Les shorts Les vestes Voir tous les vêtements Accessoires Voir tout Linge de maison Linge de maison Le linge de lit Les rideaux Le linge de table Voir tout Tissu & DIY Tissu & DIY Les tissus Les échantillons Les box DIY À propos À propos Le projet et l'équipe Nos engagements Nos conseils d'entretien Réparabilité Échanges & retours Notre FAQ Blog Blog Tout savoir sur Mijuin Tout savoir sur le lin Carnet de rencontres Mijuin dans la presse Mijuin dans la presse Le 19h45 de M6 Le JT de France 2 Sur le Front de France 5 Nous contacter Facebook Pinterest Instagram TikTok YouTube Recherche Femme Vêtements Les chemises Les t-shirts Les pantalons Les jupes & shorts Les robes Les vestes Voir tous les vêtements Accessoires Voir tout Homme Vêtements Les chemises Les t-shirts Les chinos Les shorts Les vestes Voir tous les vêtements Accessoires Voir tout Linge de maison Le linge de lit Les rideaux Le linge de table Voir tout Tissu & DIY Les tissus Les échantillons Les box DIY À propos Le projet et l'équipe Nos engagements Nos conseils d'entretien Réparabilité Échanges & retours Notre FAQ Blog Tout savoir sur Mijuin Tout savoir sur le lin Carnet de rencontres Mijuin dans la presse Le 19h45 de M6 Le JT de France 2 Sur le Front de France 5 Nous contacter Recherche Connexion Panier MIJUIN SOUS LE SAPIN Découvrez le lin court court Notre mission ? Faciliter l'accès au lin en circuit court. Toutes les étapes, du champ à la confection en passant par la filature et le tissage, sont réalisées en France 🇫🇷 Les petits cadeaux De petites attentions en lin à glisser sous le sapin (expédiées sous 3 jours) La trousse de toilette bleue La trousse de toilette bleue Prix habituel À partir de $50.00 USD Prix habituel Prix promotionnel À partir de $50.00 USD La taie d'oreiller blanche La taie d'oreiller blanche Prix habituel À partir de $44.00 USD Prix habituel Prix promotionnel À partir de $44.00 USD La pochette beige La poche\n\nJT France 2 – Mijuin Ignorer et passer au contenu Pour les fêtes, échanges et retours prolongés jusqu'au 29/01 🎁 Mijuin sous le sapin : des cadeaux en 100 % lin circuit court 🎄 Chez Mijuin tout le lin est transformé en France : découvrez notre mission 🇫🇷 Tous nos produits sont réparables à vie dans notre propre atelier ! 👌 Femme Femme Vêtements Vêtements Les chemises Les t-shirts Les pantalons Les jupes & shorts Les robes Les vestes Voir tous les vêtements Accessoires Voir tout Homme Homme Vêt",
+   "cree_le": "2026-12-02T22:21+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque dans la liste des exposants du MIF Expo.\n\nNotre audience réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de nos lecteurs ont entre 18 et 34 ans, avec une majorité d'hommes. Cette communauté jeune et engagée recherche des produits durables et de fabrication française comme vos vêtements en lin.\n\nJe vous propose un partenariat avec des publications et des stories dédiées sur nos trois réseaux, accompagnées d'un code promo pour mesurer les résultats.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi présenter votre savoir-faire textile et votre démarche en circuit court.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-03T10:48+01:00",
+   "repondre_a": "bonjour@mijuin.fr",
+   "jeton": "9aac4a213ee5"
+  },
+  {
+   "id": "2026-12-03-3-581",
+   "organisation": "Naige",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://naige.fr/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : produits et accessoires douillets 100% laine française fabriqués avec amour dans notre ate",
+   "famille": "mif",
+   "email": "contact@naige.fr",
+   "contexte_adresse": "Accueil - Naige Menu Bonjour, Se connecter La marque Nos matières en laine Boutique Gilets et vestes Pulls Accessoires Décoration Blog Contact 06 63 49 70 38 contact@naige.fr Matières naturelles premium pour des produits douillets en laine locale - Livraison",
+   "contexte": "Accueil - Naige Menu Bonjour, Se connecter La marque Nos matières en laine Boutique Gilets et vestes Pulls Accessoires Décoration Blog Contact 06 63 49 70 38 contact@naige.fr Matières naturelles premium pour des produits douillets en laine locale - Livraison offerte :) La marque Nos matières en laine Boutique Gilets et vestes Pulls Accessoires Décoration Blog Contact Bonjour, Se connecter 0 Nouvelle collection … « Premiers flocons » Découvrir nos produits La laine, au coeur du projet Naige, une alternative française et saine aux matières synthétiques Découvrir notre manifeste Nos produits douillets Tous nos produits Précommande Veste sans manche « Slalom » Veste sans manche en polaire mérinos d’Arles & finitions ripstop chanvre et laine Auroise. 177,00 € Voir le produit Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit Gilet Berger « Altitude » Le gilet berger « Altitude » élégant (polaire mérinos d’Arles & ripstop chanvre et laine) allie chaleur, confort et style. 247,00 € Voir le produit Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit Pull douillet “Cocon” Pull 100 % polaire mérinos d’Arles avec un taillant mixte : oversize pour femmes et classique pour hommes. Confort, chaleur et style épuré indémodable. 247,00 € Voir le produit Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit Gilet Berger « Pureté » Le gilet berger « Pureté » élégant et sans manches (polaire mérinos d’Arles & ripstop chanvre et laine) allie chaleur, confort et style. 167,00 € Voir le produit Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit Veste sans manche « Poudreuse » Veste sans manche en polaire mérinos d’Arles & finitions ripstop chanvre et laine Auroise. 177,00 € Voir le produit Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit Sac feutré « Névé » Sac en feutre de laine de Chartreuse avec lanières en cuir naturel français et rivets dorés : pour accompagner votre quotidien avec simplicité et naturel chic. 97,00 € Ajouter au panier Textiles en laines & matières naturelles locales La laine de mouton, matière naturelle aux vertus magiques — thermorégulante, isolante, douce et renouvelable — est pourtant délaissée en France, souvent jetée faute de débouchés. C’est de ce constat qu’est née l’envie d’agir de Naige. Découvrir notre manifeste Atelier textile local engagé e\n\nContact - Naige Menu Bonjour, Se connecter La marque Nos matières en laine Boutique Gilets et vestes Pulls Accessoires Décoration Blog Contact 06 63 49 70 38 contact@naige.fr Matières naturelles premium pour des produits douillets en laine locale - Livraison offerte :) La marque Nos matières en laine Boutique Gilets et vestes Pulls Accessoires Décoration Blog Contact Bonjour, Se connecter 0 Accueil • Contact Me contacter Quelque soit votre démarche : échange, question, remarque, curiosité, je ",
+   "cree_le": "2026-12-02T22:22+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français (@lemediafrancais), un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience âgée de 18 à 34 ans. Ce public sensible au savoir-faire local correspond particulièrement à vos vêtements et accessoires en laine française.\n\nNous aimerions vous proposer une collaboration : des publications et stories dédiées sur nos trois réseaux, avec un code promo pour mesurer l'impact. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-03T11:52+01:00",
+   "repondre_a": "contact@naige.fr",
+   "jeton": "9c1fe39b5047"
+  },
+  {
+   "id": "2026-12-03-4-803",
+   "organisation": "Origin T&R",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://www.originter.com/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : spécialiste de produits essentiels en maille.",
+   "famille": "mif",
+   "email": "contact@originter.com",
+   "contexte_adresse": "r Refuser Mentions légales Éditeur du site Le présent site est édité par : ORIGIN T&R Société par actions simplifiée au capital social de 50 000 € Siège social : 95 B Rue de Preize, 10000 Troyes, France RCS Troyes : 924 912 033 Directeur de publication : M. David Pecard, Président Contact : Email : contact@originter.com Hébergement Le site est hébergé par : Shopify International Limited Victoria B",
+   "contexte": "Origin T&R Passer au contenu Livraison offerte en France dès de 90€ d'achat Contact Espace Prescripteur Origin T&R Menu Nouveautés Toutes les nouveautés Meilleures ventes Prochaines sorties Articles Textile T-Shirt Sweat Polo Chaussettes Chaussettes coton peigné Chaussettes coton 100% recyclé Chaussettes Fil d'Écosse Chaussettes Laine Mérinos Chaussettes en Laine Soie Cachemire Chaussettes à Paillettes Chaussettes Fantaisie Casquettes Baseball Trucker Sport Skate Sacs Transport casquette Rangement casquette Autres Personnalisez nos produits Textile Casquettes Chaussettes Collaboration Aubassadeurs La Marque D’où nous venons… Ce que nous souhaitons réaliser pour vous... Sur notre fabrication… Sur nos engagements... Pourquoi le pentagone et ORIGIN T&R Nos Magasins Archive Tout voir Textile Casquettes Chaussettes Sacs Autres Connexion Recherche Panier Fermer Nouveautés Articles Personnalisez nos produits Collaboration Aubassadeurs La Marque Archive Connexion Nouveautés Toutes les nouveautés Meilleures ventes Prochaines sorties Articles Textile T-Shirt Sweat Polo Chaussettes Chaussettes coton peigné Chaussettes coton 100% recyclé Chaussettes Fil d'Écosse Chaussettes Laine Mérinos Chaussettes en Laine Soie Cachemire Chaussettes à Paillettes Chaussettes Fantaisie Casquettes Baseball Trucker Sport Skate Sacs Transport casquette Rangement casquette Autres Personnalisez nos produits Textile Casquettes Chaussettes La Marque D’où nous venons… Ce que nous souhaitons réaliser pour vous... Sur notre fabrication… Sur nos engagements... Pourquoi le pentagone et ORIGIN T&R Nos Magasins Archive Tout voir Textile Casquettes Chaussettes Sacs Autres Fermer 🍪 Cookie policy We use cookies and similar technologies to provide the best experience on our website. Refer to our Privacy Policy for more information. Accepter Refuser Qui sommes-nous ? Nous découvrir découvrir la collaboration Aller à l'élément 1 Aller à l'élément 2 Aller à la section suivante Nos gammes de produits T-Shirts Casquettes Chaussettes Précédent Choisir les options T-Shirt T180 Prix de vente 29,00 € 6 couleurs Choisir les options T-Shirt T220 Prix de vente 35,00 € 5 couleurs Choisir les options T-Shirt T280 Prix de vente 45,00 € 3 couleurs Choisir les options T-Shirt T180 Print Prix de vente 35,00 € Choisir les options T-Shirt T180 Brodé Prix de vente 39,00 € 6 couleurs Choisir les options T-Shirt Triathlon Prix de vente A partir de 39,00 € 1 couleur Choisir les options Débardeur Prix de vente 35,00 € 1 couleu\n\nContact Passer au contenu Livraison offerte en France dès de 90€ d'achat Contact Espace Prescripteur Origin T&R Menu Nouveautés Toutes les nouveautés Meilleures ventes Prochaines sorties Articles Textile T-Shirt Sweat Polo Chaussettes Chaussettes coton peigné Chaussettes coton 100% recyclé Chaussettes Fil d'Écosse Chaussettes Laine Mérinos Chaussettes en Laine Soie Cachemire Chaussettes à Paillettes Chaussettes Fantaisie Casquettes Baseball Trucker Sport Skate Sacs Transport casquette Rangemen",
+   "cree_le": "2026-12-02T22:23+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour Monsieur Pecard,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français (@lemediafrancais), un média sur la France, son histoire et son actualité. J'ai découvert votre marque dans la liste des exposants du MIF Expo.\n\nNotre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et masculin correspond directement à vos acheteurs de vêtements et accessoires Made in France.\n\nJe vous propose une collaboration classique : des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo, sur un format défini ensemble pour présenter vos pièces.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre marque et votre savoir-faire de fabrication.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Pecard",
+   "prevu_le": "2026-12-03T13:56+01:00",
+   "repondre_a": "contact@originter.com",
+   "jeton": "b1b493f036c9"
+  },
+  {
+   "id": "2026-12-03-5-580",
+   "organisation": "Pipolaki",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://www.pipolaki.com/fr/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : bonnets et accessoires depuis 1962.",
+   "famille": "mif",
+   "email": "contact@pipolaki.com",
+   "contexte_adresse": "",
+   "contexte": "Bonnets & accessoires hiver made in France | PIPOLAKI Passer au contenu Menu Recherche Femmes Pulls Bonnets Bonnets ski Bandeaux Echarpe & Tour de cou Cagoules Poncho & Cape Gants Hommes Pulls Bonnets Bonnets ski Bandeaux Cagoules Écharpes Gants Enfant Bonnets Bonnets ski Écharpes & Tour de cou Marque MANIFESTO NOTRE HISTOIRE SAVOIR-FAIRE ENGAGEMENTS BLOG OÙ NOUS TROUVER Idées cadeaux Cadeaux femme Cadeaux homme Personnalisation PIPOLAKI Recherche Connexion Panier 0 article 0 Femmes Hommes Enfant Marque Idées cadeaux Personnalisation Compte Femmes Pulls Bonnets Bonnets ski Bandeaux Echarpe & Tour de cou Cagoules Poncho & Cape Gants Hommes Pulls Bonnets Bonnets ski Bandeaux Cagoules Écharpes Gants Enfant Bonnets Bonnets ski Écharpes & Tour de cou Marque MANIFESTO NOTRE HISTOIRE SAVOIR-FAIRE ENGAGEMENTS BLOG OÙ NOUS TROUVER Idées cadeaux Cadeaux femme Cadeaux homme Inscription à la newsletter : 10% sur votre première commande E-mail S'inscrire Recevez nos offres promotionnelles et actualités par mail pour ne rien manquer ! 0 Votre panier est vide Explorer nos produits Effacer Fermer Nos incontournables Voir tout *\"> MADE IN FRANCE + Ajouter Pull Serac - Femme Prix de vente €210,00 Couleur Ecru MADE IN FRANCE + Ajouter Pull People At Ski Prix de vente €175,00 MADE IN FRANCE + Ajouter Pull Serac - Homme Prix de vente €210,00 Couleur Ecru MADE IN FRANCE + Ajouter Pull TORSADE - Homme Prix de vente €200,00 Couleur Blanc MADE IN FRANCE + Ajouter Pull Altitude - Homme Prix de vente €200,00 Couleur Noir Beige MADE IN FRANCE + Ajouter Pull TORSADE - Femme Prix de vente €200,00 Couleur Blanc MADE IN FRANCE + Ajouter Pull Ubac - Femme Prix de vente €250,00 Couleur Noir/Beige MADE IN FRANCE + Ajouter Pull UBAC - Homme Prix de vente €250,00 Couleur Noir/Beige MADE IN FRANCE + Ajouter Pull Altitude - Femme Prix de vente €200,00 Couleur Beige Précédent Suivant Les pulls Une maille douce et durable, tricotée en France pour accompagner toutes vos saisons. Découvrir nos pulls Marque française Né dans les Pyrénées, Pipolaki propose des collections de bonnets et accessoires où se mêlent modernité et savoir-faire. Un savoir faire reconnu Pipolaki réalise des bonnets et accessoires en s'appuyant sur des techniques de tricotage depuis 60 ans. Le souci du détail Choix des matières, finitions à la main... Pipolaki accorde un soin particulier à la qualité de ses pièces. Aller à l'élément 1 Aller à l'élément 2 Aller à l'élément 3 Nos bonnets Voir tout *\"> MADE IN FRANCE + Ajouter Bon\n\nContact Passer au contenu Menu Recherche Femmes Pulls Bonnets Bonnets ski Bandeaux Echarpe & Tour de cou Cagoules Poncho & Cape Gants Hommes Pulls Bonnets Bonnets ski Bandeaux Cagoules Écharpes Gants Enfant Bonnets Bonnets ski Écharpes & Tour de cou Marque MANIFESTO NOTRE HISTOIRE SAVOIR-FAIRE ENGAGEMENTS BLOG OÙ NOUS TROUVER Idées cadeaux Cadeaux femme Cadeaux homme Personnalisation PIPOLAKI Recherche Connexion Panier 0 article 0 Femmes Hommes Enfant Marque Idées cadeaux Personnalisation Comp",
+   "cree_le": "2026-12-02T22:23+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque en consultant la liste des exposants du salon Made in France.\n\nNotre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et attaché au savoir-faire local correspond à la clientèle de vos vêtements et accessoires d'hiver.\n\nNous vous proposons un partenariat de marque à travers des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi réaliser un contenu axé sur votre savoir-faire.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-03T14:53+01:00",
+   "repondre_a": "contact@pipolaki.com",
+   "jeton": "f2382fae5fdc"
   }
  ],
  "mails_traites": [
@@ -2147,6 +2263,21 @@
   "maisonizard.com",
   "lemahieu.com",
   "manufacturebontemps.fr",
-  "maroquineriecotentin.fr"
+  "maroquineriecotentin.fr",
+  "maroquinor.fr",
+  "mijuin.fr",
+  "naige.fr",
+  "ogarun.com",
+  "originter.com",
+  "pierre-lannier.com",
+  "pipolaki.com",
+  "radior-bike.fr",
+  "robert-david.com",
+  "sherco.com",
+  "topy.fr",
+  "valdesaire-france.com",
+  "bijufrance.com",
+  "bleuforet.fr",
+  "mescoloriagespopup.com"
  ]
 }
