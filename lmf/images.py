@@ -119,8 +119,14 @@ def fond_uni():
 
 def mettre_en_ligne(chemin):
     """Met un JPEG en ligne et renvoie son adresse publique (Instagram en a besoin).
-    1) imgbb ; 2) branche « images » du dépôt GitHub (raw) ; 3) catbox (Telegram oui, Instagram pas toujours)."""
+    1) branche « images » du dépôt GitHub (raw) ; 2) imgbb ; 3) catbox (Telegram oui, Instagram pas toujours)."""
     import base64
+    # 1) Le dépôt GitHub d'abord : imgbb accepte l'envoi mais son serveur d'images (i.ibb.co) tombe en 503,
+    #    et Instagram ne peut alors plus lire les slides au moment de publier.
+    try:
+        return heberger_github_raw(chemin)
+    except Exception as e:
+        print(f"GitHub raw : {e} → imgbb")
     erreur = "IMGBB_API_KEY manquant"
     if C.IMGBB_API_KEY:
         with open(chemin, "rb") as f:
@@ -136,11 +142,7 @@ def mettre_en_ligne(chemin):
             except Exception as e:
                 erreur = f"imgbb : {e}"
             time.sleep(3)
-    print(f"{erreur} → hébergement de secours dans le dépôt GitHub (raw)")
-    try:
-        return heberger_github_raw(chemin)
-    except Exception as e:
-        print(f"GitHub raw : {e} → catbox")
+    print(f"{erreur} → catbox")
     return heberger_catbox(chemin)
 
 
