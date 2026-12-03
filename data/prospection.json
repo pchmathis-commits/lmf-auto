@@ -1512,7 +1512,7 @@
    "email": "info@ardelaine.fr",
    "contexte_adresse": "",
    "cree_le": "2026-11-25T21:40+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons repéré votre coopérative parmi les exposants du MIF Expo.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et actif correspond aux personnes cherchant des vêtements ou des articles de literie durables et fabriqués en France.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal et votre ancrage territorial.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -1520,7 +1520,9 @@
    "repondre_a": "info@ardelaine.fr",
    "jeton": "f29a316eacb9",
    "message_id": "<179568371386.2223.6504937115108757382@lemediafrancais.fr>",
-   "envoye_le": "2026-11-26T10:01+01:00"
+   "envoye_le": "2026-11-26T10:01+01:00",
+   "relance_id": "<179628852370.2232.7909374657407118169@lemediafrancais.fr>",
+   "relance_le": "2026-12-03T10:02+01:00"
   },
   {
    "id": "2026-11-26-2-623",
@@ -2003,15 +2005,16 @@
    "famille": "mif",
    "email": "contact@maroquinor.fr",
    "contexte_adresse": "ier des charges : qualité du produit, délais de livraison, prix. Alors, n’hésitez plus si vous avez un projet en tête ! Nom * Prénom Nom E-mail * Commentaire ou message * Message Envoyer Contactez nous en direct Adresse : 3 chemin des pilles 07100 Annonay (France) Tél. : (+33) 4.75.32.10.79 Email : contact@maroquinor.fr SUIVEZ-NOUS Facebook-f Linkedin QUI SOMMES-NOUS Nous contacter Mentions légale",
-   "contexte": "Accueil Maroquinor - MAROQUINOR Ouvrir/fermer la navigation Accueil QUI SOMMES-NOUS NOS PRODUITS Gamme Pétanque & autres sports Gamme Cérémonie Gamme Maroquinerie & Merchandising Gamme Rangement Gamme Professionnels Sur-mesure Gamme Lifestyle E-SHOP NOS CATALOGUES Nous contacter Actualité ATELIER DE MAROQUINERIE DEPUIS 1972 MAROQUINERIE TECHNIQUE FRANÇAISE Maroquinor, un savoir-faire français au service des professionnels, associations et institutions. Depuis 1972, nous concevons et fabriquons à Annonay, en Ardèche, des articles de maroquinerie technique, de bagagerie, de rangement et de petite maroquinerie ainsi que les fameuses sacoches de boules de pétanque. Chaque produit est fabriqué dans notre atelier par des maroquiniers qualifiés, avec une attention particulière portée à la qualité des matières, à la solidité et aux finitions. Notre savoir-faire se distingue notamment par la piqûre en angle , une technique caractéristique de Maroquinor qui permet de réaliser des produits structurés, résistants et immédiatement reconnaissables. Du produit standard au développement sur mesure, nous accompagnons nos clients dans la réalisation de petites et moyennes séries. En savoir plus 100% Fabrication française & locale 50+ Ans de savoir-faire maroquinier 1 Savoir-faire unique : piqûre en angle Notre particularité Nous sommes le seul atelier de maroquinerie à industrialiser la piqûre en angle, technique ancestrale qui permet d’assembler deux côtés en angle droit en une fois. Les produits sortant de notre atelier ont donc un design unique , et une solidité sans précédent. NOS PRODUITS Disponible en petite & moyenne série, nos produits sont également personnalisables. PÉTANQUE & AUTRES SPORTS DÉCOUVRIR GAMME CÉRÉMONIE DÉCOUVRIR MAROQUINERIE & MERCHANDISING DÉCOUVRIR GAMME PROFESSIONNELS DÉCOUVRIR GAMME LIFESTYLE DÉCOUVRIR GAMME RANGEMENT DÉCOUVRIR Vous avez un projet ? Nous pouvons fabriquer sur-mesure et en série tout article de maroquinerie technique ou pour la promotion de votre entreprise : housses, sacs, étuis rembourrés, sacoches, mais également pochettes, porte-clés, vide-poches, boîtes sur-mesure etc Nous contacter GAMME SUR-MESURE DÉCOUVRIR Ils nous font confiance QUI SOMMES-NOUS Nous contacter Mentions légales Hestia | Développé par ThemeIsle\n\nQUI SOMMES-NOUS - MAROQUINOR Ouvrir/fermer la navigation Accueil QUI SOMMES-NOUS NOS PRODUITS Gamme Pétanque & autres sports Gamme Cérémonie Gamme Maroquinerie & Merchandising Gamme Rangement Gamme Professionnels Sur-mesure Gamme Lifestyle E-SHOP NOS CATALOGUES Nous contacter Actualité Maroquinor QUI SOMMES-NOUS ? Deux associés au service d’un savoir-faire artisanal unique, pour développer de nouveaux marchés tout en préservant l’ADN d’une entreprise familiale fondée il y a plus de 50 ans. Depuis 1972 , Maroquinor imagine et fabrique en Ardèche (France) des produits de maroquinerie technique conçus pour durer. À la croisée de l’artisanat et de l’industrie, notre équipe s’appuie sur un savoir-faire reposant ",
    "cree_le": "2026-12-02T22:17+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du salon MIF Expo.\n\nNotre média rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et attaché aux produits français correspond à vos clients pour vos gammes de maroquinerie et d'articles de sport.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal établi en Ardèche.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-03T09:50+01:00",
    "repondre_a": "contact@maroquinor.fr",
-   "jeton": "2f47b846bd55"
+   "jeton": "2f47b846bd55",
+   "message_id": "<179628851598.2232.1054157533218166261@lemediafrancais.fr>",
+   "envoye_le": "2026-12-03T10:01+01:00"
   },
   {
    "id": "2026-12-03-2-221",
