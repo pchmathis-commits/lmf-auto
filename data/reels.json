@@ -9,10 +9,10 @@
   "Le vol de la Joconde",
   "Vrai ou faux : le président français est prince d'Andorre",
   "Qui suis-je ? Un ingénieur français en 4 indices (Gustave Eiffel)",
-  "Le duel : la tour Eiffel ou la statue de la Liberté, laquelle est la plus vieille ?"
+  "Le duel : la tour Eiffel ou la statue de la Liberté, laquelle est la plus vieille ?",
+  "Dans l'ordre : 4 inventions françaises de la plus ancienne à la plus récente"
  ],
  "musiques": [
-  "enquete",
   "thriller",
   "nuit-blanche",
   "filature",
@@ -21,6 +21,7 @@
   "thriller",
   "bibliotheque/streambeats-22-resonating-with-you",
   "enquete",
-  "historical-cultural"
+  "historical-cultural",
+  "medieval-calm"
  ]
 }

@@ -454,6 +454,26 @@
   "1141": {
    "contact": "m14948",
    "type": "mail"
+  },
+  "1171": {
+   "contact": "2026-12-04-1-822",
+   "type": "apercu"
+  },
+  "1172": {
+   "contact": "2026-12-04-2-998",
+   "type": "apercu"
+  },
+  "1173": {
+   "contact": "2026-12-04-3-267",
+   "type": "apercu"
+  },
+  "1174": {
+   "contact": "2026-12-04-4-219",
+   "type": "apercu"
+  },
+  "1175": {
+   "contact": "2026-12-04-5-753",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -475,7 +495,8 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "contacts": [
   {
@@ -2103,6 +2124,101 @@
    "jeton": "f2382fae5fdc",
    "message_id": "<179630651991.2426.14859460046107535720@lemediafrancais.fr>",
    "envoye_le": "2026-12-03T15:02+01:00"
+  },
+  {
+   "id": "2026-12-04-1-822",
+   "organisation": "Comme Avant",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "http://www.comme-avant.bio",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : cosmétiques naturels et artisanaux. produits d’hygiène sains et sans produits de synthèse.",
+   "famille": "mif",
+   "email": "contact@comme-avant.bio",
+   "contexte_adresse": "",
+   "contexte": "Comme Avant ᐅ Cosmétiques, Produits Ménagers & Vêtements Biologiques Aller au contenu × 10% de remise sur votre première commande ! Votre code (valable 24h) BIENVENUE10 Appliquer le code Valable sur une seule commande uniquement, votre première commande. Temps restant : --h --min --s 1) { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.enPause = true; } this.startAutoSlide(); } }, startAutoSlide() { if (this.autoSlideInterval) { clearInterval(this.autoSlideInterval); } this.autoSlideInterval = setInterval(() => { if (this.enPause || this.survol) return; this.next(); }, 3000); }, next() { this.currentIndex = (this.currentIndex + 1) % this.totalBlocks; this.startAutoSlide(); }, prev() { this.currentIndex = (this.currentIndex - 1 + this.totalBlocks) % this.totalBlocks; this.startAutoSlide(); } }\" > 🔥 -15% sur nos coffrets 🔥 $store.global.bodyScrollLock(shouldLock))\" style=\"margin: auto;\" > Menu { this.activeMenu = null }, 500); }, cancelClose() { clearTimeout(this.closeTimer); }, charger() { const g = this.$store.global; if (g.ensureLazySection && g.lazySections['desktop-menu'] !== 'ready') g.ensureLazySection('desktop-menu').catch(() => {}); }, basculer(handle, evenement) { this.cancelClose(); if (evenement && evenement.detail > 0) { this.activeMenu = handle; this.charger(); return; } if (this.activeMenu === handle) { this.activeMenu = null; return; } this.activeMenu = handle; this.$store.global.ensureLazySection && this.$store.global.ensureLazySection('desktop-menu').catch(() => {}); this.ouvrirAuClavier(handle, 0); }, ouvrirAuClavier(handle, essai) { setTimeout(() => { if (this.activeMenu !== handle) return; const etat = this.$store.global.lazySections && this.$store.global.lazySections['desktop-menu']; if (etat !== 'ready' && etat !== 'error' && essai p.dataset.menuPanneau === handle && p.offsetParent !== null); const cible = panneau && Array.from(panneau.querySelectorAll('a[href], button')) .find(e => e.offsetParent !== null); if (cible) { cible.focus(); setTimeout(() => { const actif = document.activeElement; if (this.activeMenu === handle && (!actif || actif === document.body) && essai Cadeaux Cosmétiques Maison & Textile Nous découvrir Offrir Coffret personnalisé 📦 -15% Coffrets cadeaux Idées cadeaux Carte Cadeau Sélection Meilleures ventes Nouveautés Mal-aimés Abonnement -10% Nos coffrets Découverte Maquillage Les Essentiels Massage visage Routine visage Cocooning Nomade Barbe & Soin Soin visage Soin che\n\nContactez-nous ᐅ Comme Avant Aller au contenu × 10% de remise sur votre première commande ! Votre code (valable 24h) BIENVENUE10 Appliquer le code Valable sur une seule commande uniquement, votre première commande. Temps restant : --h --min --s 1) { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.enPause = true; } this.startAutoSlide(); } }, startAutoSlide() { if (this.autoSlideInterval) { clearInterval(this.autoSlideInterval); } this.autoSlideInt",
+   "cree_le": "2026-12-03T21:57+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous comptons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux produits durables et aux alternatives écologiques, ce qui correspond à votre clientèle de cosmétiques et produits biologiques.\n\nEn repérant votre marque dans la liste des exposants du MIF Expo 2026, nous avons pensé à vous proposer un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble pour présenter vos produits.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder la fabrication de vos produits et votre démarche.\n\nSeriez-vous disponible pour un échange téléphonique la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-04T09:56+01:00",
+   "repondre_a": "contact@comme-avant.bio",
+   "jeton": "902f58a2a1ae"
+  },
+  {
+   "id": "2026-12-04-2-998",
+   "organisation": "Fonderie D'Histoires",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://www.fonderiedhistoires.fr/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : créateur et graveur de signalétiques patrimoniales, flèches touristiques et objets souveni",
+   "famille": "mif",
+   "email": "contact@fonderiedhistoires.fr",
+   "contexte_adresse": "",
+   "contexte": "Fonderie d'Histoires - Signalétique en bronze personnalisée Fonderie d'Histoires Votre ville Votre vie Notre histoire Réalisations Boutique Contact Mon panier Accueil Signalétique en bronze personnalisée Fonderie d'Histoires en Bourgogne propose des créations en bronze sur mesure, conçues pour raconter l'histoire de chaque territoire et valoriser le patrimoine local de façon pérenne. Entreprise fondée en 1890 Qu’elle soit grande ou petite, votre histoire mérite d’être gravée. Votre ville Votre vie Notre histoire Réalisations Boutique Contact Mentions légales Politique de confidentialité Conditions générales de vente Derniers projets © 2025 Tous droits réservés Facebook Instagram LinkedIn\n\nJust a moment...\n\nMentions légales – Fonderie d’Histoires – Fonderie d'Histoires Fonderie d'Histoires Votre ville Votre vie Notre histoire Réalisations Boutique Contact Mon panier Mentions légales – Fonderie d’Histoires Éditeur du site Le présent site est édité par : Fonderie d’Histoires SARL GRAVDECO Siège social : 24 rue de la Corvée – 21410 SAINT-VICTOR-SUR-OUCHE Tél. : 06 62 53 83 60 Email : [email protected] N° SIRET : 442 770 392 000 29 RCS : DIJON Capital social : 90 000 € Responsable de la publication : MUHLICH Laurent Crédits Graphisme : Fabrice Court – www.fabricecourt.com Photographies : Franck Putigny – Dijon Immo Photos / Alexandra Gévaudan Développement : Maléo Interactive – www.maleo.fr Hébergeur du site Le site est hébergé par : Maléo Interactive Adresse : 15 route de Tanay – 21310 VIEVIGNE - France Tél. : +33 9 53 35 10 27 Site internet : www.maleo.fr Propriété intellectuelle L’ensemble du contenu présent sur ce site (textes, images, graphismes, logo, icônes, vidéos, etc.) est la propriété exclusive de Fonderie d’Histoires , sauf mention contraire. Toute reproduction, distribution, modification ou utilisation, même partielle, sans autorisation préalable est strictement interdite. Données personnelles Les informations collectées via le site (formulaires de contact, commandes en ligne, inscriptions) sont enregistrées par Fonderie d’Histoires pour la gestion des demandes, des commandes et des relations commerciales. Conformément au RGPD et à la loi « Informatique et Libertés », vous disposez d’un droit d’accès, de rectification, d’opposition, de limitation et de suppression de vos données. Pour exercer ces droits : 📧 Contactez-nous à : [email protected] 📮 Ou par courrier à : Fonderie d’Histoires, 24 rue de la Corvée, 21410 SAINT-VICTOR-SUR-OUCHE Cookies Le site peut utiliser des cookies nécessaires à son fonctionnement et, avec votre accord, des cookies de mesure d’audience et de personnalisation. Vous pouvez accepter, refuser ou paramétrer vos préférences via le bandeau cookies affiché lors de votre première visite. Responsabilité Fonderie d’Histoires s’efforce d’assurer l’exactitude et la mise à jour des informations diffusées sur son site, mais ne peut en garantir l’exhaustivité ni l’absence d’erreurs. La société décline toute responsabilité en ",
+   "cree_le": "2026-12-03T22:03+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour Monsieur Muhlich,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français (@lemediafrancais), un média sur la France, son histoire et son actualité. J'ai remarqué votre marque dans la liste des exposants du salon MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, et compte 75 % d'hommes. Ce public s'intéresse de près au patrimoine local et aux produits durables.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre entreprise et votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Muhlich",
+   "prevu_le": "2026-12-04T10:57+01:00",
+   "repondre_a": "contact@fonderiedhistoires.fr",
+   "jeton": "26104f0f85fc"
+  },
+  {
+   "id": "2026-12-04-3-267",
+   "organisation": "Inspyrations",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://inspyrations.co/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : vêtements multi-actifs et performants totalement innovants sans couture et réparables.",
+   "famille": "mif",
+   "email": "communication@inspyrations.co",
+   "contexte_adresse": "s de vente & contact Notre atelier C'est là que tout se passe pour nous. Lieu central de conception, de design et de fabrication de nos produits, l'atelier Toptex Cube est situé à Claveyson, dans le département de la Drôme en France. INSPYRATIONS 50, Rue de l'Artisanat ZA les Genêts 26240 Claveyson communication@inspyrations.co Contactez-nous Nom Email Message Envoyer ABOUT Qui sommes-nous ? Stori",
+   "contexte": "INSPYRATIONS – Inspyrations Aller au contenu Ce site Web a des limites de navigation. Il est recommandé d'utiliser un navigateur comme Edge, Chrome, Safari ou Firefox. Fermer le menu FEMME Voir plus PRODUITS Voir plus Vestes imperméables Vestes chaudes Vestes softshell Sweats & T-Shirts Bas Voir tout ACTIVITÉS Voir plus Randonnée et aventure Ville et mouvements Montagne 4 saisons : glisse et verticalité SERVICES & DURABILITÉ Voir plus Réparation Personnalisation ARCHIVES HOMME Voir plus PRODUITS Voir plus Vestes imperméables Vestes chaudes Vestes softshell Sweats & T-Shirts Pantalons & Shorts Voir tout ACTIVITÉS Voir plus Randonnée et aventures Ville et mouvements Montagne 4 saisons : glisse et verticalité SERVICES & DURABILITÉ Voir plus Réparation Personnalisation ARCHIVES MANIFESTE Voir plus Notre histoire : porter un sens Réparation Personnalisation Nous rencontrer : points de vente & contact RÉCITS : LIVE INSPYRED Voir plus Nos histoires et projets Y Journal Y Sounds : nos playlists Connexion Créer un compte Rechercher Le panier 0 produit Spend 200€ more for FREE shipping. Toutes nos félicitations! Tes commandes se qualifient pour des expeditions gratuites Désolé, il semble que nous n’ayons pas assez de ce produit. Votre panier est actuellement vide. FEMME HOMME MANIFESTE Ajouter des notes de commande Les instructions spéciales pour le vendeur Est-ce un cadeau? Ajouter une note pour le destinataire Articles Gratuit Valider mon panier Gratuit Expédition & taxes calculées à la caisse Ouvrir la barre de recherche Rechercher des produits sur notre site Ouvrir le panier Ouvrir le menu de navigation FEMME PRODUITS Vestes imperméables Vestes chaudes Vestes softshell Sweats & T-Shirts Bas Voir tout ACTIVITÉS Randonnée et aventure Ville et mouvements Montagne 4 saisons : glisse et verticalité SERVICES & DURABILITÉ Réparation Personnalisation ARCHIVES OUTSYDER Performance et polyvalence absolue ARCHIVES Nos pièces à prix réduits HOMME PRODUITS Vestes imperméables Vestes chaudes Vestes softshell Sweats & T-Shirts Pantalons & Shorts Voir tout ACTIVITÉS Randonnée et aventures Ville et mouvements Montagne 4 saisons : glisse et verticalité SERVICES & DURABILITÉ Réparation Personnalisation ARCHIVES OUTSYDER Performance et polyvalence absolue ARCHIVES Nos pièces à prix réduits MANIFESTE Notre histoire : porter un sens Réparation Personnalisation Nous rencontrer : points de vente & contact NOTRE HISTOIRE Découvrez la marque et ses valeurs FABRICATION Découvrez notre pro\n\nPoints de vente & contact – Inspyrations Aller au contenu Ce site Web a des limites de navigation. Il est recommandé d'utiliser un navigateur comme Edge, Chrome, Safari ou Firefox. Fermer le menu FEMME Voir plus PRODUITS Voir plus Vestes imperméables Vestes chaudes Vestes softshell Sweats & T-Shirts Bas Voir tout ACTIVITÉS Voir plus Randonnée et aventure Ville et mouvements Montagne 4 saisons : glisse et verticalité SERVICES & DURABILITÉ Voir plus Réparation Personnalisation ARCHIVES HOMME Voi",
+   "cree_le": "2026-12-03T22:04+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque dans la liste des exposants du salon du Made in France.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et engagé correspond aux amateurs de vêtements techniques et d'activités en plein air.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder la fabrication de vos produits au sein de votre atelier dromois.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-04T11:55+01:00",
+   "repondre_a": "communication@inspyrations.co",
+   "jeton": "5da05c29570b"
+  },
+  {
+   "id": "2026-12-04-4-219",
+   "organisation": "La Marinette",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "http://www.la-marinette.fr",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : accessoire pratique permettant aux femmes d’uriner simplement et sans se dévêtir quand les",
+   "famille": "mif",
+   "email": "bonjour@la-marinette.fr",
+   "contexte_adresse": "te® et le site www.la-marinette.fr sont la propriété de la SASU BONNE COM. Capital social de 1000 euros, immatriculée au RCS de Sens, sous le numéro 915084248 Siège social : 72 rue René Binet 89100 Sens – France TVA Intracommunautaire FR78915084248 Directrice de la publication : Marie Aubin Email : bonjour@la-marinette.fr Téléphone : 07 83 13 60 90 Logo La marinette® : gordon Photos : Canva et Mar",
+   "contexte": "Faire pipi debout pour les femmes, c'est facile avec la marinette® – La marinette Ignorer et passer au contenu Livraison gratuite à partir de 50€ ! 📞 07 83 13 60 90 Produits Mission Points de vente Actus Média Espace pro La Boutique pour faire pipi debout La Boutique pour faire pipi debout Rechercher Plus Produits Mission Points de vente Actus Média Espace pro Plus Rechercher Compte Votre panier est vide Vous possédez un compte ? Connectez-vous pour payer plus vite. Continuer les achats Panier 0 Votre panier est vide Vous possédez un compte ? Connectez-vous pour payer plus vite. Continuer les achats Produits Mission Points de vente Actus Média Espace pro × L'URINOIR FÉMININ NOMADE ET RÉUTILISABLE Faire pipi debout sans se déshabiller Prix dégressifs Conçue par des femmes pour uriner en toute sécurité. Vive le pipi libre ! Je commande Comment ça marche ? ★★★★★ Adoptée par plus de 100 000 clientes Trophée Coup de Coeur FCE France 2024 - Fabriquée en France AUSSI SIMPLE QUE ÇA Comment ça marche ? Trois gestes. Pas de mode d'emploi compliqué, pas de stress. 1 Tu te positionnes Debout, pas besoin de te dévêtir, tu baisses ta braguette ou tu remontes ta jupe devant. Tu plaques bien la marinette contre toi. 2 Tu vises, en confiance Le canal dirige le jet loin de toi. Zéro éclaboussure, quelle que soit ta morphologie. 3 Tu rinces, tu ranges Un coup d'eau, retour dans l'etui en tissu. Prête pour la prochaine fois. Voir la video L’urinoir portable pour femme ! La marinette® Urine debout sans te déshabiller. Une solution légère, hygiénique et réutilisable. Elle est facile à utiliser, légère, incassable, elle se rince à l’eau ou s’essuie avec une lingette. La marinette® permet aux femmes plus d’équité en matière de santé, d’hygiène et de bien-être. Elle est hygiénique, sans odeur et elle ne diffuse aucun perturbateur endocrinien. En polypropylène aux normes françaises, recyclable, hygiénique, non allergisant. Solide et durable, la marinette® t'accompagnera plusieurs années ! Rigide mais avec les bords souples pour ne pas blesser, elle est incassable ! Elle est lavable en machine, testée à 65°, ça passe crème ! Lire la suite Choisis la quantité que tu souhaites (le prix est dégressif) 1 Choisis la quantité que tu souhaites (le prix est dégressif) Inclure un étui avec lien au prix de l'étui standard jusqu'au 15 novembre - 1€ Décoche pour ne pas prendre d'étui 1 marinette 2 marinettes 3 marinettes 4 marinettes 5 marinettes 10 marinettes Ou choisis ta propre quantité 2 Ch\n\nMentions légales – La marinette Ignorer et passer au contenu Livraison gratuite à partir de 50€ ! 📞 07 83 13 60 90 Produits Mission Points de vente Actus Média Espace pro La Boutique pour faire pipi debout La Boutique pour faire pipi debout Rechercher Plus Produits Mission Points de vente Actus Média Espace pro Plus Rechercher Compte Votre panier est vide Vous possédez un compte ? Connectez-vous pour payer plus vite. Continuer les achats Panier 0 Votre panier est vide Vous possédez un compte ?",
+   "cree_le": "2026-12-03T22:04+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour Madame Aubin,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque La Marinette en consultant la liste des exposants du salon MIF Expo 2026.\n\nNotre média réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Notre communauté féminine recherche régulièrement des produits fabriqués en France, innovants et pratiques pour le quotidien.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, associées à un code promo pour mesurer directement les ventes. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder la genèse de votre urinoir féminin.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Aubin",
+   "prevu_le": "2026-12-04T13:51+01:00",
+   "repondre_a": "bonjour@la-marinette.fr",
+   "jeton": "298ad44de508"
+  },
+  {
+   "id": "2026-12-04-5-753",
+   "organisation": "Sommap - So Dive",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://www.sommap.com/fr/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : fabrique et commercialise des articles de plongée sous-marine et les exporte dans le monde",
+   "famille": "mif",
+   "email": "contact@sommap.com",
+   "contexte_adresse": "is-et-Futuna Yémen Yougoslavie Zambie Zimbabwe N° de téléphone N° de fax Soumission du formulaire Vous disposez d'un droit d'accès, de modification, de rectification et de suppression des données qui vous concernent (art. 34 de la loi « Informatique et Libertés »). Pour l'exercer, adressez vous à : contact@sommap.com Haut de page Imprimer Recherche Saisissez vos mots clés : * Catalogue Télécharger",
+   "contexte": "SOMMAP - Aquatic Sports - Fabricant de materiel pour la plongée sous-marine et pour la natation. - SOMMAP Navigation Contenu La plongée loisir Accueil Palmes Monopalmes Palmes de natation Palmes de plongée Palmes en caoutchouc Pièces détachées Masques Conformité (UE) 2016/425 Masques de plongée Masques loisir Masques Retro Masques spéciaux Pièces détachées Tubas Pièces détachées Tubas de plongée Tubas frontaux Sweam Tubas loisir Ensembles Masques et Tubas Palmes, Masques et Tubas Accessoires Arbalètes Bagages Chasse sous marine Chaussures Couteaux Néoprène Textile Natation Accessoires de natation Bonnets Lunettes La société Distributeurs Sommap Contact ❮ ❯ Sommap La Société Méditerranéenne de Matériels de Pêche sous-marine, SOMMAP SAS , fabrique et commercialise des articles de plongée sous-marine (Palmes, Masques, Tubas, Ensembles, Accessoires, Natation) et exporte ses produits dans le monde entier. Nous vous proposons toute une gamme de matériels et… Lire la suite > Catalogue Télécharger notre nouveau catalogue Recherche Saisissez vos mots clés : * 700, Rue des Safranés Zone Plaine du Caire IV 13830 Roquefort la bédoule FRANCE Tél : +33 (0)4 42 82 28 38 Fax : +33 (0)4 42 82 13 27 Formulaire de contact catalog@sommap.com Mentions légales Plan du site Nous contacter directement Localisation Google Maps ©2009-26 tous droits réservés Answeb 2009 Agence web Marseille - Answeb\n\nPage introuvable (404) L'URL demandée /fr/robots.txt est introuvable. Explication Il semble que vous avez utilisé un ancien signet ou mal orthographié l'adresse. - Retourner à l'accueil du site SOMMAP 700, Rue des Safranés Zone Plaine du Caire IV 13830 Roquefort la bédoule FRANCE ©2009-26 SOMMAP - https://www.sommap.com/ - Tous droits réservés\n\nPage introuvable (404) L'URL demandée /fr/robots.txt est introuvable. Explication Il semble que vous avez utilisé un ancien signet ou mal orthographié l'adresse. - Retourner à l'accueil du site SOMMAP 700, Rue des Safranés Zone Plaine du Caire IV 13830 Roquefort la bédoule FRANCE ©2009-26 SOMMAP - https://www.sommap.com/ - Tous droits réservés",
+   "cree_le": "2026-12-03T22:04+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. En consultant la liste des exposants du salon Made in France 2026, j'ai découvert votre marque.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public d'actifs passionnés correspond à vos clients cherchant des équipements de plongée et de natation de fabrication française.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, associées à un code promo pour mesurer le retour direct. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder le savoir-faire de votre entreprise.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-04T14:46+01:00",
+   "repondre_a": "contact@sommap.com",
+   "jeton": "b21df75bd89b"
   }
  ],
  "mails_traites": [
@@ -2300,6 +2416,21 @@
   "valdesaire-france.com",
   "bijufrance.com",
   "bleuforet.fr",
-  "mescoloriagespopup.com"
+  "mescoloriagespopup.com",
+  "comme-avant.bio",
+  "entrepriseetdecouverte.fr",
+  "fonderiedhistoires.fr",
+  "gaspardheutte-nacre.com",
+  "inspyrations.co",
+  "la-marinette.fr",
+  "lessauvages.co",
+  "sommap.com",
+  "sports-depoque.com",
+  "suzon-suzette.fr",
+  "vinitem.fr",
+  "ontidouse.fr",
+  "arhumatic.fr",
+  "belle-gnole.fr",
+  "lesapides.com"
  ]
 }
