@@ -1643,7 +1643,7 @@
    "email": "contact@couleurtong.fr",
    "contexte_adresse": "nalisé ou de sous-traitance. Accueil / Contact Ecrivez-nous Entreprise Particulier J’accepte les Politiques de confidentialité * Champs obligatoires Nos coordonnées Adresse : 1A, rue des Foulons 38470 VINAY-France Téléphone : Atelier - Boutique d'usine : 04 76 64 71 20 Eric : 07 86 29 56 06 Email : contact@couleurtong.fr Le magasin Si vous passez par Vinay (38470), où se trouve notre atelier et le",
    "cree_le": "2026-11-27T08:02+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque dans la liste des exposants du MIF Expo.\n\nNotre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune recherche des produits durables et de fabrication française, tout comme vos créations artisanales.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo, selon un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -1651,7 +1651,9 @@
    "repondre_a": "contact@couleurtong.fr",
    "jeton": "469a36989947",
    "message_id": "<179577011758.2436.5574237529585192943@lemediafrancais.fr>",
-   "envoye_le": "2026-11-27T10:02+01:00"
+   "envoye_le": "2026-11-27T10:02+01:00",
+   "relance_id": "<179637492126.2216.5234491731854549066@lemediafrancais.fr>",
+   "relance_le": "2026-12-04T10:02+01:00"
   },
   {
    "id": "2026-11-27-2-604",
@@ -2134,15 +2136,16 @@
    "famille": "mif",
    "email": "contact@comme-avant.bio",
    "contexte_adresse": "",
-   "contexte": "Comme Avant ᐅ Cosmétiques, Produits Ménagers & Vêtements Biologiques Aller au contenu × 10% de remise sur votre première commande ! Votre code (valable 24h) BIENVENUE10 Appliquer le code Valable sur une seule commande uniquement, votre première commande. Temps restant : --h --min --s 1) { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.enPause = true; } this.startAutoSlide(); } }, startAutoSlide() { if (this.autoSlideInterval) { clearInterval(this.autoSlideInterval); } this.autoSlideInterval = setInterval(() => { if (this.enPause || this.survol) return; this.next(); }, 3000); }, next() { this.currentIndex = (this.currentIndex + 1) % this.totalBlocks; this.startAutoSlide(); }, prev() { this.currentIndex = (this.currentIndex - 1 + this.totalBlocks) % this.totalBlocks; this.startAutoSlide(); } }\" > 🔥 -15% sur nos coffrets 🔥 $store.global.bodyScrollLock(shouldLock))\" style=\"margin: auto;\" > Menu { this.activeMenu = null }, 500); }, cancelClose() { clearTimeout(this.closeTimer); }, charger() { const g = this.$store.global; if (g.ensureLazySection && g.lazySections['desktop-menu'] !== 'ready') g.ensureLazySection('desktop-menu').catch(() => {}); }, basculer(handle, evenement) { this.cancelClose(); if (evenement && evenement.detail > 0) { this.activeMenu = handle; this.charger(); return; } if (this.activeMenu === handle) { this.activeMenu = null; return; } this.activeMenu = handle; this.$store.global.ensureLazySection && this.$store.global.ensureLazySection('desktop-menu').catch(() => {}); this.ouvrirAuClavier(handle, 0); }, ouvrirAuClavier(handle, essai) { setTimeout(() => { if (this.activeMenu !== handle) return; const etat = this.$store.global.lazySections && this.$store.global.lazySections['desktop-menu']; if (etat !== 'ready' && etat !== 'error' && essai p.dataset.menuPanneau === handle && p.offsetParent !== null); const cible = panneau && Array.from(panneau.querySelectorAll('a[href], button')) .find(e => e.offsetParent !== null); if (cible) { cible.focus(); setTimeout(() => { const actif = document.activeElement; if (this.activeMenu === handle && (!actif || actif === document.body) && essai Cadeaux Cosmétiques Maison & Textile Nous découvrir Offrir Coffret personnalisé 📦 -15% Coffrets cadeaux Idées cadeaux Carte Cadeau Sélection Meilleures ventes Nouveautés Mal-aimés Abonnement -10% Nos coffrets Découverte Maquillage Les Essentiels Massage visage Routine visage Cocooning Nomade Barbe & Soin Soin visage Soin che\n\nContactez-nous ᐅ Comme Avant Aller au contenu × 10% de remise sur votre première commande ! Votre code (valable 24h) BIENVENUE10 Appliquer le code Valable sur une seule commande uniquement, votre première commande. Temps restant : --h --min --s 1) { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.enPause = true; } this.startAutoSlide(); } }, startAutoSlide() { if (this.autoSlideInterval) { clearInterval(this.autoSlideInterval); } this.autoSlideInt",
    "cree_le": "2026-12-03T21:57+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous comptons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux produits durables et aux alternatives écologiques, ce qui correspond à votre clientèle de cosmétiques et produits biologiques.\n\nEn repérant votre marque dans la liste des exposants du MIF Expo 2026, nous avons pensé à vous proposer un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble pour présenter vos produits.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder la fabrication de vos produits et votre démarche.\n\nSeriez-vous disponible pour un échange téléphonique la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-04T09:56+01:00",
    "repondre_a": "contact@comme-avant.bio",
-   "jeton": "902f58a2a1ae"
+   "jeton": "902f58a2a1ae",
+   "message_id": "<179637491372.2216.10598253166963407993@lemediafrancais.fr>",
+   "envoye_le": "2026-12-04T10:01+01:00"
   },
   {
    "id": "2026-12-04-2-998",
