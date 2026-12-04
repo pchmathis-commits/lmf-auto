@@ -10,10 +10,10 @@
   "Vrai ou faux : le président français est prince d'Andorre",
   "Qui suis-je ? Un ingénieur français en 4 indices (Gustave Eiffel)",
   "Le duel : la tour Eiffel ou la statue de la Liberté, laquelle est la plus vieille ?",
-  "Dans l'ordre : 4 inventions françaises de la plus ancienne à la plus récente"
+  "Dans l'ordre : 4 inventions françaises de la plus ancienne à la plus récente",
+  "Vrai ou faux : la plus longue frontière de la France est avec le Brésil"
  ],
  "musiques": [
-  "thriller",
   "nuit-blanche",
   "filature",
   "piano-feutre",
@@ -22,6 +22,7 @@
   "bibliotheque/streambeats-22-resonating-with-you",
   "enquete",
   "historical-cultural",
-  "medieval-calm"
+  "medieval-calm",
+  "bibliotheque/streambeats-10-outrunning-the-past"
  ]
 }
