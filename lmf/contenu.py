@@ -475,6 +475,13 @@ même si elle est jolie (une fête de village, Jeanne d'Arc dans un village, un 
 À ÉVITER (flops) : petit fait local sans enjeu, fossiles et fouilles archéologiques ordinaires (sauf découverte
 vraiment spectaculaire, comme un temple romain entier), règlements, travaux, restaurations, anniversaires
 d'institutions, sujets administratifs ou morbides. Interdit : {", ".join(C.SUJETS_INTERDITS)}.
+HORS SUJET, À ÉCARTER TOUJOURS : ce qui ne se passe pas EN FRANCE et ne concerne pas directement la France
+(un Français, une entreprise française, un territoire français) ; la politique étrangère et les dirigeants étrangers
+(ex. Meloni) ; les lancements de produits, de voitures ou de modèles commerciaux (ex. une Renault vendue en Italie) ;
+la politique française et les polémiques.
+NOS MEILLEURES ACTUS RÉCENTES (le niveau à viser) : le gîte de l'île Louët face au château du Taureau complet en
+quelques heures (35K vues), Fort Boyard menacé par les vagues (28K), record d'audience de France–Afrique du Sud sur
+TF1 (27K) : un lieu ou un symbole français connu, un chiffre, une histoire qui se raconte.
 Si aucune ne convient, réponds {{"indices": []}}.
 
 {liste}
