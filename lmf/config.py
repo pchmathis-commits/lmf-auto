@@ -48,6 +48,10 @@ REQUETES_ACTU = [
     "château France",
     "tradition régionale France",
     "musée France exposition",
+    "île insolite France",
+    "fort militaire France patrimoine",
+    "armée française insolite",
+    "record France",
 ]
 
 # --- Direction artistique --------------------------------------------------
