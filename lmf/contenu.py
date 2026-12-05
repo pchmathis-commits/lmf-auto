@@ -42,9 +42,12 @@ LA FORMULE QUI MARCHE (tirée des posts du compte à 500 000 vues et plus) :
 - L'IMAGE DE COUVERTURE NE DOIT PAS DÉVOILER LA RÉPONSE : si la réponse est un monument, un tableau, un objet ou une
   marque célèbre et reconnaissable, la couverture montre autre chose (le Français méconnu, un tableau d'époque, un détail).
 - À ÉVITER (ça a fait des flops) : les sujets lointains et explicatifs (« comment X est devenu… », « pourquoi la France
-  envoie des fusées… »), les couvertures qui donnent déjà la réponse, le ton scolaire.
+  envoie des fusées… »), les couvertures qui donnent déjà la réponse, le ton scolaire, les sujets juridiques ou
+  institutionnels abstraits (droit de grâce : flop).
 - ACCROCHES QUI MARCHENT (nos meilleurs posts) : un SECRET (« le fonds secret de l'État… »), un MONTANT ou un
-  CHIFFRE CHOC dès les premiers mots (« 6 millions d'euros pour… », « 15 654 milliards… »), un PROJET GÉANT ou MILITAIRE.
+  CHIFFRE CHOC dès les premiers mots (« 6 millions d'euros pour… », « 15 654 milliards… »), un PROJET GÉANT ou MILITAIRE,
+  un RAPPORT DE FORCE chiffré avec un verbe d'action (notre record : « En 1978, 405 parachutistes français sautent au milieu
+  de 3 000 rebelles »). La couverture contient toujours un chiffre ET une action ou une tension, jamais un titre descriptif.
   Toujours vrai et vérifiable : le chiffre ou le secret est expliqué dans le post.
 - RÈGLE D'OR : LE POST DONNE TOUJOURS LA RÉPONSE. Le lecteur doit repartir en sachant exactement QUOI, QUI, OÙ :
   le nom de la commune, de la personne, de l'objet, la condition exacte, le mot exact, le chiffre exact.
