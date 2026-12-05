@@ -1,14 +1,14 @@
 {
-  "maj": "2026-11-28",
-  "pourquoi": "Semaine du 21 au 27/11 : top = l'empire immobilier de la France à Rome (78K vues, +31 abonnés, le meilleur convertisseur), le croissant (27K, +11), le mariage posthume (29K), l'anime né d'un film français (19K, 207 partages). En bas : Louisiane (14K), danse (15K), Panama (21K, 0 abonné). Ajout de « L'influence cachée de la France à l'étranger » en tête ; héroïsme et unités d'élite remontés (audience à 75 % masculine, cf. Addi Bâ chez Le Coq Savant) ; « France face au monde » baissé.",
+  "maj": "2026-12-05",
+  "pourquoi": "Audit 05/12 : Kolwezi 114K vues (+156 abonnés), Le Redoutable 106K (+40) ; droit de grâce 21K (juridique = flop), Clostermann 20K. Militaire + héroïsme ≈ 50 % des tirages, juridique/institutionnel exclu. Semaine du 21 au 27/11 : top = l'empire immobilier de la France à Rome (78K vues, +31 abonnés, le meilleur convertisseur), le croissant (27K, +11), le mariage posthume (29K), l'anime né d'un film français (19K, 207 partages). En bas : Louisiane (14K), danse (15K), Panama (21K, 0 abonné). Ajout de « L'influence cachée de la France à l'étranger » en tête ; héroïsme et unités d'élite remontés (audience à 75 % masculine, cf. Addi Bâ chez Le Coq Savant) ; « France face au monde » baissé.",
   "familles": [
     {
       "famille": "L'influence cachée de la France à l'étranger : une propriété, un héritage, un privilège, une trace ou un pouvoir que la France possède encore hors de ses frontières et que presque personne ne connaît (niveau : l'empire immobilier de la France à Rome, le domaine national français à Jérusalem, l'île des Faisans)",
       "poids": 6
     },
     {
-      "famille": "L'État français comme tu ne le connais pas : un pouvoir, un titre, une loi, un territoire ou une règle de la République que presque personne ne connaît (ex. de niveau : le président est co-prince d'Andorre, la loi de 1905 ne s'applique pas partout, les premiers métiers des présidents). Jamais de prise de position politique.",
-      "poids": 6
+      "famille": "L'État français comme tu ne le connais pas : un pouvoir, un titre, une loi, un territoire ou une règle de la République que presque personne ne connaît (ex. de niveau : le président est co-prince d'Andorre, la loi de 1905 ne s'applique pas partout, les premiers métiers des présidents). Jamais de prise de position politique, jamais de sujet juridique ou de procédure (droit de grâce, lois, textes) : uniquement des titres, territoires ou pouvoirs concrets.",
+      "poids": 2
     },
     {
       "famille": "La France dans la culture pop : un film, un anime, un jeu vidéo, une série, un artiste ou un créateur mondialement connu et son lien caché avec la France (tournage, inspiration, studio, personnage)",
@@ -16,7 +16,7 @@
     },
     {
       "famille": "La France face au monde : un classement, un record, une rivalité ou une décision où la France pèse (langue, puissance, influence), avec le chiffre exact",
-      "poids": 3
+      "poids": 2
     },
     {
       "famille": "Argent, héritages et fortunes : une affaire d'argent française étonnante (héritage, trésor, fortune, faillite, impôt historique) racontée comme une histoire, chiffres exacts",
@@ -24,15 +24,15 @@
     },
     {
       "famille": "Armée, défense et souveraineté : porte-avions, Rafale, nucléaire, spatial, secrets et fonds d'État, projets géants français",
-      "poids": 4
+      "poids": 9
     },
     {
       "famille": "Héroïsme et unités d'élite : un acte de bravoure, une unité (Légion étrangère, GIGN, commandos, pilotes) ou un héros français méconnu et ce qu'il a accompli de fou (jamais d'événement tragique récent ni de sujet politique)",
-      "poids": 4
+      "poids": 11
     },
     {
       "famille": "Le héros français méconnu derrière un objet célèbre : une personne précise grâce à qui un objet existe (accroche SANS « chaque jour tu utilises », formule usée)",
-      "poids": 2
+      "poids": 3
     },
     {
       "famille": "La langue française : un mot ou une expression que tout le monde connaît et son origine surprenante",
