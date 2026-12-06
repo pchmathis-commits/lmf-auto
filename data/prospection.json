@@ -478,6 +478,14 @@
   "1241": {
    "contact": "2026-12-01-3-243",
    "type": "reponse"
+  },
+  "1268": {
+   "contact": "2026-12-07-1-538",
+   "type": "apercu"
+  },
+  "1269": {
+   "contact": "2026-12-07-2-103",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -500,7 +508,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-07"
  ],
  "contacts": [
   {
@@ -2241,6 +2250,44 @@
    "jeton": "b21df75bd89b",
    "message_id": "<179639291742.2219.10836092860127913062@lemediafrancais.fr>",
    "envoye_le": "2026-12-04T15:01+01:00"
+  },
+  {
+   "id": "2026-12-07-1-538",
+   "organisation": "Pequignet",
+   "type": "marque française patrimoine / outdoor / horlogerie",
+   "site": "https://www.pequignet.com/",
+   "idee": "Marque française (montres de manufacture françaises, Morteau), qui parle à un public masculin 18-34 ans passionné d'histoire et d'aventure.",
+   "famille": "heritage",
+   "email": "contact@pequignet.com",
+   "contexte_adresse": "78 relating to data processing, files and liberties, the Internet user has the right to access, rectify and delete personal data concerning him/her at any time by writing to : PEQUIGNET HORLOGERIE 1 rue du Bief F-25500 MORTEAU Tel: +33 3 81 67 30 66 EC identifier: FR 39 828 116 848 Or by e-mail to: contact@pequignet.com The information collected on the PEQUIGNET HORLOGERIE website is optional, wit",
+   "contexte": "Unique French Haute Horlogerie Manufacture | Pequignet Official website Skip to content Free delivery and returns - Secure payment in several installments without fees. Discover the 2026 novelties exclusively! Sign up for the newsletter to stay up to date with the latest news from the Manufacture! Your e-mail I accept the terms and conditions and the privacy policy Subscribe Language EN Language English Français Pequignet Newsletter Christmas selection New products 2026 Watches Our collections Movements Royale Paris Chrono BPM Concorde Royale Royale tourbillon Royale Saphir Attitude French Movements Complications Automatic watches Manual watches Straps Services and servicing After-sales service Our warranty Servicing your watch Our stores The Manufacture History Pequignet watchmaking The Ambassadors Special Editions Navigation Pequignet 0 Christmas selection New products 2026 Watches Our collections Royale Paris Chrono BPM Concorde Royale Royale tourbillon Royale Saphir Attitude Movements French Movements Complications Automatic watches Manual watches Straps Services and servicing After-sales service Our warranty Servicing your watch Our stores The Manufacture History Pequignet watchmaking The Ambassadors Special Editions Account Contact us Stores Language En Language English Français Novelties Manufacture collection Concorde collection Royale collection Royale Saphir Collection Attitude collection Movements French movements All watches View all results Fermer Be called back Our team will call you back as soon as possible, Monday to Thursday, 9am-12pm and 2pm-5pm, and Friday, 9am-12pm and 2pm-4pm). Thank you. Our teams will contact you as soon as possible. Close Novelty: Novelty: Royale Paris 39,5mm moka dial Royale Paris 39,5mm moka dial Discover Concorde Concorde Titane 36mm Titanium Discover The french haute horlogy manufacture Nestled in the heart of the Jura, a region renowned for watchmaking, Pequignet stands out for its authenticity and commitment to French excellence. More than just a brand, Pequignet is the only and highhorology manufacture to design and produce its own movements in France. The collections Concorde Royale ATTITUDE ROYALE SAPHIR Royale Tourbillon THE MOVEMENTS As a watchmaking Manufacture, Pequignet designs, develops, and assembles its movements within its French workshops in Morteau. Discover the four in-house calibres: the Calibre Royal®, the Calibre Royal® Manual, the Calibre Initial®, and the Calibre Royal® Tourbillon. Discover\n\nContact us | Pequignet Official Website Skip to content Free delivery and returns - Secure payment in several installments without fees. Discover the 2026 novelties exclusively! Sign up for the newsletter to stay up to date with the latest news from the Manufacture! Your e-mail I accept the terms and conditions and the privacy policy Subscribe Language EN Language English Français Pequignet Newsletter Christmas selection New products 2026 Watches Our collections Movements Royale Paris Chrono B",
+   "cree_le": "2026-12-06T21:50+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes sensibles à l'artisanat français et à la belle horlogerie.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code pour mesurer les retombées de vos modèles. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter le savoir-faire de vos ateliers de Morteau.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-07T09:56+01:00",
+   "repondre_a": "contact@pequignet.com",
+   "jeton": "df814564e8be"
+  },
+  {
+   "id": "2026-12-07-2-103",
+   "organisation": "Charlie Paris",
+   "type": "marque française patrimoine / outdoor / horlogerie",
+   "site": "https://www.charlie-paris.com/",
+   "idee": "Marque française (montres françaises d'inspiration vintage), qui parle à un public masculin 18-34 ans passionné d'histoire et d'aventure.",
+   "famille": "heritage",
+   "email": "bonjour@charlie-paris.com",
+   "contexte_adresse": " achats et accédez à des privilèges pensés pour accompagner chaque étape de votre histoire avec Charlie Paris. Découvrir Service client Du lundi au vendredi, de 9h30 à 18h30 (heure française), nous faisons notre maximum pour toujours vous répondre dans la journée. Nous sommes joignables par email : bonjour@charlie-paris.com , ou par téléphone : +33 9 67 41 12 37 . Accueil Service client Livraison ",
+   "contexte": "CHARLIE Paris - Montres pour Homme & Femme - L'Horlogerie Nouvelle Fermer Fermer Fermer Fermer Fermer Passer au contenu *\" autoplay=\"3\" class=\"announcement-bar\"> Précédent Duties included & free shipping within 48 hours Designed & Made in Paris Paiement sécurisé et possible en 3 fois Suivant CHARLIE - Paris Homme Femme Menu Menu Recherche Montres Catégories Best-sellers Nouveautés Montre habillée Montre de terrain Montre de plongée Cadran blanc Cadran bleu Cadran vert Cadran bordeaux Cadran noir Bracelet cuir Archives Mouvement Montre automatique Montre squelette Montre chronographe Montre phase de lune Montre GMT Précédent Initial Concordia GRX Horizon Alliance Suivant Bracelets Tous les bracelets Bracelets cuir Bracelets acier Bracelets nylon Bracelets caoutchouc Adresses À propos Histoire Avis clients Savoir-faire & engagements Édito Mearra Quietbeat Whriling Endless Summer Summer in Paris Inspiration alpine From Paris With Love Skybound Objectif Pôle Sud Art Lab Actualités horlogères Service client Contact Questions fréquentes Livraison, retours & taxes Garantie & réparation Instructions Montres Catégories Best-sellers Nouveautés Mouvement automatique Phase de lune Montre or rose Montre acier Montre rectangulaire Montre aventurine Bracelet cuir Archives Précédent Monceau Initial Sully Idées cadeaux Suivant Bracelets Tous les bracelets 14mm Bracelets cuir 14mm Bracelets acier 14mm Bracelets tissu 14mm Tous les bracelets 18mm Bracelets cuir 18mm Bracelets acier 18mm Adresses À propos Histoire Avis clients Savoir-faire & engagements Édito Follow The Line Endless Summer Summer in Paris From Paris With Love Art Lab Actualités horlogères Service client Contact Questions fréquentes Livraison, retours & taxes Garantie & réparation Instructions USD $ Pays Afrique du Sud (EUR €) Allemagne (EUR €) Andorre (EUR €) Arabie saoudite (SAR ر.س) Australie (AUD $) Autriche (EUR €) Azerbaïdjan (EUR €) Bahreïn (EUR €) Belgique (EUR €) Bermudes (USD $) Bulgarie (EUR €) Canada (CAD $) Cap-Vert (CVE $) Chine (EUR €) Chypre (EUR €) Corée du Sud (KRW ₩) Costa Rica (CRC ₡) Croatie (EUR €) Danemark (DKK kr.) Émirats arabes unis (AED د.إ) Espagne (EUR €) Estonie (EUR €) État de la Cité du Vatican (EUR €) États-Unis (USD $) Finlande (EUR €) France (EUR €) Géorgie (EUR €) Gibraltar (GBP £) Grèce (EUR €) Guadeloupe (EUR €) Guernesey (GBP £) Guyana (GYD $) Guyane française (EUR €) Hongrie (HUF Ft) Îles Vierges britanniques (USD $) Indonésie (IDR Rp) Irlande (EUR €) Islande (ISK kr) Is\n\nÀ propos de Charlie Paris | Histoire et Engagement Fermer Fermer Fermer Fermer Fermer Passer au contenu *\" autoplay=\"3\" class=\"announcement-bar\"> Précédent Duties included & free shipping within 48 hours Designed & Made in Paris Paiement sécurisé et possible en 3 fois Suivant CHARLIE - Paris Homme Femme Menu Menu Recherche Montres Catégories Best-sellers Nouveautés Montre habillée Montre de terrain Montre de plongée Cadran blanc Cadran bleu Cadran vert Cadran bordeaux Cadran noir Bracelet cuir",
+   "cree_le": "2026-12-06T21:59+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un public attentif aux belles pièces d'horlogerie conçues en France.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les retombées, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire horloger.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-07T10:55+01:00",
+   "repondre_a": "bonjour@charlie-paris.com",
+   "jeton": "92665fb9c9ce"
   }
  ],
  "mails_traites": [
@@ -2456,6 +2503,21 @@
   "ontidouse.fr",
   "arhumatic.fr",
   "belle-gnole.fr",
-  "lesapides.com"
+  "lesapides.com",
+  "pequignet.com",
+  "charlie-paris.com",
+  "march-lab.com",
+  "depancel.com",
+  "lafuma.com",
+  "eider.com",
+  "rossignol.com",
+  "petzl.com",
+  "vuarnet.com",
+  "bolle.com",
+  "deejo.com",
+  "fontenille-pataud.com",
+  "dozorme.com",
+  "heschung.com",
+  "laulhere.com"
  ]
 }
