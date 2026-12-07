@@ -1884,7 +1884,7 @@
    "email": "contact@lindefrance.fr",
    "contexte_adresse": "nsulter le site de Paypal . Puis-je venir retirer ma commande à l'atelier ? Chez Lin de France, il est possible de retirer gratuitement votre commande directement à notre atelier, situé à 1341 RD6015, 76190 Valliquerville, France . Pour cela : Contactez nous au préalable via ce lien ou par e-mail à contact@lindefrance.fr . Lors du passage de commande, sélectionnez l’option “Retrait à l’atelier” co",
    "cree_le": "2026-11-29T22:36+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du MIF Expo.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un public jeune et sensible aux vêtements et produits de qualité fabriqués en France.\n\nJe vous propose un partenariat de marque incluant des publications et des stories dédiées sur nos trois réseaux, associées à un code promo pour mesurer les retombées. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi publier un contenu sur votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -1892,7 +1892,9 @@
    "repondre_a": "contact@lindefrance.fr",
    "jeton": "c4ccfb8ab322",
    "message_id": "<179604732947.2420.12779188480514405156@lemediafrancais.fr>",
-   "envoye_le": "2026-11-30T15:02+01:00"
+   "envoye_le": "2026-11-30T15:02+01:00",
+   "relance_id": "<179665574098.2106.8058950652492781221@lemediafrancais.fr>",
+   "relance_le": "2026-12-07T16:02+01:00"
   },
   {
    "id": "2026-12-01-1-257",
@@ -2376,7 +2378,8 @@
   "<mika.PYS.12667603.776284a583b64e778ad3b2c1106f36a6@cluodme.com>",
   "<87wftv_HTsWqfvfzy8V-zw@geopod-ismtpd-176>",
   "<d21b72bc3a144159b5d7f5dd446ab1ed@briston-watches.com>",
-  "<GPhls1SBRRKfsHn64J6LGg@geopod-ismtpd-216>"
+  "<GPhls1SBRRKfsHn64J6LGg@geopod-ismtpd-216>",
+  "<reply-1416639-1796652299-908053@eatingmuffin.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -2391,7 +2394,8 @@
   "m48012": "<CAHOED5zcu=rf8t0pMO0v6vYH1k7nvrZnKPG0KaNMbk0Ww7+65w@mail.gmail.com>",
   "m43175": "<MRYP264MB6367AFF438EF8A8F4674C732EA422@MRYP264MB6367.FRAP264.PROD.OUTLOOK.COM>",
   "m33556": "<CAJyqc1QkgB-DCsqV6fgfadpJwV51VS8K7Dze-GFVgRtBoi9T7Q@mail.gmail.com>",
-  "m14948": "<CALNQte0qyfMTHR6A1pdPpg2mmPSVn=e7u0ASB_bNoO31Wo+CgA@mail.gmail.com>"
+  "m14948": "<CALNQte0qyfMTHR6A1pdPpg2mmPSVn=e7u0ASB_bNoO31Wo+CgA@mail.gmail.com>",
+  "m52625": "<reply-1416639-1796652299-908053@eatingmuffin.com>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
