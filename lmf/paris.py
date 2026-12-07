@@ -157,8 +157,16 @@ def publier_du_jour(jour=None, test=False):
         if IG.deja_publie(texte):
             print("Le Média Paris : déjà publié, on ne republie pas")
             return None
-        lien = IG.publier_carrousel(urls, texte)
+        import datetime as _dt
+        collab = post.get("collab", _dt.date.today().weekday() in getattr(C, "PARIS_COLLAB_JOURS", []))
+        lien = IG.publier_carrousel(urls, texte, [C.COMPTE] if collab else None)
     finally:
         IG.utiliser_compte(None)
     _telegram(f"🗼 Le Média Paris : « {post['couverture']['texte']} » est en ligne\n{lien}")
+    if collab:
+        _telegram("🤝 À FAIRE (30 s) : ce post Paris est une COLLABORATION avec Le Média Français.\n"
+                  "1. Ouvre Instagram sur le compte @lemediafrancais\n"
+                  f"2. Va sur le post : {lien}\n"
+                  "3. Appuie sur « Accepter » dans le bandeau d'invitation en haut du post\n"
+                  "Sans ça, il n'apparaît que sur Le Média Paris.")
     return lien
