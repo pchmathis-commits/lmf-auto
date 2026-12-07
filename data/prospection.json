@@ -494,6 +494,26 @@
   "1273": {
    "contact": "2026-12-07-2-103",
    "type": "reponse"
+  },
+  "1302": {
+   "contact": "2026-12-08-1-921",
+   "type": "apercu"
+  },
+  "1303": {
+   "contact": "2026-12-08-2-268",
+   "type": "apercu"
+  },
+  "1304": {
+   "contact": "2026-12-08-3-505",
+   "type": "apercu"
+  },
+  "1305": {
+   "contact": "2026-12-08-4-320",
+   "type": "apercu"
+  },
+  "1306": {
+   "contact": "2026-12-08-5-415",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -517,7 +537,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "contacts": [
   {
@@ -2333,6 +2354,101 @@
     }
    ],
    "brouillon": "Bonjour,\n\nJe vous remercie pour votre retour, mais il semble s'agir d'un e-mail automatique lié à votre programme de fidélité.\n\nMon message initial concernait une proposition de partenariat entre Charlie Paris et Le Média Français afin de promouvoir votre savoir-faire horloger auprès de nos 210 000 abonnés. Je vous joins notre media kit.\n\nPourriez-vous me mettre en relation avec votre responsable marketing ou partenariats ? Je suis disponible pour un échange téléphonique en début de semaine prochaine, après 18 h.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
+  },
+  {
+   "id": "2026-12-08-1-921",
+   "organisation": "Arpenteur",
+   "type": "marque française patrimoine / outdoor / horlogerie",
+   "site": "https://www.arpenteur.fr/",
+   "idee": "Marque française (vêtements de travail et d'aventure fabriqués en France), qui parle à un public masculin 18-34 ans passionné d'histoire et d'aventure.",
+   "famille": "heritage",
+   "email": "info@arpenteur.fr",
+   "contexte_adresse": "t de sport à la sophistication de coupes étudiées et de finitions soignées. Dans le souhait de contribuer à perpétuer l’histoire de la confection locale de vêtements pour homme, les produits Arpenteur sont entièrement fabriqués en France. Contact Arpenteur SARL 51 rue de Marseille 69007 Lyon France info@arpenteur.fr Instagram S'abonner à la newsletter Merci pour votre inscription ! Email address [",
+   "contexte": "Arpenteur | Site officiel Collections Nouveautés [76] Tout [145] Cuir [10] Pastel Naturel [3] Manteaux [63] Vestes [46] Maille [13] Chemises [7] T-shirts [8] Pantalons [20] Shorts [0] Chaussures [20] Accessoires [14] Illustrations [6] Collaborations Lavenham [9] Maidens [3] Paraboot [14] Illustrations [6] À Propos À Propos Distributeurs Jobs Compte Menu Panier 0\" x-text=\"' [' + $store.cart.itemCount.toString().padStart(2, '0') + ']'\" > Collections Nouveautés [76] Tout [145] Cuir [10] Pastel Naturel [3] Manteaux [63] Vestes [46] Maille [13] Chemises [7] T-shirts [8] Pantalons [20] Shorts [0] Chaussures [20] Accessoires [14] Illustrations [6] Collaborations Lavenham [9] Maidens [3] Paraboot [14] Illustrations [6] À Propos À Propos Distributeurs Jobs Compte FR | USD $ Nouveautés Nouveautés Voir la collection [00] S'abonner à la newsletter Merci pour votre inscription ! Email address [ ] Inscrivez-vous pour rester informé des nouveautés, actualités et lancements. En vous inscrivant, vous acceptez nos Conditions d’utilisation et notre Politique de confidentialité . Collections Tout Nouveautés Pastel naturel Cuir Manteaux Vestes Maille Chemises T-shirts Pantalons Chaussures Accessoires À Propos À Propos Distributeurs Mentions Légales Conditions générales de vente Politique d'expédition Politique de retours Politique de confidentialité Your Privacy Choices Your Privacy Choices Your Privacy Choices Your Privacy Choices Your Privacy Choices Your Privacy Choices Langue & Devise FR | USD $ © 2026 Arpenteur Instagram Langue & Devise Fermer Langue English (EN) français (FR) Pays / Région Afrique du Sud — EUR € Albanie — EUR € Algérie — EUR € Allemagne — EUR € Andorre — EUR € Arabie saoudite — EUR € Argentine — EUR € Australie — EUR € Autriche — EUR € Bahamas — EUR € Bahreïn — EUR € Belgique — EUR € Biélorussie — EUR € Bosnie-Herzégovine — EUR € Brésil — EUR € Bulgarie — EUR € Canada — EUR € Cap-Vert — EUR € Chili — EUR € Chine — EUR € Chypre — EUR € Colombie — EUR € Corée du Sud — EUR € Costa Rica — EUR € Côte d’Ivoire — EUR € Croatie — EUR € Danemark — EUR € Égypte — EUR € Émirats arabes unis — EUR € Équateur — EUR € Espagne — EUR € Estonie — EUR € État de la Cité du Vatican — EUR € États-Unis — USD $ Finlande — EUR € France — EUR € Géorgie — EUR € Gibraltar — EUR € Grèce — EUR € Grenade — EUR € Groenland — EUR € Guadeloupe — EUR € Guernesey — EUR € Guyane française — EUR € Honduras — EUR € Hongrie — EUR € Îles Féroé — EUR € Îles Vierges britanniques — EUR € Inde — EU\n\nÀ propos – Arpenteur Collections Nouveautés [76] Tout [145] Cuir [10] Pastel Naturel [3] Manteaux [63] Vestes [46] Maille [13] Chemises [7] T-shirts [8] Pantalons [20] Shorts [0] Chaussures [20] Accessoires [14] Illustrations [6] Collaborations Lavenham [9] Maidens [3] Paraboot [14] Illustrations [6] À Propos À Propos Distributeurs Jobs Compte Menu Panier 0\" x-text=\"' [' + $store.cart.itemCount.toString().padStart(2, '0') + ']'\" > Collections Nouveautés [76] Tout [145] Cuir [10] Pastel Naturel",
+   "cree_le": "2026-12-07T21:15+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public sensible à la confection locale et aux vêtements pour homme correspond directement à vos clients.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder la confection française de vos pièces.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-08T09:56+01:00",
+   "repondre_a": "info@arpenteur.fr",
+   "jeton": "2761ffc1cbba"
+  },
+  {
+   "id": "2026-12-08-2-268",
+   "organisation": "Broussaud",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "http://www.maisonbroussaud.fr",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : fabricant de chaussettes et collants depuis 1938.",
+   "famille": "mif",
+   "email": "hello@maisonbroussaud.fr",
+   "contexte_adresse": "éon Archives Maison Broussaud Maison Broussaud Our story Our commitments News Our points of sale Become a reseller Visit the factory Informations Informations Frequently Asked Questions Legal Notice GTC Privacy Delivery & Returns Annuler ma commande Plan du site Contact us Contact us 05 55 36 90 90 hello@maisonbroussaud.fr Instagram Facebook LinkedIn YouTube",
+   "contexte": "Socks made in France by Maison Broussaud Skip to content New collection available online ! EN EN FR Open Since 1938 Points of sales Search Wishlist Account Cart 0 product Christmas Selection Open the Christmas Selection submenu Gift ideas Gifts for her Gifts for him Gift under 20€ Custom socks Gift card Gifts for her Gifts for him Gift under 20€ Close Sock gift sets Men Open the Men submenu Material Cotton Wool and Merino wool Scottish thread Silk Cashmere Style Plain Stripes Novelty socks Sports Non binding socks Height Short socks Socks High socks See all New Close Women Open the Women submenu Material Cotton Wool and Merino Wool Silk Cashmere Style Plain Stripes Novelty socks Sports Non compressive socks Glitter Fishnets Height Short socks Socks High socks Tights See all New Close Collaborations Open the Collaborations submenu Nos collaborations Armor-Lux Elysée Maison Bonnefoy Le Bon Marché Chef Alexy Algar-Denos Armor-Lux x Maison Broussaud Elysée x Maison Broussaud Chief Alexy Algar-Denos x Maison Broussaud Close Sport Open the Sport submenu All ranges Ski Running Cycling Hiking Riding Hunting Security Running Cycling Hike Close Napoléon Open the Napoléon submenu Category Socks Underwear Sweaters Slippers See all The Sweater Napoléon Slippers Napoléon Napoléon See all Close Sales The House Open the The House submenu Maison Broussaud Custom manufacturing Our points of sale Become a reseller Frequently Asked Questions Visit the factory Our Story 3 generations of enthusiasts Our commitments Certified expertise Factory tour Broussaud House Blog Close Christmas Selection Sock gift sets Men Women Collaborations Sport Napoléon Sales The House My account Wishlist Our points of sales Since 1938 Frequently Asked Questions Legal Notice GTC Privacy Delivery & Returns Annuler ma commande Plan du site EN EN FR Instagram Facebook LinkedIn YouTube Back Gift sets of socks Our gift box Coffrets de chaussettes femme Coffrets de chaussettes homme Coffret à personnaliser Gift sets for men Gift sets for women Personalised gift set Back Christmas Selection Gift ideas Gifts for her Gifts for him Gift under 20€ Custom socks Gift card Gifts for her Gifts for him Gift under 20€ Back Men Material Cotton Wool and Merino wool Scottish thread Silk Cashmere Style Plain Stripes Novelty socks Sports Non binding socks Height Short socks Socks High socks See all New Back Women Material Cotton Wool and Merino Wool Silk Cashmere Style Plain Stripes Novelty socks Sports Non compressive so\n\n404 Not Found Something went wrong. What happened? 404 Not Found What can I do? Return to the previous page.\n\n404 Not Found • Maison Broussaud Skip to content New collection available online ! EN EN FR Open Since 1938 Points of sales Search Wishlist Account Cart 0 product Christmas Selection Open the Christmas Selection submenu Gift ideas Gifts for her Gifts for him Gift under 20€ Custom socks Gift card Gifts for her Gifts for him Gift under 20€ Close Sock gift sets Men Open the Men submenu Ma",
+   "cree_le": "2026-12-07T21:15+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons remarqué votre marque parmi les exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public correspond directement aux acheteurs de vos collections de chaussettes et vêtements Made in France.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo, selon un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal depuis 1938.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-08T10:53+01:00",
+   "repondre_a": "hello@maisonbroussaud.fr",
+   "jeton": "ec8e2144968a"
+  },
+  {
+   "id": "2026-12-08-3-505",
+   "organisation": "Crochepied",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://www.crochepied.fr/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : créateur et designer de la marque de chaussettes crochepied depuis 2012.",
+   "famille": "mif",
+   "email": "contact@crochepied.fr",
+   "contexte_adresse": " notre Instagram. @crochepied_fr Inscription à la newsletter Rester informé des nouvelles collections et des lancements de produits. Information La marque Conditions générales de vente Politique de confidentialité Mentions légales Crochepied 20 rue d'Argenton 49700 Doué-en-Anjou +33(0)7 87 20 32 69 contact@crochepied.fr Réseaux sociaux © 2026 Crochepied // Chaussettes fabriquées en France français",
+   "contexte": "Crochepied : chaussettes fabriquées en France (Made in France) Panier 0 Les chaussettes Les chaussettes Les fantaisies Les marinières Les unies Les sportswear Les fantaisies 39 Les marinières 18 Les unies 7 Les sportswear 4 Les socquettes Les paillettes La marque Contactez-nous Mon compte Se connecter Les chaussettes Les fantaisies 39 Les marinières 18 Les unies 7 Les sportswear 4 Les socquettes Les paillettes La marque Contactez-nous Recherche Se connecter Favoris Panier 0 Rechercher dans la boutique \" \" Se connecter Favoris Panier 0 Les nouveautés 36/41 New Épuisé Bar Suzon (mi-bas) Prix ​​habituel 18,00 € Prix ​​de vente 18,00 € Prix ​​habituel Prix ​​unitaire / Ajouter aux favoris Vos chaussettes sont uniquement livrées en France Métropolitaine.Les envois sont effectués en Colissimo 48/72h, avec un numéro... Ajouter aux favoris 36/41 42/46 Dash New Épuisé Dash x Crochepied Prix ​​habituel 20,00 € Prix ​​de vente 20,00 € Prix ​​habituel Prix ​​unitaire / Ajouter aux favoris Dash 2 en 1 et Crochepied s’associent autour d’une paire de chaussettes fabriquée en France,... Ajouter aux favoris 36/41 42/46 Dash New Épuisé Dash Prix ​​habituel 16,00 € Prix ​​de vente 16,00 € Prix ​​habituel Prix ​​unitaire / Ajouter aux favoris Dash 2 en 1 et Crochepied s’associent autour d’une paire de chaussettes unique fabriquée en... Ajouter aux favoris 36/41 42/46 New Épuisé Martin Luther Bing Prix ​​habituel 18,00 € Prix ​​de vente 18,00 € Prix ​​habituel Prix ​​unitaire / Ajouter aux favoris Vos chaussettes sont uniquement livrées en France Métropolitaine.Les envois sont effectués en Colissimo 48/72h, avec un numéro... Ajouter aux favoris 36/41 42/46 New Épuisé Giri Giri Prix ​​habituel 18,00 € Prix ​​de vente 18,00 € Prix ​​habituel Prix ​​unitaire / Ajouter aux favoris Vos chaussettes sont uniquement livrées en France Métropolitaine.Les envois sont effectués en Colissimo 48/72h, avec un numéro... Ajouter aux favoris 36/41 42/46 New Épuisé Zoo Lou Prix ​​habituel 16,00 € Prix ​​de vente 16,00 € Prix ​​habituel Prix ​​unitaire / Ajouter aux favoris Vos chaussettes sont uniquement livrées en France Métropolitaine.Les envois sont effectués en Colissimo 48/72h, avec un numéro... Ajouter aux favoris 36/41 42/46 New Épuisé Ronald Vegan Prix ​​habituel 16,00 € Prix ​​de vente 16,00 € Prix ​​habituel Prix ​​unitaire / Ajouter aux favoris Vos chaussettes sont uniquement livrées en France Métropolitaine.Les envois sont effectués en Colissimo 48/72h, avec un numéro... Ajouter aux \n\nContactez-nous - Crochepied : chaussettes fabriquées en France (Made in France) Panier 0 Les chaussettes Les chaussettes Les fantaisies Les marinières Les unies Les sportswear Les fantaisies 39 Les marinières 18 Les unies 7 Les sportswear 4 Les socquettes Les paillettes La marque Contactez-nous Mon compte Se connecter Les chaussettes Les fantaisies 39 Les marinières 18 Les unies 7 Les sportswear 4 Les socquettes Les paillettes La marque Contactez-nous Recherche Se connecter Favoris Panier 0 Re",
+   "cree_le": "2026-12-07T21:15+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons remarqué votre marque parmi les exposants du MIF Expo 2026.\n\nNotre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et attaché aux produits français correspond à vos acheteurs de chaussettes fabriquées en France.\n\nNous vous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, selon un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi réaliser un contenu sur l'histoire de votre marque et votre savoir-faire.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-08T11:53+01:00",
+   "repondre_a": "contact@crochepied.fr",
+   "jeton": "dabba64e2318"
+  },
+  {
+   "id": "2026-12-08-4-320",
+   "organisation": "Distillerie De La Seine",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://distillerie-seine.fr/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : créateur de spiritueux artisanaux, inspirés par le terroir qui longe la seine, de sa sourc",
+   "famille": "mif",
+   "email": "contact@distillerie-seine.fr",
+   "contexte_adresse": "Élaboré à p Au cœur du chai, assemblage et sélection des fûts Charger plus Suivre sur Instagram Distillerie de la Seine 2 rue Buffon Hangar 103 76600 Le Havre Horaires d’ouverture de la boutique : Lundi au vendredi de 9h00 à 17h00 Visite de la distillerie uniquement sur réservation ! 06 88 73 56 56 contact@distillerie-seine.fr Contact Mentions légales Conditions générales de vente Nos adresses Sui",
+   "contexte": "Distillerie de la Seine - Distillerie artisanale en Normandie Histoire Boutique Catégories Coffrets cadeaux Rhums Whiskies Pastis Gins Liqueurs Amer Vodka Marques 777 La Cloche 1896 Maison Bouvier Cocktails à l’Ouest ! Visite & Atelier VISITEZ LA DISTILLERIE ATELIER WHISKY Offre entreprise Offre entreprise Sur-mesure Recettes de cocktails Où nous trouver ? Contact 0 🚚 Livraison offerte dès 50€ | Expédition sous 48/72h | ⭐ 4.9/5 avis clients AU FIL DE LA SEINE​ Initiés à la source, distillés à l’embouchure, nos spiritueux artisanaux racontent et incarnent la Seine. Tantôt ruraux, tantôt urbains, leur profil aromatique naviguera du végétal au seino-marin. Pour être cohérent avec notre histoire et mission, l’eau utilisée dans l’élaboration de nos spiritueux est issue d’une source au pied du plateau de Langres et purifiée par nos soins à la Distillerie. La majorité des herbes, fleurs, fruits utilisés proviennent des terres qui bordent la Seine . NOS BEST SELLERS Nouveau Spritz Normand 19,90€ quantité de Spritz Normand Ajouter au panier Spiced Mélange 62% Rhum et 38% Calvados 29,50€ quantité de Spiced Calvados Pays d'Auge Boulard Ajouter au panier Pastis Artisanal 32,00€ Contenance Choisir une option 20 cl 70 cl Effacer quantité de Pastis Artisanal Ajouter au panier Whisky Single Malt BIO 49,00€ Contenance Choisir une option 20 cl 70 cl Effacer quantité de Whisky Normand BIO - Single Malt Ajouter au panier QUATRIÈME GÉNÉRATION DE DISTILLATEURS​​ Serge Bouvier, troisième génération de distillateurs Bouvier, a transmis la passion à son fils Manuel Bouvier. Ensemble, ils distillent les fruits issus des vergers familiaux : prune, mirabelles, poires, marc de raisin et dernièrement du coing. VISITEZ LA DISTILLERIE Entre amis ou en famille, venez découvrir les secrets de la distillerie, dans une dégustation unique. réserver votre visite ILS PARLENT DE NOUS SUIVEZ-NOUS ! distilleriedelaseine Distillerie artisanale en Normandie La Seine est notre muse 🌊 Médaille d’Or au Concours Agricole de Paris 2026 🥇 Boutique sur place : La distillerie vous ouvre ses portes les samedis d Notre distillerie se visite au Havre 👀 De notre a 📸 Retour en images sur l'atelier accords mets et w Notre collection de whiskys normands : orge de Nor Accords Mets & Whiskies 🥃 Hier, nous avons accueil Nouveau : Whisky Single Malt Tourbé 🥃 Son profil Nouveau : Whisky Single Malt Tourbé 🥃 Élaboré à p Au cœur du chai, assemblage et sélection des fûts Charger plus Suivre sur Instagram Distillerie de la\n\nContact - Distillerie de la Seine Histoire Boutique Catégories Coffrets cadeaux Rhums Whiskies Pastis Gins Liqueurs Amer Vodka Marques 777 La Cloche 1896 Maison Bouvier Cocktails à l’Ouest ! Visite & Atelier VISITEZ LA DISTILLERIE ATELIER WHISKY Offre entreprise Offre entreprise Sur-mesure Recettes de cocktails Où nous trouver ? Contact 0 🚚 Livraison offerte dès 50€ | Expédition sous 48/72h | ⭐ 4.9/5 avis clients Pour plus de renseignements, n’hésitez pas à nous contacter Nom Prénom Message Ad",
+   "cree_le": "2026-12-07T21:16+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai aperçu votre distillerie dans la liste des exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans et nous comptons 75 % d'hommes, un public d'amateurs de spiritueux artisanaux.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un code promo pour mesurer les résultats. En parallèle, nous pourrions aussi évoquer votre savoir-faire traditionnel.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-08T13:46+01:00",
+   "repondre_a": "contact@distillerie-seine.fr",
+   "jeton": "dbda61ea5db7"
+  },
+  {
+   "id": "2026-12-08-5-415",
+   "organisation": "Distillerie Franc-Tireur",
+   "type": "marque exposante au MIF Expo 2026",
+   "site": "https://distillerie-franc-tireur.com/",
+   "idee": "Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : distillerie artisanale utilisant des produits locaux de grande qualité.",
+   "famille": "mif",
+   "email": "contact@distillerie-franc-tireur.com",
+   "contexte_adresse": "les étapes qui donnent naissance à nos spiritueux. Une immersion au cœur de notre savoir-faire artisanal. RÉSERVER UNE VISITE Newsletter Nous vous tiendrons au courant des dernières nouveautés Franc-Tireur. Chercher FRANC-TIREUR 15A rue Gustave Eiffel 76520 Franqueville Saint Pierre Tél: 0766677412 contact@distillerie-franc-tireur.com SIRET 877 487 884 00018 Liens Utiles CGV Mentions Légales Insta",
+   "contexte": "Distillerie artisanale en Normandie près de Rouen | Franc-Tireur | Distillerie Franc-Tireur Aller au contenu Ce site Web a des limites de navigation. Il est recommandé d'utiliser un navigateur comme Edge, Chrome, Safari ou Firefox. Livraison offerte dès deux bouteilles achetées ! Accueil Boutique Visiter la Distillerie Notre histoire Où nous trouver Contact Chercher Accueil Boutique Visiter la Distillerie Notre histoire Où nous trouver Contact S'identifier Chercher Instagram Facebook LinkedIn Panier Votre panier est vide Continuer vos achats Des spiritueux de caractère. Gin, whisky, rhum, pastis et liqueurs élaborés en petites séries dans notre distillerie normande. Découvrir nos spiritueux À partager. À offrir. À découvrir. Nos coffrets dégustation Une sélection de nos créations emblématiques pour découvrir l'univers Franc-Tireur. Voir les coffrets Bienvenue chez Franc-Tireur ! Distillerie Artisanale de Normandie Comme son nom l’indique, la distillerie Franc-Tireur est une combattante indépendante. La vision de Franc-Tireur est simple : nous créons des spiritueux à la personnalité unique grâce à nos matières premières locales de grande qualité distillées selon des méthodes ancestrales. RÉSERVER UNE VISITE 🌿 Ingrédients sélectionnés avec exigence Des ingrédients sélectionnés avec exigence. Nous privilégions des plantes, épices et ingrédients de qualité, sélectionnés pour leur caractère et leur authenticité. 🔥 Distillation artisanale Chaque bouteille est élaborée dans notre alambic. De la distillation à la mise en bouteille, chaque étape est réalisée avec le même souci du détail. 🥃 Créations originales Des créations pensées pour surprendre. Chaque recette est imaginée pour offrir une dégustation équilibrée, expressive et mémorable. NOS RÉCOMPENSES Une distillerie reconnue pour son savoir-faire Depuis notre création, nos spiritueux sont récompensés par des concours internationaux et soutenus par des institutions reconnues. Ces distinctions reflètent notre exigence de qualité et notre passion pour les spiritueux artisanaux. Découvrez nos incontournables Aperçu rapide Gin 'Normandie Dry' En vente à partir de €45,00 Aperçu rapide Pastis \"Les Triplettes\" En vente à partir de €36,00 Aperçu rapide Coffret 'Rhums' €45,00 Avis clients ⭐⭐⭐⭐⭐ \"Au risque de me répéter, parmi les nombreux Gins que je possède, les vôtres sont en haut du podium. sIls ont un goût incomparable, Isabelle Herck - Belgique ⭐⭐⭐⭐⭐ \"Très souvent époustouflé par les créations de la Distillerie fra\n\nContactez-nous Aller au contenu Ce site Web a des limites de navigation. Il est recommandé d'utiliser un navigateur comme Edge, Chrome, Safari ou Firefox. Livraison offerte dès deux bouteilles achetées ! Accueil Boutique Visiter la Distillerie Notre histoire Où nous trouver Contact Chercher Accueil Boutique Visiter la Distillerie Notre histoire Où nous trouver Contact S'identifier Chercher Instagram Facebook LinkedIn Panier Votre panier est vide Continuer vos achats Contactez-nous Vous êtes un",
+   "cree_le": "2026-12-07T21:17+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai remarqué votre marque dans la liste des exposants du MIF Expo.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public correspond directement aux amateurs de spiritueux artisanaux et de créations à offrir ou à partager.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder la fabrication artisanale de vos spiritueux normands.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-08T14:56+01:00",
+   "repondre_a": "contact@distillerie-franc-tireur.com",
+   "jeton": "9b9e71e09281"
   }
  ],
  "mails_traites": [
@@ -2568,6 +2684,21 @@
   "fontenille-pataud.com",
   "dozorme.com",
   "heschung.com",
-  "laulhere.com"
+  "laulhere.com",
+  "arpenteur.fr",
+  "maisonbroussaud.fr",
+  "cognac-leopold-croizet.com",
+  "cointreau.com",
+  "crochepied.fr",
+  "awennature.com",
+  "distillerie-seine.fr",
+  "distillerie-franc-tireur.com",
+  "distilleriemarguet.fr",
+  "domaine-flaguerie.com",
+  "domainemontansier.fr",
+  "eminence.fr",
+  "exacompta.com",
+  "distillerie-entropie.fr",
+  "ladistillerieduvoyageur.com"
  ]
 }
