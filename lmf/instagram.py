@@ -87,11 +87,29 @@ def _attendre(conteneur, jeton, maximum=60):
 
 def _publier_conteneur(conteneur, jeton):
     _attendre(conteneur, jeton)
-    r = requests.post(f"{BASE}/{_uid()}/media_publish",
-                      data={"creation_id": conteneur, "access_token": jeton}, timeout=120)
-    media_id = _verifier(r)["id"]
-    r = requests.get(f"{BASE}/{media_id}", params={"fields": "permalink", "access_token": jeton}, timeout=60)
-    return _verifier(r).get("permalink", "")
+    # « Media ID is not available » (code 9007) = Instagram n'a pas tout à fait fini de préparer le post :
+    # rien n'est publié, on patiente et on réessaie (jusqu'à 5 fois).
+    for essai in range(5):
+        r = requests.post(f"{BASE}/{_uid()}/media_publish",
+                          data={"creation_id": conteneur, "access_token": jeton}, timeout=120)
+        try:
+            media_id = _verifier(r)["id"]
+            break
+        except ErreurInstagram as ex:
+            if essai == 4 or not any(m in str(ex).lower() for m in ("not available", "not ready", "9007")):
+                raise
+            print(f"Post pas encore prêt ({ex}), nouvel essai dans {20 * (essai + 1)} s…")
+            time.sleep(20 * (essai + 1))
+    # Le post est EN LIGNE à ce stade. Instagram met parfois quelques secondes à rendre son lien disponible
+    # (« Media ID is not available ») : on réessaie, et sans lien on ne déclare surtout pas d'erreur.
+    for essai in range(4):
+        try:
+            r = requests.get(f"{BASE}/{media_id}", params={"fields": "permalink", "access_token": jeton}, timeout=60)
+            return _verifier(r).get("permalink", "") or f"https://www.instagram.com/{media_id}"
+        except (ErreurInstagram, requests.RequestException) as ex:
+            print(f"Lien du post pas encore disponible ({ex}), nouvel essai…")
+            time.sleep(10 * (essai + 1))
+    return "publié (lien indisponible)"
 
 
 def _refuse(ex):
