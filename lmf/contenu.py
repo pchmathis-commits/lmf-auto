@@ -48,6 +48,9 @@ LA FORMULE QUI MARCHE (tirée des posts du compte à 500 000 vues et plus) :
   CHIFFRE CHOC dès les premiers mots (« 6 millions d'euros pour… », « 15 654 milliards… »), un PROJET GÉANT ou MILITAIRE,
   un RAPPORT DE FORCE chiffré avec un verbe d'action (notre record : « En 1978, 405 parachutistes français sautent au milieu
   de 3 000 rebelles »). La couverture contient toujours un chiffre ET une action ou une tension, jamais un titre descriptif.
+- FORMAT QUI CONVERTIT LE PLUS (record : +400 abonnés en un jour, les légionnaires face à l'armée israélienne) :
+  le DUEL, une unité, une arme ou un exploit français comparé à une force étrangère célèbre, avec des faits et des
+  chiffres précis des deux côtés, sans parti pris politique ; et Kolwezi (+156) : un rapport de force chiffré.
   Toujours vrai et vérifiable : le chiffre ou le secret est expliqué dans le post.
 - RÈGLE D'OR : LE POST DONNE TOUJOURS LA RÉPONSE. Le lecteur doit repartir en sachant exactement QUOI, QUI, OÙ :
   le nom de la commune, de la personne, de l'objet, la condition exacte, le mot exact, le chiffre exact.
