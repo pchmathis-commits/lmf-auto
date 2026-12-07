@@ -116,19 +116,24 @@ def _refuse(ex):
     return "media type" in str(ex).lower() or "media uri" in str(ex).lower() or "image_url" in str(ex).lower()
 
 
-def publier_carrousel(urls, legende):
-    """Si Instagram refuse les images (« Only photo or video… »), on les redépose sur GitHub et on réessaie une fois."""
+def publier_carrousel(urls, legende, collaborateurs=None):
+    """Si Instagram refuse les images (« Only photo or video… »), on les redépose sur GitHub et on réessaie une fois.
+    collaborateurs : comptes invités en « collaboration » (le post apparaît aussi sur leur profil une fois accepté).
+    Si Instagram refuse l'invitation, le post part quand même, sans collaboration."""
     try:
-        return _publier_carrousel(urls, legende)
+        return _publier_carrousel(urls, legende, collaborateurs)
     except ErreurInstagram as ex:
+        if collaborateurs and "collab" in str(ex).lower():
+            print(f"Collaboration refusée par Instagram ({ex}) : publication sans collaboration")
+            return _publier_carrousel(urls, legende, None)
         if not _refuse(ex):
             raise
         from .images import rehberger
         print(f"{ex} → images redéposées sur GitHub, nouvel essai")
-        return _publier_carrousel([rehberger(u) for u in urls], legende)
+        return _publier_carrousel([rehberger(u) for u in urls], legende, collaborateurs)
 
 
-def _publier_carrousel(urls, legende):
+def _publier_carrousel(urls, legende, collaborateurs=None):
     if not 2 <= len(urls) <= 10:
         raise ErreurInstagram(f"Un carrousel doit avoir entre 2 et 10 images ({len(urls)} reçues)")
     from .images import url_publiable
@@ -139,8 +144,10 @@ def _publier_carrousel(urls, legende):
         enfants.append(_creer({"image_url": url, "is_carousel_item": "true", "access_token": jeton}))
     for e in enfants:
         _attendre(e, jeton)
-    conteneur = _creer({"media_type": "CAROUSEL", "children": ",".join(enfants), "caption": legende,
-                        "access_token": jeton})
+    donnees = {"media_type": "CAROUSEL", "children": ",".join(enfants), "caption": legende, "access_token": jeton}
+    if collaborateurs:
+        donnees["collaborators"] = json.dumps([c.lstrip("@") for c in collaborateurs])
+    conteneur = _creer(donnees)
     return _publier_conteneur(conteneur, jeton)
 
 
