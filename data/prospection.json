@@ -534,6 +534,14 @@
   "1312": {
    "contact": "2026-12-08-10-240",
    "type": "apercu"
+  },
+  "1315": {
+   "contact": "m62657",
+   "type": "mail"
+  },
+  "1316": {
+   "contact": "m53910",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -2451,15 +2459,16 @@
    "famille": "mif",
    "email": "contact@distillerie-seine.fr",
    "contexte_adresse": "Élaboré à p Au cœur du chai, assemblage et sélection des fûts Charger plus Suivre sur Instagram Distillerie de la Seine 2 rue Buffon Hangar 103 76600 Le Havre Horaires d’ouverture de la boutique : Lundi au vendredi de 9h00 à 17h00 Visite de la distillerie uniquement sur réservation ! 06 88 73 56 56 contact@distillerie-seine.fr Contact Mentions légales Conditions générales de vente Nos adresses Sui",
-   "contexte": "Distillerie de la Seine - Distillerie artisanale en Normandie Histoire Boutique Catégories Coffrets cadeaux Rhums Whiskies Pastis Gins Liqueurs Amer Vodka Marques 777 La Cloche 1896 Maison Bouvier Cocktails à l’Ouest ! Visite & Atelier VISITEZ LA DISTILLERIE ATELIER WHISKY Offre entreprise Offre entreprise Sur-mesure Recettes de cocktails Où nous trouver ? Contact 0 🚚 Livraison offerte dès 50€ | Expédition sous 48/72h | ⭐ 4.9/5 avis clients AU FIL DE LA SEINE​ Initiés à la source, distillés à l’embouchure, nos spiritueux artisanaux racontent et incarnent la Seine. Tantôt ruraux, tantôt urbains, leur profil aromatique naviguera du végétal au seino-marin. Pour être cohérent avec notre histoire et mission, l’eau utilisée dans l’élaboration de nos spiritueux est issue d’une source au pied du plateau de Langres et purifiée par nos soins à la Distillerie. La majorité des herbes, fleurs, fruits utilisés proviennent des terres qui bordent la Seine . NOS BEST SELLERS Nouveau Spritz Normand 19,90€ quantité de Spritz Normand Ajouter au panier Spiced Mélange 62% Rhum et 38% Calvados 29,50€ quantité de Spiced Calvados Pays d'Auge Boulard Ajouter au panier Pastis Artisanal 32,00€ Contenance Choisir une option 20 cl 70 cl Effacer quantité de Pastis Artisanal Ajouter au panier Whisky Single Malt BIO 49,00€ Contenance Choisir une option 20 cl 70 cl Effacer quantité de Whisky Normand BIO - Single Malt Ajouter au panier QUATRIÈME GÉNÉRATION DE DISTILLATEURS​​ Serge Bouvier, troisième génération de distillateurs Bouvier, a transmis la passion à son fils Manuel Bouvier. Ensemble, ils distillent les fruits issus des vergers familiaux : prune, mirabelles, poires, marc de raisin et dernièrement du coing. VISITEZ LA DISTILLERIE Entre amis ou en famille, venez découvrir les secrets de la distillerie, dans une dégustation unique. réserver votre visite ILS PARLENT DE NOUS SUIVEZ-NOUS ! distilleriedelaseine Distillerie artisanale en Normandie La Seine est notre muse 🌊 Médaille d’Or au Concours Agricole de Paris 2026 🥇 Boutique sur place : La distillerie vous ouvre ses portes les samedis d Notre distillerie se visite au Havre 👀 De notre a 📸 Retour en images sur l'atelier accords mets et w Notre collection de whiskys normands : orge de Nor Accords Mets & Whiskies 🥃 Hier, nous avons accueil Nouveau : Whisky Single Malt Tourbé 🥃 Son profil Nouveau : Whisky Single Malt Tourbé 🥃 Élaboré à p Au cœur du chai, assemblage et sélection des fûts Charger plus Suivre sur Instagram Distillerie de la\n\nContact - Distillerie de la Seine Histoire Boutique Catégories Coffrets cadeaux Rhums Whiskies Pastis Gins Liqueurs Amer Vodka Marques 777 La Cloche 1896 Maison Bouvier Cocktails à l’Ouest ! Visite & Atelier VISITEZ LA DISTILLERIE ATELIER WHISKY Offre entreprise Offre entreprise Sur-mesure Recettes de cocktails Où nous trouver ? Contact 0 🚚 Livraison offerte dès 50€ | Expédition sous 48/72h | ⭐ 4.9/5 avis clients Pour plus de renseignements, n’hésitez pas à nous contacter Nom Prénom Message Ad",
    "cree_le": "2026-12-07T21:16+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai aperçu votre distillerie dans la liste des exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans et nous comptons 75 % d'hommes, un public d'amateurs de spiritueux artisanaux.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un code promo pour mesurer les résultats. En parallèle, nous pourrions aussi évoquer votre savoir-faire traditionnel.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-08T13:46+01:00",
    "repondre_a": "contact@distillerie-seine.fr",
-   "jeton": "dbda61ea5db7"
+   "jeton": "dbda61ea5db7",
+   "message_id": "<179673491990.2448.10068221051347585616@lemediafrancais.fr>",
+   "envoye_le": "2026-12-08T14:02+01:00"
   },
   {
    "id": "2026-12-08-5-415",
@@ -2509,15 +2518,16 @@
    "famille": "groupe",
    "email": "veronique.page@naval-group.com",
    "contexte_adresse": "rs des sites du Mourillon et de Bagneux. En septembre 2009, François Demoulin prend les fonctions de directeur du pilotage industriel de la direction Services de Naval Group. Il était, depuis le 1er mars 2013 directeur du site de Toulon. Contacts presse : Véronique PAGE Mob. +33 (0)6 37 18 01 32 veronique.page@naval-group.com Bérengère GOURAUD Tel. : +33 (0)1 40 59 56 44 Mob. : +33 (0) 7 86 7",
-   "contexte": "Accueil | Naval Group Navigation principale Rechercher Aller au contenu Vous êtes ? Presse Fournisseur Client Collaborateur Candidat Présence dans le monde Arabie saoudite Australie Belgique Brésil Chili Colombie Égypte Émirats arabes unis France Grèce Inde Indonésie Italie Malaisie Pays-Bas Philippines Singapour fr Français Fr En Naval Group Navigation principale Fermer la navigation principale Menu : Navigation principale Naval Group Naval Group Close menu and go back to main navigation Découvrez notre groupe Raison d'être et valeurs Gouvernance Histoire Présence dans le monde Stratégie [Innovation] Nouvelle rencontre du Conseil scientifique Innovation Article - Actualité 14 Nov 2025 | Publié sur Naval Group Stay updated S'inscrire à la newsletter Naval Group S'abonner Suivez-nous sur les réseaux sociaux Suivez-nous sur Facebook Suivez-nous sur LinkedIn Suivez-nous sur X Suivez-nous sur Bluesky Suivez-nous sur Instagram Suivez-nous sur YouTube Produits et services Produits et services Close menu and go back to main navigation Découvrir nos produits et services Navires de surface Sous-marins Systèmes Équipements Services Armes sous-marines Drones [FDI] Polyvalence et performance Naval de défense Article - Story 11 Déc 2025 | Publié sur Naval Group Première sortie à la mer pour le sous-marin nucléaire d’attaque (SNA) De Grasse Naval de défense Article - Communiqué de presse 03 Mar 2026 | Publié sur Naval Group Innovation Innovation Close menu and go back to main navigation L’innovation au cœur de notre stratégie Nos six axes d’innovation Open Innovation [Innovation] Nouvelle rencontre du Conseil scientifique Innovation Article - Actualité 14 Nov 2025 | Publié sur Naval Group Naval Group et Thales s’allient pour une IA souveraine en France Partenaires Article - Communiqué de presse 03 Mar 2026 | Publié sur Naval Group Engagements Engagements Close menu and go back to main navigation Découvrir nos engagements Environnement Filière navale Social Éthique et anti-corruption Naval Group renouvelle son engagement en matière d’inclusion avec la Charte d’Engagement LGBTQIA+ Responsabilité sociétale d'entreprise Article - Communiqué de presse 12 Déc 2025 | Publié sur Naval Group Naval Group accompagne le musée national de la Marine avec un mécénat de deux ans Responsabilité sociétale d'entreprise Article - Communiqué de presse 25 Nov 2025 | Publié sur Naval Group Actualités Actualités Close menu and go back to main navigation Suivez l'actualité en direct Naval Revie\n\nLaurent Moser prend la direction de Naval Group à Toulon | Naval Group Navigation principale Rechercher Aller au contenu Vous êtes ? Presse Fournisseur Client Collaborateur Candidat Présence dans le monde Arabie saoudite Australie Belgique Brésil Chili Colombie Égypte Émirats arabes unis France Grèce Inde Indonésie Italie Malaisie Pays-Bas Philippines Singapour fr Français Fr En Naval Group Navigation principale Fermer la navigation principale Menu : Navigation principale Naval Group Naval Gr",
    "cree_le": "2026-12-08T10:03+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Page,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un profil jeune et passionné qui correspond directement aux publics et futurs collaborateurs des acteurs de la défense navale.\n\nJe souhaite vous proposer un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder votre savoir-faire industriel et vos innovations.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Page",
    "prevu_le": "2026-12-08T13:50+01:00",
    "repondre_a": "veronique.page@naval-group.com",
-   "jeton": "fcbb4eedfd36"
+   "jeton": "fcbb4eedfd36",
+   "message_id": "<179673492888.2448.16101689619916217907@lemediafrancais.fr>",
+   "envoye_le": "2026-12-08T14:02+01:00"
   },
   {
    "id": "2026-12-08-8-150",
@@ -2622,7 +2632,9 @@
   "<d21b72bc3a144159b5d7f5dd446ab1ed@briston-watches.com>",
   "<GPhls1SBRRKfsHn64J6LGg@geopod-ismtpd-216>",
   "<reply-1416639-1796652299-908053@eatingmuffin.com>",
-  "<2051529873.53972888.1796660687183@localhost>"
+  "<2051529873.53972888.1796660687183@localhost>",
+  "<15712fe3-7995-06c4-1647-765a6d522860@iliad.fr>",
+  "<112931612.20604.1796733941990@mib-daemon-engine-68fc99f775-zh97m>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -2638,7 +2650,9 @@
   "m43175": "<MRYP264MB6367AFF438EF8A8F4674C732EA422@MRYP264MB6367.FRAP264.PROD.OUTLOOK.COM>",
   "m33556": "<CAJyqc1QkgB-DCsqV6fgfadpJwV51VS8K7Dze-GFVgRtBoi9T7Q@mail.gmail.com>",
   "m14948": "<CALNQte0qyfMTHR6A1pdPpg2mmPSVn=e7u0ASB_bNoO31Wo+CgA@mail.gmail.com>",
-  "m52625": "<reply-1416639-1796652299-908053@eatingmuffin.com>"
+  "m52625": "<reply-1416639-1796652299-908053@eatingmuffin.com>",
+  "m62657": "<15712fe3-7995-06c4-1647-765a6d522860@iliad.fr>",
+  "m53910": "<112931612.20604.1796733941990@mib-daemon-engine-68fc99f775-zh97m>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
