@@ -2025,7 +2025,7 @@
    "email": "leo.moja@909-upcycling.com",
    "contexte_adresse": "",
    "cree_le": "2026-11-30T22:49+01:00",
-   "statut": "répondu",
+   "statut": "en discussion",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Monsieur Moja,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque dans la liste des exposants du MIF Expo. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un public jeune et actif qui correspond bien à vos vêtements et équipements de plein air surcyclés.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire de transformation des toiles de tente.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Moja",
@@ -2036,15 +2036,20 @@
    "envoye_le": "2026-12-01T14:02+01:00",
    "reponse_id": "<CA+wUwY2a1sFfX=8kihPSjfqXGp4mZ3mNNWp9UHpzrVboT7B67w@mail.gmail.com>",
    "objet_reponse": "Re: Proposition de collaboration – Le Média Français",
-   "derniere_reponse": "Salut Mathis,\n\nMerci d'avoir contacté notre équipe et bravo pour ce que tu fais.\nEffectivement, tu pourrais potentiellement avoir un vrai impact sur notre\ninitiative mais nous ne disposons d'aucune politique de paid media.\n\nBonne journée,\n\n++\n\nLéo Moja\n\nFondateur / Founder\n\n@909_upcycling <https://www.909-upcycling.com/>\n\n18 rue Bourgneuf - Saint-Étienne\n\nCe message électronique et tous les fichiers attachés qu'il contient sont\nconfidentiels et destinés exclusivement à l'usage de la personne à laquelle\nils sont adressés. Si vous avez reçu ce message par erreur, merci de le\nretourner à son émetteur. Les idées et opinions présentées dans ce message\nsont celles de son auteur, et ne représentent pas nécessairement celles de\n909. N'imprimez ce message que si nécessaire, pensez à l'environnement.\n\nThis electronic message and all the attached files it contains are\nconfidential and intended exclusively for the use of the person to whom\nthey are addressed. If you have received this message in error, please\nreturn it to its sender. The ideas and opinions presented in this message\nare those of its author, and do not necessarily represent those of 909.  Do\nnot print this message unless it is necessary, consider the environment.\n\nLe mar. 1 déc. 2026 à 14:01, Mathis Pouchol – Le Média Français <\nmathis@lemediafrancais.fr> a écrit :",
    "echanges": [
     {
      "le": "2026-12-02T10:02+01:00",
      "sens": "reçu",
      "id": "<CA+wUwY2a1sFfX=8kihPSjfqXGp4mZ3mNNWp9UHpzrVboT7B67w@mail.gmail.com>"
+    },
+    {
+     "le": "2026-12-08T13:28+01:00",
+     "sens": "envoyé",
+     "id": "<179673292072.2413.8649254394876625901@lemediafrancais.fr>"
     }
    ],
-   "brouillon": "Bonjour Léo,\n\nUn grand merci pour ton retour positif sur Le Média Français et notre travail.\n\nJe comprends tout à fait votre politique concernant le paid media. Si vos priorités ou votre stratégie de communication évoluent à l'avenir, ce sera un vrai plaisir d'échanger à nouveau et d'imaginer une collaboration autour de votre savoir-faire.\n\nJe vous souhaite une excellente continuation avec 909 Upcycling.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
+   "brouillon": null,
+   "kit_envoye": true
   },
   {
    "id": "2026-12-01-5-267",
