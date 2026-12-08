@@ -606,6 +606,7 @@ def cibles_mif(e):
     # exposants, et il bloque souvent les serveurs de GitHub) : 260 exposants, du plus pertinent au moins pertinent.
     fige = os.path.join(os.path.dirname(FICHIER_ETAT), "mif_exposants.json")
     heritage = os.path.join(os.path.dirname(FICHIER_ETAT), "marques_heritage.json")
+    groupes = os.path.join(os.path.dirname(FICHIER_ETAT), "marques_mif_groupes.json")
     if os.path.exists(fige):
         with open(fige, encoding="utf-8") as f:
             liste = json.load(f)
@@ -613,6 +614,12 @@ def cibles_mif(e):
         if os.path.exists(heritage):
             with open(heritage, encoding="utf-8") as f:
                 liste = json.load(f) + liste
+        # Semaine du 08/12 : grands groupes français et marques qui fabriquent en France, en alternance, encore avant
+        grands = os.path.join(os.path.dirname(FICHIER_ETAT), "grands_groupes.json")
+        a = json.load(open(grands, encoding="utf-8")) if os.path.exists(grands) else []
+        b = json.load(open(groupes, encoding="utf-8")) if os.path.exists(groupes) else []
+        melange = [x for paire in zip(a, b) for x in paire] + a[len(b):] + b[len(a):]
+        liste = melange + liste
         print(f"Liste MIF Expo + marques patrimoine (figée) : {len(liste)} cibles")
         return liste
     page = requests.get(MIF_URL, headers=NAVIGATEUR, timeout=60).text
@@ -889,6 +896,7 @@ Contexte autour de l'adresse sur leur site : {c.get('contexte_adresse', '')[:400
 Texte de leur site (uniquement pour comprendre qui ils sont et qui est leur clientèle) :
 \"\"\"{contexte[:3000]}\"\"\"
 {"Ils exposaient au MIF Expo 2026 (salon du Made in France) : tu peux dire en une demi-phrase qu'on a vu leur marque dans la liste des exposants, sans prétendre les avoir rencontrés." if c.get("famille") == "mif" else ""}
+{"C'est une marque qui fabrique en France : si leur site le confirme, tu peux le dire en une demi-phrase (notre public est attaché au made in France)." if c.get("famille") == "heritage" else ""}
 
 Structure (90 à 140 mots en tout) :
 1. « Bonjour Madame Nom, » / « Bonjour Monsieur Nom, » UNIQUEMENT si le contexte nomme la personne derrière cette
@@ -979,10 +987,13 @@ def generer_du_jour(e, jour=None, apercus=True):
     jour = jour or maintenant().date()
     noms, domaines = deja_vus(e)
     retenus, essais = [], 0
-    heures = list(C.HEURES_ENVOI)[: C.MAILS_PAR_JOUR]
+    # mails déjà préparés pour ce jour (ex. le quota est passé de 5 à 10 en cours de journée) : on complète
+    deja = sum(1 for c in e["contacts"] if str(c.get("id", "")).startswith(jour.isoformat()))
+    objectif = max(0, C.MAILS_PAR_JOUR - deja)
+    heures = list(C.HEURES_ENVOI)[deja: C.MAILS_PAR_JOUR]
     quotas = quotas_du_jour()
     debut = time.time()
-    while len(retenus) < C.MAILS_PAR_JOUR and essais < 4 and time.time() - debut < 15 * 60:
+    while len(retenus) < objectif and essais < 6 and time.time() - debut < 25 * 60:
         essais += 1
         try:
             # d'abord les exposants du MIF Expo, jusqu'à la fin de la liste ; ensuite les cibles proposées par Gemini
@@ -1007,22 +1018,22 @@ def generer_du_jour(e, jour=None, apercus=True):
                 continue
             domaines.add(d)
             a_explorer.append(cible)
-            if cible.get("famille") in ("mif", "heritage"):
+            if cible.get("famille") in ("mif", "heritage", "groupe"):
                 e.setdefault("mif_essayes", []).append(d)
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(max_workers=6) as pool:
             trouves = list(pool.map(trouver_adresse, a_explorer))
         for cible, (adresse, ctx, texte) in zip(a_explorer, trouves):
-            if len(retenus) >= C.MAILS_PAR_JOUR or time.time() - debut > 15 * 60:
+            if len(retenus) >= objectif or time.time() - debut > 25 * 60:
                 break
             fam = cible.get("famille", "tourisme")
-            if fam not in ("mif", "heritage") and sum(1 for x in retenus if x.get("famille") == fam) >= quotas.get(fam, 0):
+            if fam not in ("mif", "heritage", "groupe") and sum(1 for x in retenus if x.get("famille") == fam) >= quotas.get(fam, 0):
                 continue  # quota du jour atteint pour cette famille (60 % tourisme, 40 % industrie)
             print(f"→ {cible['organisation']} ({cible['site']}) : {adresse or 'pas d adresse'}")
             if not adresse:
                 print("   pas d'adresse fiable, cible suivante")
                 continue
-            c = {"id": f"{jour.isoformat()}-{len(retenus) + 1}-{random.randint(100, 999)}",
+            c = {"id": f"{jour.isoformat()}-{deja + len(retenus) + 1}-{random.randint(100, 999)}",
                  "organisation": cible["organisation"], "type": cible.get("type", ""), "site": cible["site"],
                  "idee": cible.get("idee", ""), "famille": cible.get("famille", "tourisme"), "email": adresse, "contexte_adresse": ctx, "contexte": texte[:3000],
                  "cree_le": iso(maintenant()), "statut": "planifié"}
@@ -1043,9 +1054,12 @@ def generer_du_jour(e, jour=None, apercus=True):
             if apercus:
                 envoyer_apercu(e, c)
             print(f"   ✓ {adresse}")
-    e["jours_generes"].append(jour.isoformat())
-    if apercus and len(retenus) < C.MAILS_PAR_JOUR:
-        dire(e, f"ℹ️ Aujourd'hui je n'ai trouvé que {len(retenus)} adresse(s) fiable(s) sur {C.MAILS_PAR_JOUR}.")
+    if jour.isoformat() not in e["jours_generes"]:
+        e["jours_generes"].append(jour.isoformat())
+    e.setdefault("jours_completes", []).append(jour.isoformat())
+    if apercus and deja + len(retenus) < C.MAILS_PAR_JOUR:
+        dire(e, f"ℹ️ Aujourd'hui {deja + len(retenus)} mail(s) prêt(s) sur {C.MAILS_PAR_JOUR} : "
+                f"pas assez d'adresses fiables trouvées.")
     return retenus
 
 
@@ -1149,12 +1163,16 @@ def tick():
         lire_telegram(e)
         reparer(e)
         m = maintenant()
-        if (C.PROSPECTION_ACTIVE and e["active"] and m.weekday() < 5 and 8 <= m.hour < 14
-                and m.date().isoformat() not in e["jours_generes"]):
+        aujourd = m.date().isoformat()
+        prets = sum(1 for c in e["contacts"] if str(c.get("id", "")).startswith(aujourd))
+        a_faire = (aujourd not in e["jours_generes"]
+                   or (prets < C.MAILS_PAR_JOUR and aujourd not in e.get("jours_completes", [])))
+        if C.PROSPECTION_ACTIVE and e["active"] and m.weekday() < 5 and 8 <= m.hour < 14 and a_faire:
             try:
                 generer_du_jour(e)
             except Exception as ex:
-                e["jours_generes"].append(m.date().isoformat())
+                e["jours_generes"].append(aujourd)
+                e.setdefault("jours_completes", []).append(aujourd)
                 dire(e, f"⚠️ Préparation des mails du jour ratée : {ex}")
         annulations_du_mail(e)
         envoyer_les_mails_dus(e)
