@@ -1,0 +1,362 @@
+[
+ {
+  "organisation": "Bénéteau",
+  "site": "https://www.beneteau.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : chantier naval vendéen fondé en 1884, voiliers et bateaux à moteur fabriqués en France."
+ },
+ {
+  "organisation": "Elixir Aircraft",
+  "site": "https://elixir-aircraft.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : avions légers conçus et fabriqués à La Rochelle."
+ },
+ {
+  "organisation": "Fermob",
+  "site": "https://www.fermob.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : mobilier d'extérieur fabriqué dans l'Ain, auteur de la chaise du Luxembourg."
+ },
+ {
+  "organisation": "Tolix",
+  "site": "https://www.tolix.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : chaises en métal fabriquées en Bourgogne depuis 1934 (chaise A)."
+ },
+ {
+  "organisation": "Bic",
+  "site": "https://www.bic.com/fr-fr",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : groupe français, stylos, briquets et rasoirs dont une grande partie est fabriquée en France."
+ },
+ {
+  "organisation": "Le Creuset",
+  "site": "https://www.lecreuset.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : cocottes en fonte fabriquées à Fresnoy-le-Grand depuis 1925."
+ },
+ {
+  "organisation": "Mauviel 1830",
+  "site": "https://www.mauviel.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : ustensiles de cuisine en cuivre fabriqués en Normandie depuis 1830."
+ },
+ {
+  "organisation": "de Buyer",
+  "site": "https://www.debuyer.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : ustensiles de cuisine fabriqués dans les Vosges depuis 1830."
+ },
+ {
+  "organisation": "Peugeot Saveurs",
+  "site": "https://www.peugeot-saveurs.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : moulins à poivre fabriqués dans le Doubs depuis 1840."
+ },
+ {
+  "organisation": "Cristel",
+  "site": "https://www.cristel.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : casseroles et poêles fabriquées dans le Doubs."
+ },
+ {
+  "organisation": "Duralex",
+  "site": "https://www.duralex.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : verrerie du Loiret, verres Picardie fabriqués en France depuis 1945."
+ },
+ {
+  "organisation": "Baccarat",
+  "site": "https://www.baccarat.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : manufacture de cristal fondée en 1764 en Lorraine."
+ },
+ {
+  "organisation": "Cristallerie Saint-Louis",
+  "site": "https://www.saint-louis.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : cristallerie de Moselle, la plus ancienne de France."
+ },
+ {
+  "organisation": "Christofle",
+  "site": "https://www.christofle.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : orfèvre français depuis 1830, fabrication en Normandie."
+ },
+ {
+  "organisation": "Daum",
+  "site": "https://www.daum.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : cristallerie de Nancy fondée en 1878, Art nouveau."
+ },
+ {
+  "organisation": "Lalique",
+  "site": "https://www.lalique.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : cristallerie alsacienne fondée par René Lalique."
+ },
+ {
+  "organisation": "Bernardaud",
+  "site": "https://www.bernardaud.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : porcelaine de Limoges depuis 1863."
+ },
+ {
+  "organisation": "Haviland",
+  "site": "https://www.haviland.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : porcelaine de Limoges depuis 1842."
+ },
+ {
+  "organisation": "Pillivuyt",
+  "site": "https://www.pillivuyt.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : porcelaine fabriquée dans le Berry depuis 1818."
+ },
+ {
+  "organisation": "Revol",
+  "site": "https://www.revol1768.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : porcelaine culinaire fabriquée dans la Drôme depuis 1768."
+ },
+ {
+  "organisation": "Cire Trudon",
+  "site": "https://trudon.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : plus ancienne manufacture de bougies au monde (1643), fournisseur de Versailles."
+ },
+ {
+  "organisation": "Diptyque",
+  "site": "https://www.diptyqueparis.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : maison parisienne de bougies et parfums."
+ },
+ {
+  "organisation": "Fragonard",
+  "site": "https://www.fragonard.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : parfumerie de Grasse depuis 1926."
+ },
+ {
+  "organisation": "Molinard",
+  "site": "https://www.molinard.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : parfumeur de Grasse depuis 1849."
+ },
+ {
+  "organisation": "Galimard",
+  "site": "https://www.galimard.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : parfumerie de Grasse fondée en 1747."
+ },
+ {
+  "organisation": "Savonnerie Marius Fabre",
+  "site": "https://www.marius-fabre.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : savon de Marseille fabriqué à Salon-de-Provence depuis 1900."
+ },
+ {
+  "organisation": "La Compagnie de Provence",
+  "site": "https://www.compagniedeprovence.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : savons et soins fabriqués à Marseille."
+ },
+ {
+  "organisation": "Longchamp",
+  "site": "https://www.longchamp.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : maroquinerie fondée en 1948, ateliers en Pays de la Loire."
+ },
+ {
+  "organisation": "Ligne Roset",
+  "site": "https://www.ligne-roset.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : meubles fabriqués dans l'Ain depuis 1860."
+ },
+ {
+  "organisation": "Le Jacquard Français",
+  "site": "https://www.le-jacquard-francais.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : linge de maison tissé à Gérardmer depuis 1888."
+ },
+ {
+  "organisation": "Garnier-Thiebaut",
+  "site": "https://www.garnier-thiebaut.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : linge de maison tissé dans les Vosges depuis 1833."
+ },
+ {
+  "organisation": "Tissage Moutet",
+  "site": "https://www.tissage-moutet.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : tissage basque à Orthez depuis 1919."
+ },
+ {
+  "organisation": "Le Minor",
+  "site": "https://www.leminor.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : marinières et pulls tricotés en Bretagne depuis 1936."
+ },
+ {
+  "organisation": "1083",
+  "site": "https://www.1083.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : jeans et chaussures fabriqués en France (1083 km entre les deux villes les plus éloignées)."
+ },
+ {
+  "organisation": "Michel Cluizel",
+  "site": "https://www.cluizel.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : chocolatier normand, manufacture familiale depuis 1948."
+ },
+ {
+  "organisation": "Valrhona",
+  "site": "https://www.valrhona.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : chocolat de Tain-l'Hermitage depuis 1922."
+ },
+ {
+  "organisation": "Bonne Maman",
+  "site": "https://www.bonnemaman.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : confitures et biscuits fabriqués en France depuis 1971."
+ },
+ {
+  "organisation": "St Michel",
+  "site": "https://www.stmichel.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : biscuiterie de Saint-Michel-Chef-Chef depuis 1905."
+ },
+ {
+  "organisation": "La Belle-Iloise",
+  "site": "https://www.labelleiloise.fr/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : conserverie de Quiberon depuis 1932."
+ },
+ {
+  "organisation": "Fallot",
+  "site": "https://www.fallot.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : dernière moutarderie familiale indépendante de Bourgogne, depuis 1840."
+ },
+ {
+  "organisation": "Le Beurre Bordier",
+  "site": "https://www.lebeurrebordier.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : beurre de baratte malaxé à Saint-Malo."
+ },
+ {
+  "organisation": "Mariage Frères",
+  "site": "https://www.mariagefreres.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : maison de thé parisienne fondée en 1854."
+ },
+ {
+  "organisation": "Smoby",
+  "site": "https://www.smoby.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : jouets fabriqués dans le Jura depuis 1924."
+ },
+ {
+  "organisation": "Vilac",
+  "site": "https://www.vilac.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : jouets en bois fabriqués dans le Jura depuis 1911."
+ },
+ {
+  "organisation": "Puiforcat",
+  "site": "https://www.puiforcat.com/",
+  "note": 40,
+  "type": "marque française qui fabrique en France",
+  "famille": "heritage",
+  "idee": "Marque française qui fabrique en France : orfèvre parisien depuis 1820."
+ }
+]
