@@ -582,6 +582,10 @@
   "1368": {
    "contact": "2026-12-09-10-193",
    "type": "apercu"
+  },
+  "1370": {
+   "contact": "m96951",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -2873,7 +2877,8 @@
   "<15712fe3-7995-06c4-1647-765a6d522860@iliad.fr>",
   "<112931612.20604.1796733941990@mib-daemon-engine-68fc99f775-zh97m>",
   "<Y201GKPND02_6b180dea881d8_374cc8037da002_sprut@zendesk.com>",
-  "<ee4c781a5ea74d049c07b8791d96aeec@MU00EX10.kmweg.wtlsh.de>"
+  "<ee4c781a5ea74d049c07b8791d96aeec@MU00EX10.kmweg.wtlsh.de>",
+  "<mxfha1lp.60c89948-92ee-40e4-82d3-212214861b81@we.are.superhuman.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -2891,7 +2896,8 @@
   "m14948": "<CALNQte0qyfMTHR6A1pdPpg2mmPSVn=e7u0ASB_bNoO31Wo+CgA@mail.gmail.com>",
   "m52625": "<reply-1416639-1796652299-908053@eatingmuffin.com>",
   "m62657": "<15712fe3-7995-06c4-1647-765a6d522860@iliad.fr>",
-  "m53910": "<112931612.20604.1796733941990@mib-daemon-engine-68fc99f775-zh97m>"
+  "m53910": "<112931612.20604.1796733941990@mib-daemon-engine-68fc99f775-zh97m>",
+  "m96951": "<mxfha1lp.60c89948-92ee-40e4-82d3-212214861b81@we.are.superhuman.com>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
