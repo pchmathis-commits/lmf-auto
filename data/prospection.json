@@ -590,6 +590,46 @@
   "1371": {
    "contact": "m29172",
    "type": "mail"
+  },
+  "1398": {
+   "contact": "2026-12-10-1-241",
+   "type": "apercu"
+  },
+  "1399": {
+   "contact": "2026-12-10-2-218",
+   "type": "apercu"
+  },
+  "1400": {
+   "contact": "2026-12-10-3-416",
+   "type": "apercu"
+  },
+  "1401": {
+   "contact": "2026-12-10-4-688",
+   "type": "apercu"
+  },
+  "1402": {
+   "contact": "2026-12-10-5-461",
+   "type": "apercu"
+  },
+  "1403": {
+   "contact": "2026-12-10-6-807",
+   "type": "apercu"
+  },
+  "1404": {
+   "contact": "2026-12-10-7-700",
+   "type": "apercu"
+  },
+  "1405": {
+   "contact": "2026-12-10-8-428",
+   "type": "apercu"
+  },
+  "1406": {
+   "contact": "2026-12-10-9-503",
+   "type": "apercu"
+  },
+  "1407": {
+   "contact": "2026-12-10-10-778",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -615,7 +655,8 @@
   "2026-12-04",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "contacts": [
   {
@@ -2846,6 +2887,196 @@
    "jeton": "8967875d827f",
    "message_id": "<179682851550.2500.16141516514045072386@lemediafrancais.fr>",
    "envoye_le": "2026-12-09T16:01+01:00"
+  },
+  {
+   "id": "2026-12-10-1-241",
+   "organisation": "Ledger",
+   "type": "grand groupe ou grande marque française",
+   "site": "https://www.ledger.com/fr",
+   "idee": "Grand groupe ou grande marque française : sécurité crypto, fabrication à Vierzon.",
+   "famille": "groupe",
+   "email": "media@ledger.com",
+   "contexte_adresse": "",
+   "contexte": "Wallet crypto Ledger - Sécurité pour la DeFi et le Web3 Jusqu’à -30 % sur les cadeaux incontournables des fêtes · Jusqu’au 20 déc. seulement En profiter Do you want to change language to ? Yes, please No, thanks Attention aux attaques par hameçonnage. Ledger ne vous demandera jamais les 24 mots de votre phrase de récupération. Ne les partagez jamais. En savoir plus Pourquoi choisir Ledger ? Produits Découvrez nos appareils Ledger Atom Nouveauté Ledger Nano Gen5 Coloris inédits Ledger Flex Ledger Stax Ledger Nano Classics Liens utiles Comprendre les wallets physiques Je débute J’utilise fréquemment la crypto Solutions de récupération Comparer les appareils Ledger Cas d’usage L’écosystème Ledger Application Ledger Wallet Tout votre univers crypto, dans une seule app IA et agents Votre agent IA propose, vous validez, votre signer Ledger sécurise Carte Dépensez ou utilisez vos cryptos comme garantie Gérez vos cryptos en toute sécurité Wallet Bitcoin Wallet Ethereum Wallet Solana Acheter des cryptos Échanger des cryptos Staker des cryptos Cryptos prises en charge Entreprises Travaillez avec Ledger Ledger Enterprise Plateforme d’actifs numériques complète pour les institutions Ledger Multisig Pour les leaders qui pilotent des millions. Plateforme Ledger Offrez des expériences sécurisées à vos utilisateurs Liens utiles Devenez revendeur ou affilié Ledger Produits en co-branding Rejoindre la plateforme Apprendre Découvrez le Web3 Academy Comprenez tout sur la crypto et le Web3 Ledger Quest Participez aux quests du Web3 et gagnez des NFT Blog Toute l’actualité du Web3 et de Ledger Assistance Trouvez les réponses à toutes vos questions Ressources utiles Que faire si je perds mon appareil Ledger Pas vos clés, pas vos cryptos Qu’est-ce qu’un cold wallet Qu’est-ce qu’une clé privée Pourquoi choisir Ledger ? Produits Cas d’usage Entreprises Rejoindre la plateforme Apprendre Découvrez nos appareils Ledger Atom Nouveauté Ledger Nano Gen5 Coloris inédits Ledger Flex Ledger Stax Ledger Nano Classics Ledger Atom Nouveauté Ledger Nano Gen5 À votre image Coloris inédits Ledger Flex Le nouveau standard Ledger Stax Premium sous toutes ses facettes Ledger Nano Classics Solution à toute épreuve Liens utiles Comprendre les wallets physiques Je débute J’utilise fréquemment la crypto Solutions de récupération Comparer les appareils Ledger fr Français English Türkçe Deutsch Português Español Русский 简体中文 日本語 한국어 العربية ภาษาไทย Français English Türkçe Deutsch Português Español Русский\n\nProgrammes de partenariat | Ledger Jusqu’à -30 % sur les cadeaux incontournables des fêtes · Jusqu’au 20 déc. seulement En profiter Do you want to change language to ? Yes, please No, thanks Pourquoi choisir Ledger ? Produits Découvrez nos appareils Ledger Atom Nouveauté Ledger Nano Gen5 Coloris inédits Ledger Flex Ledger Stax Ledger Nano Classics Liens utiles Comprendre les wallets physiques Je débute J’utilise fréquemment la crypto Solutions de récupération Comparer les appareils Ledger Cas ",
+   "cree_le": "2026-12-09T21:19+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, et nous comptons 75 % d'hommes. Ce public jeune et connecté correspond aux utilisateurs qui cherchent à sécuriser leurs actifs numériques et à découvrir la crypto avec vos solutions.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre entreprise et votre savoir-faire français.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T09:25+01:00",
+   "repondre_a": "media@ledger.com",
+   "jeton": "1379196ecaf2"
+  },
+  {
+   "id": "2026-12-10-2-218",
+   "organisation": "Parrot",
+   "type": "grand groupe ou grande marque française",
+   "site": "https://www.parrot.com/fr",
+   "idee": "Grand groupe ou grande marque française : drones français.",
+   "famille": "groupe",
+   "email": "buyers-remorse@parrot.com",
+   "contexte_adresse": "",
+   "contexte": "Parrot - Drones Professionnels | Achat en ligne et Revendeurs Officiels Image menu Homepage ANAFI UKR CHUCK 3.0 ANAFI Ai ANAFI USA SDK & Solutions A propos Support Mon compte Newsroom Nouveauté 03/12/2026 Système radio de secours LoRa Nouveauté 26/11/2026 Système amélioré d'évitement d'obstacles pour des vols en toute sécurité Cas d'usage 19/11/2026 Cursor On Target : de la détection à la décision Nouveauté 16/11/2026 Parrot poursuit le déploiement d'ANAFI UKR au sein des forces de défense européennes Partenariat 12/11/2026 DBOX & ANAFI UKR: déployer, intervenir, sécuriser Voir la suite Newsroom Espace Presse Carrières Finance Développeurs Contacts Image menu Homepage 2025 Parrot Drones SAS. Tous droits réservés Mentions légales / Protection des données personnelles / Code de conduite Fournisseur Cookies\n\nParrot | Press Room Image menu Homepage ANAFI UKR CHUCK 3.0 ANAFI Ai ANAFI USA SDK & Solutions A propos Support Mon compte Press Room Press & Media Enquiries pr@parrot.com Newsroom Espace Presse Carrières Finance Développeurs Contacts Image menu Homepage 2025 Parrot Drones SAS. Tous droits réservés Mentions légales / Protection des données personnelles / Code de conduite Fournisseur Cookies\n\nCommuniqués de presse | Parrot Image menu Homepage ANAFI UKR CHUCK 3.0 ANAFI Ai ANAFI USA SDK & Solutions A propos Support Mon compte Communiqués de presse Consultez ici les communiqués de presse diffusés par Parrot concernant son développement et ses activités Egalement disponible : Archives des communiqués de presse (2013-2017) • Rapports financiers annuels et semestriels • Résultats et chiffre d'affaires : Publications financières • Informations corporate et produits : Newsroom Parrot • Comptes LinkedIn : Parrot & Pix4D 2026 2026-11-16 Parrot poursuit le déploiement d'ANAFI UKR auprès des forces européennes Télécharger le PDF 2026-10-12 Parrot renforce sa position dans les programmes d’acquisition de drones de l’armée américaine Télécharger le PDF 2026-05-13 Parrot ANAFI UKR choisi pour une intégration dans le cadre d’un important programme européen de véhicules blindés Télécharger le PDF 2026-03-17 Premières commandes passées par l'Agence de soutien et d'approvisionnement de l'OTAN (NSPA) pour les micro-drones ANAFI UKR de Parrot Télécharger le PDF 2026-02-24 Les forces de défense finlandaises acquièrent des micro-drones Parrot ANAFI UKR pour renforcer leurs capacités ISR Télécharger le PDF 2025 2025-12-01 Parrot étend son réseau de distribution mondial avec cinq nouveaux partenaires en Europe et en Asie-Pacifique Télécharger le PDF 2025-11-24 Parrot remporte un contrat pluriannuel majeur auprès de forces européennes de défense pour le déploiement de micro-drones Télécharger le PDF 2025-06-16 ANAFI UKR: The smart, rugged, ISR micro-UAV range for Defense, Public Safety and Government operations Télécharger le PDF - Accéder aux ressources médias (visuels, caractéristiques techniques, etc.) 2025-06-16 Parrot unveils CHUCK 3.0: The sovereign AI autopilot for",
+   "cree_le": "2026-12-09T21:19+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et connecté correspond à vos clients intéressés par vos technologies et vos drones.\n\nNous vous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi réaliser un contenu sur votre histoire et votre savoir-faire français.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T09:52+01:00",
+   "repondre_a": "buyers-remorse@parrot.com",
+   "jeton": "bb3c9ef36fe8"
+  },
+  {
+   "id": "2026-12-10-3-416",
+   "organisation": "Withings",
+   "type": "grand groupe ou grande marque française",
+   "site": "https://www.withings.com/fr/fr/",
+   "idee": "Grand groupe ou grande marque française : objets de santé connectés conçus en France.",
+   "famille": "groupe",
+   "email": "press@withings.com",
+   "contexte_adresse": "",
+   "contexte": "Appareils connectés pour améliorer votre santé | Withings Ignorer et passer au contenu Rechercher Rechercher Effacer Chargement des résultats de recherche Tout voir Montres connectées santé, balances intelligentes & tensiomètres | Withings Boutique Balances Montres Autres appareils Withings+ Besoin Support Professionnels Chargement du menu Chargement du menu Chargement du menu Chargement du menu Chargement du menu Compte Panier Plus Boutique Chargement du menu Balances Chargement du menu Montres Chargement du menu Autres appareils Chargement du menu Withings+ Besoin Chargement du menu Support Professionnels Plus Rechercher Compte Panier Nombre total d’articles dans le panier: 0 0 Offre des fêtes : Recevez un bracelet supplémentaire GRATUIT pour tout achat d’une montre. Acheter maintenant Boutique Tous nos produits Produits reconditionnés Tous nos modèles de balances Tous nos modèles de montres Balances BodyScan 2 Body Scan BodyFit Body Comp Body Smart Voir plus Fonctionnalités de l'écosystème de balances Comparer les balances Tous nos modèles de balances Composition corporelle saine Taux de masse grasse Montres ScanWatch Nova ScanWatch Nova Brilliant ScanWatch 2 ScanWatch Light Voir plus Fonctionnalités de l'écosystème de montres Bracelets Câbles de chargement Comparer les montres Tous nos modèles de montres Pour elle Pour lui Autres appareils Tensiomètres BPM Vision BPM Connect BPM Core Laboratoire d'analyse d'urine U-Scan Calci U-Scan Nutrio U-Scan Nitri Tracker de sommeil Sleep Analyzer MultiScan™ BeamO Accessoires Withings+ Besoin Cœur Surveillez votre fréquence cardiaque Gérez votre hypertension Enregistrez un électrocardiogramme Sommeil Améliorez votre sommeil Suivez votre sommeil Détectez l'apnée du sommeil Composition corporelle Suivez votre masse grasse Contrôlez votre masse musculaire Gérez votre perte de poids sous GLP-1 Activité Boostez votre activité physique Améliorez vos performances cardiaques Nutrition Suivez votre nutrition Prévenez les calculs rénaux Support Professionnels Panier 0 Votre panier est vide Ne repartez pas les mains vides : le meilleur de la santé connectée vous attend. Découvrez nos produits Panier 0 Votre panier est vide Ne repartez pas les mains vides : le meilleur de la santé connectée vous attend. Découvrez nos produits Diaporama Votre compagnon de santé Vos mesures du jour, votre santé de demain Depuis 2009, nous innovons pour créer des objets de précision médicale qui éclairent votre santé sur le long terme. Commencez\n\nComposition corporelle saine : ce que c'est et comment l'améliorer – Withings Ignorer et passer au contenu Rechercher Rechercher Effacer Chargement des résultats de recherche Tout voir Boutique Balances Montres Autres appareils Withings+ Besoin Support Professionnels Chargement du menu Chargement du menu Chargement du menu Chargement du menu Chargement du menu Compte Panier Plus Boutique Chargement du menu Balances Chargement du menu Montres Chargement du menu Autres appareils Chargement du me",
+   "cree_le": "2026-12-09T21:19+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience ayant entre 18 et 34 ans et 75 % d'hommes. Ce public jeune et connecté correspond directement aux utilisateurs de vos objets de santé innovants.\n\nNous vous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre entreprise et votre savoir-faire français.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T10:20+01:00",
+   "repondre_a": "press@withings.com",
+   "jeton": "79ab85ecd446"
+  },
+  {
+   "id": "2026-12-10-4-688",
+   "organisation": "Longchamp",
+   "type": "marque française qui fabrique en France",
+   "site": "https://www.longchamp.com/",
+   "idee": "Marque française qui fabrique en France : maroquinerie fondée en 1948, ateliers en Pays de la Loire.",
+   "famille": "heritage",
+   "email": "je.griveau@longchamp.com",
+   "contexte_adresse": "",
+   "contexte": "Longchamp, a luxury French brand | Longchamp USA Discover the Gift She'll Love | Shop Now Don't Miss the Fall-Winter 2026 Sale | Shop Now Find the Perfect Gift for Him | Shop Now Menu Search Delete Close Longchamp - Home Longchamp - Home My wishlist Ref : View my wishlist My wishlist Sign in to add a product to your wishlist. Login Create an account Your wishlist is full. Find a boutique My Account VIP SALE ACCESS Close Login Create an account Track my order Back 0 Sale Sale back to main menu View all Women Sale Women View all Bags Small leather goods Accessories Ready-to-wear Shoes Travel View all Men Sale Men View all Bags Small leather goods & Accessories Travel View all Le Pliage Sale Le Pliage View all Bags Small leather goods & Accessories View all Women Men Le Pliage Gifts Gifts back to main menu Discover Gifts for her Gifts Gifts for her View all Bags Small Leather Goods Accessories View all Gifts for him Gifts Gifts for him View all Bags Small Leather Goods Accessories View all Gifts for her Gifts for him Leather treasures Little Luxuries New New back to main menu View all Women New Women View all Bags Small Leather Goods Accessories Ready-to-wear View all Men New Men View all Bags Small Leather Goods View all Festive Edit Lookbook Spring-Summer 2027 Collection Spring-Summer 2027 Bags Bags back to main menu View all Highlights Bags Highlights New Best sellers Leather selection Bags by type Bags Bags by type View all Mini bags Crossbody bags Shoulder bags Totes Travel bags Handbags Backpacks Clutches & Satchels Bucket bags Briefcases Belt bags View all Bags by collection Bags Bags by collection View all Le Joli Le Smart Le Pliage Xtra Le Foulonné Complice Le Cadence Épure Le Roseau Looong Re-Play Daylong Le Pliage Original Le Pliage One Le Pliage Collection Le Pliage du Monde Longchamp 3D Boxford Longchamp sur Seine View all Le Smart Le Joli Le Pliage Xtra Le Foulonné Collections Collections back to main menu View all Le Smart Le Joli Le Pliage Xtra Le Roseau Le Foulonné Le Cadence Épure Le Pliage Original Women Women back to main menu View all Highlights Women Highlights New Festive Edit Accessorize your bags Best sellers Leather selection Bags Women Bags View all Crossbody bags Mini bags Shoulder bags Handbags Tote bags Hobo bags Travel bags Bucket bags Backpacks Belt bags Clutches & Satchels Briefcase View all Small leather goods Women Small leather goods View all Wallets Cardholders & Coin purses Pouches & Cases Phone cases Laptop case View all\n\nContact us Skip to main search Skip to main navigation Skip to main content Discover the Gift She'll Love | Shop Now Don't Miss the Fall-Winter 2026 Sale | Shop Now Find the Perfect Gift for Him | Shop Now Menu Search Delete Close Longchamp - Home Longchamp - Home My wishlist Ref : View my wishlist My wishlist Sign in to add a product to your wishlist. Login Create an account Your wishlist is full. Find a boutique My Account VIP SALE ACCESS Close Login Create an account Track my order Back 0 S",
+   "cree_le": "2026-12-09T21:20+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, une cible jeune et attentive aux marques de maroquinerie française.\n\nJe souhaiterais vous proposer un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre maison ou votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T10:57+01:00",
+   "repondre_a": "je.griveau@longchamp.com",
+   "jeton": "5bb1274d6dab"
+  },
+  {
+   "id": "2026-12-10-5-461",
+   "organisation": "Back Market",
+   "type": "grand groupe ou grande marque française",
+   "site": "https://www.backmarket.fr/",
+   "idee": "Grand groupe ou grande marque française : reconditionné, licorne française.",
+   "famille": "groupe",
+   "email": "press@backmarket.com",
+   "contexte_adresse": "",
+   "contexte": "Passez au meilleur de la tech reconditionnée. | Back Market Notre Pacte Qualité Stop fast tech Le Mag Back Market pour les entreprises Besoin d’aide ? Français (FR) Choisir un emplacement Choisir un emplacement Changer votre emplacement peut influencer vos options de livraison, les prix, la disponibilité des produits et la devise. Recherchez votre pays Emplacement actuel France Français Pays Autriche Deutsch Australie English Belgique Français Allemagne Deutsch Espagne Español Finlande Suomi France Français Royaume-Uni English Grèce Ελληνικά Irlande English Italie Italiano Japon 日本語 Pays-Bas Nederlands Portugal Português Suède Svenska Slovaquie Slovenčina États-Unis English Produits Recherches suggérées Récemment Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites encore plus d'économies avec votre forfait Bouygues Telecom Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites encore plus d'économies avec votre forfait Bouygues Telecom Revendre Besoin d’aide ? Entreprise Commandes et aide Assurances Reventes Profil Favoris Déconnexion Bons plans Outlet Smartphones Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Offres exclusives Jusqu’à -150€ sur votre mobile avec un forfait Bouygues Telecom Catégories Tout voir iPhone Samsung Galaxy Google Pixel Smartphones Android Accessoires smartphones Ordinateurs portables Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir MacBook Ordinateurs portables Windows Périphériques & Accessoires Ordinateurs Portables Dernière Génération Chromebook Ordinateurs Portables IA Ordinateur portable gaming Ordinateurs Portables Workstation Ordinateurs obsolètes Tablettes Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir iPad Samsung Galaxy Tab Tablettes Android Accessoires Tablettes Consoles Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir PlayStation Nintendo Xbox Retro gaming Accessoires Jeux video Montres connectées Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir Apple Watch Samsung Galaxy Watch Montres connectées Garmin Autres montres connectées Accessoires Apple Watch Audio Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir AirPod Casques Écouteurs Enceintes Appareils électroménagers Bon à savoir Revendre \n\nRemplacement Express | Back Market Notre Pacte Qualité Stop fast tech Le Mag Back Market pour les entreprises Besoin d’aide ? Français (FR) Choisir un emplacement Choisir un emplacement Produits Recherches suggérées Récemment Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites encore plus d'économies avec votre forfait Bouygues Telecom Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites enco",
+   "cree_le": "2026-12-09T21:20+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et connecté correspond directement aux utilisateurs de produits technologiques reconditionnés.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T11:24+01:00",
+   "repondre_a": "press@backmarket.com",
+   "jeton": "79354e7d5d4b"
+  },
+  {
+   "id": "2026-12-10-6-807",
+   "organisation": "Qonto",
+   "type": "grand groupe ou grande marque française",
+   "site": "https://qonto.com/fr",
+   "idee": "Grand groupe ou grande marque française : néobanque française pour les entreprises.",
+   "famille": "groupe",
+   "email": "jeanne.durant@qonto.com",
+   "contexte_adresse": "",
+   "contexte": "Gérez toutes vos finances depuis votre compte pro | Qonto Facturation électronique obligatoire : 750 000 entreprises font confiance à Qonto. Activer ma PA gratuitement Facturation électronique obligatoire. Activer gratuitement Entreprises et indépendants Experts-comptables Entreprises et indépendants Experts-comptables Compte pro Compte pro Compte et cartes Compte pro 100 % en ligne Cartes de débit et débit différé Rémunération de comptes Agrégation de comptes Facturation Outil de facturation Gratuit Facturation électronique Recevoir de l'argent Accepter des paiements Encaisser en ligne Encaisser sur place Terminaux de paiement Effectuer des paiements Virements et prélèvements Virements internationaux Ressources Nos outils et guides Comparateur de comptes pro Blog Découvrir Qonto AI Facturation électronique Plateforme Agréée gratuite pour envoyer et recevoir des factures Création d'entreprise Création d'entreprise Notre offre complète Toutes les créations d'entreprise Micro-entreprise SAS SASU SARL EURL SCI Capital social Dépôt de capital Augmentation de capital Ressources Notre boîte à outils Trouver sa forme juridique Annuaire des experts-comptables Blog Le guide de la création d’entreprise Toutes les étapes clés pour vous lancer. Outils financiers Outils financiers Solutions Découvrir tous les outils Gestion des dépenses d’équipe Cartes de paiement Facturation électronique Pré-comptabilité Intégrations Gestion de trésorerie Ressources Top 5 intégrations Qonto pour PME Modèle de politique de dépense Guide des notes de frais Guide de la trésorerie Structurer son équipe finance Nos communautés Découvrir Qonto AI Nos solutions pour les PME Trop d’outils et d’administratif, peu de visibilité ? Crédit Crédit Solutions Offres de crédits Cartes à débit différé Découvert autorisé Financement fournisseurs Crédit professionnel partenaires Ressources Calculateur de ROI Nos outils et guides Blog Trésorerie d’entreprise Pourquoi et comment la valoriser ? Tarifs Tarifs Tarifs compte pro Pour les indépendants Pour les TPE Pour les PME Tarifs Création d’entreprise Créer une SAS/SASU/SARL/EURL Créer une micro-entreprise Créer une SCI Déposer son capital social Pourquoi Qonto Pourquoi Qonto Pour votre secteur Agence BTP Commerce Restauration Tous les secteurs À propos de Qonto Nos cas clients Notre histoire Qonto AI Agents MCP Découvrir Qonto AI Votre compte Qonto intègre des agents IA. fr Sélectionnez votre pays Découvrez nos fonctionnalités spécifiques à chaque pays dan\n\nChoisir ma forme juridique – Qonto Vous lancez-vous seul(e) ou à plusieurs ? Seul(e) A plusieurs Je ne sais pas encore 👋 Bonjour ! Besoin d'aide ? 1 Qonto\n\nTrouver un expert-comptable partout en France - Qonto Devenir partenaire Trouvez votre expert-comptable Profitez des services d'un partenaire de confiance pour optimiser et sécuriser vos finances. Filtres Status Indépendants Micro-entreprise TPE (1 à 9 employés) PME (Plus de 10 employés) SCI Services Comptabilité Gestion de patrimoine Audit",
+   "cree_le": "2026-12-09T21:20+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour Madame Durant,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes : ce sont autant de jeunes actifs et de futurs créateurs d'entreprises susceptibles de chercher des solutions pour gérer leur comptabilité.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre entreprise.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Durant",
+   "prevu_le": "2026-12-10T11:53+01:00",
+   "repondre_a": "jeanne.durant@qonto.com",
+   "jeton": "006fe2daabb1"
+  },
+  {
+   "id": "2026-12-10-7-700",
+   "organisation": "Garnier-Thiebaut",
+   "type": "marque française qui fabrique en France",
+   "site": "https://www.garnier-thiebaut.fr/",
+   "idee": "Marque française qui fabrique en France : linge de maison tissé dans les Vosges depuis 1833.",
+   "famille": "heritage",
+   "email": "contact@garnier-thiebaut.fr",
+   "contexte_adresse": " concevoir et fabriquer le linge de maison pour d'autres marques ou enseignes qui sont sensibles au service et à la qualité Garnier Thiebaut : cette activité repose sur l'expertise de Garnier Thiebaut à intégrer l'ensemble des étapes de production et à maîtriser la qualité d'un linge 100% français. contact@garnier-thiebaut.fr keyboard_arrow_up keyboard_arrow_up _ Paiement en 1 ou plusieurs fois Pa",
+   "contexte": "Garnier Thiebaut | Noel magique : -30% sur les 2ème article Livraison OFFERTE dès 99€ | Noël magique : -30% sur le 2ème article* menu close Noël magique close keyboard_arrow_left Noël magique Linge de lit Linge de table Linge de bain Décoration Torchons Voir tout -30% sur le 2ème article Nouvelle collection close keyboard_arrow_left Nouvelle collection L'arbre, source d'inspiration Linge de lit Linge de table Torchons Plaids et jetés de canapé Décoration Voir tout La chambre close keyboard_arrow_left La chambre Linge de lit Parures de lit Housses de couette Draps housses Taies d'oreiller Draps plats Couvre-lits et housses d'édredon Plaids Linge de lit personnalisé Homewear Kimonos Robes de chambre Literie close keyboard_arrow_left Literie Literie Couettes Oreillers Traversins Protection literie Protège matelas Protège oreillers Lits Matelas Têtes de lit Sommiers et pieds de lit La table close keyboard_arrow_left La table Linge de table Nappes et serviettes assorties Toutes nos nappes Serviettes de table Sets de table Sets de table vinyle Chemins de table Tissus au mètre Accessoires de cuisine Torchons Galettes de chaise Tapis de cuisine Tabliers de cuisine Essuie-mains Le bain close keyboard_arrow_left Le bain Linge de bain Ensembles de bain Peignoirs Serviettes de bain Draps de douche Draps de bain Tapis de bain Gants de toilette Essuie-mains Linge de bain enfant Serviettes, ponchos, capes, peignoirs assortis Bavoirs Peignoirs unis Décoration close keyboard_arrow_left Décoration Torchons Torchon en jacquard de coton Torchon imprimé en lin & coton Torchons rayés Accessoires de cuisine Plateaux Sets de table vinyle Galettes de chaise Tapis décor Accessoires de décoration Housses de coussin Garniture de coussin Plaids Jeté de canapé Couvre lits Rideaux Outlet A propos Conseils et guide d'achat Boutiques shopping_basket Mon panier person Se connecter FR - BE keyboard_arrow_right France Belgique Rest of Europe Deutschland Österreich United States Suisse FR Switzerland EN Schweiz DE Professionnels Boutiques Savoir-faire La marque Conseils et guide d'achat Actualités France Belgique Rest of Europe Deutschland Österreich United States Suisse FR Switzerland EN Schweiz DE shopping_basket close Votre panier est vide. Continuer mes achats person  Rechercher Noël magique Linge de lit Linge de table Linge de bain Décoration Torchons Voir tout Accès rapides Linge de table de Noël Nappes de fêtes Idées cadeaux La chambre Linge de lit Parures de lit Housses de couette Ta\n\nÀ propos de Garnier Thiebaut | Garnier-Thiebaut Livraison OFFERTE dès 99€ | Noël magique : -30% sur le 2ème article* menu close Noël magique close keyboard_arrow_left Noël magique Linge de lit Linge de table Linge de bain Décoration Torchons Voir tout -30% sur le 2ème article Nouvelle collection close keyboard_arrow_left Nouvelle collection L'arbre, source d'inspiration Linge de lit Linge de table Torchons Plaids et jetés de canapé Décoration Voir tout La chambre close keyboard_arrow_left La c",
+   "cree_le": "2026-12-09T21:20+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune recherche des produits de qualité et reste très attaché au fabriqué en France, comme le propose votre maison.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder votre savoir-faire textile.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T13:53+01:00",
+   "repondre_a": "contact@garnier-thiebaut.fr",
+   "jeton": "5aa0f6cf6c08"
+  },
+  {
+   "id": "2026-12-10-8-428",
+   "organisation": "Tissage Moutet",
+   "type": "marque française qui fabrique en France",
+   "site": "https://www.tissage-moutet.com/",
+   "idee": "Marque française qui fabrique en France : tissage basque à Orthez depuis 1919.",
+   "famille": "heritage",
+   "email": "contact@tissage-moutet.com",
+   "contexte_adresse": "",
+   "contexte": "Tissage Moutet – Maison familiale depuis 1874 Fermer Fermer Fermer Fermer Fermer Passer au contenu *\" autoplay=\"5\" class=\"announcement-bar\"> Livraison dans le monde entier TISSAGE MOUTET Menu Menu Recherche Art de la table Pour la table Nappes Nappes enduites Serviettes Chemins de table Explorer Linge Basque Linge Jacquard Précédent Tables de fêtes Découvrir l’univers Serviettes de table Explorer la collection Suivant Cuisine Le linge de cuisine Torchons Essuie-mains Tabliers Gants & maniques Coffrets Coffrets torchons Coffrets mini-serviettes Précédent Broderie Voir les produits brodés Toiles de Maîtres Découvrir la collection Suivant Mini-serviettes Composez votre kit Coffrets de 6 mini-serviettes Précédent Kit mini-serviettes à composer Composer mon kit Coffrets de 6 mini-serviettes Découvrir Suivant Idées cadeaux Coffrets torchons Coffrets mini-serviettes Carte cadeau Précédent Coffrets torchons Offrir un coffret Coffrets mini-serviettes Voir les coffrets Suivant Lifestyle Accessoires Collections & Designers Designers Toutes nos collaborations Collections Pinaceae Etxe Horizons d'ici Précédent Hélène Druvert Découvrir ses créations Élise Fouin Découvrir la collaboration Suivant Professionnels Nos offres Collection Personnalisation Accès professionnel Mon compte professionnel Prise de contact professionnel Nos références Les projets personnalisés Précédent Ils nous font confiance Explorer nos collaborations Collection Pourquoi choisir Tissage Moutet Suivant La Maison Moutet Notre histoire Le savoir-faire La création Les labels EPV & IGP Les designers Visiter l'atelier Précédent Visitez l'atelier Réservez votre visite Maison familiale depuis 1874 Notre histoire Suivant FR Langue Français English Deutsch Recherche Connexion Modale des actualités Panier 0 article Art de la table Cuisine Mini-serviettes Idées cadeaux Lifestyle Collections & Designers Professionnels La Maison Moutet Français Langue Français English Deutsch Compte Art de la table Pour la table Nappes Nappes enduites Serviettes Chemins de table Explorer Linge Basque Linge Jacquard Précédent Tables de fêtes Découvrir l’univers Serviettes de table Explorer la collection Suivant Cuisine Le linge de cuisine Torchons Essuie-mains Tabliers Gants & maniques Coffrets Coffrets torchons Coffrets mini-serviettes Précédent Broderie Voir les produits brodés Toiles de Maîtres Découvrir la collection Suivant Mini-serviettes Composez votre kit Coffrets de 6 mini-serviettes Précédent Kit mini-serviettes à comp\n\nDemande de compte B2B Fermer Fermer Fermer Fermer Fermer Passer au contenu *\" autoplay=\"5\" class=\"announcement-bar\"> Livraison dans le monde entier TISSAGE MOUTET Menu Menu Recherche Art de la table Pour la table Nappes Nappes enduites Serviettes Chemins de table Explorer Linge Basque Linge Jacquard Précédent Tables de fêtes Découvrir l’univers Serviettes de table Explorer la collection Suivant Cuisine Le linge de cuisine Torchons Essuie-mains Tabliers Gants & maniques Coffrets Coffrets torcho",
+   "cree_le": "2026-12-09T21:20+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience située entre 18 et 34 ans. Nos abonnés sont très attachés aux marques qui fabriquent en France et à l'art de la table.\n\nJe souhaiterais vous proposer un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. En parallèle, nous pourrions aussi aborder l'histoire de votre maison familiale.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T14:19+01:00",
+   "repondre_a": "contact@tissage-moutet.com",
+   "jeton": "9dc357ba0658"
+  },
+  {
+   "id": "2026-12-10-9-503",
+   "organisation": "Le Minor",
+   "type": "marque française qui fabrique en France",
+   "site": "https://www.leminor.fr/",
+   "idee": "Marque française qui fabrique en France : marinières et pulls tricotés en Bretagne depuis 1936.",
+   "famille": "heritage",
+   "email": "contact@leminor.fr",
+   "contexte_adresse": "TELIER 🎨 MUSÉE DE LA MARINIÈRE HISTOIRE SAVOIR-FAIRE ENTREPRISE DU PATRIMOINE VIVANT FAQ Mon compte MES FAVORIS Recherche Fermer Recherche Fermer Voir plus Mentions Légales Édition / Publication du site : Le Minor 10 rue Nicolas Appert, ZI des 5 chemins 56520 Guidel Tél. : 02 97 65 97 67 Courriel : contact@leminor.fr Dénomination sociale : Bonneterie Le Minor Forme juridique : SAS Capital social :",
+   "contexte": "Le Minor | mailles généreuses depuis 1922 français français anglais français français anglais Passer au contenu Diaporama Pause Lire le diaporama Pour les fêtes, chaque commande est accompagnée d'une pochette et d'une carte de Noël, pour accompagner vos cadeaux. Pour les fêtes, chaque commande est accompagnée d'une pochette et d'une carte de Noël, pour accompagner vos cadeaux. Site officiel Le Minor • Fabriqué en Bretagne depuis 1922 • Paiement en 3 ou 4 fois • Livraison offerte dès 200 € ou retrait boutique. Site officiel Le Minor • Fabriqué en Bretagne depuis 1922 • Paiement en 3 ou 4 fois • Livraison offerte dès 200 € ou retrait boutique. Échanges et retours prolongés exceptionnellement jusqu'au 31 janvier 2027. Échanges et retours prolongés exceptionnellement jusqu'au 31 janvier 2027. Fermer Ajouter des instructions de commande spéciales Fermer Sous-total $0.00 Valider la commande Voir le panier Les codes promo, les frais d'envoi et les taxes seront ajoutés à la caisse. Votre panier est vide. Le Minor Le Minor 🎄 CADEAUX CADEAUX À MOINS DE 70€ CADEAUX À MOINS DE 200€ INTEMPORELS NOUVEAUTÉS FEMME 🍂 NOUVEAUTÉS 🎄 CADEAUX ⚓️ MARINE NATIONALE PULLS MANTEAUX ET VESTES T-SHIRTS ET MARINIÈRES ACCESSOIRES HOMME 🍂 NOUVEAUTÉS 🎄 CADEAUX ⚓️ MARINE NATIONALE PULLS MANTEAUX ET VESTES T-SHIRTS ET MARINIÈRES ACCESSOIRES NOS BOUTIQUES GUIDEL PARIS 6 PARIS 17 NOS DISTRIBUTEURS LE MINOR 🏭 VISITER NOTRE ATELIER 🎨 MUSÉE DE LA MARINIÈRE HISTOIRE SAVOIR-FAIRE ENTREPRISE DU PATRIMOINE VIVANT FAQ Rechercher Compte 0 Panier Navigation Fermer Recherche Fermer Recherche Fermer Annuler 🎄 CADEAUX CADEAUX À MOINS DE 70€ CADEAUX À MOINS DE 200€ INTEMPORELS NOUVEAUTÉS FEMME 🍂 NOUVEAUTÉS 🎄 CADEAUX ⚓️ MARINE NATIONALE PULLS MANTEAUX ET VESTES T-SHIRTS ET MARINIÈRES ACCESSOIRES HOMME 🍂 NOUVEAUTÉS 🎄 CADEAUX ⚓️ MARINE NATIONALE PULLS MANTEAUX ET VESTES T-SHIRTS ET MARINIÈRES ACCESSOIRES NOS BOUTIQUES GUIDEL PARIS 6 PARIS 17 NOS DISTRIBUTEURS LE MINOR 🏭 VISITER NOTRE ATELIER 🎨 MUSÉE DE LA MARINIÈRE HISTOIRE SAVOIR-FAIRE ENTREPRISE DU PATRIMOINE VIVANT FAQ 🎄 CADEAUX Ouvrir le menu 🎄 CADEAUX Voir tout CADEAUX À MOINS DE 70€ CADEAUX À MOINS DE 200€ INTEMPORELS NOUVEAUTÉS FEMME Ouvrir le menu FEMME Voir tout 🍂 NOUVEAUTÉS 🎄 CADEAUX ⚓️ MARINE NATIONALE PULLS MANTEAUX ET VESTES T-SHIRTS ET MARINIÈRES ACCESSOIRES HOMME Ouvrir le menu HOMME Voir tout 🍂 NOUVEAUTÉS 🎄 CADEAUX ⚓️ MARINE NATIONALE PULLS MANTEAUX ET VESTES T-SHIRTS ET MARINIÈRES ACCESSOIRES NOS BOUTIQUES Ouvrir le menu NOS BOUTIQUES GUIDEL \n\nMentions Légales – Le Minor français français anglais français français anglais Passer au contenu Diaporama Pause Lire le diaporama Pour les fêtes, chaque commande est accompagnée d'une pochette et d'une carte de Noël, pour accompagner vos cadeaux. Pour les fêtes, chaque commande est accompagnée d'une pochette et d'une carte de Noël, pour accompagner vos cadeaux. Site officiel Le Minor • Fabriqué en Bretagne depuis 1922 • Paiement en 3 ou 4 fois • Livraison offerte dès 200 € ou retrait boutiqu",
+   "cree_le": "2026-12-09T21:20+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune recherche des produits de qualité et s'intéresse à la fabrication française.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo, pour vous faire connaître auprès d'eux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi présenter votre savoir-faire textile et votre fabrication bretonne.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-10T14:54+01:00",
+   "repondre_a": "contact@leminor.fr",
+   "jeton": "16619c5d75b0"
+  },
+  {
+   "id": "2026-12-10-10-778",
+   "organisation": "Fnac Darty",
+   "type": "grand groupe ou grande marque française",
+   "site": "https://www.fnacdarty.com/",
+   "idee": "Grand groupe ou grande marque française : groupe français de distribution culturelle et électronique.",
+   "famille": "groupe",
+   "email": "benoit.david@fnacdarty.com",
+   "contexte_adresse": "",
+   "contexte": "Accueil | Fnac Darty Contenu Menu Pied de page Consulter fnac.com Consulter darty.com Consulter natureetdecouvertes.com Contact EN FR Rechercher Action Fnac Darty - Cours de bourse Chargement... 00,00€ +0,00% Groupe Engagements RSE Investisseurs Newsroom Talents Groupe Engagements RSE Investisseurs Newsroom Talents Groupe Groupe L'ambition de Fnac Darty est de capitaliser sur la force de son modèle omnicanal pour accompagner ses clients vers de nouvelles pratiques de consommation plus digitalisées et durables Découvrir la rubrique Notre stratégie Le mot du Président-Directeur Général Fnac Darty dans le monde Notre histoire Gouvernance Investisseurs Espace actionnaires Document d’enregistrement universel 2025 Télécharger (PDF 6,2 Mo ) Engagements RSE Engagements RSE Nos engagements sociaux et environnementaux sont au cœur de notre plan stratégique Everyday et constituent un marqueur de notre identité en tant que leader de la consommation durable. Découvrir la rubrique Gouvernance de la RSE Consommation durable Préservation du climat et de la biodiversité Capital humain Éthique des affaires Territoires et culture Rapport RSE 2025 Télécharger (PDF 28,3 Mo ) Investisseurs Investisseurs Accédez aux derniers résultats, aux informations financières et aux prochains événements du Groupe. Découvrir la rubrique Résultats et publications Sous-menu ▶ Informations réglementées Documents d’enregistrement universel (ex DDR) Présentation investisseurs Investor Day ISR Financement Acquisition Unieuro Acquisition de Darty Toutes les publications Financières Offre publique d’achat initiée par EP Group Espace actionnaires Sous-menu ▶ Assemblées générales Devenir actionnaire Action Fnac Darty Sous-menu ▶ Historique du cours Fiche signalétique Structure de l'actionnariat Couverture analystes Calendrier Contact Document d’enregistrement universel 2025 Télécharger (PDF 6,2 Mo ) Newsroom Newsroom Au cœur de l’actualité Fnac Darty. Notre newsroom regroupe l’ensemble de nos publications et prises de parole officielles pour décrypter l’actualité du Groupe. Découvrir la rubrique Actualités Agenda Toutes les publications Nos expertises Benoît David Contacter Alexandra Rédin Contacter Talents Talents Bienvenue dans l’Espace Talents de Fnac Darty. Découvrez notre marque employeur, les métiers pour lesquels nous recrutons, et nos collaborateurs. Découvrir la rubrique Nos collaborateurs Pourquoi nous rejoindre ? Notre Académie Notre CFA Découvrir notre site carrières Postuler ici Groupe En\n\nNous contacter - Fnac Darty Contenu Menu Pied de page Consulter fnac.com Consulter darty.com Consulter natureetdecouvertes.com Contact EN FR Rechercher Action Fnac Darty - Cours de bourse Chargement... 00,00€ +0,00% Groupe Engagements RSE Investisseurs Newsroom Talents Groupe Engagements RSE Investisseurs Newsroom Talents Groupe Groupe L'ambition de Fnac Darty est de capitaliser sur la force de son modèle omnicanal pour accompagner ses clients vers de nouvelles pratiques de consommation plus d",
+   "cree_le": "2026-12-09T21:21+01:00",
+   "statut": "planifié",
+   "objet": "Proposition de collaboration – Le Média Français",
+   "corps": "Bonjour Monsieur David,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes actifs correspond directement aux clients que vous accompagnez au quotidien dans leurs choix de consommation.\n\nJe souhaite vous proposer un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire et le savoir-faire de votre groupe.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur David",
+   "prevu_le": "2026-12-10T15:24+01:00",
+   "repondre_a": "benoit.david@fnacdarty.com",
+   "jeton": "60cbfaedc9e7"
   }
  ],
  "mails_traites": [
@@ -3154,10 +3385,41 @@
   "trudon.com",
   "salomon.com",
   "diptyqueparis.com",
-  "babolat.com"
+  "babolat.com",
+  "fragonard.com",
+  "lacoste.com",
+  "molinard.com",
+  "ubisoft.com",
+  "galimard.com",
+  "ledger.com",
+  "marius-fabre.com",
+  "parrot.com",
+  "compagniedeprovence.com",
+  "withings.com",
+  "longchamp.com",
+  "backmarket.fr",
+  "ligne-roset.com",
+  "blablacar.fr",
+  "le-jacquard-francais.fr",
+  "qonto.com",
+  "garnier-thiebaut.fr",
+  "devialet.com",
+  "tissage-moutet.com",
+  "focal.com",
+  "leminor.fr",
+  "fnacdarty.com",
+  "puydufou.com",
+  "cluizel.com",
+  "galerieslafayette.com",
+  "valrhona.com",
+  "micheletaugustin.com",
+  "bonnemaman.fr",
+  "saint-gobain.com",
+  "stmichel.fr"
  ],
  "jours_completes": [
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ]
 }
