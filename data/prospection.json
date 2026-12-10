@@ -630,6 +630,14 @@
   "1407": {
    "contact": "2026-12-10-10-778",
    "type": "apercu"
+  },
+  "1410": {
+   "contact": "m48069",
+   "type": "mail"
+  },
+  "1411": {
+   "contact": "m98898",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -2291,7 +2299,7 @@
    "email": "contact@naige.fr",
    "contexte_adresse": "Accueil - Naige Menu Bonjour, Se connecter La marque Nos matières en laine Boutique Gilets et vestes Pulls Accessoires Décoration Blog Contact 06 63 49 70 38 contact@naige.fr Matières naturelles premium pour des produits douillets en laine locale - Livraison",
    "cree_le": "2026-12-02T22:22+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français (@lemediafrancais), un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience âgée de 18 à 34 ans. Ce public sensible au savoir-faire local correspond particulièrement à vos vêtements et accessoires en laine française.\n\nNous aimerions vous proposer une collaboration : des publications et stories dédiées sur nos trois réseaux, avec un code promo pour mesurer l'impact. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -2299,7 +2307,9 @@
    "repondre_a": "contact@naige.fr",
    "jeton": "9c1fe39b5047",
    "message_id": "<179629571882.2431.12304017938638319021@lemediafrancais.fr>",
-   "envoye_le": "2026-12-03T12:02+01:00"
+   "envoye_le": "2026-12-03T12:02+01:00",
+   "relance_id": "<179690053778.2229.12595199978997983584@lemediafrancais.fr>",
+   "relance_le": "2026-12-10T12:02+01:00"
   },
   {
    "id": "2026-12-03-4-803",
@@ -2981,15 +2991,16 @@
    "famille": "groupe",
    "email": "press@backmarket.com",
    "contexte_adresse": "",
-   "contexte": "Passez au meilleur de la tech reconditionnée. | Back Market Notre Pacte Qualité Stop fast tech Le Mag Back Market pour les entreprises Besoin d’aide ? Français (FR) Choisir un emplacement Choisir un emplacement Changer votre emplacement peut influencer vos options de livraison, les prix, la disponibilité des produits et la devise. Recherchez votre pays Emplacement actuel France Français Pays Autriche Deutsch Australie English Belgique Français Allemagne Deutsch Espagne Español Finlande Suomi France Français Royaume-Uni English Grèce Ελληνικά Irlande English Italie Italiano Japon 日本語 Pays-Bas Nederlands Portugal Português Suède Svenska Slovaquie Slovenčina États-Unis English Produits Recherches suggérées Récemment Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites encore plus d'économies avec votre forfait Bouygues Telecom Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites encore plus d'économies avec votre forfait Bouygues Telecom Revendre Besoin d’aide ? Entreprise Commandes et aide Assurances Reventes Profil Favoris Déconnexion Bons plans Outlet Smartphones Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Offres exclusives Jusqu’à -150€ sur votre mobile avec un forfait Bouygues Telecom Catégories Tout voir iPhone Samsung Galaxy Google Pixel Smartphones Android Accessoires smartphones Ordinateurs portables Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir MacBook Ordinateurs portables Windows Périphériques & Accessoires Ordinateurs Portables Dernière Génération Chromebook Ordinateurs Portables IA Ordinateur portable gaming Ordinateurs Portables Workstation Ordinateurs obsolètes Tablettes Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir iPad Samsung Galaxy Tab Tablettes Android Accessoires Tablettes Consoles Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir PlayStation Nintendo Xbox Retro gaming Accessoires Jeux video Montres connectées Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir Apple Watch Samsung Galaxy Watch Montres connectées Garmin Autres montres connectées Accessoires Apple Watch Audio Bon à savoir Revendre Gagnez jusqu'à 800 € avec votre ancien appareil Catégories Tout voir AirPod Casques Écouteurs Enceintes Appareils électroménagers Bon à savoir Revendre \n\nRemplacement Express | Back Market Notre Pacte Qualité Stop fast tech Le Mag Back Market pour les entreprises Besoin d’aide ? Français (FR) Choisir un emplacement Choisir un emplacement Produits Recherches suggérées Récemment Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites encore plus d'économies avec votre forfait Bouygues Telecom Recherches populaires iPhone Samsung Galaxy MacBook Revendre un appareil Profitez des bons plans Faites enco",
    "cree_le": "2026-12-09T21:20+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et connecté correspond directement aux utilisateurs de produits technologiques reconditionnés.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-10T11:24+01:00",
    "repondre_a": "press@backmarket.com",
-   "jeton": "79354e7d5d4b"
+   "jeton": "79354e7d5d4b",
+   "message_id": "<179690052016.2229.15936953473541942817@lemediafrancais.fr>",
+   "envoye_le": "2026-12-10T12:02+01:00"
   },
   {
    "id": "2026-12-10-6-807",
@@ -3000,15 +3011,16 @@
    "famille": "groupe",
    "email": "jeanne.durant@qonto.com",
    "contexte_adresse": "",
-   "contexte": "Gérez toutes vos finances depuis votre compte pro | Qonto Facturation électronique obligatoire : 750 000 entreprises font confiance à Qonto. Activer ma PA gratuitement Facturation électronique obligatoire. Activer gratuitement Entreprises et indépendants Experts-comptables Entreprises et indépendants Experts-comptables Compte pro Compte pro Compte et cartes Compte pro 100 % en ligne Cartes de débit et débit différé Rémunération de comptes Agrégation de comptes Facturation Outil de facturation Gratuit Facturation électronique Recevoir de l'argent Accepter des paiements Encaisser en ligne Encaisser sur place Terminaux de paiement Effectuer des paiements Virements et prélèvements Virements internationaux Ressources Nos outils et guides Comparateur de comptes pro Blog Découvrir Qonto AI Facturation électronique Plateforme Agréée gratuite pour envoyer et recevoir des factures Création d'entreprise Création d'entreprise Notre offre complète Toutes les créations d'entreprise Micro-entreprise SAS SASU SARL EURL SCI Capital social Dépôt de capital Augmentation de capital Ressources Notre boîte à outils Trouver sa forme juridique Annuaire des experts-comptables Blog Le guide de la création d’entreprise Toutes les étapes clés pour vous lancer. Outils financiers Outils financiers Solutions Découvrir tous les outils Gestion des dépenses d’équipe Cartes de paiement Facturation électronique Pré-comptabilité Intégrations Gestion de trésorerie Ressources Top 5 intégrations Qonto pour PME Modèle de politique de dépense Guide des notes de frais Guide de la trésorerie Structurer son équipe finance Nos communautés Découvrir Qonto AI Nos solutions pour les PME Trop d’outils et d’administratif, peu de visibilité ? Crédit Crédit Solutions Offres de crédits Cartes à débit différé Découvert autorisé Financement fournisseurs Crédit professionnel partenaires Ressources Calculateur de ROI Nos outils et guides Blog Trésorerie d’entreprise Pourquoi et comment la valoriser ? Tarifs Tarifs Tarifs compte pro Pour les indépendants Pour les TPE Pour les PME Tarifs Création d’entreprise Créer une SAS/SASU/SARL/EURL Créer une micro-entreprise Créer une SCI Déposer son capital social Pourquoi Qonto Pourquoi Qonto Pour votre secteur Agence BTP Commerce Restauration Tous les secteurs À propos de Qonto Nos cas clients Notre histoire Qonto AI Agents MCP Découvrir Qonto AI Votre compte Qonto intègre des agents IA. fr Sélectionnez votre pays Découvrez nos fonctionnalités spécifiques à chaque pays dan\n\nChoisir ma forme juridique – Qonto Vous lancez-vous seul(e) ou à plusieurs ? Seul(e) A plusieurs Je ne sais pas encore 👋 Bonjour ! Besoin d'aide ? 1 Qonto\n\nTrouver un expert-comptable partout en France - Qonto Devenir partenaire Trouvez votre expert-comptable Profitez des services d'un partenaire de confiance pour optimiser et sécuriser vos finances. Filtres Status Indépendants Micro-entreprise TPE (1 à 9 employés) PME (Plus de 10 employés) SCI Services Comptabilité Gestion de patrimoine Audit",
    "cree_le": "2026-12-09T21:20+01:00",
-   "statut": "planifié",
+   "statut": "adresse invalide",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Durant,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes : ce sont autant de jeunes actifs et de futurs créateurs d'entreprises susceptibles de chercher des solutions pour gérer leur comptabilité.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre entreprise.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Durant",
    "prevu_le": "2026-12-10T11:53+01:00",
    "repondre_a": "jeanne.durant@qonto.com",
-   "jeton": "006fe2daabb1"
+   "jeton": "006fe2daabb1",
+   "message_id": "<179690052915.2229.879983373744978554@lemediafrancais.fr>",
+   "envoye_le": "2026-12-10T12:02+01:00"
   },
   {
    "id": "2026-12-10-7-700",
@@ -3142,7 +3154,10 @@
   "<5YX9DZRLV0G_6b192f1e757de_6f776d115aee25_sprut@zendesk.com>",
   "<4jkwwF0mY9z8Cdw@mo536.mail-out.ovh.net>",
   "<4jkyFN6FRFz466n@mo540.mail-out.ovh.net>",
-  "<4jlRZL6TCkz4YNZ@mo537.mail-out.ovh.net>"
+  "<4jlRZL6TCkz4YNZ@mo537.mail-out.ovh.net>",
+  "<D1DA2D4C-0BC7-4802-84F2-CC190AAFFE51@smtp.cluodme.com>",
+  "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>",
+  "<4jlVCS01V3z46d3@mo540.mail-out.ovh.net>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -3162,7 +3177,9 @@
   "m62657": "<15712fe3-7995-06c4-1647-765a6d522860@iliad.fr>",
   "m53910": "<112931612.20604.1796733941990@mib-daemon-engine-68fc99f775-zh97m>",
   "m96951": "<mxfha1lp.60c89948-92ee-40e4-82d3-212214861b81@we.are.superhuman.com>",
-  "m29172": "<dfdd1b2ef208468ebb6c8eae39e3a1a8@laulhere-france.fr>"
+  "m29172": "<dfdd1b2ef208468ebb6c8eae39e3a1a8@laulhere-france.fr>",
+  "m48069": "<D1DA2D4C-0BC7-4802-84F2-CC190AAFFE51@smtp.cluodme.com>",
+  "m98898": "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
