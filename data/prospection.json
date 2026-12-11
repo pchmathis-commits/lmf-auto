@@ -678,6 +678,10 @@
   "1446": {
    "contact": "2026-12-11-10-564",
    "type": "apercu"
+  },
+  "1448": {
+   "contact": "m74630",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -2428,7 +2432,7 @@
    "email": "contact@fonderiedhistoires.fr",
    "contexte_adresse": "",
    "cree_le": "2026-12-03T22:03+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Monsieur Muhlich,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français (@lemediafrancais), un média sur la France, son histoire et son actualité. J'ai remarqué votre marque dans la liste des exposants du salon MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, et compte 75 % d'hommes. Ce public s'intéresse de près au patrimoine local et aux produits durables.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre entreprise et votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Muhlich",
@@ -2436,7 +2440,9 @@
    "repondre_a": "contact@fonderiedhistoires.fr",
    "jeton": "26104f0f85fc",
    "message_id": "<179637852786.2389.258925492429136039@lemediafrancais.fr>",
-   "envoye_le": "2026-12-04T11:02+01:00"
+   "envoye_le": "2026-12-04T11:02+01:00",
+   "relance_id": "<179698333313.2433.171407891110650870@lemediafrancais.fr>",
+   "relance_le": "2026-12-11T11:02+01:00"
   },
   {
    "id": "2026-12-04-3-267",
@@ -3198,15 +3204,16 @@
    "famille": "heritage",
    "email": "info@mariagefreres.com",
    "contexte_adresse": "",
-   "contexte": "MARIAGE FRÈRES - Thé Français depuis 1854 The store will not work correctly when cookies are disabled. Nous livrons de nouveau aux États-Unis Nous livrons de nouveau aux États-Unis Comptoirs & Restaurants Comptoirs Restaurants Tea Club Lang FR Français English Italiano 日本語 Devise US / € EUR × Choisissez votre pays de livraison France Italie Royaume-Uni Suisse Malte Irlande Luxembourg Chypre Belgique Allemagne Pays-Bas Roumanie Espagne Etats-Unis Canada Suède Grèce Finlande Koweït Qatar Australie Taïwan R.A.S. chinoise de Hong Kong Malaisie Japon Corée du Sud Andorre Afrique du Sud Albanie Angola Anguilla Antigua-et-Barbuda Arabie saoudite Arménie Aruba Autriche Bahreïn Bahamas Bermudes Barbade Brunei Bulgarie Burkina Faso Cameroun Île Christmas Îles Cocos Iles Cook Côte d’Ivoire Curaçao Danemark Dominique Emirats arabes unis Estonie Îles Féroé Fidji Gabon Géorgie Gibraltar Grenade Guadeloupe Guernesey Guyane française Haïti Îles Heard-et-MacDonald Hongrie Île de Man Maurice Îles Vierges des États-Unis Îles Vierges britanniques Indonésie Islande Israël Jamaïque Jersey Lettonie Liechtenstein Lituanie R.A.S. chinoise de Macao Macédoine du Nord Madagascar Maldives Îles Mariannes du Nord Maroc Iles Marshall Martinique Moldavie Monaco Monténégro Norvège Nouvelle-Calédonie Nouvelle-Zélande Territoire britannique de l’océan Indien Papouasie-Nouvelle-Guinée Îles Pitcairn Pologne Polynésie française Portugal République dominicaine La Réunion Saint-Barthélemy Sainte-Hélène Saint-Pierre-et-Miquelon Wallis-et-Futuna Mayotte Saint-Vincent-et-les Grenadines Slovaquie Seychelles Singapour Saint-Martin (partie néerlandaise) Etat de la Cité du Vatican Sénégal Serbie Tchéquie Croatie Sainte-Lucie Samoa américaines Saint-Marin Slovénie Saint-Martin Devise Menu Panier Compte Rechercher Thé Tout voir Les Thés Icônes Marco Polo Noël Earl Grey Breakfast Rose Menthe Tous les thés les plus aimés Collections de Thé Toutes les collections ‘Over The Rainbow’ ‘French Noël’ ‘Royal Fairy Teas’ Les Grandes Familles Toutes les grandes familles Thé noir Thé vert Thé vert matcha Thé blanc Thé blanc rosé Thé bleu Thé jaune Thé Chaï Thé fumé Thé mûr - Pu-Erh Thé sculpté Thé glacé Maté Darjeeling Nouveau Thé Singulier Thé millésimé Sans théine Rooibos Infusions Pour les enfants Les Parfums du Thé Tous les Parfums Fruits & fleurs Earl Grey & agrumes Rose Menthe Vanille Chocolat Confiseries Amandes & noix Épices douces Fumé Nature Les Moments du Thé Tous les Moments Matin Après-midi Soir Toute la\n\nNous contacter The store will not work correctly when cookies are disabled. Nous livrons de nouveau aux États-Unis Nous livrons de nouveau aux États-Unis Comptoirs & Restaurants Comptoirs Restaurants Tea Club Lang FR Français English Italiano 日本語 Devise US / € EUR × Choisissez votre pays de livraison France Italie Royaume-Uni Suisse Malte Irlande Luxembourg Chypre Belgique Allemagne Pays-Bas Roumanie Espagne Etats-Unis Canada Suède Grèce Finlande Koweït Qatar Australie Taïwan R.A.S. chinoise d",
    "cree_le": "2026-12-10T21:27+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, un public jeune et attaché au savoir-faire français qui correspond à vos clients.\n\nNous aimerions vous proposer un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats. En parallèle, nous pourrions aussi réaliser un contenu sur l'histoire de votre maison fondée en 1854.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-11T10:19+01:00",
    "repondre_a": "info@mariagefreres.com",
-   "jeton": "cede9b390258"
+   "jeton": "cede9b390258",
+   "message_id": "<179698331789.2433.3288648677680473753@lemediafrancais.fr>",
+   "envoye_le": "2026-12-11T11:02+01:00"
   },
   {
    "id": "2026-12-11-4-545",
@@ -3217,15 +3224,16 @@
    "famille": "heritage",
    "email": "puiforcat.matignon@puiforcat.com",
    "contexte_adresse": "1 535 205 157 Tél. : +33 (0)1 45 63 10 10 Directeur de la publication : Madame Jessica BERREZAIE FRACASSI, Président Notre Service Clients est à votre disposition pour répondre à vos questions. Vous avez la possibilité de nous contacter à tout moment par courrier électronique, à l’adresse suivante: puiforcat.matignon@puiforcat.com . VENDEUR L’Etablissement responsable du service, vendeur des produ",
-   "contexte": "Puiforcat Aller au menu principal Aller au contenu principal Aller au pied de page Main Mobile Navigation Menu Rechercher Votre pays de livraison : Allemagne Autriche Belgique Chypre Croatie Espagne Estonie Finlande France Grèce Irlande Italie Lettonie Lituanie Luxembourg Malte Pays-Bas Portugal Slovaquie Slovénie Autres pays Fermer Rechercher Main Desktop Navigation Les collections Couverts de table Annecy Bayonne Cannes Chantaco Croisette Deauville Elysée Jersey Louvois Molière Mascaron Noailles Normandie Royal Tous les couverts Art de la table Accessoires de table Bols et coupes Carafes et décanteurs Coquetiers Coulants Couteaux de cuisine Plats et plateaux Salières et poivrières Seaux à champagne et à glace Services à thé et café Services de table Timbales Art de vivre Boîtes, cave à cigares Cadres Bougeoirs et candélabres Jeux de cartes Vases Les collections Annecy Art Déco Bayonne Cannelle Cannes Capucin Cercle d’Orfèvre Chantaco Cognac Couteaux d’Orfèvre Croisette Cyclamen Deauville Dépêche Dinner Service Elysée Etchéa – Art Déco 1937 Euclide Granville Houlgate Initiales Jacaranda Jersey Kanmi Louvois Loya – Art Déco 1927 Molière Mascaron Monogrammes Myosotis Narcisse Noailles Normandie Pétanque Pour le champagne Phi Pilotis Reflets Royal Ruban Séléné Silver Set 2025 Toutes les collections Haute Orfèvrerie Histoire Savoir-faire Collaborations Nos boutiques Nous contacter Signature patrimoniale de l’orfèvrerie contemporaine française, Puiforcat cultive depuis 1820 savoir-faire et création dans l’univers des arts de la table, la décoration et le bel usage. Découvrez les timbales Pour le champagne L'Art de se retrouver Pour le champagne Découvrir la collection Pour le champagne Découvrir la collection Des cadeaux pour dresser la table Découvrir la sélection Des cadeaux pour dresser la table Découvrir la sélection Couverts d'exceptions Découvrir la collection Couverts d'exceptions Découvrir la collection Previous Next Découvrir le savoir-faire L'atelier des orfèvres à Pantin Découvrir le savoir-faire L'atelier des orfèvres à Pantin Découvrir le savoir-faire L'atelier des orfèvres à Pantin Découvrir le savoir-faire L'atelier des orfèvres à Pantin Puiforcat 48, avenue Gabriel Paris, 75008 +33 (0)1 45 63 10 10 Du mardi au samedi de 10h30 à 18h30 Suivez-nous sur Instagram Restez connecté à nos actualités Inscription à la Newsletter. Tous les champs sont obligatoires. E-mail En validant votre inscription à notre newsletter, vous acceptez de recevoir des info\n\nContact - Puiforcat Aller au menu principal Aller au contenu principal Aller au pied de page Main Mobile Navigation Menu Rechercher Votre pays de livraison : Allemagne Autriche Belgique Chypre Croatie Espagne Estonie Finlande France Grèce Irlande Italie Lettonie Lituanie Luxembourg Malte Pays-Bas Portugal Slovaquie Slovénie Autres pays Fermer Rechercher Main Desktop Navigation Les collections Couverts de table Annecy Bayonne Cannes Chantaco Croisette Deauville Elysée Jersey Louvois Molière Mas",
    "cree_le": "2026-12-10T21:27+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Notre public est très attaché au savoir-faire artisanal et au bel usage, et votre maison, qui fabrique en France, correspond à leurs centres d'intérêt.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées à vos collections d'orfèvrerie, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre maison.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-11T10:57+01:00",
    "repondre_a": "puiforcat.matignon@puiforcat.com",
-   "jeton": "7c7538166842"
+   "jeton": "7c7538166842",
+   "message_id": "<179698332572.2433.8492442162104839322@lemediafrancais.fr>",
+   "envoye_le": "2026-12-11T11:02+01:00"
   },
   {
    "id": "2026-12-11-5-245",
@@ -3400,7 +3408,8 @@
   "<4jlRZL6TCkz4YNZ@mo537.mail-out.ovh.net>",
   "<D1DA2D4C-0BC7-4802-84F2-CC190AAFFE51@smtp.cluodme.com>",
   "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>",
-  "<4jlVCS01V3z46d3@mo540.mail-out.ovh.net>"
+  "<4jlVCS01V3z46d3@mo540.mail-out.ovh.net>",
+  "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -3422,7 +3431,8 @@
   "m96951": "<mxfha1lp.60c89948-92ee-40e4-82d3-212214861b81@we.are.superhuman.com>",
   "m29172": "<dfdd1b2ef208468ebb6c8eae39e3a1a8@laulhere-france.fr>",
   "m48069": "<D1DA2D4C-0BC7-4802-84F2-CC190AAFFE51@smtp.cluodme.com>",
-  "m98898": "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>"
+  "m98898": "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>",
+  "m74630": "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
