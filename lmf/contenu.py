@@ -46,8 +46,11 @@ LA FORMULE QUI MARCHE (tirée des posts du compte à 500 000 vues et plus) :
   institutionnels abstraits (droit de grâce : flop).
 - ACCROCHES QUI MARCHENT (nos meilleurs posts) : un SECRET (« le fonds secret de l'État… »), un MONTANT ou un
   CHIFFRE CHOC dès les premiers mots (« 6 millions d'euros pour… », « 15 654 milliards… »), un PROJET GÉANT ou MILITAIRE,
-  un RAPPORT DE FORCE chiffré avec un verbe d'action (notre record : « En 1978, 405 parachutistes français sautent au milieu
-  de 3 000 rebelles »). La couverture contient toujours un chiffre ET une action ou une tension, jamais un titre descriptif.
+  un RAPPORT DE FORCE chiffré avec un verbe d'action : un PETIT chiffre français face à un chiffre ÉNORME (notre record :
+  « En 1982, 800 légionnaires français font face à 80 000 soldats » : 287K vues, +908 abonnés ; « En 1978, 405
+  parachutistes français sautent au milieu de 3 000 rebelles » : 143K ; « En 1991, 10 000 soldats français écrasent
+  2 divisions en 48 h » : 159K), ou un EXPLOIT IMPOSSIBLE (« 8 commandos renversent un empereur sans tirer une seule
+  balle » : 81K). La couverture contient toujours un chiffre ET une action ou une tension, jamais un titre descriptif.
 - FORMAT QUI CONVERTIT LE PLUS (record : +400 abonnés en un jour, les légionnaires face à l'armée israélienne) :
   le DUEL, une unité, une arme ou un exploit français comparé à une force étrangère célèbre, avec des faits et des
   chiffres précis des deux côtés, sans parti pris politique ; et Kolwezi (+156) : un rapport de force chiffré.
@@ -423,14 +426,19 @@ def _mots(t):
     return {m for m in re.findall(r"[a-zà-ÿ]{5,}", (t or "").lower())}
 
 
+DEJA_PUBLIES = []   # titres des actus déjà publiées (remplis par actualites), pour éviter les doublons de sujet
+
+
 def actualites(liens_deja_utilises):
     """Articles du jour, sans ceux déjà utilisés — ni le même lien, ni la même histoire reprise par un autre média."""
     vus, titres_vus = set(), []
+    DEJA_PUBLIES.clear()
     for x in liens_deja_utilises:
         lien, _, titre = str(x).partition(" | ")
         vus.add(lien.strip())
         if titre:
             titres_vus.append(_mots(titre))
+            DEJA_PUBLIES.append(titre.strip())
     articles = []
     for q in C.REQUETES_ACTU:
         url = f"https://news.google.com/rss/search?q={quote(q + ' when:1d')}&hl=fr&gl=FR&ceid=FR:fr"
@@ -485,6 +493,9 @@ la politique française et les polémiques.
 NOS MEILLEURES ACTUS RÉCENTES (le niveau à viser) : le gîte de l'île Louët face au château du Taureau complet en
 quelques heures (35K vues), Fort Boyard menacé par les vagues (28K), record d'audience de France–Afrique du Sud sur
 TF1 (27K) : un lieu ou un symbole français connu, un chiffre, une histoire qui se raconte.
+DÉJÀ PUBLIÉ récemment : n'en reprends JAMAIS le sujet, même raconté par un autre média ou sous un autre angle
+(ex. GTA 6 / Rockstar / Bibliothèque nationale de France publié deux fois : interdit) :
+{chr(10).join("- " + t for t in DEJA_PUBLIES[-60:]) or "- (rien)"}
 Si aucune ne convient, réponds {{"indices": []}}.
 
 {liste}
