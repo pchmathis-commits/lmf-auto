@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-05",
-  "pourquoi": "Audit 05/12 : Kolwezi 114K vues (+156 abonnés), Le Redoutable 106K (+40) ; droit de grâce 21K (juridique = flop), Clostermann 20K. Militaire + héroïsme ≈ 50 % des tirages, juridique/institutionnel exclu. Semaine du 21 au 27/11 : top = l'empire immobilier de la France à Rome (78K vues, +31 abonnés, le meilleur convertisseur), le croissant (27K, +11), le mariage posthume (29K), l'anime né d'un film français (19K, 207 partages). En bas : Louisiane (14K), danse (15K), Panama (21K, 0 abonné). Ajout de « L'influence cachée de la France à l'étranger » en tête ; héroïsme et unités d'élite remontés (audience à 75 % masculine, cf. Addi Bâ chez Le Coq Savant) ; « France face au monde » baissé.",
+  "maj": "2026-12-12",
+  "pourquoi": "Semaine du 05 au 11/12 : +953 abonnés (meilleure semaine du robot). Beyrouth 1982, 800 légionnaires face à 80 000 soldats : 287K vues, +908 abonnés ; Division Daguet 1991 : 159K ; bombes atomiques US 1954 : 117K ; Kolwezi 405 paras : 143K. Militaire + héroïsme passent à ~50 % des tirages. Nouvelle famille « histoire d'une grande marque » (Bic : 807K vues, +3 700 abonnés). Flops : couteau suisse Levasseur 11K, images d'actu sans enjeu. ",
   "familles": [
     {
       "famille": "L'influence cachée de la France à l'étranger : une propriété, un héritage, un privilège, une trace ou un pouvoir que la France possède encore hors de ses frontières et que presque personne ne connaît (niveau : l'empire immobilier de la France à Rome, le domaine national français à Jérusalem, l'île des Faisans)",
@@ -16,7 +16,7 @@
     },
     {
       "famille": "La France face au monde : un classement, un record, une rivalité ou une décision où la France pèse (langue, puissance, influence), avec le chiffre exact",
-      "poids": 2
+      "poids": 1
     },
     {
       "famille": "Argent, héritages et fortunes : une affaire d'argent française étonnante (héritage, trésor, fortune, faillite, impôt historique) racontée comme une histoire, chiffres exacts",
@@ -24,11 +24,11 @@
     },
     {
       "famille": "Armée, défense et souveraineté : porte-avions, Rafale, nucléaire, spatial, secrets et fonds d'État, projets géants français",
-      "poids": 9
+      "poids": 12
     },
     {
       "famille": "Héroïsme et unités d'élite : un acte de bravoure, une unité (Légion étrangère, GIGN, commandos, pilotes) ou un héros français méconnu et ce qu'il a accompli de fou (jamais d'événement tragique récent ni de sujet politique)",
-      "poids": 11
+      "poids": 14
     },
     {
       "famille": "Le héros français méconnu derrière un objet célèbre : une personne précise grâce à qui un objet existe (accroche SANS « chaque jour tu utilises », formule usée)",
@@ -37,6 +37,10 @@
     {
       "famille": "La langue française : un mot ou une expression que tout le monde connaît et son origine surprenante",
       "poids": 1
+    },
+    {
+      "famille": "L'histoire d'une grande marque française : comment une marque connue de tous (Bic, Opinel, Michelin, Lacoste, Peugeot…) est née, avec le fondateur nommé, la date, le chiffre qui surprend et le moment où tout a basculé (record : l'histoire de Bic, 807K vues et 3 700 abonnés)",
+      "poids": 5
     }
   ]
 }
