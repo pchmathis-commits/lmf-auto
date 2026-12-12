@@ -1,42 +1,524 @@
 {
-  "maj": "2026-12-07",
-  "pourquoi": "07/12 : légionnaires face à l'armée israélienne → +400 abonnés (record) ; le duel France / force étrangère célèbre passe en priorité. Audit 05/12 : Kolwezi 114K vues (+156 abonnés), Le Redoutable 106K (+40) ; droit de grâce 21K (juridique = flop), Clostermann 20K. Militaire + héroïsme ≈ 50 % des tirages, juridique/institutionnel exclu. Semaine du 21 au 27/11 : top = l'empire immobilier de la France à Rome (78K vues, +31 abonnés, le meilleur convertisseur), le croissant (27K, +11), le mariage posthume (29K), l'anime né d'un film français (19K, 207 partages). En bas : Louisiane (14K), danse (15K), Panama (21K, 0 abonné). Ajout de « L'influence cachée de la France à l'étranger » en tête ; héroïsme et unités d'élite remontés (audience à 75 % masculine, cf. Addi Bâ chez Le Coq Savant) ; « France face au monde » baissé.",
-  "familles": [
+ "semaine": "2026-12-12 au 2026-12-19",
+ "note": "Rétabli le 12/12 : le fichier avait été remplacé par les poids de familles du Média Français.",
+ "posts": [
+  {
+   "date": "2026-12-12",
+   "couverture": {
+    "texte": "Le plus vieux pont de Paris s'appelle le Pont Neuf",
+    "rouges": [
+     "vieux",
+     "Pont Neuf"
+    ],
+    "image": "Pont Neuf Paris"
+   },
+   "slides": [
     {
-      "famille": "L'influence cachée de la France à l'étranger : une propriété, un héritage, un privilège, une trace ou un pouvoir que la France possède encore hors de ses frontières et que presque personne ne connaît (niveau : l'empire immobilier de la France à Rome, le domaine national français à Jérusalem, l'île des Faisans)",
-      "poids": 6
+     "texte": "Sa construction commence en 1578, sous Henri III.",
+     "rouges": [
+      "1578"
+     ],
+     "image": "Pont Neuf"
     },
     {
-      "famille": "L'État français comme tu ne le connais pas : un pouvoir, un titre, une loi, un territoire ou une règle de la République que presque personne ne connaît (ex. de niveau : le président est co-prince d'Andorre, la loi de 1905 ne s'applique pas partout, les premiers métiers des présidents). Jamais de prise de position politique, jamais de sujet juridique ou de procédure (droit de grâce, lois, textes) : uniquement des titres, territoires ou pouvoirs concrets.",
-      "poids": 2
+     "texte": "Il est inauguré en 1607 par Henri IV.",
+     "rouges": [
+      "1607",
+      "Henri IV"
+     ],
+     "image": "Henri IV"
     },
     {
-      "famille": "La France dans la culture pop : un film, un anime, un jeu vidéo, une série, un artiste ou un créateur mondialement connu et son lien caché avec la France (tournage, inspiration, studio, personnage)",
-      "poids": 5
+     "texte": "Nouveauté à l'époque : aucune maison n'est construite dessus.",
+     "rouges": [
+      "aucune maison"
+     ],
+     "image": "Pont Neuf Paris"
     },
     {
-      "famille": "La France face au monde : un classement, un record, une rivalité ou une décision où la France pèse (langue, puissance, influence), avec le chiffre exact",
-      "poids": 6
+     "texte": "Il fait aussi partie des premiers trottoirs de Paris.",
+     "rouges": [
+      "trottoirs"
+     ],
+     "image": "Pont Neuf"
     },
     {
-      "famille": "Argent, héritages et fortunes : une affaire d'argent française étonnante (héritage, trésor, fortune, faillite, impôt historique) racontée comme une histoire, chiffres exacts",
-      "poids": 4
+     "texte": "Plus de quatre siècles plus tard, c'est le plus ancien pont encore debout dans la capitale.",
+     "rouges": [
+      "plus ancien"
+     ],
+     "image": "Pont Neuf Seine"
     },
     {
-      "famille": "Armée, défense et souveraineté : porte-avions, Rafale, nucléaire, spatial, secrets et fonds d'État, projets géants français",
-      "poids": 9
-    },
-    {
-      "famille": "Héroïsme et unités d'élite : un acte de bravoure, une unité (Légion étrangère, GIGN, commandos, pilotes) ou un héros français méconnu et ce qu'il a accompli de fou (jamais d'événement tragique récent ni de sujet politique)",
-      "poids": 11
-    },
-    {
-      "famille": "Le héros français méconnu derrière un objet célèbre : une personne précise grâce à qui un objet existe (accroche SANS « chaque jour tu utilises », formule usée)",
-      "poids": 3
-    },
-    {
-      "famille": "La langue française : un mot ou une expression que tout le monde connaît et son origine surprenante",
-      "poids": 1
+     "texte": "La statue équestre d'Henri IV veille toujours au milieu du pont.",
+     "rouges": [
+      "Henri IV"
+     ],
+     "image": "Statue équestre d'Henri IV"
     }
-  ]
+   ],
+   "question_finale": {
+    "texte": "Tu savais que le « Neuf » était le plus vieux ?",
+    "rouges": [
+     "plus vieux"
+    ]
+   },
+   "legende": "Le Pont Neuf, inauguré en 1607, est le plus vieux pont de Paris encore debout 🌉\n\nEnvoie ce post à quelqu'un qui traverse la Seine tous les jours 👇",
+   "hashtags": "#paris #histoiredeparis #pontneuf #parisinsolite #patrimoine"
+  },
+  {
+   "date": "2026-12-13",
+   "couverture": {
+    "texte": "La tour Eiffel devait être détruite au bout de 20 ans",
+    "rouges": [
+     "détruite",
+     "20 ans"
+    ],
+    "image": "Tour Eiffel 1889"
+   },
+   "slides": [
+    {
+     "texte": "Elle est construite pour l'Exposition universelle de 1889.",
+     "rouges": [
+      "1889"
+     ],
+     "image": "Exposition universelle de 1889"
+    },
+    {
+     "texte": "Gustave Eiffel n'obtient le droit de l'exploiter que pendant 20 ans.",
+     "rouges": [
+      "20 ans"
+     ],
+     "image": "Gustave Eiffel"
+    },
+    {
+     "texte": "Avant même sa construction, des artistes signent une protestation contre la tour.",
+     "rouges": [
+      "protestation"
+     ],
+     "image": "Construction de la tour Eiffel"
+    },
+    {
+     "texte": "Pour la sauver, Eiffel en fait un outil scientifique : météo, expériences, puis radio.",
+     "rouges": [
+      "radio"
+     ],
+     "image": "Tour Eiffel"
+    },
+    {
+     "texte": "La radio militaire la rend indispensable, et sa concession est prolongée en 1910.",
+     "rouges": [
+      "1910"
+     ],
+     "image": "Tour Eiffel antenne"
+    },
+    {
+     "texte": "Elle reste le plus haut monument du monde jusqu'en 1930.",
+     "rouges": [
+      "plus haut",
+      "1930"
+     ],
+     "image": "Tour Eiffel"
+    }
+   ],
+   "question_finale": {
+    "texte": "Tu l'aurais gardée ?",
+    "rouges": [
+     "gardée"
+    ]
+   },
+   "legende": "Prévue pour durer 20 ans, la tour Eiffel a été sauvée par la science et la radio 📡\n\nEnvoie ce post à quelqu'un qui n'est jamais monté au sommet 👇",
+   "hashtags": "#paris #toureiffel #histoiredeparis #parisinsolite #patrimoine"
+  },
+  {
+   "date": "2026-12-14",
+   "couverture": {
+    "texte": "Sous Paris reposent les ossements de 6 millions de personnes",
+    "rouges": [
+     "6 millions"
+    ],
+    "image": "Catacombes de Paris"
+   },
+   "slides": [
+    {
+     "texte": "À la fin du XVIIIe siècle, les cimetières de Paris débordent.",
+     "rouges": [
+      "débordent"
+     ],
+     "image": "Cimetière des Innocents"
+    },
+    {
+     "texte": "À partir de 1786, les ossements sont transférés dans d'anciennes carrières souterraines.",
+     "rouges": [
+      "1786",
+      "carrières"
+     ],
+     "image": "Catacombes de Paris"
+    },
+    {
+     "texte": "Le transfert se fait la nuit, en procession.",
+     "rouges": [
+      "la nuit"
+     ],
+     "image": "Catacombes de Paris"
+    },
+    {
+     "texte": "On estime qu'environ 6 millions de Parisiens y reposent.",
+     "rouges": [
+      "6 millions"
+     ],
+     "image": "Ossuaire Catacombes Paris"
+    },
+    {
+     "texte": "À l'entrée, une inscription prévient : « Arrête ! C'est ici l'empire de la mort ».",
+     "rouges": [
+      "l'empire de la mort"
+     ],
+     "image": "Catacombes de Paris entrée"
+    },
+    {
+     "texte": "Aujourd'hui, l'ossuaire se visite sous le 14e arrondissement.",
+     "rouges": [
+      "14e"
+     ],
+     "image": "Denfert-Rochereau"
+    }
+   ],
+   "question_finale": {
+    "texte": "Tu oserais descendre ?",
+    "rouges": [
+     "descendre"
+    ]
+   },
+   "legende": "Sous tes pieds, environ 6 millions de Parisiens reposent dans les Catacombes 💀\n\nEnvoie ce post à quelqu'un qui n'a pas peur du noir 👇",
+   "hashtags": "#paris #catacombes #histoiredeparis #parisinsolite #patrimoine"
+  },
+  {
+   "date": "2026-12-15",
+   "couverture": {
+    "texte": "Paris a sa propre statue de la Liberté, tournée vers New York",
+    "rouges": [
+     "statue de la Liberté",
+     "New York"
+    ],
+    "image": "Statue de la Liberté Île aux Cygnes"
+   },
+   "slides": [
+    {
+     "texte": "Elle se dresse sur l'île aux Cygnes, près du pont de Grenelle.",
+     "rouges": [
+      "île aux Cygnes"
+     ],
+     "image": "Île aux Cygnes"
+    },
+    {
+     "texte": "C'est un cadeau de la communauté américaine de Paris à la France.",
+     "rouges": [
+      "cadeau"
+     ],
+     "image": "Statue de la Liberté Paris"
+    },
+    {
+     "texte": "Elle est inaugurée le 4 juillet 1889, jour de la fête nationale américaine.",
+     "rouges": [
+      "4 juillet 1889"
+     ],
+     "image": "Statue de la Liberté Grenelle"
+    },
+    {
+     "texte": "Sa tablette porte deux dates : 4 juillet 1776 et 14 juillet 1789.",
+     "rouges": [
+      "1776",
+      "1789"
+     ],
+     "image": "Statue de la Liberté Paris"
+    },
+    {
+     "texte": "En 1937, elle est tournée vers l'ouest, en direction de sa grande sœur new-yorkaise.",
+     "rouges": [
+      "1937",
+      "ouest"
+     ],
+     "image": "Statue de la Liberté New York"
+    },
+    {
+     "texte": "Elle mesure 11,5 mètres, contre 46 pour celle de New York.",
+     "rouges": [
+      "11,5",
+      "46"
+     ],
+     "image": "Statue de la Liberté Paris"
+    }
+   ],
+   "question_finale": {
+    "texte": "Tu l'avais déjà vue ?",
+    "rouges": [
+     "vue"
+    ]
+   },
+   "legende": "Sur l'île aux Cygnes, la Liberté de Paris regarde vers New York depuis 1937 🗽\n\nEnvoie ce post à quelqu'un qui part bientôt aux États-Unis 👇",
+   "hashtags": "#paris #statuedelaliberte #parisinsolite #histoiredeparis #patrimoine"
+  },
+  {
+   "date": "2026-12-16",
+   "couverture": {
+    "texte": "Toutes les routes de France partent de ce point à Paris",
+    "rouges": [
+     "routes de France",
+     "point"
+    ],
+    "image": "Point zéro Notre-Dame"
+   },
+   "slides": [
+    {
+     "texte": "Devant Notre-Dame, une étoile de bronze est incrustée dans le sol : le point zéro.",
+     "rouges": [
+      "point zéro"
+     ],
+     "image": "Parvis de Notre-Dame"
+    },
+    {
+     "texte": "C'est de là que sont calculées les distances entre Paris et les villes de France.",
+     "rouges": [
+      "distances"
+     ],
+     "image": "Point zéro des routes de France"
+    },
+    {
+     "texte": "Quand un panneau indique Paris à 100 km, il compte jusqu'à ce point.",
+     "rouges": [
+      "100 km"
+     ],
+     "image": "Panneau routier Paris"
+    },
+    {
+     "texte": "La plaque est posée sur le parvis en 1924.",
+     "rouges": [
+      "1924"
+     ],
+     "image": "Notre-Dame de Paris"
+    },
+    {
+     "texte": "Selon la tradition, celui qui pose le pied dessus est sûr de revenir à Paris.",
+     "rouges": [
+      "revenir"
+     ],
+     "image": "Point zéro Notre-Dame"
+    },
+    {
+     "texte": "Des millions de visiteurs marchent dessus chaque année, souvent sans le savoir.",
+     "rouges": [
+      "sans le savoir"
+     ],
+     "image": "Parvis Notre-Dame"
+    }
+   ],
+   "question_finale": {
+    "texte": "Tu as déjà posé le pied dessus ?",
+    "rouges": [
+     "pied"
+    ]
+   },
+   "legende": "Devant Notre-Dame, le point zéro sert de départ à toutes les distances de France ⭐\n\nEnvoie ce post à quelqu'un qui veut revenir à Paris 👇",
+   "hashtags": "#paris #notredame #parisinsolite #histoiredeparis #patrimoine"
+  },
+  {
+   "date": "2026-12-17",
+   "couverture": {
+    "texte": "Ce mètre en marbre a appris aux Parisiens à mesurer",
+    "rouges": [
+     "mètre",
+     "mesurer"
+    ],
+    "image": "Mètre étalon rue de Vaugirard"
+   },
+   "slides": [
+    {
+     "texte": "Avant la Révolution, chaque région avait ses propres unités : pieds, toises, aunes…",
+     "rouges": [
+      "unités"
+     ],
+     "image": "Révolution française"
+    },
+    {
+     "texte": "La Révolution invente le mètre pour unifier le pays.",
+     "rouges": [
+      "mètre"
+     ],
+     "image": "Système métrique"
+    },
+    {
+     "texte": "Entre 1796 et 1797, seize mètres étalons en marbre sont installés dans Paris.",
+     "rouges": [
+      "seize",
+      "1796"
+     ],
+     "image": "Mètre étalon Paris"
+    },
+    {
+     "texte": "Le but : que chacun puisse vérifier ses mesures dans la rue.",
+     "rouges": [
+      "dans la rue"
+     ],
+     "image": "Mètre étalon"
+    },
+    {
+     "texte": "Il n'en reste que deux à leur place : rue de Vaugirard et place Vendôme.",
+     "rouges": [
+      "deux",
+      "Vaugirard",
+      "Vendôme"
+     ],
+     "image": "Mètre étalon place Vendôme"
+    },
+    {
+     "texte": "Celui du 36 rue de Vaugirard est juste en face du Sénat.",
+     "rouges": [
+      "36 rue de Vaugirard"
+     ],
+     "image": "Rue de Vaugirard"
+    }
+   ],
+   "question_finale": {
+    "texte": "Tu passes devant sans le voir ?",
+    "rouges": [
+     "sans le voir"
+    ]
+   },
+   "legende": "Rue de Vaugirard, un mètre en marbre de 1796 rappelle la naissance du système métrique 📏\n\nEnvoie ce post à quelqu'un qui habite le 6e 👇",
+   "hashtags": "#paris #parisinsolite #histoiredeparis #metre #patrimoine"
+  },
+  {
+   "date": "2026-12-18",
+   "couverture": {
+    "texte": "135 médaillons cachés dans Paris tracent une ligne invisible",
+    "rouges": [
+     "135 médaillons",
+     "ligne invisible"
+    ],
+    "image": "Médaillon Arago Paris"
+   },
+   "slides": [
+    {
+     "texte": "Au sol de Paris, des médaillons de bronze portent le nom d'Arago.",
+     "rouges": [
+      "Arago"
+     ],
+     "image": "Médaillon Arago"
+    },
+    {
+     "texte": "Ils marquent le méridien de Paris, qui traverse la ville du nord au sud.",
+     "rouges": [
+      "méridien de Paris"
+     ],
+     "image": "Méridien de Paris"
+    },
+    {
+     "texte": "Pendant des siècles, ce méridien sert de référence aux cartes françaises.",
+     "rouges": [
+      "référence"
+     ],
+     "image": "Observatoire de Paris"
+    },
+    {
+     "texte": "En 1884, une conférence internationale choisit Greenwich comme méridien mondial.",
+     "rouges": [
+      "1884",
+      "Greenwich"
+     ],
+     "image": "Observatoire royal de Greenwich"
+    },
+    {
+     "texte": "En 1994, l'artiste néerlandais Jan Dibbets pose 135 médaillons en hommage à François Arago.",
+     "rouges": [
+      "1994",
+      "135"
+     ],
+     "image": "François Arago"
+    },
+    {
+     "texte": "Ils s'étendent sur environ 9 km, du nord au sud de Paris.",
+     "rouges": [
+      "9 km"
+     ],
+     "image": "Paris"
+    }
+   ],
+   "question_finale": {
+    "texte": "Tu en as déjà croisé un ?",
+    "rouges": [
+     "croisé"
+    ]
+   },
+   "legende": "135 médaillons Arago dessinent le méridien de Paris à travers la ville 🧭\n\nEnvoie ce post à quelqu'un qui marche les yeux au sol 👇",
+   "hashtags": "#paris #parisinsolite #meridien #histoiredeparis #patrimoine"
+  },
+  {
+   "date": "2026-12-19",
+   "couverture": {
+    "texte": "Le plus vieux café de Paris a servi Voltaire",
+    "rouges": [
+     "plus vieux café",
+     "Voltaire"
+    ],
+    "image": "Café Procope"
+   },
+   "slides": [
+    {
+     "texte": "Le Procope ouvre en 1686, rue de l'Ancienne-Comédie.",
+     "rouges": [
+      "1686"
+     ],
+     "image": "Le Procope"
+    },
+    {
+     "texte": "Il est considéré comme le plus ancien café de Paris.",
+     "rouges": [
+      "plus ancien"
+     ],
+     "image": "Café Procope Paris"
+    },
+    {
+     "texte": "Voltaire et Diderot y ont leurs habitudes au siècle des Lumières.",
+     "rouges": [
+      "Voltaire",
+      "Diderot"
+     ],
+     "image": "Voltaire"
+    },
+    {
+     "texte": "Benjamin Franklin le fréquente pendant son séjour à Paris.",
+     "rouges": [
+      "Benjamin Franklin"
+     ],
+     "image": "Benjamin Franklin"
+    },
+    {
+     "texte": "Selon la légende, le jeune Bonaparte y laisse son chapeau en gage, faute de pouvoir payer.",
+     "rouges": [
+      "chapeau"
+     ],
+     "image": "Bicorne de Napoléon"
+    },
+    {
+     "texte": "Le Procope est toujours ouvert aujourd'hui.",
+     "rouges": [
+      "toujours ouvert"
+     ],
+     "image": "Le Procope Paris"
+    }
+   ],
+   "question_finale": {
+    "texte": "Tu y es déjà allé ?",
+    "rouges": [
+     "allé"
+    ]
+   },
+   "legende": "Ouvert en 1686, le Procope a vu passer Voltaire, Diderot et Franklin ☕\n\nEnvoie ce post à la personne avec qui tu veux y aller 👇",
+   "hashtags": "#paris #procope #histoiredeparis #parisinsolite #cafe"
+  }
+ ],
+ "sources": [
+  "Wikipédia FR : Pont Neuf, Tour Eiffel, Catacombes de Paris, Statue de la Liberté (Paris), Point zéro des routes de France, Mètre étalon, Hommage à Arago, Le Procope"
+ ]
 }
