@@ -682,6 +682,10 @@
   "1448": {
    "contact": "m74630",
    "type": "mail"
+  },
+  "1505": {
+   "contact": "2026-12-03-3-581",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -2344,7 +2348,7 @@
    "email": "contact@naige.fr",
    "contexte_adresse": "Accueil - Naige Menu Bonjour, Se connecter La marque Nos matières en laine Boutique Gilets et vestes Pulls Accessoires Décoration Blog Contact 06 63 49 70 38 contact@naige.fr Matières naturelles premium pour des produits douillets en laine locale - Livraison",
    "cree_le": "2026-12-02T22:22+01:00",
-   "statut": "relancé",
+   "statut": "répondu",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français (@lemediafrancais), un média sur la France, son histoire et son actualité. J'ai remarqué votre marque parmi les exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience âgée de 18 à 34 ans. Ce public sensible au savoir-faire local correspond particulièrement à vos vêtements et accessoires en laine française.\n\nNous aimerions vous proposer une collaboration : des publications et stories dédiées sur nos trois réseaux, avec un code promo pour mesurer l'impact. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -2354,7 +2358,18 @@
    "message_id": "<179629571882.2431.12304017938638319021@lemediafrancais.fr>",
    "envoye_le": "2026-12-03T12:02+01:00",
    "relance_id": "<179690053778.2229.12595199978997983584@lemediafrancais.fr>",
-   "relance_le": "2026-12-10T12:02+01:00"
+   "relance_le": "2026-12-10T12:02+01:00",
+   "reponse_id": "<65b23a78-1b3b-49bf-a2c5-ec335e66f664@mail.infomaniak.com>",
+   "objet_reponse": "Re: Proposition de collaboration – Le Média Français",
+   "derniere_reponse": "Bonjour,\n\nN'ayant pas de budget communication je préfère décliner,\n\nBonne continuation\n\nOn Thu, December 10, 2026 at 12:02 PM, Mathis Pouchol – Le Média\nFrançais <mathis@lemediafrancais.fr> wrote:",
+   "echanges": [
+    {
+     "le": "2026-12-13T14:02+01:00",
+     "sens": "reçu",
+     "id": "<65b23a78-1b3b-49bf-a2c5-ec335e66f664@mail.infomaniak.com>"
+    }
+   ],
+   "brouillon": "Bonjour,\n\nJe vous remercie pour votre retour et pour votre franchise. Je comprends tout à fait vos contraintes budgétaires actuelles.\n\nJe reste à votre disposition si vos priorités évoluent à l'avenir ou si vous souhaitez échanger ultérieurement autour du savoir-faire local et de la laine française.\n\nJe vous souhaite une excellente continuation dans le développement de votre marque.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-03-4-803",
@@ -3419,7 +3434,8 @@
   "<D1DA2D4C-0BC7-4802-84F2-CC190AAFFE51@smtp.cluodme.com>",
   "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>",
   "<4jlVCS01V3z46d3@mo540.mail-out.ovh.net>",
-  "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>"
+  "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>",
+  "<65b23a78-1b3b-49bf-a2c5-ec335e66f664@mail.infomaniak.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
