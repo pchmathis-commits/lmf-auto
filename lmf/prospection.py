@@ -353,10 +353,10 @@ def envoyer_reponse(c, corps):
     objet = c.get("objet_reponse") or c["objet"]
     if not objet.lower().startswith("re"):
         objet = "Re: " + objet
-    kit = not c.get("kit_envoye")
+    kit = not c.get("kit_envoye") and "parts de votre société" not in corps   # pas de media kit sur une proposition media for equity
     mid = envoyer(c["repondre_a"], objet, corps, piece_jointe=kit, en_reponse_a=c.get("reponse_id"),
                   references=c.get("message_id"))
-    c["kit_envoye"] = True
+    c["kit_envoye"] = bool(c.get("kit_envoye") or kit)
     c.setdefault("echanges", []).append({"le": iso(maintenant()), "sens": "envoyé", "id": mid})
 
 
@@ -964,7 +964,14 @@ diffusion TikTok → bilan complet (vues, comptes touchés, engagement). Répons
 - s'ils proposent un appel ou un rendez-vous, accepte et propose deux créneaux en semaine en fin de journée
   (après 18 h) sans date précise inventée : « en début de semaine prochaine, après 18 h » ;
 - s'il manque une information que tu ne connais pas, pose la question au lieu d'inventer ;
-- s'ils refusent, remercie en deux lignes et laisse la porte ouverte ;
+- s'ils refusent PAR MANQUE DE BUDGET (pas de budget, budget bouclé, trésorerie, petite structure, « on garde votre
+  contact » faute de moyens…){'' if c.get("famille") != "groupe" else ' — ne s applique pas ici : grand groupe, remercie simplement'} :
+  remercie, puis propose clairement le media for equity en 2 ou 3 phrases : « Pour les marques qui n'ont pas de budget
+  communication, je propose une autre formule : une campagne sur nos comptes, payée en parts de votre société plutôt
+  qu'en cash. Vous ne dépensez rien, et nous devenons un partenaire qui a intérêt à votre croissance. » Termine par
+  « Est-ce que ça pourrait vous intéresser ? Si oui, je vous envoie une courte présentation. » Ne joins pas le media kit
+  dans ce cas, et commence le résumé pour Mathis par « 💡 MEDIA FOR EQUITY proposé (refus budget). » ;
+- s'ils refusent pour une autre raison (pas intéressés, hors cible), remercie en deux lignes et laisse la porte ouverte ;
 - 40 à 140 mots, termine par « Bien cordialement, » puis la signature :
 {C.SIGNATURE}
 {REGLES_STYLE}
