@@ -583,8 +583,10 @@ def deja_vus(e):
 
 
 def quotas_du_jour():
-    n_t = round(C.MAILS_PAR_JOUR * C.PART_TOURISME)
-    return {"tourisme": n_t, "industrie": C.MAILS_PAR_JOUR - n_t}
+    n_terr = round(C.MAILS_PAR_JOUR * getattr(C, "PART_TERRITOIRES", 0))
+    reste = C.MAILS_PAR_JOUR - n_terr
+    n_t = round(reste * C.PART_TOURISME)
+    return {"territoire": n_terr, "tourisme": n_t, "industrie": reste - n_t}
 
 
 # ---------------------------------------------------------------------------
@@ -698,6 +700,54 @@ Réponds en JSON : {{"cibles": [{{"organisation": "...", "famille": "tourisme ou
     cibles = r.get("cibles", [])
     for c in cibles:
         c["famille"] = "industrie" if "indus" in str(c.get("famille", "")).lower() else "tourisme"
+    return cibles
+
+
+TYPES_TERRITOIRES = [   # 3 différents chaque jour, en rotation
+    "office de tourisme d'une petite ou moyenne ville française (moins de 50 000 habitants) au riche patrimoine",
+    "mairie d'une petite ville ou d'un village de caractère (moins de 30 000 habitants) : Plus Beaux Villages de France, Petites Cités de Caractère, villes d'art et d'histoire",
+    "communauté de communes ou communauté d'agglomération qui fait la promotion touristique de son territoire",
+    "parc naturel régional",
+    "Grand Site de France ou site touristique majeur géré par une collectivité ou un syndicat mixte",
+    "agence d'attractivité ou comité départemental du tourisme",
+    "office de tourisme d'une grande ville ou d'une ville moyenne (50 000 à 300 000 habitants)",
+    "station touristique (mer, montagne, thermale) gérée par une commune ou un office de tourisme",
+]
+
+
+def proposer_territoires(e, nb=20):
+    """Villes, offices de tourisme, intercommunalités, parcs… (cible du 14/12)."""
+    jour = maintenant().toordinal()
+    types = [TYPES_TERRITOIRES[(jour * 3 + i) % len(TYPES_TERRITOIRES)] for i in range(3)]
+    noms, _ = deja_vus(e)
+    prompt = f"""Le média Instagram « Le Média Français » (histoire et patrimoine de la France ; 210 000 abonnés) cherche
+des territoires français à mettre en avant : villes, villages, offices de tourisme, collectivités.
+
+Propose {nb} organisations françaises différentes, réparties entre :
+{chr(10).join('- ' + x for x in types)}
+
+Règles :
+- organisations publiques ou parapubliques qui existent vraiment, avec un site officiel (le vrai domaine) ;
+- partout en France métropolitaine et outre-mer, varie les régions ;
+- privilégie les petites et moyennes villes, les villages de caractère et les territoires qui ont une histoire forte ;
+- n'en propose AUCUNE de cette liste (déjà contactées) : {', '.join(sorted(set(noms)))[:3500]}
+
+Réponds en JSON : {{"cibles": [{{"organisation": "...", "type": "...", "commune": "ville principale",
+"population": nombre d'habitants de la commune (entier) ou null pour un parc, un département, une intercommunalité,
+"site": "https://... (page d'accueil officielle)",
+"idee": "ce qui rend ce territoire intéressant pour l'histoire de France, en une phrase"}}]}}"""
+    try:
+        r = gemini.json_(prompt, temperature=0.9, recherche=True)
+    except Exception as ex:
+        print(f"Territoires avec recherche ratés : {ex}")
+        r = gemini.json_(prompt, temperature=0.9)
+    cibles = r.get("cibles", [])
+    for c in cibles:
+        c["famille"] = "territoire"
+        try:
+            c["population"] = int(c.get("population")) if c.get("population") not in (None, "", "null") else None
+        except (TypeError, ValueError):
+            c["population"] = None
     return cibles
 
 
@@ -879,7 +929,15 @@ très connus et certains."""
 def rediger(c, contexte, consigne=""):
     """Mail de collaboration « à l'ancienne » : Mathis se présente, le média, l'audience, la proposition, un appel."""
     t = (c.get("type", "") + " " + c.get("famille", "")).lower()
-    if any(x in t for x in ("mairie", "ville", "région", "region", "département", "departement", "ministère",
+    pop = c.get("population")
+    petite = c.get("famille") == "territoire" and (
+        (pop is not None and pop < C.PETITE_COMMUNE) or (pop is None and any(x in t for x in ("village", "petite cité"))))
+    if petite:
+        offre = ("notre programme « Sauvons nos communes », qui met en avant les petites villes et les villages de France : "
+                 "venir découvrir la commune et raconter son histoire, son patrimoine et ce qui la rend unique à notre "
+                 "communauté, en publications et en stories. Présente-le comme une offre à construire ensemble, SANS "
+                 "AUCUN PRIX NI TARIF")
+    elif any(x in t for x in ("mairie", "ville", "région", "region", "département", "departement", "ministère",
                             "ministere", "institution", "musée", "musee", "élysée", "elysee")):
         offre = ("une collaboration éditoriale : interview filmée d'un ou une responsable, reportage sur place ou "
                  "présence à l'un de leurs événements, avec publications et stories sur nos trois réseaux")
@@ -925,7 +983,12 @@ lumière », « valoriser », « au cœur de », « à travers », ni de tirets 
 
 Réponds en JSON : {{"corps": "...", "nom_contact": "Madame/Monsieur Nom ou null"}}"""
     m = gemini.json_(prompt, temperature=0.5)
-    m["objet"] = "Proposition de collaboration – Le Média Français"
+    if petite:
+        m["objet"] = f"Sauvons nos communes – Le Média Français × {c.get('commune') or c['organisation']}"
+    elif c.get("famille") == "territoire":
+        m["objet"] = f"{c.get('commune') or c['organisation']} racontée à 300 000 passionnés – Le Média Français"
+    else:
+        m["objet"] = "Proposition de collaboration – Le Média Français"
     m["corps"] = _avec_signature(m["corps"])
     return m
 
@@ -1008,7 +1071,11 @@ def generer_du_jour(e, jour=None, apercus=True):
         essais += 1
         try:
             # d'abord les exposants du MIF Expo, jusqu'à la fin de la liste ; ensuite les cibles proposées par Gemini
-            cibles = prochaines_cibles_mif(e, 15) if C.PRIORITE_MIF else []
+            cibles = []
+            if sum(1 for x in retenus if x.get("famille") == "territoire") < quotas.get("territoire", 0):
+                cibles = proposer_territoires(e)
+            if not cibles:
+                cibles = prochaines_cibles_mif(e, 15) if C.PRIORITE_MIF else []
             mif = bool(cibles)
             if not cibles:
                 cibles = proposer_cibles(e)
@@ -1046,7 +1113,8 @@ def generer_du_jour(e, jour=None, apercus=True):
                 continue
             c = {"id": f"{jour.isoformat()}-{deja + len(retenus) + 1}-{random.randint(100, 999)}",
                  "organisation": cible["organisation"], "type": cible.get("type", ""), "site": cible["site"],
-                 "idee": cible.get("idee", ""), "famille": cible.get("famille", "tourisme"), "email": adresse, "contexte_adresse": ctx, "contexte": texte[:3000],
+                 "idee": cible.get("idee", ""), "famille": cible.get("famille", "tourisme"), "email": adresse,
+                 "population": cible.get("population"), "commune": cible.get("commune"), "contexte_adresse": ctx, "contexte": texte[:3000],
                  "cree_le": iso(maintenant()), "statut": "planifié"}
             try:
                 m = rediger(c, texte)
