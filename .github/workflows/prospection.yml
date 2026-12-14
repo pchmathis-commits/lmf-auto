@@ -14,7 +14,7 @@ concurrency:
 jobs:
   prospection:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     permissions:
       contents: write
     env:
