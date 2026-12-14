@@ -328,6 +328,10 @@ def _ranger_dans_envoyes(msg):
 
 
 def envoyer(dest, objet, corps, piece_jointe=False, en_reponse_a=None, references=None):
+    def _ligne(x):   # un en-tête ne doit contenir aucun retour à la ligne (objets et References repliés sur plusieurs lignes)
+        return " ".join(str(x).split()) if x else x
+    objet, dest = _ligne(objet), _ligne(dest)
+    en_reponse_a, references = _ligne(en_reponse_a), _ligne(references)
     msg = EmailMessage()
     msg["From"] = email.utils.formataddr((C.EXPEDITEUR_NOM, C.MAIL_UTILISATEUR))
     msg["To"] = dest
