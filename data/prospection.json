@@ -742,6 +742,14 @@
   "1553": {
    "contact": "2026-12-14-4-711",
    "type": "reponse"
+  },
+  "1556": {
+   "contact": "2026-12-14-4-711",
+   "type": "reponse"
+  },
+  "1557": {
+   "contact": "2026-12-14-4-711",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -3512,7 +3520,7 @@
    "jeton": "da7cdf7402ec",
    "message_id": "<179724245154.2525.13620648535294341914@lemediafrancais.fr>",
    "envoye_le": "2026-12-14T11:00+01:00",
-   "reponse_id": "<16d5112f56bbad546723fca2d6f68fdd@fortiche.net>",
+   "reponse_id": "<9c39ed4eccba8c5e66eb7d81c9db29b4@fortiche.net>",
    "objet_reponse": "Re: Proposition de collaboration – Le Média Français",
    "echanges": [
     {
@@ -3524,10 +3532,21 @@
      "le": "2026-12-14T19:27+01:00",
      "sens": "envoyé",
      "id": "<179727285742.2410.5879459672793737372@lemediafrancais.fr>"
+    },
+    {
+     "le": "2026-12-14T20:02+01:00",
+     "sens": "reçu",
+     "id": "<f8ad8bc4c36b496df72147309a6eace4@fortiche.net>"
+    },
+    {
+     "le": "2026-12-14T20:02+01:00",
+     "sens": "reçu",
+     "id": "<9c39ed4eccba8c5e66eb7d81c9db29b4@fortiche.net>"
     }
    ],
-   "brouillon": null,
-   "kit_envoye": true
+   "brouillon": "Bonjour Rémi,\n\nMerci pour votre retour rapide.\n\nPour les marques qui n'ont pas de budget communication, je propose une autre formule : une campagne sur nos comptes, payée en parts de votre société plutôt qu'en cash. Vous ne dépensez rien, et nous devenons un partenaire qui a intérêt à votre croissance.\n\nEst-ce que ça pourrait vous intéresser ? Si oui, je vous envoie une courte présentation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "kit_envoye": true,
+   "derniere_reponse": "Je n'avais pas vu le fichier joint. Autant pour moi. Malheureusement je \nn'ai pas de budget pour cela.\nBonne continuation\n\nRémi"
   },
   {
    "id": "2026-12-14-5-196",
@@ -3724,7 +3743,9 @@
   "<65b23a78-1b3b-49bf-a2c5-ec335e66f664@mail.infomaniak.com>",
   "<BESP193MB2865FFF02E5E676154D1EDF3D7502@BESP193MB2865.EURP193.PROD.OUTLOOK.COM>",
   "<5ca077bcb52b0d158878de47435fbd94@grenouillerouge.com>",
-  "<16d5112f56bbad546723fca2d6f68fdd@fortiche.net>"
+  "<16d5112f56bbad546723fca2d6f68fdd@fortiche.net>",
+  "<f8ad8bc4c36b496df72147309a6eace4@fortiche.net>",
+  "<9c39ed4eccba8c5e66eb7d81c9db29b4@fortiche.net>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
