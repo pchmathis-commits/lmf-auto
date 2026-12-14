@@ -1000,7 +1000,7 @@ def generer_du_jour(e, jour=None, apercus=True):
     heures = list(C.HEURES_ENVOI)[deja: C.MAILS_PAR_JOUR]
     quotas = quotas_du_jour()
     debut = time.time()
-    while len(retenus) < objectif and essais < 6 and time.time() - debut < 25 * 60:
+    while len(retenus) < objectif and essais < 12 and time.time() - debut < 34 * 60:
         essais += 1
         try:
             # d'abord les exposants du MIF Expo, jusqu'à la fin de la liste ; ensuite les cibles proposées par Gemini
@@ -1031,7 +1031,7 @@ def generer_du_jour(e, jour=None, apercus=True):
         with ThreadPoolExecutor(max_workers=6) as pool:
             trouves = list(pool.map(trouver_adresse, a_explorer))
         for cible, (adresse, ctx, texte) in zip(a_explorer, trouves):
-            if len(retenus) >= objectif or time.time() - debut > 25 * 60:
+            if len(retenus) >= objectif or time.time() - debut > 34 * 60:
                 break
             fam = cible.get("famille", "tourisme")
             if fam not in ("mif", "heritage", "groupe") and sum(1 for x in retenus if x.get("famille") == fam) >= quotas.get(fam, 0):
