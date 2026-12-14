@@ -734,6 +734,10 @@
   "1547": {
    "contact": "m49528",
    "type": "mail"
+  },
+  "1550": {
+   "contact": "2026-12-14-7-992",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -3555,7 +3559,7 @@
    "email": "contact@grenouillerouge.com",
    "contexte_adresse": "de vie… » Laurence d'A. , avis Google ★★★★★ « (…) des sacs personnalisables de grande qualité et uniques ! L'accueil y est chaleureux (…) » Virginie D. , avis Google ★★★★★ 5/5 · 19 avis Google · Lire les avis → Grenouille Rouge Votre singularité, notre savoir-faire. Atelier à Grémonville, Normandie contact@grenouillerouge.com Instagram @grenouille.rouge Livraison et retours Conditions générales de",
    "cree_le": "2026-12-13T21:19+01:00",
-   "statut": "envoyé",
+   "statut": "répondu",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons repéré votre marque parmi les exposants du MIF Expo.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public dynamique correspond aux personnes qui cherchent des objets personnalisés et de qualité pour leur quotidien ou pour offrir.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi présenter votre savoir-faire artisanal et votre atelier normand.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3563,7 +3567,18 @@
    "repondre_a": "contact@grenouillerouge.com",
    "jeton": "06c005e3ddc5",
    "message_id": "<179725376694.2216.6590394178236338066@lemediafrancais.fr>",
-   "envoye_le": "2026-12-14T14:09+01:00"
+   "envoye_le": "2026-12-14T14:09+01:00",
+   "reponse_id": "<5ca077bcb52b0d158878de47435fbd94@grenouillerouge.com>",
+   "objet_reponse": "Re: Proposition de collaboration – Le Média Français",
+   "derniere_reponse": "",
+   "echanges": [
+    {
+     "le": "2026-12-14T14:22+01:00",
+     "sens": "reçu",
+     "id": "<5ca077bcb52b0d158878de47435fbd94@grenouillerouge.com>"
+    }
+   ],
+   "brouillon": "Bonjour,\n\nJe me permets de relancer suite à mon message précédent concernant un partenariat avec Le Média Français.\n\nSeriez-vous disponible pour un échange téléphonique en début de semaine prochaine, après 18 h ?\n\nBien cordialement,\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-14-8-633",
@@ -3684,7 +3699,8 @@
   "<4jlVCS01V3z46d3@mo540.mail-out.ovh.net>",
   "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>",
   "<65b23a78-1b3b-49bf-a2c5-ec335e66f664@mail.infomaniak.com>",
-  "<BESP193MB2865FFF02E5E676154D1EDF3D7502@BESP193MB2865.EURP193.PROD.OUTLOOK.COM>"
+  "<BESP193MB2865FFF02E5E676154D1EDF3D7502@BESP193MB2865.EURP193.PROD.OUTLOOK.COM>",
+  "<5ca077bcb52b0d158878de47435fbd94@grenouillerouge.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
