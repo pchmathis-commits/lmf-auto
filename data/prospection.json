@@ -738,6 +738,10 @@
   "1550": {
    "contact": "2026-12-14-7-992",
    "type": "reponse"
+  },
+  "1553": {
+   "contact": "2026-12-14-4-711",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -3499,7 +3503,7 @@
    "email": "contact@fortiche.net",
    "contexte_adresse": "las (Marseille, France) Les artistes Nadine Redlich (Düsseldorf, Allemagne) Les artistes Anne Zeum (Landerneau, France) Voir tous les artistes Fabriqué en France Coton 100% biologique Démarche responsable Prix juste Livraison rapide T-shirts artistiques, fabriqués en France À propos Angers (France) contact@fortiche.net Presse et + Boutique Mon compte Guide des tailles Livraison Menu La marque Les ",
    "cree_le": "2026-12-13T21:18+01:00",
-   "statut": "envoyé",
+   "statut": "répondu",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons découvert Fortiche dans la liste des exposants du MIF Expo 2026. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune recherche des produits fabriqués en France comme vos t-shirts artistiques.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, accompagnées d'un lien ou d'un code promo, selon un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3507,7 +3511,18 @@
    "repondre_a": "contact@fortiche.net",
    "jeton": "da7cdf7402ec",
    "message_id": "<179724245154.2525.13620648535294341914@lemediafrancais.fr>",
-   "envoye_le": "2026-12-14T11:00+01:00"
+   "envoye_le": "2026-12-14T11:00+01:00",
+   "reponse_id": "<16d5112f56bbad546723fca2d6f68fdd@fortiche.net>",
+   "objet_reponse": "Re: Proposition de collaboration – Le Média Français",
+   "derniere_reponse": "Bonsoir,\n\nMerci pour votre message.\n\nJe ne comprends pas trop en quoi consisterait le partenariat ? Sachant \nque sur votre instagram, je ne vois pas de produit mis en avant ? Mais \ndes sujets d'histoire. Pouvez-vous m'en dire plus ? Je ne suis pas \ndisponible par téléphone actuellement mais nous pouvons échanger par \nmail.\n\nCordialement\n\nRémi\nFortiche",
+   "echanges": [
+    {
+     "le": "2026-12-14T19:02+01:00",
+     "sens": "reçu",
+     "id": "<16d5112f56bbad546723fca2d6f68fdd@fortiche.net>"
+    }
+   ],
+   "brouillon": "Bonjour Rémi,\n\nNous intégrons votre marque sous forme de storytelling culturel ou historique : nous racontons l'histoire d'un symbole, d'un événement ou d'un savoir-faire en lien avec vos créations, puis présentons vos t-shirts comme la continuité moderne de cet héritage.\n\nConcrètement, nous concevons un carrousel éducatif sur mesure, validé ensemble avant publication, relayé en story avec un lien vers votre boutique, puis diffusé sur TikTok et Threads. C'est ce format narratif qui engage notre audience jeune.\n\nJe vous joins notre media kit détaillant nos formats et nos chiffres.\n\nQuel modèle de t-shirt ou quel symbole souhaiteriez-vous mettre en avant en priorité ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-14-5-196",
@@ -3703,7 +3718,8 @@
   "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>",
   "<65b23a78-1b3b-49bf-a2c5-ec335e66f664@mail.infomaniak.com>",
   "<BESP193MB2865FFF02E5E676154D1EDF3D7502@BESP193MB2865.EURP193.PROD.OUTLOOK.COM>",
-  "<5ca077bcb52b0d158878de47435fbd94@grenouillerouge.com>"
+  "<5ca077bcb52b0d158878de47435fbd94@grenouillerouge.com>",
+  "<16d5112f56bbad546723fca2d6f68fdd@fortiche.net>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
