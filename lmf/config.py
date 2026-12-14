@@ -108,8 +108,8 @@ PARIS_COLLAB_JOURS = [2]          # mercredi : le post Paris est publié en coll
 
 # --- Prospection (mails de partenariat) -----------------------------------
 PROSPECTION_ACTIVE = True
-MAILS_PAR_JOUR = 10                       # du lundi au vendredi → 50 par semaine (semaine Made in France, 08/12)
-HEURES_ENVOI = ["09:15", "09:45", "10:15", "10:45", "11:15", "11:45", "13:45", "14:15", "14:45", "15:15"]  # partent au passage suivant de l'horloge
+MAILS_PAR_JOUR = 20                       # du lundi au vendredi → 100 par semaine (14/12)
+HEURES_ENVOI = ["09:05", "09:20", "09:35", "09:50", "10:05", "10:20", "10:35", "10:50", "11:05", "11:20", "11:35", "11:50", "13:50", "14:05", "14:20", "14:35", "14:50", "15:05", "15:20", "15:35"]  # partent au passage suivant de l'horloge
 RELANCE_APRES_JOURS = 7                   # une seule relance si pas de réponse
 EXPEDITEUR_NOM = "Mathis Pouchol – Le Média Français"
 SIGNATURE = """Mathis Pouchol
