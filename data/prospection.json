@@ -838,6 +838,54 @@
   "1597": {
    "contact": "2026-12-15-20-171",
    "type": "reponse"
+  },
+  "1637": {
+   "contact": "2026-12-16-1-363",
+   "type": "apercu"
+  },
+  "1638": {
+   "contact": "2026-12-16-2-254",
+   "type": "apercu"
+  },
+  "1639": {
+   "contact": "2026-12-16-3-598",
+   "type": "apercu"
+  },
+  "1640": {
+   "contact": "2026-12-16-4-904",
+   "type": "apercu"
+  },
+  "1641": {
+   "contact": "2026-12-16-5-238",
+   "type": "apercu"
+  },
+  "1642": {
+   "contact": "2026-12-16-6-703",
+   "type": "apercu"
+  },
+  "1643": {
+   "contact": "2026-12-16-7-304",
+   "type": "apercu"
+  },
+  "1644": {
+   "contact": "2026-12-16-8-508",
+   "type": "apercu"
+  },
+  "1645": {
+   "contact": "2026-12-16-9-253",
+   "type": "apercu"
+  },
+  "1646": {
+   "contact": "2026-12-16-10-226",
+   "type": "apercu"
+  },
+  "1647": {
+   "contact": "2026-12-16-11-476",
+   "type": "apercu"
+  },
+  "1648": {
+   "contact": "2026-12-16-12-489",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -867,7 +915,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "contacts": [
   {
@@ -4243,6 +4292,258 @@
    ],
    "brouillon": null,
    "kit_envoye": true
+  },
+  {
+   "id": "2026-12-16-1-363",
+   "organisation": "Office de Tourisme de Rocamadour",
+   "type": "office de tourisme d'une petite ou moyenne ville française",
+   "site": "https://www.vallee-dordogne.com",
+   "idee": "Cité médiévale spectaculaire accrochée à sa falaise et haut lieu de pèlerinage depuis le Moyen Âge.",
+   "famille": "territoire",
+   "email": "t.sauzet@vallee-dordogne.com",
+   "population": 600,
+   "commune": "Rocamadour",
+   "contexte_adresse": " Turin Photothèque (nouvel onglet) Montgolfiades de Rocamadour © Montgolfiades de Rocamadour | Cyril Novello Grands rendez-vous Votre interlocuteur Pour un accès privilégié à la Vallée de la Dordogne Thomas Sauzet 1 Modified (moyen) © Thomas Sauzet 1 Modified (moyen) Thomas Sauzet Attaché de Presse t.sauzet@vallee-dordogne.com – 07 56 25 00 35 Suivez-nous #valleedeladordogne Vallée de la Dordogne ",
+   "contexte": "Vallée de la Dordogne Tourisme : guide officiel Aller au contenu principal Espace presse Groupes Espace pro Contact Blog fr La Vallée de la Dordogne La Vallée de la Dordogne Découvrir La Vallée de la Dordogne, destination UNESCO Musées, spectacles, visites et excursions ! Histoire et Préhistoire Les châteaux en Vallée de la Dordogne Les jardins en Vallée de la Dordogne Visites guidées Chemins de Saint-Jacques de Compostelle Les 4 saisons en Vallée de la Dordogne Activités Balades et randonnées Balades et séjours à vélo Activités Sports et loisirs en Vallée de la Dordogne Tèrra Aventura Pêche Gastronomie Producteurs Recettes Nos bonnes adresses gourmandes Canard gras Noix du Périgord AOP Rocamadour AOP Truffe Vins et vignobles Art & artisanat Artisans d'art et savoir-faire Portraits d'artistes Séjours clé en main Idées séjours Micro-aventure en Vallée de la Dordogne Nos idées de road trip en Vallée de la Dordogne Villes et villages Les Plus Beaux Villages de France® Beaulieu-sur-Dordogne Rocamadour Collonges-la-Rouge Martel Sarlat La Dordogne à la falaise de Mirandol © La Dordogne à la falaise de Mirandol | Cyril Novello - Lot Tourisme La Vallée de la Dordogne, un terrain de jeux idyllique ! Un terrain de jeux idyllique Découvrez la Vallée de la Dordogne, un lieu où histoire, nature et culture s’entrelacent. Idéal pour les amateurs d’aventure, de gastronomie ou de détente, chaque recoin de la... Découvrir la Vallée de la Dordogne La Vallée de la Dordogne Des plateaux arides du Causse aux collines boisées de la Xaintrie , découvrez toutes les merveilles de la Vallée de la Dordogne ! Rivière Dordogne © Rivière Dordogne | Mélanie Petit La Vallée de la Dordogne, destination UNESCO Quand l'UNESCO en fait tout un monde ! On ne va pas se mentir, ici, on en prend plein les mirettes ! Entre les falaises qui taquinent le ciel, la nature préservée, la rivière Dordogne qui serpente paisiblement, des... Chateau De Castelnau Bretenoux Vallee De La Dordogne.jpg © Chateau De Castelnau Bretenoux Vallee De La Dordogne.jpg Musées, spectacles, visites et excursions ! Voyager dans des activités ludiques et culturelles pour toute la famille. Découvertes et émerveillement garantis en Vallée de la Dordogne ! Coeur Du Village De Carennac © Cyril Novello Lot Tourisme (1) © Coeur Du Village De Carennac © Cyril Novello Lot Tourisme (1) Histoire et Préhistoire Voyage dans le temps en Vallée de la Dordogne Explorez la Vallée de la Dordogne : grottes préhistoriques, châteaux et villages \n\nEspace presse Office de tourisme Vallée de la Dordogne Espace presse | Vallée de la Dordogne Tourisme – Rocamadour, Padirac, Autoire, Loubressac, Aller au contenu principal Espace presse Groupes Espace pro Contact Blog fr La Vallée de la Dordogne La Vallée de la Dordogne Découvrir La Vallée de la Dordogne, destination UNESCO Musées, spectacles, visites et excursions ! Histoire et Préhistoire Les châteaux en Vallée de la Dordogne Les jardins en Vallée de la Dordogne Visites guidées Chemins de S",
+   "cree_le": "2026-12-15T21:25+01:00",
+   "statut": "planifié",
+   "objet": "Rocamadour : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Monsieur Sauzet,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes correspond aux visiteurs qui cherchent à découvrir le patrimoine et les activités de la Vallée de la Dordogne.\n\nJe souhaite venir découvrir Rocamadour pour présenter son histoire et son patrimoine à notre communauté, à travers des publications et des stories. Je m'intéresse particulièrement à la valorisation du patrimoine français et nous pourrions construire cette initiative ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder la gastronomie locale comme le Rocamadour AOP.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Sauzet",
+   "prevu_le": "2026-12-16T09:12+01:00",
+   "repondre_a": "t.sauzet@vallee-dordogne.com",
+   "jeton": "f4093109c17a"
+  },
+  {
+   "id": "2026-12-16-2-254",
+   "organisation": "Mairie de Dinan",
+   "type": "mairie d'une petite ville ou d'un village de caractère",
+   "site": "https://www.dinan.fr",
+   "idee": "Ville d'art et d'histoire ceinte de près de trois kilomètres de remparts surplombant la Rance.",
+   "famille": "territoire",
+   "email": "i.brehinier@dinan.fr",
+   "population": 14600,
+   "commune": "Dinan",
+   "contexte_adresse": "e) Fait à (Nécessaire) Envoyer Documents utiles Autorisation-de-tournage-demande 73,17 Ko , pdf Autorisation Droit à l’image 76,86 Ko , pdf Contact Responsable Service Vie Institutionnelle et Communication Isabelle BRÉHINIER 22100+Dinan\" target=\"_blank\">21 rue du Marchix 22100 Dinan 02 96 39 22 43 i.brehinier@dinan.fr Sur le même sujet Vie municipale Lire l'article L’histoire à chaque pas Lire l'",
+   "contexte": "Accueil - Ville de Dinan Aller au menu Aller au contenu Aller à la recherche 02 96 39 22 43 Nous écrire Lien vers le compte Facebook Lien vers le compte Linkedin Lien vers la chaîne Youtube Paramètres d'accessibilité Mon compte Menu Ville de Dinan Aller à la recherche Ma Mairie Vivre à Dinan Mes Loisirs Mes démarches Portail Famille Recherche Fermer Vie municipale --> Je participe --> Presse / Tournage Le Maire et l’équipe municipale Services municipaux Conseil municipal Mairie déléguée de Léhon Documents officiels et Délibérations Affichage légal Bulletins municipaux Grands projets Marchés publics Réglement budgétaire et financier Emplois et stages Salles municipales Archives municipales Politique de la Ville Participation citoyenne Je m’installe à Dinan --> Mes enfants --> Jeunes et étudiants Seniors --> Être accompagné --> Me déplacer --> Mon cadre de vie --> Urbanisme --> Immobilier / Foncier Économie, tourisme et emploi --> Carte interactive L’histoire à chaque pas Guide pratique Annuaires En famille à l’Atelier du 5 Bis - centre social Petite Enfance (0 à 3 ans) Enfance (3 à 14 ans) --> Restauration scolaire Accueil de loisirs Accueils périscolaires et temps méridien Écoles Programme de Réussite Éducative Le CCAS Bien chez soi --> L’Isolentomètre et visites à domicile Se loger --> Vie sociale 1 toit 2 générations --> Portage de repas Portail Famille EHPAD --> Résidence Yves Blanchot Le CCAS France services Aides sociales --> Accès aux droits et numérique Aide à domicile --> Logement --> Santé --> Seniors Vacances Handicap Partenaires du service social Aide sociale légale Aide sociale facultative Revenus de solidarité Association Le Connétable Service mandataire, aide à la fonction employeur 1 toit 2 générations Hébergement d’urgence Accès au logement et maintien à domicile Frais de santé Travaux en cours Transports Se déplacer à vélo Stationnement Liste des parkings Disponibilité des parkings Qui fait quoi? Parcs et jardins --> Espaces verts --> Cimetières municipaux – Informations générales --> Éclairage public Réglementation bruits de voisinage Prévention et sécurité --> Signaler un problème Jardin du Val Cocherel Jardin Anglais Jardins de l’Abbaye Jardin de la Grande Vigne Parc des Réhories Plaine des Cordiers La Vallée de l’Argentel Paysages et biodiversité Le plan d’actions Biodiversité La Charte de l’Arbre Fleurissons notre ville Cimetière du Champ Coquède Cimetière du Pré des Jacobins – Léhon Police municipale CLSPD DICRIM Le PLUiH Le PSMV en \n\nNous contacter - Ville de Dinan Aller au menu Aller au contenu Aller à la recherche 02 96 39 22 43 Nous écrire Lien vers le compte Facebook Lien vers le compte Linkedin Lien vers la chaîne Youtube Paramètres d'accessibilité Mon compte Menu Ville de Dinan Aller à la recherche Ma Mairie Vivre à Dinan Mes Loisirs Mes démarches Portail Famille Recherche Fermer Vie municipale --> Je participe --> Presse / Tournage Le Maire et l’équipe municipale Services municipaux Conseil municipal Mairie déléguée",
+   "cree_le": "2026-12-15T21:25+01:00",
+   "statut": "planifié",
+   "objet": "Dinan : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Bréhinier,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes est particulièrement attentif aux idées de sorties culturelles et de séjours patrimoniaux.\n\nJe m'intéresse de près à la valorisation du patrimoine français. Je souhaiterais venir découvrir Dinan et présenter son histoire ainsi que son patrimoine à notre communauté, à travers des publications et des stories, selon un projet à construire ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Bréhinier",
+   "prevu_le": "2026-12-16T09:23+01:00",
+   "repondre_a": "i.brehinier@dinan.fr",
+   "jeton": "eeb9569e292a"
+  },
+  {
+   "id": "2026-12-16-3-598",
+   "organisation": "Office de Tourisme d'Honfleur",
+   "type": "station touristique",
+   "site": "https://www.ot-honfleur.fr",
+   "idee": "Cité maritime historique, berceau de l'impressionnisme avec son Vieux Bassin emblématique.",
+   "famille": "territoire",
+   "email": "j.demore@ot-honfleur.fr",
+   "population": 6700,
+   "commune": "Honfleur",
+   "contexte_adresse": "",
+   "contexte": "Tourisme en Terre d’Estuaire : Honfleur et sa destination authentique et naturelle Aller au contenu Êtes-vous au bon endroit ? La langue de votre navigateur semble être différente de la langue du site que vous consultez. Afin de vous offrir la meilleure expérience possible, nous vous invitons à sélectionner la langue dans laquelle vous souhaitez consulter notre site. Nederlands English Français Deutsch Italiano 日本語 한국어 Español Afficher la barre de navigation du mode éco Cacher la barre de navigation du mode éco Déjà 1.58 kg de CO2 économisé grâce à l'éco-mode sur ce site. Vous voulez faire un effort pour notre planète ? En savoir plus Activer l'éco-mode (recharge la page) Menu Professionnels Groupes Séminaires Croisière Presse Partenaires Office de Tourisme de Honfleur Agenda Météo Marées Nous contacter Mes favoris 0 Je recherche FR Menu Honfleur Voir plus Autour de Honfleur Voir plus Moments à vivre Voir plus Préparez votre séjour Voir plus Événements Voir plus Précedent Honfleur Idées week-ends à Honfleur et son territoire Incontournables à Honfleur Visiter Honfleur Les marchés de Honfleur Encore + Précedent Autour de Honfleur Le patrimoine remarquable Beuzeville Le Pont de Normandie Randonnées Faire du vélo Encore + Précedent Moments à vivre Expériences à vivre Vivez nos 4 saisons En famille En amoureux En camping-car Encore + Précedent Préparez votre séjour Comment venir ? Hébergements Restaurants Loisirs Pratique Encore + Précedent Événements Tous les temps forts Temps forts à Honfleur Agenda Annoncez votre événement Encore + Marchés de Noël Honfleur, terre de savoir-faire Séjour nature et estuaire autour de Honfleur Idées bien-être à Honfleur et en Normandie Vélos routes du territoire J’habite ici Parkings Idées week-ends à Honfleur et son territoire S’abonner à la newsletter FAQ Je suis sur place J’habite ici Je prépare mon séjour Professionnels Groupes Séminaires Croisière Presse Partenaires Agenda Météo Marées Nous contacter Mes favoris 0 TTW Production_OT Honfleur Savoir-faire honfleurais En savoir plus Bénédicte Jouatel L'hiver à Honfleur Tous nos conseils Vieux Bassin à Noël Camille Plichard (Re)découvrir Honfleur hors-saison A l’automne Hôtel Le Cheval Blanc Dormir face au port Petit-déj avec vue Je veux y aller ! Hôtel du Cheval Blanc eyes of gd_Calvados Attractivité Nos idées week-end à Honfleur Trouver mon week-end Vieux Bassin Billetterie 0 % Nos essentiels 01 Honfleur et son vieux bassin 02 Beuzeville et ses vitraux 03 La plage du Butin 0\n\nEspace Presse - Office de Tourisme de Honfleur Aller au contenu Êtes-vous au bon endroit ? La langue de votre navigateur semble être différente de la langue du site que vous consultez. Afin de vous offrir la meilleure expérience possible, nous vous invitons à sélectionner la langue dans laquelle vous souhaitez consulter notre site. Nederlands English Français Deutsch Italiano 日本語 한국어 Español Afficher la barre de navigation du mode éco Cacher la barre de navigation du mode éco Déjà 1.58 kg de C",
+   "cree_le": "2026-12-15T21:26+01:00",
+   "statut": "planifié",
+   "objet": "Office de Tourisme d'Honfleur : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes actifs français correspond tout à fait aux visiteurs qui cherchent des idées de week-ends, de séjours nature ou de découvertes culturelles dans votre région.\n\nNous aimerions proposer un partenariat à l'Office de Tourisme d'Honfleur : venir sur place pour réaliser des publications et des stories dédiées sur nos trois réseaux, afin de faire découvrir votre destination et votre territoire à nos abonnés.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder le patrimoine ou le savoir-faire local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T09:43+01:00",
+   "repondre_a": "j.demore@ot-honfleur.fr",
+   "jeton": "61dcb6936812"
+  },
+  {
+   "id": "2026-12-16-4-904",
+   "organisation": "Office de Tourisme d'Uzès",
+   "type": "office de tourisme d'une petite ou moyenne ville française",
+   "site": "https://www.uzes-pontdugard.com",
+   "idee": "Premier duché de France conservant un centre ancien remarquablement préservé aux ruelles de la Renaissance.",
+   "famille": "territoire",
+   "email": "info@uzes-pontdugard.com",
+   "population": 8400,
+   "commune": "Uzès",
+   "contexte_adresse": "",
+   "contexte": "Destination Pays d'Uzès Pont du Gard Aller au contenu Êtes-vous au bon endroit ? La langue de votre navigateur semble être différente de la langue du site que vous consultez. Afin de vous offrir la meilleure expérience possible, nous vous invitons à sélectionner la langue dans laquelle vous souhaitez consulter notre site. Dutch English French German Italian Spanish Afficher la barre de navigation du mode éco Cacher la barre de navigation du mode éco Déjà 296 g de CO2 économisé grâce à l'éco-mode sur ce site. Vous voulez faire un effort pour notre planète ? En savoir plus Activer l'éco-mode (recharge la page) Uzes Pont Du Gard Tourisme & Handicap Tourisme Durable Je recherche Nous contacter FR menu Incontournables Voir plus Précedent Incontournables Fermer Uzès, Ville d’art et d’histoire Le Pont du Gard, monument UNESCO Les Gorges du Gardon, Réserve de biosphère Les villages à découvrir Destination Voir plus Précedent Destination Fermer Nature Responsable Plein air Gourmande Famille Le Gard, le Sud Agenda Voir plus Précedent Agenda Fermer Tous les évènements Agenda des familles Billetterie Les temps forts Les marchés Visites & balades Expositions Carnet d’adresses Voir plus Précedent Carnet d’adresses Fermer Hébergements Restaurants Activités & loisirs Produits locaux Artisanat, Art & Déco Commerces & services Labellisés Accueil Vélo Les acteurs du tourisme durable Vivez l’essentiel, le MAG' Bienvenue dans le magazine de la Destination UP ! Vivez l’essentiel, le MAG' Vivez l’essentiel, le MAG' Le Pass UP Essentiel FAQ INFOS PRATIQUES INFOS TRANSPORT TOURISME ET HANDICAP BROCHURES Groupes Affaires & CSE Billetterie DPUPG_W2P ©Justine_Hern_Bobinemagazine Vivez l’essentiel L’essentiel Le Pays d’Uzès Pont du Gard, une destination à vivre, toute l'année. Entre patrimoine d'exception, villages de caractère, nature préservée et art de vivre… Laissez-vous inspirer par toutes ses facettes. Tout l'essentiel Les Gorges du Gardon, Réserve de biosphère Uzès, Ville d’art et d’histoire Le Pont du Gard, monument UNESCO Nos villages Le Mag ! Bienvenue dans le Mag de la destination. L'équipe de l'office de tourisme vous livre ses conseils, bons plans et découvertes ! LES INSPIRATIONS DU MAG DECOUVRIR LA DESTINATION Animations et marchés de Noël en Pays d’Uzès Pont du Gard Animations et marchés de Noël en Pays d’Uzès Pont du Gard Le Pays d’Uzès Pont du Gard à vélo : les itinéraires à tester ! Le Pays d’Uzès Pont du Gard à vélo : les itinéraires à tester ! Les Céramiques de Lu\n\nNous contacter - Uzes Pont Du Gard Aller au contenu Êtes-vous au bon endroit ? La langue de votre navigateur semble être différente de la langue du site que vous consultez. Afin de vous offrir la meilleure expérience possible, nous vous invitons à sélectionner la langue dans laquelle vous souhaitez consulter notre site. Dutch English French German Italian Spanish Afficher la barre de navigation du mode éco Cacher la barre de navigation du mode éco Déjà 296 g de CO2 économisé grâce à l'éco-mode",
+   "cree_le": "2026-12-15T21:27+01:00",
+   "statut": "planifié",
+   "objet": "Uzès : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes correspond à des visiteurs potentiels pour votre destination.\n\nParticulièrement attaché au patrimoine français, je souhaiterais proposer une collaboration pour faire découvrir le Pays d'Uzès et le Pont du Gard à notre communauté. Nous pourrions construire ensemble un projet sur mesure pour présenter votre territoire, son histoire et son art de vivre.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T09:52+01:00",
+   "repondre_a": "info@uzes-pontdugard.com",
+   "jeton": "64ac85e05691"
+  },
+  {
+   "id": "2026-12-16-5-238",
+   "organisation": "Office de Tourisme de La Bourboule",
+   "type": "station touristique",
+   "site": "https://www.sancy.com",
+   "idee": "Station thermale emblématique du XIXe siècle nichée au cœur des volcans d'Auvergne.",
+   "famille": "territoire",
+   "email": "presse@sancy.com",
+   "population": 1750,
+   "commune": "La Bourboule",
+   "contexte_adresse": "cy se tient à votre disposition pour toute information complémentaire, mise en relation avec les professionnels du territoire, visuels, etc.... N'hésitez pas à nous contacter pour programmer vos prochains reportages sur notre territoire et pour toute aide logistique. Contact Presse : Sophie Martins presse@sancy.com 06 73 67 19 03 Suivez-nous sur les réseaux sociaux avec le #Sancy ! Dossiers et com",
+   "contexte": "Sancy.com : Office de tourisme du Sancy en Auvergne Aller au contenu principal Aller au menu Aller au pied de page Menu Fermer le menu Boutique En direct Le blog Découvrir Menu principal Fermer le menu Les incontournables Toutes les communes Présentation du massif du Sancy Panoramas et sites naturels Patrimoine et architecture Top 10 des plus beaux panoramas 12 mois, 12 activités à vivre dans le Sancy Inspirations / Le blog du Sancy Nos suggestions Le Sancy version neige 1 semaine en hiver dans le Sancy En famille dans le Sancy Le Sancy, engagé pour un tourisme plus durable A voir, à faire Menu principal Fermer le menu Balades et Randonnées Activités pleine nature Activités neige Loisirs en intérieur Lieux de visite Tous les sports et loisirs À voir, à faire avec mon chien Tous les parcours de l'application Mhikes Nos suggestions Les visites guidées Les itinéraires de randonnée Visites et Activités en famille Le ski de descente Se régaler Menu principal Fermer le menu Restaurants Top des spécialités auvergnates Les producteurs Les boutiques de produits régionaux Les marchés locaux Prendre un verre et grignoter Nos suggestions Les menus pour vos fêtes Manger une truffade Restaurants en famille Les produits \"Caractère Sancy\" Agenda Menu principal Fermer le menu Par date Que faire aujourd'hui ? Que faire cette semaine ? Que faire ce week-end ? Tout l'agenda Par thème Les marchés Les cinémas Sortir en soirée En famille Les expositions Les sorties avec un guide Top 10 des événements de l'année Les grands rendez-vous sportifs À la une Animations de Noël Festi'Soupes Hébergement Menu principal Fermer le menu Hébergements Hôtels Gîtes et locations de vacances Chambres d'hôtes Campings Aires de camping-cars Villages vacances Résidences de tourisme, d'appartements et villages de gîtes Gîtes d'étape, auberges de jeunesse et auberges collectives Hébergements en groupe Agences de location Tous les hébergements Bons plans et promos Famille Plus Adaptés Avec un chien Rando Accueil Éco-engagés Pratique Menu principal Fermer le menu L'office de tourisme Les services de l'office de tourisme Téléchargez nos brochures Téléchargez nos brochures Famille Téléchargez nos balades hivernales Téléchargez les plans de pistes de ski et raquettes Boutique et billetterie Nous contacter Commerces et services Les magasins alimentaires et producteurs Les boutiques Les loueurs de matériel de montagne, ski Les services de transports et automobiles Les services pratiques Les transactions immo\n\nOffice de Tourisme du Sancy, Office de Tourisme d'Auvergne, tourisme dans le Massif Central Aller au contenu principal Aller au menu Aller au pied de page Menu Fermer le menu Boutique En direct Le blog Découvrir Menu principal Fermer le menu Les incontournables Toutes les communes Présentation du massif du Sancy Panoramas et sites naturels Patrimoine et architecture Top 10 des plus beaux panoramas 12 mois, 12 activités à vivre dans le Sancy Inspirations / Le blog du Sancy Nos suggestions Le Sa",
+   "cree_le": "2026-12-15T21:27+01:00",
+   "statut": "planifié",
+   "objet": "Office de Tourisme de La Bourboule : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Martins,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune correspond aux familles et aux amateurs d'activités en pleine nature qui fréquentent votre station.\n\nJe souhaiterais vous proposer un partenariat : venir à La Bourboule pour réaliser des publications et des stories dédiées sur nos trois réseaux, afin de faire découvrir votre destination à nos abonnés. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Martins",
+   "prevu_le": "2026-12-16T10:15+01:00",
+   "repondre_a": "presse@sancy.com",
+   "jeton": "5104183ade09"
+  },
+  {
+   "id": "2026-12-16-6-703",
+   "organisation": "Office de Tourisme de Bonifacio",
+   "type": "station touristique",
+   "site": "https://www.bonifacio.fr",
+   "idee": "Capitale pittoresque de la Corse perchée sur d'impressionnantes falaises calcaires au passé génois.",
+   "famille": "territoire",
+   "email": "com@bonifacio.fr",
+   "population": 3100,
+   "commune": "Bonifacio",
+   "contexte_adresse": "non mentionnée ici, est formellement interdite et pourra faire l’objet de poursuites pour contrefaçon (articles L.335-2 et suivants du Code de la Propriété Intellectuelle). Pour toute demande d’utilisation, de reproduction ou d’autorisation spécifique, merci de nous contacter à l’adresse suivante : com@bonifacio.fr. Protection des données personnelles – RGPD / Informatique et Libertés L’Office Mun",
+   "contexte": "Office Municipal de Tourisme de Bonifacio Aller au contenu principal Réserver --° Voir les favoris Recherche fr Menu Office de Tourisme de Bonifacio Découvrir Vue de la haute-ville depuis le belvédère du Torrione à Bonifacio © Vue de la haute-ville depuis le belvédère du Torrione à Bonifacio Bonifacio, ville d'Art et d'Histoire Citadelle Goulet Falaises Nature Vue Aerienne Bonifacio © Citadelle Goulet Falaises Nature Vue Aerienne Bonifacio Bonifacio, grandeur nature Rencontre Potager Permaculture Potager En Herbes Bonifacio © Rencontre Potager Permaculture Potager En Herbes Bonifacio Bonifacio, destination à vivre toute l'année Experience Decouverte Potager Permaculture Bonifacio © Experience Decouverte Potager Permaculture Bonifacio Bonifacio, terre d’expériences Focus sur la façade du Bastion de l'Etendard à Bonifacio © Focus sur la façade du Bastion de l'Etendard à Bonifacio Tous les incontournables À voir / à faire Vue Ensemble Quartier Pisan Bonifacio © Vue Ensemble Quartier Pisan Bonifacio Culture et patrimoine à Bonifacio Couple baladant à pied sur le sentier du Campu Rumanilu à Bonifacio © Couple baladant à pied sur le sentier du Campu Rumanilu à Bonifacio Balades et découvertes Balade Femme Dos Plage Paragan Bonifacio © Balade Femme Dos Plage Paragan Bonifacio Bonifacio, à chacun sa plage Activites A Bonifacio © Activites A Bonifacio Activités à Bonifacio Feu Artifice Bonifacio © Feu Artifice Bonifacio Agenda Jeune Femme Chapeau Shopping Bonifacio © Jeune Femme Chapeau Shopping Bonifacio Shopping à Bonifacio Poignet Main Service Bonifacio © Poignet Main Service Bonifacio Services sur place Séjourner DCIM101MEDIADJI_0875.JPG © DCIM101MEDIADJI_0875.JPG Venir en Corse et se déplacer à Bonifacio Corse-du-Sud (2a) Extrème Sud, Bonifacio // France, Corse-du-Sud (2a) Extrème Sud, Bonifacio © Corse-du-Sud (2a) Extrème Sud, Bonifacio // France, Corse-du-Sud (2a) Extrème Sud, Bonifacio Idées séjours à Bonifacio Hebergements A Bonifacio © Hebergements A Bonifacio Hébergements dégustation dans une épicerie de terroir à Bonifacio © dégustation dans une épicerie de terroir à Bonifacio Manger et boire un verre Bonifacio accessible Bonifacio engagé Autour de Bonifacio Couple Paysage Randonnee Ospedale Sud Corse © Couple Paysage Randonnee Ospedale Sud Corse Les plus belles randonnées du Sud Corse et de l’Alta Rocca Plage Santa Giulia Vue Aerienne Porto Vecchio Sud Corse © Plage Santa Giulia Vue Aerienne Porto Vecchio Sud Corse Les plus belles plages du Sud Corse A\n\nVenir en Corse et se déplacer à Bonifacio | Office de Tourisme de Bonifacio Aller au contenu principal Réserver --° Voir les favoris Recherche fr Menu Office de Tourisme de Bonifacio Découvrir Vue de la haute-ville depuis le belvédère du Torrione à Bonifacio © Vue de la haute-ville depuis le belvédère du Torrione à Bonifacio Bonifacio, ville d'Art et d'Histoire Citadelle Goulet Falaises Nature Vue Aerienne Bonifacio © Citadelle Goulet Falaises Nature Vue Aerienne Bonifacio Bonifacio, grandeur ",
+   "cree_le": "2026-12-15T21:27+01:00",
+   "statut": "planifié",
+   "objet": "Office de Tourisme de Bonifacio : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et actif correspond aux visiteurs qui recherchent des activités, des balades et des séjours culturels tout au long de l'année.\n\nJe vous propose un partenariat : venir sur place afin de réaliser des publications et des stories dédiées, relayées sur nos trois réseaux, pour faire découvrir votre destination à notre public.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de la citadelle ou le patrimoine local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T10:27+01:00",
+   "repondre_a": "com@bonifacio.fr",
+   "jeton": "dad6149ab0aa"
+  },
+  {
+   "id": "2026-12-16-7-304",
+   "organisation": "Office de Tourisme de Salins-les-Bains",
+   "type": "station touristique",
+   "site": "https://www.salins-les-bains.com",
+   "idee": "Station thermale historique dont la Grande Saline témoigne de 1200 ans d'exploitation du sel.",
+   "famille": "territoire",
+   "email": "contact@salins-les-bains.com",
+   "population": 2500,
+   "commune": "Salins-les-Bains",
+   "contexte_adresse": "",
+   "contexte": "Salins-les-bains Aller au contenu Salins-les-bains Tourisme & économie dans le Jura et le Doubs Accueil Tourisme Activités Randonnées Belvédères Les entreprises autour de Salins-les-Bains Blog Contact Menu Accueil Tourisme Activités Randonnées Belvédères Les entreprises autour de Salins-les-Bains Blog Contact Salins-les-bains Tourisme & économie dans le Jura et le Doubs Nichée au cœur du Jura, Salins-les-Bains marie depuis des siècles la beauté brute de ses paysages et le savoir-faire patient de ceux qui l'habitent. Ici, une source salée jaillie des profondeurs est devenue patrimoine mondial ; une forêt est devenue sentier ; une colline est devenue point de vue. Venez découvrir ce territoire où chaque promenade raconte une histoire. 01 Randonnées 02 Activités 03 Prenez de la hauteur 04 Les entreprises du territoire 01 Randonnées Entre sous-bois ombragés et sentiers dégagés, le territoire de Salins-les-Bains offre des itinéraires pour tous les niveaux. Que vous cherchiez une balade familiale d'une heure ou une randonnée plus sportive, la nature jurassienne vous accompagne à chaque pas. Randonnées 02 Activités Vélo, VTT, balades en famille ou sorties sportives : le territoire se vit aussi activement. Salins-les-Bains est un point de départ idéal pour explorer le Jura autrement, entre effort et détente. Activités 03 Prenez de la hauteur Aux quatre coins du territoire, les points de vue dominent la vallée et dévoilent Salins-les-Bains et ses environs dans leur ensemble : toits en tuiles, forêts à perte de vue, et la douce lumière du Jura qui change au fil des saisons. Des moments suspendus, à quelques minutes seulement du centre-ville. Prenez de la hauteur 04 Les entreprises du territoire Au-delà de Salins-les-Bains, c'est tout un bassin économique qui rayonne dans un rayon de 30 km : artisans, commerçants et entreprises locales font vivre la région au quotidien. Découvrez ce tissu économique de proximité et les acteurs qui façonnent le dynamisme du territoire. Les entreprises du territoire Salins-les-bains Tourisme & économie dans le Jura et le Doubs salins-les-bains.com est un site proposant plusieurs articles de sujets génériques et n’a pas vocation à représenter de manière officielle la ville de Salins-les-bains. © 2026 salins-les-bains.com Mentions légales\n\nContact – Salins-les-bains Aller au contenu Salins-les-bains Tourisme & économie dans le Jura et le Doubs Accueil Tourisme Activités Randonnées Belvédères Les entreprises autour de Salins-les-Bains Blog Contact Menu Accueil Tourisme Activités Randonnées Belvédères Les entreprises autour de Salins-les-Bains Blog Contact Contact Salins-les-bains Tourisme & économie dans le Jura et le Doubs salins-les-bains.com est un site proposant plusieurs articles de sujets génériques et n’a pas vocation à représenter de manière officielle la ville de Salins-les-bains. © 2026 salins-les-bains.com Mentions légales\n\nMentions légales – Salins-les-bains Aller au contenu Salins-les-bains Tourisme & économie dans ",
+   "cree_le": "2026-12-15T21:29+01:00",
+   "statut": "planifié",
+   "objet": "Office de Tourisme de Salins-les-Bains : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et actif correspond aux visiteurs recherchant des activités en nature et des balades locales dans votre région.\n\nJe vous propose un partenariat comprenant un séjour sur place afin de réaliser des publications et des stories dédiées sur nos trois réseaux pour faire découvrir votre territoire à nos abonnés.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de vos sources salées ou le patrimoine local.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T10:43+01:00",
+   "repondre_a": "contact@salins-les-bains.com",
+   "jeton": "3fc9111249ca"
+  },
+  {
+   "id": "2026-12-16-8-508",
+   "organisation": "Office de Tourisme de Dinard",
+   "type": "station touristique",
+   "site": "https://www.dinardemeraudetourisme.com",
+   "idee": "Station balnéaire historique du XIXe siècle célèbre pour ses villas Belle Époque.",
+   "famille": "territoire",
+   "email": "info@dinardemeraudetourisme.com",
+   "population": 10258,
+   "commune": "Dinard",
+   "contexte_adresse": "inente et à jour. Accéder fr de en Accueil > Mentions légales Mentions légales Ce site n’est pas exhaustif, il regroupe l’ensemble des partenaires de l’Office de Tourisme Intercommunal DINARD CÔTE D’ÉMERAUDE TOURISME. Éditeur du site DINARD CÔTE D’ÉMERAUDE TOURISME 2, Boulevard Féart 35800 – DINARD info@dinardemeraudetourisme.com Tél.: 02 99 46 88 30 ASSOCIATION LOI 1901 – SIREN : 777 672 197 N° i",
+   "contexte": "Que faire à Dinard Côte d’Émeraude ? Plages et événements Navigation rapide Aller en haut de page Aller au contenu principal Aller en bas de page Rechercher sur le site Boutique Boutique Billetterie Billetterie Webcam Webcams Favoris Accessibilité fr de en Rechercher À voir/ à faire Manger/Dormir Pratique Agenda Nos idées cadeaux 100 % Côte d’Émeraude Glissez un peu de Côte d’Émeraude sous le sapin ! Gourmandises, créations artisanales, cadeaux originaux ou expériences à partager… Découvrez notre sélection d’idées cadeaux 100% locales pour faire plaisir à vos proches tout en soutenant les savoir-faire et commerces de notre territoire ! Découvrir notre sélection. Suivez-nous : 8 paradis d’Émeraude ! Dinard La Richardais Lancieux Le Minihic-sur-Rance Pleurtuit Saint Lunaire Saint-Briac-sur-Mer Tréméreuc Les activités Activités nautiques Excursions Activités sportives Activités nature Les plages Randonnées Shopping Circuits vélos Culture et loisirs Sortir Bien-être Stages Explorer Pour Noël, offrez-vous la Côte d'Émeraude Les incontournables Première visite Terre de Nautisme Que faire quand il pleut ? Goûter aux saveurs locales Vacances à vélo ! Découvrir la Traversée Bretonne Où manger ? Restaurants Tables gastronomiques Pause gourmande Sur le pouce Marchés et saveurs Shopping gourmand Ateliers culinaires Où dormir ? Hôtels Chambres d’hôtes Gîtes Campings Hébergements collectifs Locations de vacances Résidences de tourisme Aires de camping-car Agences immobilières et conciergeries Les adresses qui font rêver ! Les demeures d’exception Les hébergements clef verte Nos adresses pour bruncher ! Se déplacer Comment venir Transports en commun Taxis et VTC Stationner Bornes de recharge pour véhicules électriques Services Notre office Urgences et santé sur la Côte d’Émeraude Accessibilité Services Artisans Organiser un événement Tourisme durable Voyager avec sens Itinéraire sans voiture Explorer sans exploiter ! Groupes et Affaires La Côte d’Emeraude regorge d’idées et d’activités pour votre groupe ou vos collaborateurs. Découvrir Espace Pro Un tableau de bord pour vous fournir toutes les ressources essentielles. Se connecter Espace presse Conçu pour faciliter votre accès à l’information la plus pertinente et à jour. Accéder Billetterie Webcams Favoris À voir/ à faire 8 paradis d’Émeraude ! Dinard La Richardais Lancieux Le Minihic-sur-Rance Pleurtuit Saint Lunaire Saint-Briac-sur-Mer Tréméreuc Les activités Activités nautiques Excursions Activités sportives Activité\n\nEspace Presse - Dinard Émeraude Tourisme Navigation rapide Aller en haut de page Aller au contenu principal Aller en bas de page Rechercher sur le site Boutique Boutique Billetterie Billetterie Webcam Webcams Favoris Accessibilité fr de en Rechercher À voir/ à faire Manger/Dormir Pratique Agenda Nos idées cadeaux 100 % Côte d’Émeraude Glissez un peu de Côte d’Émeraude sous le sapin ! Gourmandises, créations artisanales, cadeaux originaux ou expériences à partager… Découvrez notre sélection d’i",
+   "cree_le": "2026-12-15T21:34+01:00",
+   "statut": "planifié",
+   "objet": "Office de Tourisme de Dinard : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public dynamique recherche activement des idées de séjours, d'activités nautiques et de découvertes culturelles en France.\n\nNous aimerions collaborer avec vous afin de venir sur place réaliser des publications et des stories dédiées sur nos trois réseaux pour faire découvrir votre territoire à nos abonnés. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder le savoir-faire local ou le patrimoine de la Côte d'Émeraude.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T10:59+01:00",
+   "repondre_a": "info@dinardemeraudetourisme.com",
+   "jeton": "0c4ef6cb4fdf"
+  },
+  {
+   "id": "2026-12-16-9-253",
+   "organisation": "Mairie de Locronan",
+   "type": "mairie d'une petite ville ou d'un village de caractère",
+   "site": "https://www.locronan-tourisme.bzh",
+   "idee": "Petite cité de caractère bretonne réputée pour ses demeures en granit du Renaissance et son histoire textile.",
+   "famille": "territoire",
+   "email": "infos@locronan-tourisme.bzh",
+   "population": 784,
+   "commune": "Locronan",
+   "contexte_adresse": "’Office de Tourisme de Locronan est actuellement fermé mais sera ouvert du 12 au 31 décembre du mardi au samedi de 10h à 13 et de 14h à 18h (fermeture à 17h les 24 et 31 décembre ; fermé les 25 décembre et 01 janvier). Vous pouvez également nous joindre par téléphone au 02 98 91 70 14 ou par mail à infos@locronan-tourisme.bzh À bientôt Bienvenue à Locronan, Petite Cité de Caractère. Classé au titr",
+   "contexte": "Accueil Locronan - Office de Tourisme de Locronan Pour nous contacter +33 (0)2 98 91 70 14 Accessibilité Changez de langue : Espace Pro Dossiers de presse Nos horaires d’ouverture Plan et Contact Menu Découvrir Locronan Locronan est l'un des sites les plus prestigieux de Bretagne, en raison de sa qualité architecturale. Véritable terre d'inspiration pour les artistes, peintres, écrivains, sculpteurs ou cinéastes, le charme de ce petit écrin breton ne laisse jamais indifférent. Locronan Petite Cité de Caractère de Bretagne La Grande Troménie Locronan, cité des tisserands Locronan et le cinéma Musée d’Art Charles Daniélou Circuits de visite La Cornouaille bretonne Quimper, Ville d’Art et d’Histoire Quimper en Pays Glazik Les lieux incontournables Terres de peintres Plan de situation Randonnées balisées sur l’agglomération de Quimper Close Activités Terre d’activités et de loisirs Activités du bord pour les marcheurs, les adeptes de la plage ou de la glisse. Activités côté campagne avec des dizaines de kilomètres de sentiers de randonnée. Une large palette de loisirs à pratiquer en Cornouaille : pêche, équitation, natation, découverte du patrimoine... Visites et Découvertes Tourisme d’entreprise Balades maritimes Balades/randonnées Loisirs nautiques Loisirs Ateliers/Stages/Cours Bien-être et beauté Sortir Close Évènements Commerces Quimper, ville du \"Fun shopping\" Les noms pittoresques des rues du centre ville : rue des Boucheries, venelle au Poivre, place au Beurre... montrent son ancrage commerçant. Quimper est une \"ville capitale du commerce\", un des plus grands centre piétonnier de Bretagne. La variété séduisante des vitrines, les cafés, restaurants et crêperies, font du shopping à Quimper une étape unique en Finistère. Shopping Artisanat et création Mode et Beauté Loisirs et culture Maison et jardin Adresses gourmandes Centres commerciaux Utiles Se déplacer Réception/Congrès séminaires Services Close Manger Découvrez nos offres de restauration Quimper et la Cornouaille, forts de leur convergence entre la terre au nord et le sud résolument tourné vers la mer sont une destination privilégiée et incontournable pour tous les gourmets. La Cornouaille est une terre d'élection pour les cuisiniers talentueux, mais aussi pour les pêcheurs qui offrent poissons, crustacés et coquillages à la fraîcheur et à la qualité indiscutables. Restaurants Crêperies Brasseries Petite restauration Salons de thé Cafés / Bars / Pubs Traiteurs Aires de pique-nique Close Dormir Nos \n\n%PDF-1.7 %���� 103 0 obj > stream x���\u0007| ��7>�{����N���t�r�YwV/�-Y>[�-[�-\u00178�� \u0018L\u00158t���c\u0002���6\u0016�$\u000e�\u0019\b��@\u001aU���%���ّ%cH����y�'��������� ��k�f�\u0005��\u0017��%�2| >����I)�\b�]�& �4�\u0011�7�q/�\u0012=�^EK� �����~t'����/ы�_x��!_�t�\u0011�@\u0016xޯ�G��\u0003�A�'b���E�9\u00113.�xR܇cW� c� 3҈e�ܳ\u0010�7 CҮ���D��>��@�ѽ�>t��˥�5�\u0011���\u000eׁ\u000ev�\u0013�t�T['�u& ����������vz8T3��������$/7';#�O󥺝V�`�k5j�R!��\u000f��\u0006_c�'\u0016��\u0002��� \u0012��CD�����\u0007�\u001a��y��l��9Ðs�I9�4gx\"'\u0016 :xɰ���\u0005u�|��\u0017v��~(4�7 \u000e^\u00103\u0005c���X��?9�\u0007bپ��X�\u0007��͞�\u0000�����3�w\u00047�\u001b�`jL�\u0014�� GD$�8�&Hg2�{�;���zɽ\\ /i��>�o�Jgl�\u0012",
+   "cree_le": "2026-12-15T21:38+01:00",
+   "statut": "planifié",
+   "objet": "Locronan : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune est particulièrement réceptif à la découverte du patrimoine et de l'architecture.\n\nJe vous propose de venir filmer Locronan pour présenter son histoire et ses paysages à notre communauté à travers des publications et des stories. C'est une offre que nous pouvons construire ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'artisanat local.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T11:08+01:00",
+   "repondre_a": "infos@locronan-tourisme.bzh",
+   "jeton": "2ff6db8062f6"
+  },
+  {
+   "id": "2026-12-16-10-226",
+   "organisation": "Office de Tourisme d'Amboise",
+   "type": "office de tourisme d'une petite ou moyenne ville française",
+   "site": "https://www.amboise-valdeloire.com",
+   "idee": "Cité royale de la Renaissance et dernière demeure de Léonard de Vinci au Clos Lucé.",
+   "famille": "territoire",
+   "email": "gregory.millet@amboise-valdeloire.com",
+   "population": 12938,
+   "commune": "Amboise",
+   "contexte_adresse": "",
+   "contexte": "Office de Tourisme Amboise Val de Loire Skip to content Amboise City Pass Webcams Billetterie Séjours en Groupe Séjours en Groupe Visites guidées Visites guidées Agenda Agenda Découvrir Histoire d’Amboise Villes et villages du Val d’Amboise Les châteaux de la Loire Léonard de Vinci à Amboise La Loire Webcams Hébergements Hôtels Chambres d’hôtes Gîtes Campings Aires de camping-cars Résidences hôtelières Gastronomie Spécialités locales Le marché d’Amboise Restaurants Producteurs et commerçants L’esprit guinguette Caves et vignobles d’Amboise Activités Balades à vélo Randonnées Balades sur l’eau Activités aériennes Activités outdoor ou insolites Zoos et parcs de loisirs Activités sportives ou artistiques Agenda culturel Visites Visiter les châteaux de la Loire Artisanat Troglodyte Musées Infos pratiques Contact Nos brochures Accès Services et transports Tourisme et Handicap L’équipe et nos bons plans X FR EN ES FR EN ES Billetterie Billetterie City Pass City Pass Webcams Webcams Noël royal à Amboise Val de Loire Noël royal à Amboise Val de Loire Noël royal à Amboise Val de Loire Noël royal à Amboise Val de Loire Amboise Val de Loire Noël royal à Amboise Val de Loire 10 activités incontournables à Amboise 10 activités incontournables à Amboise 10 activités incontournables à Amboise 10 activités incontournables à Amboise Amboise Val de Loire 10 activités incontournables à Amboise Learn more Learn more Learn more Nos actualités Menus de fêtes et réveillons à Amboise 2 décembre 2026 A l’occasion des fêtes de fin d’année, les restaurants du Val d’Amboise vous ont concocté des menus exceptionnels. A découvrir avec délectation… ... En savoir + Noël à Amboise 12 novembre 2026 Du 28 novembre 2026 au 3 janvier 2027, vivez la Magie de Noël à Amboise et dans les Châteaux de la Loire En savoir + L’été indien à Amboise 20 août 2026 L’été indien, c’est le moment idéal pour venir se ressourcer au cœur des châteaux de la Loire. Besoin d’inspiration ? L’Office de tourisme est là… ... En savoir + Toutes nos actualités Animations & émotions Illuminations de noël à Amboise et dans ses châteaux A partir du 28 novembre La magie de noël investit Amboise et les Châteaux de la Loire pour les plus grands plaisir des enfants… et des adultes ! Illuminations, spectacles, marchés de noël… une programmation féérique pour patienter jusqu’à noël Plus d'infos L'agenda Cette semaine Ce week-end Aujourd'hui Tous les évènements Nos coups de cœur du moment Pass Noël au Pays des Châteaux Profitez-e\n\nContactez l’Office de Tourisme d’Amboise - Val de Loire Skip to content Amboise City Pass Webcams Billetterie Séjours en Groupe Séjours en Groupe Visites guidées Visites guidées Agenda Agenda Découvrir Histoire d’Amboise Villes et villages du Val d’Amboise Les châteaux de la Loire Léonard de Vinci à Amboise La Loire Webcams Hébergements Hôtels Chambres d’hôtes Gîtes Campings Aires de camping-cars Résidences hôtelières Gastronomie Spécialités locales Le marché d’Amboise Restaurants Producteurs ",
+   "cree_le": "2026-12-15T21:43+01:00",
+   "statut": "planifié",
+   "objet": "Amboise : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Monsieur Millet,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes actifs correspond aux visiteurs qui préparent des séjours culturels et des week-ends dans le Val de Loire.\n\nJe m'intéresse particulièrement au patrimoine français. Je vous propose de venir découvrir Amboise pour raconter son histoire, ses châteaux et ses activités à notre communauté, en publications et en stories, dans le cadre d'un projet à construire ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Millet",
+   "prevu_le": "2026-12-16T11:29+01:00",
+   "repondre_a": "gregory.millet@amboise-valdeloire.com",
+   "jeton": "1e4396b61f80"
+  },
+  {
+   "id": "2026-12-16-11-476",
+   "organisation": "Office de Tourisme de Conques-Marcillac",
+   "type": "office de tourisme d'une petite ou moyenne ville française",
+   "site": "https://www.tourisme-conques.fr",
+   "idee": "Étape majeure du chemin de Compostelle abritant l'abbatiale Sainte-Foy et son exceptionnel trésor d'orfèvrerie médiévale.",
+   "famille": "territoire",
+   "email": "contact@tourisme-conques.fr",
+   "population": 1573,
+   "commune": "Conques-en-Rouergue",
+   "contexte_adresse": "conviviale au gré de vos envies ! Baladez-vous Slide suivante Haut de page Inscrivez-vous à notre newsletter ! Suivez-nous Facebook Instagram YouTube Consultez nos brochures Comment venir ? Nos partenaires Office de tourisme Conques-Marcillac Conques 12320 Conques-en-Rouergue Tél. +33 5 65 72 85 00 contact@tourisme-conques.fr Contactez-nous Plan du site Mentions légales",
+   "contexte": "Vacances en Aveyron - Office de tourisme Conques-Marcillac Ouvrir le menu Accueil Découvrir la Destination La destination en images Des paysages... des couleurs... Grand Site de France Conques Vallées Lot et Dourdou Vignoble AOP de Marcillac Randonnées GR 65 GR 62 Terra Trail Activités de pleine nature Sites de visite Pause gourmande Artistes & artisans d'art Balade avec un habitant Conques Découvrez Conques Comment visiter Site et histoire Abbatiale Tympan Trésor Vitraux de Soulages Village de Conques Chemin de Compostelle Expériences Rendez-vous des savoir-faire 6 expériences incontournables Soirée magique à Conques Le savoureux marché de Marcillac Dégustation au cœur des vignes Moment familial à Salles-la-Source Balade avec un habitant Séjourner Où dormir ? Où manger ? Séjours thématiques Sites naturels et culturels Loisirs et activités Producteurs locaux Artistes et artisans d'art Commerces et services Agenda Venir Rechercher Educatif GR 65 Groupes Presse Ma sélection Accès Malvoyant fr de en es Grands Sites Occitanie Aveyron Vivre Vrai Office de tourisme Conques-Marcillac UNE TERRE DE TRÉSORS ! Vous rêvez d'espace, de paysages préservés, de villages de caractère, de douceur de vivre ? La destination n'attend que vous ! Venez vous ressourcer ! actualités Slide suivante Conques INFORMATION TRESOR Le Trésor de Conques est fermé jusqu’à nouvel ordre pour des raisons de sécurité - Merci de votre compréhension - Le musée J-Fau reste ouvert (tarifs préférentiels) Découvrez Conques, classé parmi Les Plus Beaux Villages de France, sur le chemin de Saint-Jacques, le trésor d’orfèvrerie, l’abbatiale Sainte-Foy, le tympan du Jugement dernier et la lumière des vitraux de Pierre Soulages. Visiter Conques Slide suivante Trésors de paysages et d’activités Activités de pleine nature, randonnées au cœur de vastes paysages, sensations fortes pour des vacances en famille ou entre amis. Randonnées Trail Activités Compostelle Slide suivante Trésor d’arômes : vignoble de Marcillac & gastronomie Un paradis pour les épicuriens ! vin de marcillac produits locaux restaurants Slide suivante Trésors d'artisanat d'art Rencontrez nos artistes et artisans d'art artisans d'art Slide suivante Trésors du patrimoine Visitez nos villages de caractère, nos églises romanes, nos musées, nos châteaux… Sites de visite Slide suivante Balade avec un habitant Vous souhaitez découvrir notre destination autrement. Nos Greeters d’aicí (hôtes du pays) vous accueillent bénévolement pour une balade un\n\nPresse - Presse - Office de tourisme Conques-Marcillac Ouvrir le menu Presse Rechercher Educatif GR 65 Groupes Site Principal Ma sélection Accès Malvoyant fr de en es Grands Sites Occitanie Aveyron Vivre Vrai Office de tourisme Conques-Marcillac PRESSE Vous êtes journaliste, reporter ou blogueur, nous sommes à votre disposition pour organiser votre accueil personnalisé. Nous serons heureux de répondre à toutes vos interrogations, n'hésitez pas à nous solliciter ! Dossier Presse actualité Conta",
+   "cree_le": "2026-12-15T21:51+01:00",
+   "statut": "planifié",
+   "objet": "Conques-en-Rouergue : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, un public jeune et curieux qui correspond aux visiteurs cherchant à découvrir le patrimoine et la nature. Attentif à la valorisation du patrimoine français, je souhaiterais venir découvrir Conques-Marcillac pour présenter son histoire et son territoire à notre communauté, en publications et en stories, à travers une proposition à construire ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire du vignoble ou de l'artisanat local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T11:40+01:00",
+   "repondre_a": "contact@tourisme-conques.fr",
+   "jeton": "b858d870b50d"
+  },
+  {
+   "id": "2026-12-16-12-489",
+   "organisation": "Mairie d'Aigues-Mortes",
+   "type": "mairie d'une petite ville ou d'un village de caractère",
+   "site": "https://ville-aigues-mortes.fr",
+   "idee": "Cité fortifiée intacte au cœur de la Camargue, fondée par Saint Louis pour ouvrir le royaume de France sur la Méditerranée.",
+   "famille": "territoire",
+   "email": "contact@ville-aigues-mortes.fr",
+   "population": 8685,
+   "commune": "Aigues-Mortes",
+   "contexte_adresse": "ail Famille Sport/Assos Maison des associations Annuaire des associations Social/Socioculturel Le Centre Socioculturel Municipal (CSCM) Centre Communal Action Sociale (CCAS) Conseils d’administration CCAS Urbanisme Technique/Environnement Adresse Place Saint-Louis BP 23 30220 AIGUES-MORTES - FRANCE contact@ville-aigues-mortes.fr Téléphone 04 66 73 90 90 Horaires Lundi 9h – 12h et 13h30 – 17h30 Du ",
+   "contexte": "Accueil - Mairie d'Aigues-Mortes : Mairie d'Aigues-Mortes Accueil - Mairie d'Aigues-Mortes Recherche Mairie Élus Conseils Municipaux Arrêtés Municipaux Publications CMEJ Marchés publics État civil Organigramme Petites Villes de Demain et ORT Infos Pratiques Sécurité Police Municipale Parkings Point Justice Occupation du domaine public En cas d’urgence Enfance/Jeunesse Direction enfance jeunesse éducation Petite enfance (0-6 ans) Enfance (3-11 ans) Jeunesse (12-25 ans) CMEJ Ecole de Musique Municipale Portail Famille Sport/Assos Maison des associations Annuaire des associations Social/Socioculturel Le Centre Socioculturel Municipal (CSCM) Centre Communal Action Sociale (CCAS) Conseils d’administration CCAS Urbanisme Technique/Environnement Adresse Place Saint-Louis BP 23 30220 AIGUES-MORTES - FRANCE contact@ville-aigues-mortes.fr Téléphone 04 66 73 90 90 Horaires Lundi 9h – 12h et 13h30 – 17h30 Du mardi au jeudi 8h – 12h et 13h30 – 17h30 Vendredi 8h à 12h Nous suivre Mentions Légales Place du village la solution Web et Appli des collectivités Mairie Élus Conseils Municipaux Arrêtés Municipaux Publications CMEJ Marchés publics État civil Organigramme Petites Villes de Demain et ORT Infos Pratiques Sécurité Police Municipale Parkings Point Justice Occupation du domaine public En cas d’urgence Enfance/Jeunesse Direction enfance jeunesse éducation Petite enfance (0-6 ans) Enfance (3-11 ans) Jeunesse (12-25 ans) CMEJ Ecole de Musique Municipale Portail Famille Sport/Assos Maison des associations Annuaire des associations Social/Socioculturel Le Centre Socioculturel Municipal (CSCM) Centre Communal Action Sociale (CCAS) Conseils d’administration CCAS Urbanisme Technique/Environnement Recherche Rechercher : Offcanvas top ... Partager https://ville-aigues-mortes.fr/ × Copier le lien WhatsApp Messenger Facebook Twitter découvrir Mes services en 1 clic Office de tourisme Tournages et Cinéma Agenda État civil Conseils Municipaux Urbanisme Portail famille Carte interactive Actualités 04/12/26 INFO CONCOURS COMMERÇANTS « DÉCORATIONS DES VITRINES DE NOËL » 03/12/26 INFO CONSEIL MUNICIPAL 01/12/26 INFO HORAIRES DE LA ZONE PIETONNE INTRA-MUROS 30/11/26 INFO MUNICIPALE 10/11/26 FRIPERIE DU CCAS 29/10/26 INFO RÉGLEMENTATION TEMPORAIRE DE LA CIRCULATION – CHEMIN DE LA GRANDE ROUBINE Voir toutes les actualités Le mot du Maire \" Je vous souhaite la bienvenue et une belle découverte du site officiel de la ville d’Aigues-Mortes \" . Cédric BONATO Météo à Aigues-Mortes 15° 7° Mercr\n\nMentions Légales - Mairie d'Aigues-Mortes : Mairie d'Aigues-Mortes Mentions Légales - Mairie d'Aigues-Mortes Recherche Mairie Élus Conseils Municipaux Arrêtés Municipaux Publications CMEJ Marchés publics État civil Organigramme Petites Villes de Demain et ORT Infos Pratiques Sécurité Police Municipale Parkings Point Justice Occupation du domaine public En cas d’urgence Enfance/Jeunesse Direction enfance jeunesse éducation Petite enfance (0-6 ans) Enfance (3-11 ans) Jeunesse (12-25 ans) CMEJ Ec",
+   "cree_le": "2026-12-15T21:56+01:00",
+   "statut": "planifié",
+   "objet": "Aigues-Mortes : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes s'intéresse activement au tourisme local et aux cités historiques.\n\nJe m'intéresse de près au patrimoine français et je souhaiterais venir découvrir Aigues-Mortes pour présenter ses remparts, son histoire et ses ruelles à notre communauté, en publications et en stories. Nous pourrions construire ce projet ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "prevu_le": "2026-12-16T12:00+01:00",
+   "repondre_a": "contact@ville-aigues-mortes.fr",
+   "jeton": "66288fdf5b9f"
   }
  ],
  "mails_traites": [
@@ -4699,6 +5000,7 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ]
 }
