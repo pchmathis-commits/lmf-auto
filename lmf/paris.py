@@ -67,6 +67,15 @@ def _photos(requetes):
             im = accepter(exacte["url"], exacte["credit"])
         for cand in ([] if im else images.wikimedia(req)):
             im = im or accepter(cand["url"], cand["credit"])
+        if im is None and i == 0:   # couverture introuvable : on essaie les photos des autres slides du post
+            for autre in requetes[1:]:
+                ex = wiki.image_exacte(autre, "autre", verifier=False)
+                im = accepter(ex["url"], ex["credit"]) if ex else None
+                for cand in ([] if im else images.wikimedia(autre)):
+                    im = im or accepter(cand["url"], cand["credit"])
+                if im:
+                    print(f"Couverture « {req} » introuvable : photo de « {autre} » à la place")
+                    break
         if im is None and i == 0:
             raise RuntimeError(f"Pas de photo sûre pour la couverture « {req} » : post annulé")
         photos.append(im)
