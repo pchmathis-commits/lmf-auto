@@ -4218,7 +4218,7 @@
    "commune": null,
    "contexte_adresse": "ille Nereïs Ocean E-mail Tenez-vous informé de nos nouvelles collections, promos, et offres exclusives . Le vol sous marin à portée de mains Livraison en 24h disponible pour toute commande avant midi Notre équipe est très réactive et répond à toutes vos questions du lundi au samedi Service client : contact@nereisocean.com S'abonner à la newsletter E-mail Facebook Pinterest Instagram YouTube AIDE P",
    "cree_le": "2026-12-14T21:55+01:00",
-   "statut": "répondu",
+   "statut": "en discussion",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai repéré votre marque parmi les exposants du salon MIF Expo.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un public dynamique sensible aux innovations sportives nautiques et aux produits conçus en France comme votre aile DeepFoil.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi concevoir un contenu axé sur votre savoir-faire de fabrication.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4229,15 +4229,20 @@
    "envoye_le": "2026-12-15T16:02+01:00",
    "reponse_id": "<1797349390907.839c10d0-e50e-4aac-b0ad-879e4dcfab5b@bf.eu1.r.hs-inbox.com>",
    "objet_reponse": "Re :Proposition de collaboration – Le Média Français",
-   "derniere_reponse": "Bonjour Mathis, \n\t\nMerci de votre proposition. \nNous sommes actuellement en plein pic de Noël, pouvez-vous nous réécrire au mois de février ? \n\t\nBien cordialement, \nLea, Nereïs Ocean\n\nmardi 15 décembre 2026, 10:02:23 -0500, Mathis Pouchol =?utf-8?b?4oCTIExlIE3DqWRpYSBGcmFuw6dhaXM=?= <mathis@lemediafrancais.fr>:",
    "echanges": [
     {
      "le": "2026-12-15T17:02+01:00",
      "sens": "reçu",
      "id": "<1797349390907.839c10d0-e50e-4aac-b0ad-879e4dcfab5b@bf.eu1.r.hs-inbox.com>"
+    },
+    {
+     "le": "2026-12-15T17:24+01:00",
+     "sens": "envoyé",
+     "id": "<179735186760.2160.11812782166029367975@lemediafrancais.fr>"
     }
    ],
-   "brouillon": "Bonjour Lea,\n\nC'est bien noté, je comprends tout à fait les exigences de cette période.\n\nJe vous recontacterai début février pour que nous puissions échanger sereinement sur un partenariat autour de votre aile DeepFoil. Je vous joins notre media kit pour votre information d'ici là.\n\nExcellentes fêtes et bon courage pour le pic de Noël.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
+   "brouillon": null,
+   "kit_envoye": true
   }
  ],
  "mails_traites": [
