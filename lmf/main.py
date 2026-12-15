@@ -92,12 +92,12 @@ def creer_carrousel(fiche, ligne_sujet=None, sans_reseau=False, sans_mise_en_lig
     donnees = {"genre": "carrousel", "c": c,
                "fiche": {k: fiche.get(k) for k in ("sujet", "famille", "etiquette", "prefixe_legende", "sources",
                                                     "couverture", "faits") if fiche.get(k)}}
-    if not claude and len(c["couverture"]["texte"].split()) > 14:  # garde-fou : couverture trop longue → on la fait raccourcir
+    if not claude and len(c["couverture"]["texte"].split()) > 11:  # garde-fou : couverture trop longue (on ne voit plus la photo)
         try:
             court = contenu.gemini.texte(
-                "Raccourcis cette accroche Instagram à 12 mots maximum, même sens, garde le mystère, "
+                "Raccourcis cette accroche Instagram à 10 mots maximum, même sens, garde le chiffre et le mystère, "
                 "réponds uniquement avec la phrase : " + c["couverture"]["texte"], temperature=0.3).strip().strip('"«» ')
-            if 3 <= len(court.split()) <= 14:
+            if 3 <= len(court.split()) <= 11:
                 c["couverture"]["texte"] = court
         except Exception:
             pass
@@ -119,6 +119,7 @@ def creer_carrousel(fiche, ligne_sujet=None, sans_reseau=False, sans_mise_en_lig
     a_chercher = [i for i in range(len(requetes)) if not gardees[i]]
     cands = [[] for _ in requetes]
     choix = [None] * len(requetes)
+    rejetees = set()
     if not sans_reseau and a_chercher:
         from . import wiki
         titres_vus = set()
@@ -141,13 +142,24 @@ def creer_carrousel(fiche, ligne_sujet=None, sans_reseau=False, sans_mise_en_lig
             sous = [cands[i][0] if cands[i] else None for i in a_chercher]
         for i, ch in zip(a_chercher, sous):
             choix[i] = ch
+            if ch is None and cands[i]:
+                rejetees.add(i)   # Gemini a jugé toutes ces images hors sujet : on ne les reprend pas en secours
     for i, av in enumerate(gardees):
         if av:
             choix[i] = {"url": av["url"], "credit": av.get("credit", "")}
 
     # Une image différente et nette par slide : jamais deux fois la même photo dans un carrousel.
     deja, photos, credits = set(), [], []
-    reserve = [x for liste in cands for x in liste]  # toutes les images trouvées, en secours
+    # Secours : des images du SUJET lui-même (jamais les images rejetées d'une autre slide, d'où les photos sans rapport)
+    reserve = []
+    if not sans_reseau:
+        try:
+            sujet_img = c.get("nom_sujet") or fiche["sujet"]
+            rc = images.candidats(sujet_img)
+            ok = contenu.choisir_images([sujet_img] * len(rc), [[x] for x in rc], fiche["sujet"], strict=True)
+            reserve = [x for x in ok if x]
+        except Exception as ex:
+            print(f"Réserve d'images du sujet indisponible : {ex}")
 
     utilisees = []
 
@@ -186,7 +198,7 @@ def creer_carrousel(fiche, ligne_sujet=None, sans_reseau=False, sans_mise_en_lig
                 cands[i] = images.candidats(requetes[i])
             except Exception:
                 cands[i] = []
-        for autre in (cands[i] if not img else []):
+        for autre in (cands[i] if not img and i not in rejetees else []):
             img = img or _essayer(autre)
         for autre in (reserve if not img else []):
             img = img or _essayer(autre)
