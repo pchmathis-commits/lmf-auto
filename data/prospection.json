@@ -830,6 +830,10 @@
   "1593": {
    "contact": "2026-12-15-20-171",
    "type": "apercu"
+  },
+  "1595": {
+   "contact": "m33996",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -4000,7 +4004,7 @@
    "commune": "Fort-de-France",
    "contexte_adresse": "tinique Besoin d'une Information ? Médiathèque Communiqués de presse Contact Presse Évènements en Martinique Dossiers de presse Actualités presse Vous souhaitez nous contacter ? Vous êtes à la recherche d’informations sur la Martinique ? Contactez-nous ! France-Europe François JOCK Adresse Presse : presse-europe@martiniquetourisme.com Influence : influence-europe@martiniquetourisme.com Courriel Af",
    "cree_le": "2026-12-14T21:43+01:00",
-   "statut": "envoyé",
+   "statut": "adresse invalide",
    "objet": "Fort-de-France racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Jock,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, et 75 % sont des hommes. Ce public jeune et actif recherche régulièrement des inspirations pour ses vacances, ses activités nature et ses séjours culturels.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien pour mesurer les résultats, sur un format défini ensemble pour promouvoir la Martinique.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder le patrimoine culturel martiniquais.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Jock",
@@ -4266,7 +4270,10 @@
   "<5ca077bcb52b0d158878de47435fbd94@grenouillerouge.com>",
   "<16d5112f56bbad546723fca2d6f68fdd@fortiche.net>",
   "<f8ad8bc4c36b496df72147309a6eace4@fortiche.net>",
-  "<9c39ed4eccba8c5e66eb7d81c9db29b4@fortiche.net>"
+  "<9c39ed4eccba8c5e66eb7d81c9db29b4@fortiche.net>",
+  "<1391311260.287.1797332523139@mib-daemon-engine-76bd754478-sw5jm>",
+  "<2c7565bb-5d04-42b7-afb2-4ca611dab5f1@EXCHCMT03.cmt-972.local>",
+  "<OFD525715F.82D9FFC6-ONC1258ECE.003CBFDE-C1258ECE.003CBFDE@pontdugard.fr>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -4290,7 +4297,8 @@
   "m48069": "<D1DA2D4C-0BC7-4802-84F2-CC190AAFFE51@smtp.cluodme.com>",
   "m98898": "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>",
   "m74630": "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>",
-  "m49528": "<BESP193MB2865FFF02E5E676154D1EDF3D7502@BESP193MB2865.EURP193.PROD.OUTLOOK.COM>"
+  "m49528": "<BESP193MB2865FFF02E5E676154D1EDF3D7502@BESP193MB2865.EURP193.PROD.OUTLOOK.COM>",
+  "m33996": "<1391311260.287.1797332523139@mib-daemon-engine-76bd754478-sw5jm>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
