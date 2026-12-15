@@ -930,13 +930,17 @@ def rediger(c, contexte, consigne=""):
     """Mail de collaboration « à l'ancienne » : Mathis se présente, le média, l'audience, la proposition, un appel."""
     t = (c.get("type", "") + " " + c.get("famille", "")).lower()
     pop = c.get("population")
-    petite = c.get("famille") == "territoire" and (
-        (pop is not None and pop < C.PETITE_COMMUNE) or (pop is None and any(x in t for x in ("village", "petite cité"))))
+    commune = any(x in t for x in ("mairie", "commune", "village", "petite cité", "ville"))
+    monument = any(x in t for x in ("grand site", "monument", "château", "chateau", "abbaye", "site touristique",
+                                    "parc naturel", "musée", "musee"))
+    petite = (c.get("famille") == "territoire" and commune and not monument
+              and (pop is None or pop < C.PETITE_COMMUNE))
     if petite:
-        offre = ("notre programme « Sauvons nos communes », qui met en avant les petites villes et les villages de France : "
-                 "venir découvrir la commune et raconter son histoire, son patrimoine et ce qui la rend unique à notre "
-                 "communauté, en publications et en stories. Présente-le comme une offre à construire ensemble, SANS "
-                 "AUCUN PRIX NI TARIF")
+        offre = ("venir découvrir la commune et raconter son histoire, son patrimoine et ce qui la rend unique à notre "
+                 "communauté, en publications et en stories. Dis simplement que Mathis s'intéresse particulièrement à "
+                 "la valorisation du patrimoine français, et présente la proposition comme une offre à construire "
+                 "ensemble. Jamais de ton condescendant : ni « sauver », ni « petite commune », ni « méconnue », ni "
+                 "« oubliée ». SANS AUCUN PRIX NI TARIF")
     elif any(x in t for x in ("mairie", "ville", "région", "region", "département", "departement", "ministère",
                             "ministere", "institution", "musée", "musee", "élysée", "elysee")):
         offre = ("une collaboration éditoriale : interview filmée d'un ou une responsable, reportage sur place ou "
@@ -983,10 +987,9 @@ lumière », « valoriser », « au cœur de », « à travers », ni de tirets 
 
 Réponds en JSON : {{"corps": "...", "nom_contact": "Madame/Monsieur Nom ou null"}}"""
     m = gemini.json_(prompt, temperature=0.5)
-    if petite:
-        m["objet"] = f"Sauvons nos communes – Le Média Français × {c.get('commune') or c['organisation']}"
-    elif c.get("famille") == "territoire":
-        m["objet"] = f"{c.get('commune') or c['organisation']} racontée à 300 000 passionnés – Le Média Français"
+    if c.get("famille") == "territoire":
+        nom = (c.get("commune") if petite else None) or c["organisation"]
+        m["objet"] = f"{nom} : son histoire racontée à 300 000 passionnés – Le Média Français"
     else:
         m["objet"] = "Proposition de collaboration – Le Média Français"
     m["corps"] = _avec_signature(m["corps"])
