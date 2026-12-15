@@ -265,27 +265,65 @@ def _fondu_bas(img, couleur, debut=0.42):
     return Image.composite(Image.new("RGB", img.size, couleur), img, masque)
 
 
+def _fondu_sous_texte(img, couleur, y_haut):
+    """Fondu calé sur la hauteur du titre : transparent en haut, opaque derrière le texte (lisible sur toute photo)."""
+    h = img.height
+    debut = max(int(h * 0.22), y_haut - 330)
+    plein = max(debut + 60, y_haut - 30)
+    masque = Image.new("L", (1, h))
+    for y in range(h):
+        if y <= debut:
+            v = 0.0
+        elif y >= plein:
+            v = 0.96
+        else:
+            t = (y - debut) / (plein - debut)
+            v = 0.96 * (t * t * (3 - 2 * t))   # courbe douce
+        masque.putpixel((0, y), int(v * 255))
+    masque = masque.resize(img.size)
+    return Image.composite(Image.new("RGB", img.size, couleur), img, masque)
+
+
 def slide_actu(photo, titre, mots_rouges, etiquette=None, source=None, credit=None):
-    """Post d'actualité en une slide : template Orion, bleu clair remplacé par le rouge."""
-    img = _fondu_bas(recadrer(photo), C.FOND_ACTU)
-    d = ImageDraw.Draw(img)
-    f = police(C.TAILLE_TEXTE_ACTU, 700)
+    """Post d'actualité en une slide : template Orion, bleu clair remplacé par le rouge.
+    Le fond bleu nuit monte jusqu'au-dessus du titre et le texte a une ombre douce : lisible même sur photo claire."""
+    from PIL import ImageFilter
     rouges = _mots_rouges(mots_rouges)
     marge = 62
     mots = titre.split()
-    lignes, courante = [], []
-    for mot in mots:
-        if courante and f.getlength(" ".join(courante + [mot])) > C.LARGEUR - 2 * marge:
+    taille = C.TAILLE_TEXTE_ACTU
+    while True:   # titre trop long : on réduit un peu la taille plutôt que de monter trop haut sur la photo
+        f = police(taille, 700)
+        lignes, courante = [], []
+        for mot in mots:
+            if courante and f.getlength(" ".join(courante + [mot])) > C.LARGEUR - 2 * marge:
+                lignes.append(courante)
+                courante = [mot]
+            else:
+                courante.append(mot)
+        if courante:
             lignes.append(courante)
-            courante = [mot]
-        else:
-            courante.append(mot)
-    if courante:
-        lignes.append(courante)
-    interligne = int(C.TAILLE_TEXTE_ACTU * 1.2)
+        if len(lignes) <= 6 or taille <= 50:
+            break
+        taille -= 4
+    interligne = int(taille * 1.2)
     y_barre = C.HAUTEUR - 170
-    y = y_barre - 40 - len(lignes) * interligne
+    y0 = y_barre - 40 - len(lignes) * interligne
+    img = _fondu_sous_texte(recadrer(photo), C.FOND_ACTU, y0)
+
+    # Ombre douce sous le texte
+    ombre = Image.new("L", img.size, 0)
+    do = ImageDraw.Draw(ombre)
     espace = f.getlength(" ")
+    y = y0
+    for ligne in lignes:
+        do.text((marge + 2, y + 4), " ".join(ligne), font=f, fill=200)
+        y += interligne
+    ombre = ombre.filter(ImageFilter.GaussianBlur(9))
+    img = Image.composite(Image.new("RGB", img.size, (4, 8, 22)), img, ombre)
+
+    d = ImageDraw.Draw(img)
+    y = y0
     for ligne in lignes:
         x = marge
         for mot in ligne:
