@@ -454,6 +454,9 @@ def actualites(liens_deja_utilises):
             m = _mots(titre)
             if any(len(m & t) >= 3 or (m and len(m & t) / len(m) >= 0.4) for t in titres_vus):
                 continue  # même histoire déjà traitée
+            src = item.findtext("source", "")
+            if re.search(r"sortir ?[àa] ?paris|sortiraparis", src, re.I):
+                continue   # surtout des articles intemporels (« le saviez-vous »), pas des actus
             vus.add(lien)
             titres_vus.append(m)
             articles.append({
@@ -475,7 +478,12 @@ def rediger_actu(articles):
 {tend}
 
 Voici des actualités françaises récentes. Classe les 3 MEILLEURES pour notre audience (hommes 18-34 ans), de la
-meilleure à la moins bonne. PRIORITÉ (ce qui fait nos meilleurs chiffres) : armée, défense, souveraineté, secrets
+meilleure à la moins bonne.
+UNE ACTU = UN ÉVÉNEMENT QUI VIENT DE SE PRODUIRE (ou qui est annoncé pour bientôt) : une décision, une vente, un record,
+une découverte, un chiffre publié cette semaine. ÉCARTE TOUJOURS les articles intemporels déguisés en actu : « le
+saviez-vous », anecdote historique, guide, liste, visite, rappel d'un fait connu (ex. « la Samaritaine a été imaginée
+par Frantz Jourdain », « le château de Disneyland s'inspire du Mont-Saint-Michel », « le palais présidentiel est
+l'Élysée ») : ce ne sont pas des actus. Dans le doute, écarte. PRIORITÉ (ce qui fait nos meilleurs chiffres) : armée, défense, souveraineté, secrets
 d'État, sommes d'argent folles, records, rivalité France / monde, découverte spectaculaire, histoire insolite avec
 un vrai enjeu, sujet dont tout le monde parle aujourd'hui.
 TEST OBLIGATOIRE pour chaque actu : « Un Français qui n'habite PAS cette région s'en soucie-t-il ? » Oui seulement
