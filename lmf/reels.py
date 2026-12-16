@@ -421,7 +421,7 @@ def creer(post_id, prevu, format_=None, consigne="", donnees_avant=None):
         if planifie and essai == 0:
             script = planifie
         elif planifie:
-            raise RuntimeError(f"Reel écrit à l'avance « {planifie.get('sujet')} » : seulement {nb_photos} image(s) "
+            raise RuntimeError(f"Reel écrit à l'avance « {planifie.get('sujet')} » : seulement {len(scenes)} image(s) "
                                "trouvée(s) sur Wikipédia, vérifie les titres des images dans reels_semaine.json")
         elif donnees_avant and essai == 0:
             script = modifier_script(donnees_avant["script"], consigne) if consigne else donnees_avant["script"]
@@ -431,7 +431,7 @@ def creer(post_id, prevu, format_=None, consigne="", donnees_avant=None):
         nb_photos = sum(1 for s in scenes if s["type"] == "photo")
         if nb_photos >= 2 and len(scenes) >= 5:
             break
-        print(f"Reel « {script.get('sujet')} » : seulement {nb_photos} image(s) sûre(s), autre sujet…")
+        print(f"Reel « {script.get('sujet')} » : seulement {len(scenes)} image(s) sûre(s), autre sujet…")
         essais.append(f"{script.get('sujet')} ({nb_photos} image)")
         donnees_avant = None
     else:

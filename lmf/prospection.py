@@ -231,8 +231,7 @@ def lire_telegram(e):
                 dire(e, f"⚠️ Problème : {ex}")
             continue
         if not lien:
-            dire(e, "Réponds directement au message concerné (appui long → Répondre), sinon je ne sais pas de quel contact tu parles.")
-            continue
+            continue   # pas un message de prospection (ex. une consigne de modification de post) : on se tait
         c = contact(e, lien["contact"])
         if not c:
             continue
@@ -1059,6 +1058,17 @@ def envoyer_apercu(e, c):
          boutons=[("✏️ Modifier", f"pm:{c['id']}"), ("🗑 Supprimer", f"ps:{c['id']}")])
 
 
+FICHIER_CLAUDE = os.path.join(RACINE, "data", "prospects_claude.json")
+
+
+def _file_claude():
+    try:
+        with open(FICHIER_CLAUDE, encoding="utf-8") as f:
+            return json.load(f).get("prospects", [])
+    except (FileNotFoundError, json.JSONDecodeError, AttributeError):
+        return []
+
+
 def generer_du_jour(e, jour=None, apercus=True):
     """Prépare les mails d'un jour (par défaut aujourd'hui ; la veille au soir avec jour=demain)."""
     jour = jour or maintenant().date()
@@ -1070,6 +1080,49 @@ def generer_du_jour(e, jour=None, apercus=True):
     heures = list(C.HEURES_ENVOI)[deja: C.MAILS_PAR_JOUR]
     quotas = quotas_du_jour()
     debut = time.time()
+
+    def _planifier(c):
+        hh, mm = map(int, heures[len(retenus)].split(":"))
+        prevu = dt.datetime(jour.year, jour.month, jour.day, hh, mm, tzinfo=PARIS) + dt.timedelta(minutes=random.randint(0, 12))
+        if prevu < maintenant() + dt.timedelta(minutes=30):
+            prevu = maintenant() + dt.timedelta(minutes=30 + 40 * len(retenus))
+        c["prevu_le"] = iso(prevu)
+        c["jeton"] = f"{random.getrandbits(48):012x}"
+        e["contacts"].append(c)
+        retenus.append(c)
+        if apercus:
+            envoyer_apercu(e, c)
+        print(f"   ✓ {c['email']}")
+
+    # 1) Mails recherchés et rédigés par Claude (data/prospects_claude.json) : zéro appel Gemini.
+    #    Le robot ne modifie jamais ce fichier : il saute simplement les contacts déjà présents.
+    for p in _file_claude():
+        if len(retenus) >= objectif:
+            break
+        adresse = (p.get("email") or "").strip().lower()
+        site = p.get("site") or ("https://" + adresse.split("@")[-1] if "@" in adresse else "")
+        d = domaine_base(urlparse(site if "//" in site else "https://" + site).netloc) if site else ""
+        if not adresse or not p.get("corps") or not p.get("organisation"):
+            continue
+        if d in domaines or p["organisation"].lower() in noms or adresse in {x.get("email") for x in e["contacts"]}:
+            continue
+        if not _mx_ok(adresse.split("@")[-1]):
+            print(f"   {adresse} : domaine sans serveur mail, ignoré")
+            continue
+        domaines.add(d)
+        print(f"→ {p['organisation']} (Claude) : {adresse}")
+        c = {"id": f"{jour.isoformat()}-{deja + len(retenus) + 1}-{random.randint(100, 999)}",
+             "organisation": p["organisation"], "type": p.get("type", ""), "site": site,
+             "idee": "", "famille": p.get("famille", "tourisme"), "email": adresse,
+             "population": p.get("population"), "commune": p.get("commune"),
+             "contexte_adresse": p.get("source_adresse", ""), "contexte": p.get("contexte", "")[:3000],
+             "cree_le": iso(maintenant()), "statut": "planifié", "ecrit_par": "claude",
+             "objet": p.get("objet") or "Proposition de collaboration – Le Média Français",
+             "corps": _avec_signature(p["corps"]), "nom_contact": p.get("nom_contact"), "repondre_a": adresse}
+        _planifier(c)
+    mode = getattr(C, "PROSPECTION_GEMINI", True)
+    if mode is False or (mode == "secours" and retenus):
+        essais = 99   # la file de Claude a servi : pas de recherche Gemini, le quota reste pour les posts et les actus
     while len(retenus) < objectif and essais < 12 and time.time() - debut < 34 * 60:
         essais += 1
         try:
@@ -1140,8 +1193,9 @@ def generer_du_jour(e, jour=None, apercus=True):
         e["jours_generes"].append(jour.isoformat())
     e.setdefault("jours_completes", []).append(jour.isoformat())
     if apercus and deja + len(retenus) < C.MAILS_PAR_JOUR:
-        dire(e, f"ℹ️ Aujourd'hui {deja + len(retenus)} mail(s) prêt(s) sur {C.MAILS_PAR_JOUR} : "
-                f"pas assez d'adresses fiables trouvées.")
+        cause = ("la file préparée par Claude est épuisée" if essais == 99
+                 else "pas assez d'adresses fiables trouvées")
+        dire(e, f"ℹ️ {jour.strftime('%d/%m')} : {deja + len(retenus)} mail(s) prêt(s) sur {C.MAILS_PAR_JOUR} : {cause}.")
     return retenus
 
 
