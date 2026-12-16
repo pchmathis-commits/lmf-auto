@@ -79,6 +79,20 @@ def _photos(requetes):
         if im is None and i == 0:
             raise RuntimeError(f"Pas de photo sûre pour la couverture « {req} » : post annulé")
         photos.append(im)
+    # Slides restées sans photo : on élargit la recherche (plus de résultats, toutes les requêtes du post)
+    # au lieu de répéter une photo déjà utilisée.
+    manquantes = [i for i, p in enumerate(photos) if p is None]
+    if manquantes:
+        reserve = []
+        for q in dict.fromkeys([requetes[i] for i in manquantes] + list(requetes)):
+            reserve += images.wikimedia(q, nombre=15)
+        for i in manquantes:
+            for cand in reserve:
+                photos[i] = photos[i] or accepter(cand["url"], cand["credit"])
+                if photos[i]:
+                    break
+        print(f"Photos : {len(manquantes)} slide(s) complétée(s) par recherche élargie, "
+              f"{sum(1 for i in manquantes if photos[i] is None)} sans photo")
     return photos, credits
 
 
@@ -89,13 +103,16 @@ def slide_finale(question, rouges):
         for y in range(30, C.HAUTEUR, 45):
             d.ellipse([x, y, x + 3, y + 3], fill=(225, 225, 228))
     render.dessiner_bandeaux(img, question, rouges, C.BLEU_MARINE, C.BLANC, 50, 90, 560, 900)
-    appel = "ABONNE-TOI POUR DÉCOUVRIR PARIS COMME TU NE L'AS JAMAIS VU"
+    appel = "ABONNE-TOI POUR DÉCOUVRIR PARIS AUTREMENT"
     render.dessiner_bandeaux(img, appel, ["PARIS"], C.BLEU_MARINE, C.BLANC, 46, 90, 880, 900)
-    if os.path.exists(LOGO):
-        logo = Image.open(LOGO).convert("RGB").resize((220, 220))
-        masque = Image.new("L", (220, 220), 0)
-        ImageDraw.Draw(masque).ellipse((0, 0, 219, 219), fill=255)
-        img.paste(logo, (C.LARGEUR // 2 - 110, 930), masque)
+    if os.path.exists(LOGO):   # logo détouré (fond transparent) posé dans un rond blanc cerclé de bleu marine
+        r, cx, cy = 115, C.LARGEUR // 2, 1045
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(255, 255, 255), outline=C.BLEU_MARINE, width=6)
+        logo = Image.open(LOGO).convert("RGBA")
+        logo = logo.crop(logo.getbbox() or (0, 0, logo.width, logo.height))
+        k = min((2 * r - 50) / logo.width, (2 * r - 50) / logo.height)
+        logo = logo.resize((max(1, int(logo.width * k)), max(1, int(logo.height * k))), Image.LANCZOS)
+        img.paste(logo, (cx - logo.width // 2, cy - logo.height // 2), logo)
     f = render.police(40)
     larg = f.getlength(C.PARIS_COMPTE)
     d.text(((C.LARGEUR - larg) / 2, 1170), C.PARIS_COMPTE, font=f, fill=C.BLEU_MARINE)
