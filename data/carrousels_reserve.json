@@ -362,6 +362,293 @@
     "legende": "Non, le cimetière américain de Colleville-sur-Mer n'est pas un morceau des États-Unis. La France a accordé aux Américains une concession illimitée, gratuite et sans impôt. 9 387 soldats y reposent, face à Omaha Beach 🇫🇷🇺🇸\n\nEnvoie-le à quelqu'un qui croyait le contraire 👇",
     "hashtags": "#Normandie #OmahaBeach #Débarquement #HistoireDeFrance #LeMediaFrancais"
    }
+  },
+  {
+   "fiche": {
+    "sujet": "Le guide Michelin, gratuit jusqu'en 1920",
+    "famille": "L'histoire d'une grande marque française",
+    "sources": "guide.michelin.com (1900, 35 000 exemplaires gratuits, payant en 1920 à 7 francs) ; herodote.net (légende du garage, étoile en 1926) ; ac-versailles.fr (moins de 3 000 automobiles en 1900)"
+   },
+   "c": {
+    "nom_sujet": "Guide Michelin",
+    "couverture": {
+     "texte": "Ce livre gratuit est devenu payant à cause d'un garage…",
+     "rouges": [
+      "gratuit",
+      "payant"
+     ],
+     "image": "Guide Michelin",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "En 1900, les frères André et Édouard Michelin publient un guide pour les automobilistes.",
+      "rouges": [
+       "1900"
+      ],
+      "image": "André Michelin"
+     },
+     {
+      "texte": "Il est tiré à 35 000 exemplaires et offert avec l'achat de pneus.",
+      "rouges": [
+       "35 000",
+       "offert"
+      ],
+      "image": "Michelin"
+     },
+     {
+      "texte": "À l'époque, moins de 3 000 automobiles roulent en France.",
+      "rouges": [
+       "3 000"
+      ],
+      "image": "Histoire de l'automobile"
+     },
+     {
+      "texte": "Selon la légende, André Michelin découvre des guides servant à caler un établi.",
+      "rouges": [
+       "caler un établi"
+      ],
+      "image": "Édouard Michelin"
+     },
+     {
+      "texte": "En 1920, le guide devient payant : 7 francs.",
+      "rouges": [
+       "7 francs"
+      ],
+      "image": "Bibendum"
+     },
+     {
+      "texte": "En 1926 naît l'étoile, qui récompense les meilleures tables.",
+      "rouges": [
+       "l'étoile"
+      ],
+      "image": "Gastronomie française"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu as déjà mangé dans un étoilé ?",
+     "rouges": [
+      "étoilé"
+     ]
+    },
+    "legende": "Avant de faire trembler les chefs, le guide Michelin était un cadeau : 35 000 exemplaires offerts avec les pneus en 1900. Il devient payant en 1920, et l'étoile arrive en 1926 ⭐\n\nEnvoie ce post à quelqu'un qui rêve d'un restaurant étoilé 👇",
+    "hashtags": "#GuideMichelin #Michelin #Gastronomie #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le crocodile Lacoste, né d'un pari perdu",
+    "famille": "L'histoire d'une grande marque française",
+    "sources": "lacoste.com/lacoste-heritage (pari de la valise à Boston en 1923, surnom donné par un journaliste américain, dessin de Robert George en 1927, société avec André Gillier en 1933, premier logo visible sur un vêtement)"
+   },
+   "c": {
+    "nom_sujet": "Lacoste",
+    "couverture": {
+     "texte": "Ce logo célèbre est né d'un pari perdu…",
+     "rouges": [
+      "pari perdu"
+     ],
+     "image": "René Lacoste",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "En 1923, à Boston, le joueur de tennis français René Lacoste a 19 ans.",
+      "rouges": [
+       "René Lacoste",
+       "19 ans"
+      ],
+      "image": "Boston"
+     },
+     {
+      "texte": "Son capitaine lui promet une valise en crocodile s'il gagne son match.",
+      "rouges": [
+       "valise en crocodile"
+      ],
+      "image": "Coupe Davis"
+     },
+     {
+      "texte": "Il perd. Mais un journaliste américain le surnomme « le crocodile » pour sa ténacité.",
+      "rouges": [
+       "le crocodile"
+      ],
+      "image": "Quatre Mousquetaires"
+     },
+     {
+      "texte": "En 1927, son ami Robert George lui dessine un crocodile, brodé sur ses blazers.",
+      "rouges": [
+       "Robert George"
+      ],
+      "image": "Lacoste (entreprise)"
+     },
+     {
+      "texte": "En 1933, il fonde la marque avec l'industriel André Gillier et lance son polo.",
+      "rouges": [
+       "1933",
+       "polo"
+      ],
+      "image": "Polo (vêtement)"
+     },
+     {
+      "texte": "Lacoste devient la première marque à afficher son logo sur un vêtement.",
+      "rouges": [
+       "première marque"
+      ],
+      "image": "Internationaux de France de tennis"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais l'histoire du crocodile ?",
+     "rouges": [
+      "crocodile"
+     ]
+    },
+    "legende": "Un pari sur une valise en crocodile, perdu à Boston en 1923. Un surnom donné par un journaliste américain. Et en 1933, René Lacoste lance le premier logo visible sur un vêtement 🐊🇫🇷\n\nEnvoie ce post à quelqu'un qui porte du Lacoste 👇",
+    "hashtags": "#Lacoste #ReneLacoste #Tennis #MadeInFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Les 177 Français du commando Kieffer le 6 juin 1944",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "defense.gouv.fr (177 commandos, 7 h 31 à La Brèche de Colleville, casino de Ouistreham, 25 % de pertes) ; normandie-tourisme.fr (seule plage où des Français ont débarqué) ; bibliotheques-numeriques.defense.gouv.fr (Kieffer banquier) ; europe1.fr (plus de 130 000 soldats)"
+   },
+   "c": {
+    "nom_sujet": "Commando Kieffer",
+    "couverture": {
+     "texte": "Le 6 juin 1944, ils n'étaient que 177 Français…",
+     "rouges": [
+      "177"
+     ],
+     "image": "Philippe Kieffer",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "Le 6 juin 1944, plus de 130 000 soldats alliés débarquent en Normandie.",
+      "rouges": [
+       "130 000"
+      ],
+      "image": "Débarquement de Normandie"
+     },
+     {
+      "texte": "Parmi eux, seulement 177 Français sur les plages : le commando Kieffer.",
+      "rouges": [
+       "177",
+       "commando Kieffer"
+      ],
+      "image": "1er bataillon de fusiliers marins commandos"
+     },
+     {
+      "texte": "Leur chef, Philippe Kieffer, était banquier avant la guerre.",
+      "rouges": [
+       "banquier"
+      ],
+      "image": "Forces navales françaises libres"
+     },
+     {
+      "texte": "À 7 h 31, ils posent le pied sur Sword Beach, à Colleville.",
+      "rouges": [
+       "7 h 31",
+       "Sword Beach"
+      ],
+      "image": "Sword Beach"
+     },
+     {
+      "texte": "Leur mission : prendre le casino de Ouistreham, devenu un point fort allemand.",
+      "rouges": [
+       "casino de Ouistreham"
+      ],
+      "image": "Ouistreham"
+     },
+     {
+      "texte": "Ils perdent 25 % de leurs hommes, mais la mission est un succès.",
+      "rouges": [
+       "25 %",
+       "succès"
+      ],
+      "image": "Colleville-Montgomery"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais le commando Kieffer ?",
+     "rouges": [
+      "Kieffer"
+     ]
+    },
+    "legende": "Le 6 juin 1944, sur plus de 130 000 soldats alliés, seuls 177 Français débarquent sur les plages de Normandie. Le commando Kieffer prend pied à Sword Beach à 7 h 31 et s'empare du casino de Ouistreham 🇫🇷\n\nEnvoie ce post à quelqu'un qui doit connaître leur nom 👇",
+    "hashtags": "#CommandoKieffer #6juin1944 #Debarquement #Normandie #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Les taxis de la Marne en septembre 1914",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "slate.fr (taxis partis des Invalides, quatre à cinq soldats par voiture, 3 000 à 6 000 soldats) ; musee-armee.fr (taxi Renault 2862-G7 exposé) ; lesvoitures.fr (compagnies payées d'après le compteur, ordre de Gallieni)"
+   },
+   "c": {
+    "nom_sujet": "Taxis de la Marne",
+    "couverture": {
+     "texte": "En 1914, l'armée française a pris le taxi…",
+     "rouges": [
+      "le taxi"
+     ],
+     "image": "Taxis de la Marne",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "Septembre 1914 : l'armée allemande s'approche dangereusement de Paris.",
+      "rouges": [
+       "Paris"
+      ],
+      "image": "Première bataille de la Marne"
+     },
+     {
+      "texte": "Le général Gallieni, gouverneur militaire de Paris, manque de trains pour envoyer des renforts.",
+      "rouges": [
+       "trains"
+      ],
+      "image": "Joseph Gallieni"
+     },
+     {
+      "texte": "Il réquisitionne les taxis parisiens, qui partent des Invalides en pleine nuit.",
+      "rouges": [
+       "taxis parisiens"
+      ],
+      "image": "Hôtel des Invalides"
+     },
+     {
+      "texte": "Plus de 3 000 soldats sont emmenés vers le front, quatre ou cinq par voiture.",
+      "rouges": [
+       "3 000"
+      ],
+      "image": "Renault AG1"
+     },
+     {
+      "texte": "Détail fou : les compteurs tournent, et l'État paie la course.",
+      "rouges": [
+       "l'État paie"
+      ],
+      "image": "Nanteuil-le-Haudouin"
+     },
+     {
+      "texte": "Un de ces taxis Renault est aujourd'hui exposé au musée de l'Armée.",
+      "rouges": [
+       "musée de l'Armée"
+      ],
+      "image": "Musée de l'Armée"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais cette course de taxi ?",
+     "rouges": [
+      "taxi"
+     ]
+    },
+    "legende": "Septembre 1914 : faute de trains, le général Gallieni réquisitionne les taxis parisiens pour envoyer des renforts sur la Marne. Plus de 3 000 soldats partent au front… et l'État paie la course au compteur 🚕🇫🇷\n\nEnvoie ce post à quelqu'un qui prend toujours le taxi 👇",
+    "hashtags": "#TaxisDeLaMarne #1914 #PremiereGuerreMondiale #Paris #LeMediaFrancais"
+   }
   }
  ]
 }
