@@ -1,1281 +1,637 @@
-"""Prospection automatique : trouve des partenaires, leur écrit, suit les réponses.
-
-- du lundi au vendredi, 3 mails par jour (réglages dans config.py) ;
-- l'adresse est cherchée sur le site officiel de chaque cible (jamais devinée) ;
-- chaque mail est écrit pour la cible, avec le media kit en pièce jointe ;
-- une relance au bout de 7 jours sans réponse ;
-- les réponses arrivent sur Telegram avec un résumé et un brouillon :
-  réponds « ok » pour l'envoyer, ou écris ce qu'il faut changer (rien ne part sans « ok »).
-
-Lancé toutes les heures (8 h – 20 h) par l'horloge du Sheet : tâche « Prospection »
-L'état (contacts, envois, réponses) est gardé dans data/prospection.json.
-"""
-import datetime as dt
-import email
-import email.utils
-import html
-import imaplib
+"""Rédaction des carrousels et des actus, avec garde-fous."""
 import json
 import os
-import random
 import re
-import smtplib
-import ssl
-import sys
-import time
-from email.header import decode_header, make_header
-from email.message import EmailMessage
-from urllib.parse import urljoin, urlparse
-from zoneinfo import ZoneInfo
+import xml.etree.ElementTree as ET
+from urllib.parse import quote
 
 import requests
 
 from . import config as C
 from . import gemini
 
-PARIS = ZoneInfo("Europe/Paris")
-RACINE = os.path.join(os.path.dirname(__file__), "..")
-FICHIER_ETAT = os.path.join(RACINE, "data", "prospection.json")
-NAVIGATEUR = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-                            "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-              "Accept-Language": "fr-FR,fr;q=0.9"}
-MESSAGERIES_PERSO = {"gmail.com", "hotmail.com", "hotmail.fr", "outlook.com", "outlook.fr", "yahoo.fr",
-                     "yahoo.com", "orange.fr", "free.fr", "wanadoo.fr", "sfr.fr", "laposte.net", "icloud.com"}
-BONNES = ["presse", "press", "partenariat", "partenaires", "partnership", "partner", "communication", "com",
-          "marketing", "media", "medias", "influence", "relationspresse", "rp", "brand", "marque", "mecenat"]
-MOYENNES = ["contact", "info", "infos", "bonjour", "hello", "accueil", "information", "direction"]
-INTERDITES = ["rgpd", "dpo", "privacy", "donnees", "cnil", "recrut", "job", "emploi", "candidat", "rh", "sav",
-              "noreply", "no-reply", "nepasrepondre", "webmaster", "factur", "compta", "commande", "support",
-              "abuse", "postmaster", "billing", "invoice", "service-client", "serviceclient", "reservation"]
-# Boîtes lues par un accueil ou un service sans lien avec la com : en tout dernier recours seulement.
-FAIBLES = ["reception", "accueil", "boutique", "shop", "store", "booking", "resa", "sejour", "sejours", "groupe",
-           "billetterie", "ticket", "visite", "visites", "hotel", "restaurant", "vente", "ventes", "sales", "order"]
-# Jamais : boîtes techniques (ex. bug@visit.alsace, qui a reçu un de nos mails).
-TECHNIQUES = ["bug", "dev", "tech", "it", "informatique", "helpdesk", "hotline", "admin", "web", "site", "test"]
-MOTS_PAGES = ["contact", "presse", "press", "media", "partenari", "partner", "mentions", "legal",
-              "qui-sommes", "about", "a-propos", "apropos", "equipe", "communication"]
-CHEMINS = ["contact", "nous-contacter", "contactez-nous", "contact-us", "presse", "espace-presse", "press",
-           "presse-medias", "medias", "fr/contact", "fr/presse", "mentions-legales", "fr/mentions-legales",
-           "partenariats", "partenaires", "espace-pro", "professionnels", "groupes"]
-RECHERCHE = {"hs": False}   # la recherche Google de Gemini est coupée pour la journée dès qu'elle échoue
-
-
-# --------------------------------------------------------------------------
-# État
-# --------------------------------------------------------------------------
-def charger():
-    try:
-        with open(FICHIER_ETAT, encoding="utf-8") as f:
-            e = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        e = {}
-    e.setdefault("active", True)
-    e.setdefault("telegram_chat", None)
-    e.setdefault("telegram_offset", 0)
-    e.setdefault("telegram_messages", {})
-    e.setdefault("jours_generes", [])
-    e.setdefault("contacts", [])
-    e.setdefault("mails_traites", [])
-    e.setdefault("mails_divers", {})   # id court -> Message-ID (rien d'autre : le dépôt est public)
-    e.setdefault("brouillons", {})
-    e.setdefault("mails_depuis", None)
-    return e
-
-
-def sauver(e):
-    e["mails_traites"] = e["mails_traites"][-500:]
-    e["jours_generes"] = e["jours_generes"][-60:]
-    if len(e["mails_divers"]) > 80:
-        e["mails_divers"] = dict(list(e["mails_divers"].items())[-80:])
-    if len(e["telegram_messages"]) > 300:
-        e["telegram_messages"] = dict(list(e["telegram_messages"].items())[-300:])
-    with open(FICHIER_ETAT, "w", encoding="utf-8") as f:
-        json.dump(e, f, ensure_ascii=False, indent=1)
-
-
-def maintenant():
-    return dt.datetime.now(PARIS)
-
-
-def iso(d):
-    return d.isoformat(timespec="minutes")
-
-
-def lire_date(s):
-    return dt.datetime.fromisoformat(s)
-
-
-def domaine_base(domaine):
-    domaine = (domaine or "").lower().split(":")[0]
-    if domaine.startswith("www."):
-        domaine = domaine[4:]
-    parties = domaine.split(".")
-    if len(parties) >= 3 and parties[-2] in ("gouv", "co", "com", "asso", "org"):
-        return ".".join(parties[-3:])
-    return ".".join(parties[-2:])
-
-
-def domaine_mail(adresse):
-    return adresse.split("@")[-1].lower().strip(">").strip()
-
-
-# --------------------------------------------------------------------------
-# Telegram
-# --------------------------------------------------------------------------
-def tg(methode, **params):
-    if not C.TELEGRAM_TOKEN:
-        return None
-    try:
-        r = requests.post(f"https://api.telegram.org/bot{C.TELEGRAM_TOKEN}/{methode}", json=params, timeout=40)
-        return r.json()
-    except Exception as ex:
-        print(f"Telegram : {ex}")
-        return None
-
-
-def dire(e, texte, lien=None, boutons=None):
-    """Envoie un message Telegram ; `lien` = (id_contact, type) pour savoir à quoi il répond ;
-    `boutons` = [(libellé, données), …] affichés sous le message."""
-    if not e.get("telegram_chat"):
-        print("(Telegram pas encore relié) " + texte[:200])
-        return None
-    extra = {"reply_markup": {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in boutons]]}} if boutons else {}
-    rep = tg("sendMessage", chat_id=e["telegram_chat"], text=texte[:4000], disable_web_page_preview=True, **extra)
-    if rep and rep.get("ok") and lien:
-        e["telegram_messages"][str(rep["result"]["message_id"])] = {"contact": lien[0], "type": lien[1]}
-    return rep
-
-
-def contact(e, cid):
-    return next((c for c in e["contacts"] if c["id"] == cid), None)
-
-
-def _mises_a_jour(e):
-    """Messages Telegram à traiter. Depuis l'étape 6, c'est le Sheet (horloge, toutes les 5 min) qui lit Telegram
-    et nous transmet la file ; sinon on lit Telegram directement."""
-    if C.SHEET_URL and C.SHEET_SECRET:
-        try:
-            from . import sheet
-            file = sheet.appel("tgInbox")
-            if file is not None:
-                return file
-        except Exception as ex:
-            print(f"File Telegram du Sheet indisponible ({ex}), lecture directe.")
-    rep = tg("getUpdates", offset=e["telegram_offset"] + 1, timeout=0)
-    if not rep or not rep.get("ok"):
-        return []
-    for u in rep["result"]:
-        e["telegram_offset"] = max(e["telegram_offset"], u["update_id"])
-    return rep["result"]
-
-
-def _action_synthetique(e, u):
-    """Boutons des aperçus de prospection, relayés par le Sheet."""
-    if "bouton" in u:
-        action, _, cid = u["bouton"].partition(":")
-        c = contact(e, cid)
-        if c and action == "ps":
-            if c["statut"] == "planifié":
-                c["statut"] = "annulé"
-            else:
-                dire(e, f"Trop tard, le mail à {c['organisation']} est déjà parti.")
-        return True
-    if "modif_prospect" in u:
-        c = contact(e, u["modif_prospect"])
-        if c:
-            traiter_consigne(e, c, "apercu", "modif : " + u.get("texte", ""))
-        return True
-    return False
-
-
-def lire_telegram(e):
-    for u in _mises_a_jour(e):
-        try:
-            if _action_synthetique(e, u):
-                continue
-        except Exception as ex:
-            dire(e, f"⚠️ Problème : {ex}")
-            continue
-        m = u.get("message")
-        if not m or "text" not in m:
-            continue
-        chat = m["chat"]["id"]
-        texte = m["text"].strip()
-        if not e["telegram_chat"]:
-            e["telegram_chat"] = chat
-            dire(e, "✅ C'est relié ! Ici tu recevras :\n• l'aperçu de chaque mail avant envoi (réponds « stop » "
-                    "à un aperçu pour l'annuler) ;\n• les réponses des contacts, avec un brouillon : réponds « ok » "
-                    "pour l'envoyer, ou écris ce qu'il faut changer : rien ne part sans « ok ».\n\n"
-                    "Commandes : /liste, /pause, /reprise")
-            continue
-        if chat != e["telegram_chat"]:
-            continue  # quelqu'un d'autre : on ignore
-        bas = texte.lower()
-        if bas.startswith("/liste"):
-            dire(e, resume_semaine(e))
-            continue
-        if bas.startswith("/pause"):
-            e["active"] = False
-            dire(e, "⏸ Prospection en pause : plus aucun nouveau mail (les réponses restent suivies). /reprise pour relancer.")
-            continue
-        if bas.startswith("/reprise"):
-            e["active"] = True
-            dire(e, "▶️ Prospection relancée.")
-            continue
-        cible = m.get("reply_to_message")
-        lien = e["telegram_messages"].get(str(cible["message_id"])) if cible else None
-        if lien and lien["type"] == "mail":
-            try:
-                traiter_mail(e, lien["contact"], texte)
-            except Exception as ex:
-                dire(e, f"⚠️ Problème : {ex}")
-            continue
-        if not lien:
-            continue   # pas un message de prospection (ex. une consigne de modification de post) : on se tait
-        c = contact(e, lien["contact"])
-        if not c:
-            continue
-        try:
-            traiter_consigne(e, c, lien["type"], texte)
-        except Exception as ex:
-            dire(e, f"⚠️ Problème : {ex}")
-
-
-def traiter_consigne(e, c, type_, texte):
-    bas = texte.lower().strip(" .!")
-    if type_ == "apercu":
-        if bas in ("stop", "annule", "annuler", "non", "supprime", "supprimer"):
-            if c["statut"] == "planifié":
-                c["statut"] = "annulé"
-                dire(e, f"🗑 Annulé : {c['organisation']}")
-            elif c["statut"] == "annulé":
-                pass  # déjà annulé (stop envoyé deux fois)
-            else:
-                dire(e, f"Trop tard, le mail à {c['organisation']} est déjà parti.")
-        elif bas.startswith("modif"):
-            if c["statut"] != "planifié":
-                dire(e, "Trop tard, il est déjà parti.")
-                return
-            m = rediger(c, c.get("contexte", ""), consigne=texte.split(":", 1)[-1].strip())
-            c["objet"], c["corps"] = m["objet"], m["corps"]
-            envoyer_apercu(e, c)
-        else:
-            dire(e, "Pour un aperçu : « stop » pour annuler, ou « modif : ta consigne » pour le réécrire.")
-        return
-    # type "reponse" : un contact nous a répondu
-    if bas in ("ok", "oui", "go", "envoie", "envoyer", "valide"):
-        corps = c.get("brouillon")
-        if not corps:
-            dire(e, "Je n'ai plus de brouillon pour ce contact, écris ta réponse.")
-            return
-    else:
-        # Sécurité : rien ne part sans « ok ». Le texte de Mathis (consigne OU réponse rédigée) donne un brouillon.
-        consigne = texte.split(":", 1)[-1].strip() if bas.startswith("modif") else texte
-        b = brouillon_reponse(c, c.get("derniere_reponse", ""),
-                              consigne="Voici ce que Mathis veut dire ou changer (consigne, ou réponse à remettre au propre "
-                                       "sans en changer le sens) : " + consigne)
-        c["brouillon"] = b["brouillon"]
-        dire(e, f"✍️ Brouillon pour {c['organisation']} (rien n'est parti) :\n\n{b['brouillon']}\n\n"
-                "👉 « ok » pour l'envoyer, sinon écris ce qu'il faut changer.", (c["id"], "reponse"))
-        return
-    envoyer_reponse(c, corps)
-    c["brouillon"] = None
-    c.pop("derniere_reponse", None)  # on ne garde pas leurs messages dans le suivi
-    c["statut"] = "en discussion"
-    dire(e, f"✅ Réponse envoyée à {c['organisation']} ({c['repondre_a']}).")
-
-
-def resume_semaine(e):
-    debut = maintenant() - dt.timedelta(days=7)
-    recents = [c for c in e["contacts"] if lire_date(c["cree_le"]) >= debut]
-    lignes = [f"📊 7 derniers jours : {len(recents)} contacts"]
-    for c in recents[-20:]:
-        lignes.append(f"• {c['organisation']} — {c['statut']}")
-    enc = [c for c in e["contacts"] if c["statut"] in ("répondu", "en discussion")]
-    if enc:
-        lignes.append("\n💬 En discussion : " + ", ".join(c["organisation"] for c in enc[-10:]))
-    if not e["active"]:
-        lignes.append("\n⏸ (en pause)")
-    return "\n".join(lignes)
-
-
-# --------------------------------------------------------------------------
-# Mails (Zimbra : SMTP pour envoyer, IMAP pour lire)
-# --------------------------------------------------------------------------
-def _smtp():
-    ctx = ssl.create_default_context()
-    try:
-        s = smtplib.SMTP_SSL(C.MAIL_SERVEUR, 465, context=ctx, timeout=60)
-    except (OSError, smtplib.SMTPException):
-        s = smtplib.SMTP(C.MAIL_SERVEUR, 587, timeout=60)
-        s.starttls(context=ctx)
-    s.login(C.MAIL_UTILISATEUR, C.MAIL_MOT_DE_PASSE)
-    return s
-
-
-def _ranger_dans_envoyes(msg):
-    try:
-        im = imaplib.IMAP4_SSL(C.MAIL_SERVEUR, 993)
-        im.login(C.MAIL_UTILISATEUR, C.MAIL_MOT_DE_PASSE)
-        for dossier in ("Sent", "Envoyés", "INBOX.Sent", "Sent Items"):
-            typ, _ = im.append(f'"{dossier}"', "\\Seen", imaplib.Time2Internaldate(time.time()), msg.as_bytes())
-            if typ == "OK":
-                break
-        im.logout()
-    except Exception as ex:
-        print(f"Copie dans « Envoyés » impossible : {ex}")
-
-
-def envoyer(dest, objet, corps, piece_jointe=False, en_reponse_a=None, references=None):
-    def _ligne(x):   # un en-tête ne doit contenir aucun retour à la ligne (objets et References repliés sur plusieurs lignes)
-        return " ".join(str(x).split()) if x else x
-    objet, dest = _ligne(objet), _ligne(dest)
-    en_reponse_a, references = _ligne(en_reponse_a), _ligne(references)
-    msg = EmailMessage()
-    msg["From"] = email.utils.formataddr((C.EXPEDITEUR_NOM, C.MAIL_UTILISATEUR))
-    msg["To"] = dest
-    msg["Subject"] = objet
-    msg["Date"] = email.utils.formatdate(localtime=True)
-    msg["Message-ID"] = email.utils.make_msgid(domain=domaine_mail(C.MAIL_UTILISATEUR))
-    if en_reponse_a:
-        msg["In-Reply-To"] = en_reponse_a
-        msg["References"] = " ".join(x for x in [references, en_reponse_a] if x)
-    msg.set_content(corps)
-    if piece_jointe and os.path.exists(C.MEDIA_KIT):
-        with open(C.MEDIA_KIT, "rb") as f:
-            msg.add_attachment(f.read(), maintype="application", subtype="pdf",
-                               filename="Media Kit – Le Média Français.pdf")
-    s = _smtp()
-    s.send_message(msg)
-    s.quit()
-    _ranger_dans_envoyes(msg)
-    return msg["Message-ID"]
-
-
-def envoyer_reponse(c, corps):
-    objet = c.get("objet_reponse") or c["objet"]
-    if not objet.lower().startswith("re"):
-        objet = "Re: " + objet
-    kit = not c.get("kit_envoye") and "parts de votre société" not in corps   # pas de media kit sur une proposition media for equity
-    mid = envoyer(c["repondre_a"], objet, corps, piece_jointe=kit, en_reponse_a=c.get("reponse_id"),
-                  references=c.get("message_id"))
-    c["kit_envoye"] = bool(c.get("kit_envoye") or kit)
-    c.setdefault("echanges", []).append({"le": iso(maintenant()), "sens": "envoyé", "id": mid})
-
-
-def _decoder(valeur):
-    try:
-        return str(make_header(decode_header(valeur or "")))
-    except Exception:
-        return valeur or ""
-
-
-def _texte(msg):
-    if msg.is_multipart():
-        for part in msg.walk():
-            if part.get_content_type() == "text/plain" and "attachment" not in str(part.get("Content-Disposition")):
-                return part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
-        for part in msg.walk():
-            if part.get_content_type() == "text/html":
-                brut = part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
-                return html.unescape(re.sub(r"<[^>]+>", " ", brut))
-        return ""
-    brut = msg.get_payload(decode=True) or b""
-    t = brut.decode(msg.get_content_charset() or "utf-8", "replace")
-    return html.unescape(re.sub(r"<[^>]+>", " ", t)) if msg.get_content_type() == "text/html" else t
-
-
-def _sans_citation(t):
-    lignes = []
-    for l in t.splitlines():
-        if re.match(r"^\s*>", l):
-            continue
-        if re.match(r"^\s*(Le .{1,120} a écrit|On .{1,120} wrote|-----\s*Original|De\s*:|From\s*:)", l):
-            break
-        lignes.append(l)
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(lignes)).strip()
-
-
-def lire_reponses(e):
-    envoyes = [c for c in e["contacts"] if c.get("message_id")]
-    if not e["mails_depuis"]:
-        e["mails_depuis"] = iso(maintenant())  # on ne remonte pas les vieux mails à l'activation
-    depuis_activation = lire_date(e["mails_depuis"])
-    par_id = {}
-    for c in envoyes:
-        par_id[c["message_id"]] = c
-        if c.get("relance_id"):
-            par_id[c["relance_id"]] = c
-        for x in c.get("echanges", []):
-            par_id[x["id"]] = c
-    im = imaplib.IMAP4_SSL(C.MAIL_SERVEUR, 993)
-    im.login(C.MAIL_UTILISATEUR, C.MAIL_MOT_DE_PASSE)
-    im.select("INBOX", readonly=True)
-    depuis = (maintenant() - dt.timedelta(days=12)).strftime("%d-%b-%Y")
-    typ, data = im.search(None, f'(SINCE "{depuis}")')
-    for num in (data[0].split() if typ == "OK" else [])[-200:]:
-        typ, brut = im.fetch(num, "(BODY.PEEK[])")
-        if typ != "OK" or not brut or not isinstance(brut[0], tuple):
-            continue
-        msg = email.message_from_bytes(brut[0][1])
-        mid = (msg.get("Message-ID") or "").strip()
-        if not mid or mid in e["mails_traites"]:
-            continue
-        e["mails_traites"].append(mid)
-        exp = email.utils.parseaddr(msg.get("From", ""))[1].lower()
-        if exp == C.MAIL_UTILISATEUR.lower():
-            continue
-        refs = (msg.get("In-Reply-To", "") + " " + msg.get("References", "")).split()
-        corps = _texte(msg)
-        c = next((par_id[r] for r in refs if r in par_id), None)
-        # rebond (adresse qui n'existe pas)
-        if re.search(r"mailer-daemon|postmaster", exp) or "delivery status notification" in msg.get("Subject", "").lower():
-            c = c or next((x for x in envoyes if x["email"].lower() in corps.lower()), None)
-            if c and c["statut"] in ("envoyé", "relancé"):
-                c["statut"] = "adresse invalide"
-                dire(e, f"↩️ Adresse invalide pour {c['organisation']} ({c['email']}). Je passe à d'autres cibles.")
-            continue
-        if not c:
-            c = next((x for x in envoyes if x["email"].lower() == exp), None)
-        if not c:
-            d = domaine_base(domaine_mail(exp))
-            if d not in {domaine_base(x) for x in MESSAGERIES_PERSO}:
-                c = next((x for x in reversed(envoyes) if domaine_base(domaine_mail(x["email"])) == d), None)
-        if not c:
-            try:
-                quand = email.utils.parsedate_to_datetime(msg.get("Date"))
-            except Exception:
-                quand = None
-            if quand and quand.tzinfo and quand < depuis_activation:
-                continue
-            signaler_mail(e, msg, exp, mid, corps)
-            continue
-        objet = _decoder(msg.get("Subject"))
-        auto = (msg.get("Auto-Submitted", "no").lower() != "no" or msg.get("X-Autoreply") or msg.get("X-Autorespond")
-                or re.search(r"absence|out of office|automatic reply|réponse automatique|autoreply|congés", objet, re.I))
-        if auto:
-            continue  # message d'absence : on ne compte pas comme une réponse
-        texte = _sans_citation(corps)[:3000]
-        c["repondre_a"] = exp
-        c["reponse_id"] = mid
-        c["objet_reponse"] = objet
-        c["derniere_reponse"] = texte
-        c.setdefault("echanges", []).append({"le": iso(maintenant()), "sens": "reçu", "id": mid})
-        if re.fullmatch(r"\W*stop\W*", texte.strip().split("\n")[0], re.I):
-            c["statut"] = "stop"
-            dire(e, f"🚫 {c['organisation']} a répondu STOP : plus aucun mail ne leur sera envoyé.")
-            continue
-        c["statut"] = "répondu" if c["statut"] != "en discussion" else c["statut"]
-        try:
-            b = brouillon_reponse(c, texte)
-        except Exception as ex:
-            b = {"resume": "(résumé indisponible)", "brouillon": None}
-            print(ex)
-        c["brouillon"] = b.get("brouillon")
-        message = (f"📩 {c['organisation']} a répondu ({exp})\n\n🧭 {b.get('resume', '')}\n\n"
-                   f"— Leur message —\n{texte[:1500]}\n\n")
-        if c["brouillon"]:
-            message += (f"✍️ Brouillon de réponse :\n\n{c['brouillon']}\n\n"
-                        "👉 Réponds à CE message : « ok » pour l'envoyer, ou écris ce qu'il faut changer. "
-                        "Rien ne part sans « ok ».")
-        else:
-            message += "👉 Réponds à CE message avec ce que tu veux dire : je te montre le mail avant, rien ne part sans « ok »."
-        dire(e, message, (c["id"], "reponse"))
-    im.logout()
-
-
-def _est_masse(msg, exp):
-    """Newsletters, notifications, pubs, spams : pas de message Telegram."""
-    if msg.get("List-Unsubscribe") or msg.get("List-Id"):
-        return True
-    if (msg.get("Precedence", "").lower() in ("bulk", "list", "junk")
-            or msg.get("X-Spam-Flag", "").lower() == "yes"
-            or msg.get("Auto-Submitted", "no").lower() != "no"):
-        return True
-    return bool(re.search(r"no-?reply|ne-?pas-?repondre|newsletter|notification|mailer|news@|marketing@|"
-                          r"bounce|alert|digest", exp))
-
-
-def signaler_mail(e, msg, exp, mid, corps):
-    if _est_masse(msg, exp):
-        return
-    nom = email.utils.parseaddr(msg.get("From", ""))[0] or exp
-    objet = _decoder(msg.get("Subject"))
-    apercu = re.sub(r"\s+", " ", _sans_citation(corps)).strip()[:500]
-    cle = f"m{random.randint(10000, 99999)}"
-    e["mails_divers"][cle] = mid
-    dire(e, f"✉️ Nouveau mail de {nom} <{exp}>\nObjet : {objet}\n\n{apercu}\n\n"
-            "👉 Réponds à CE message : « brouillon », ou écris ce que tu veux répondre. Je te montre le mail avant, rien ne part sans « ok ».",
-         (cle, "mail"))
-
-
-def _relire_mail(mid):
-    im = imaplib.IMAP4_SSL(C.MAIL_SERVEUR, 993)
-    im.login(C.MAIL_UTILISATEUR, C.MAIL_MOT_DE_PASSE)
-    im.select("INBOX", readonly=True)
-    typ, data = im.search(None, f'(HEADER Message-ID "{mid}")')
-    msg = None
-    if typ == "OK" and data[0]:
-        typ, brut = im.fetch(data[0].split()[-1], "(BODY.PEEK[])")
-        if typ == "OK" and brut and isinstance(brut[0], tuple):
-            msg = email.message_from_bytes(brut[0][1])
-    im.logout()
-    if not msg:
-        raise RuntimeError("mail introuvable dans la boîte (supprimé ou déplacé ?)")
-    return msg
-
-
-def traiter_mail(e, cle, texte):
-    mid = e["mails_divers"].get(cle)
-    if not mid:
-        dire(e, "Je ne retrouve plus ce mail.")
-        return
-    msg = _relire_mail(mid)
-    exp = email.utils.parseaddr(msg.get("From", ""))[1]
-    objet = _decoder(msg.get("Subject"))
-    bas = texte.lower().strip(" .!")
-    if bas not in ("ok", "oui", "go", "envoie", "envoyer", "valide"):
-        # Sécurité : rien ne part sans « ok ». Tout autre texte (consigne ou réponse rédigée) donne un brouillon.
-        if bas.startswith("brouillon") or bas.startswith("modif"):
-            consigne = texte.split(":", 1)[-1].strip() if ":" in texte else ""
-        else:
-            consigne = ("voici ce que Mathis veut dire ou changer (consigne, ou réponse à remettre au propre "
-                        "sans en changer le sens) : " + texte)
-        if e["brouillons"].get(cle):
-            consigne += "\nBrouillon précédent à reprendre : " + e["brouillons"][cle][:1500]
-        prompt = f"""Mathis Pouchol, fondateur du Média Français (média Instagram de 210 000 abonnés sur l'histoire et le
-patrimoine français), a reçu ce mail de {exp} (objet : {objet}) :
-\"\"\"{_sans_citation(_texte(msg))[:3000]}\"\"\"
-
-Informations utiles si c'est une demande de partenariat :
-{C.CHIFFRES}
-
-Écris sa réponse : précise, courtoise, 30 à 140 mots ; s'il manque une information, pose la question au lieu d'inventer.
-Termine par « Bien cordialement, » puis :
-{C.SIGNATURE}
-{REGLES_STYLE}
-{('Consigne de Mathis : ' + consigne) if consigne else ''}
-Réponds en JSON : {{"brouillon": "..."}}"""
-        b = gemini.json_(prompt, temperature=0.5)["brouillon"]
-        e["brouillons"][cle] = b
-        dire(e, f"✍️ Brouillon pour {exp} (rien n'est parti) :\n\n{b}\n\n"
-                "👉 « ok » pour l'envoyer, sinon écris ce qu'il faut changer.", (cle, "mail"))
-        return
-    corps = e["brouillons"].get(cle)
-    if not corps:
-        dire(e, "Pas de brouillon pour ce mail : écris ce que tu veux répondre, je te prépare un brouillon.")
-        return
-    if not objet.lower().startswith("re"):
-        objet = "Re: " + objet
-    envoyer(exp, objet, corps, en_reponse_a=mid, references=msg.get("References"))
-    e["brouillons"].pop(cle, None)
-    dire(e, f"✅ Réponse envoyée à {exp}.")
-
-
-# --------------------------------------------------------------------------
-# Recherche des cibles et des adresses
-# --------------------------------------------------------------------------
-def deja_vus(e):
-    noms = [x.lower() for x in C.EXCLUS] + [c["organisation"].lower() for c in e["contacts"]]
-    domaines = {domaine_base(urlparse(c["site"]).netloc) for c in e["contacts"] if c.get("site")}
-    return noms, domaines
-
-
-def quotas_du_jour():
-    n_terr = round(C.MAILS_PAR_JOUR * getattr(C, "PART_TERRITOIRES", 0))
-    reste = C.MAILS_PAR_JOUR - n_terr
-    n_t = round(reste * C.PART_TOURISME)
-    return {"territoire": n_terr, "tourisme": n_t, "industrie": reste - n_t}
-
-
-# ---------------------------------------------------------------------------
-# Liste des exposants du MIF Expo 2026 : prioritaire tant qu'il en reste
-# ---------------------------------------------------------------------------
-MIF_URL = ("https://www.mifexpo.fr/wp-admin/admin-ajax.php?lang=fr&action=ajax_search_exposants&pavillon_id=NaN"
-           "&region_id=NaN&secteur_id=NaN&salon_id=952944&actionsearch=true")
-MIF_POIDS = {"80": 3, "92": 3, "95": 3, "96": 3, "98": 3, "97": 2, "62": 3, "68": 3, "69": 4, "66": 2, "67": 1,
-             "38": 1, "48": 2, "108": 4, "93": 2, "94": 1, "103": 1, "72": 1}
-MIF_MOTS = re.compile(r"knife|knives|couteau|coutell|watch|horlog|pipe|whisk|rum\b|beer|bière|brasser|cognac|calvados|"
-                      r"spirit|distill|moto|bike|vélo|velo|outdoor|hunting|chasse|navy|marine|military|militaire|"
-                      r"aviation|guitar|billiard|leather|cuir|boots|bottes|béret|beret|\bhat|chapeau|denim|jeans|"
-                      r"tourism|tourist|attractivit", re.I)
-MIF_EXCLUS = re.compile(r"women|baby|bébé|child|enfant|lingerie|makeup", re.I)
-
-
-def cibles_mif(e):
-    """Exposants du MIF Expo 2026 qui parlent à notre public, du plus pertinent au moins pertinent.
-    La liste est téléchargée une fois puis gardée dans le suivi (data/prospection.json)."""
-    if e.get("cibles_mif"):
-        return e["cibles_mif"]
-    # Liste figée (relevée le 21/11 : depuis la fin du salon, le site du MIF n'affiche plus les sites web des
-    # exposants, et il bloque souvent les serveurs de GitHub) : 260 exposants, du plus pertinent au moins pertinent.
-    fige = os.path.join(os.path.dirname(FICHIER_ETAT), "mif_exposants.json")
-    heritage = os.path.join(os.path.dirname(FICHIER_ETAT), "marques_heritage.json")
-    groupes = os.path.join(os.path.dirname(FICHIER_ETAT), "marques_mif_groupes.json")
-    if os.path.exists(fige):
-        with open(fige, encoding="utf-8") as f:
-            liste = json.load(f)
-        # Marques patrimoine / outdoor / horlogerie (audit du 28/11) : contactées en premier
-        if os.path.exists(heritage):
-            with open(heritage, encoding="utf-8") as f:
-                liste = json.load(f) + liste
-        # Semaine du 08/12 : grands groupes français et marques qui fabriquent en France, en alternance, encore avant
-        grands = os.path.join(os.path.dirname(FICHIER_ETAT), "grands_groupes.json")
-        a = json.load(open(grands, encoding="utf-8")) if os.path.exists(grands) else []
-        b = json.load(open(groupes, encoding="utf-8")) if os.path.exists(groupes) else []
-        melange = [x for paire in zip(a, b) for x in paire] + a[len(b):] + b[len(a):]
-        liste = melange + liste
-        print(f"Liste MIF Expo + marques patrimoine (figée) : {len(liste)} cibles")
-        return liste
-    page = requests.get(MIF_URL, headers=NAVIGATEUR, timeout=60).text
-    liste = []
-    for bloc in re.split(r'(?=<div data-exposantid=)', page)[1:]:
-        nom = html.unescape((re.search(r'data-name="([^"]*)"', bloc) or [None, ""])[1]).strip()
-        site = (re.search(r'class="exposants-site">\s*<a href="([^"]+)"', bloc) or [None, ""])[1].strip()
-        produits = html.unescape((re.search(r'data-produits="([^"]*)"', bloc) or [None, ""])[1])
-        desc = html.unescape((re.search(r'data-produits-desc="([^"]*)"', bloc) or [None, ""])[1])
-        secteurs = re.findall(r"##(\d+)##", (re.search(r'data-secteurs="([^"]*)"', bloc) or [None, ""])[1])
-        if not nom or not re.match(r"^https?://(www\.)?[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(/|$)", site, re.I):
-            continue
-        note = sum(MIF_POIDS.get(x, 0) for x in secteurs) + (4 if MIF_MOTS.search(produits + " " + desc) else 0) \
-            - (4 if MIF_EXCLUS.search(produits) else 0)
-        if note >= 5:
-            liste.append({"organisation": nom.title() if nom.isupper() else nom, "site": site, "note": note,
-                          "type": "marque exposante au MIF Expo 2026", "famille": "mif",
-                          "idee": f"Marque exposante au MIF Expo 2026 (salon du Made in France, Paris). Produits : {produits[:200]}"})
-    liste.sort(key=lambda x: -x["note"])
-    if liste:
-        e["cibles_mif"] = liste
-    print(f"Liste MIF Expo : {len(liste)} exposants retenus")
-    return liste
-
-
-def prochaines_cibles_mif(e, nb):
-    noms, domaines = deja_vus(e)
-    domaines |= set(e.get("mif_essayes", []))   # exposants déjà explorés sans adresse fiable : on ne les retente pas
-    exclus = [x.lower() for x in C.EXCLUS]
-    choisies = []
-    for c in cibles_mif(e):
-        d = domaine_base(urlparse(c["site"]).netloc)
-        nom = c["organisation"].lower()
-        if d in domaines or nom in noms or any(x in nom or nom in x for x in exclus):
-            continue
-        choisies.append(dict(c))
-        if len(choisies) >= nb:
-            break
-    return choisies
-
-
-def proposer_cibles(e, nb=20):
-    jour = maintenant().toordinal()
-    tour = [C.CATEGORIES_TOURISME[(jour * 3 + i) % len(C.CATEGORIES_TOURISME)] for i in range(3)]
-    indu = [C.CATEGORIES_INDUSTRIE[(jour * 2 + i) % len(C.CATEGORIES_INDUSTRIE)] for i in range(2)]
-    nb_t = round(nb * 0.6)
-    noms, _ = deja_vus(e)
-    prompt = f"""Tu aides le média Instagram « Le Média Français » (histoire, patrimoine, savoir-faire et marques
-françaises ; 210 000 abonnés, plus de 70 % de 18-34 ans, 75 % d'hommes) à trouver des partenaires qui paient
-des posts sponsorisés ou des campagnes.
-
-Propose {nb} organisations françaises différentes :
-- {nb_t} dans le TOURISME et le PATRIMOINE, réparties entre :
-{chr(10).join('  - ' + x for x in tour)}
-- {nb - nb_t} dans l'INDUSTRIE, réparties entre :
-{chr(10).join('  - ' + x for x in indu)}
-
-Règles :
-- organisations qui existent vraiment, actives aujourd'hui, avec un site officiel et un budget communication ;
-- EN PRIORITÉ celles qui travaillent déjà avec des créateurs de contenu ou des médias Instagram (posts sponsorisés,
-  campagnes d'influence, accueils d'influenceurs, offices de tourisme qui invitent des créateurs) : ce sont
-  elles qui répondent ;
-- pas de musée national, d'association, de festival culturel ni de maison d'édition ;
-- privilégie les tailles moyennes et les acteurs régionaux (plus de chances de réponse) aux géants mondiaux ;
-- évite toute organisation en difficulté financière connue, controversée, politique ou religieuse ;
-- n'en propose AUCUNE de cette liste (déjà contactées) : {', '.join(sorted(set(noms)))[:3500]}
-
-Réponds en JSON : {{"cibles": [{{"organisation": "...", "famille": "tourisme ou industrie", "type": "...",
-"site": "https://... (page d'accueil officielle)",
-"idee": "une idée de contenu en une phrase qui ferait le lien entre eux et l'histoire de France"}}]}}"""
-    r = gemini.json_(prompt, temperature=0.9)
-    cibles = r.get("cibles", [])
-    for c in cibles:
-        c["famille"] = "industrie" if "indus" in str(c.get("famille", "")).lower() else "tourisme"
-    return cibles
-
-
-TYPES_TERRITOIRES = [   # 3 différents chaque jour, en rotation
-    "office de tourisme d'une petite ou moyenne ville française (moins de 50 000 habitants) au riche patrimoine",
-    "mairie d'une petite ville ou d'un village de caractère (moins de 30 000 habitants) : Plus Beaux Villages de France, Petites Cités de Caractère, villes d'art et d'histoire",
-    "communauté de communes ou communauté d'agglomération qui fait la promotion touristique de son territoire",
-    "parc naturel régional",
-    "Grand Site de France ou site touristique majeur géré par une collectivité ou un syndicat mixte",
-    "agence d'attractivité ou comité départemental du tourisme",
-    "office de tourisme d'une grande ville ou d'une ville moyenne (50 000 à 300 000 habitants)",
-    "station touristique (mer, montagne, thermale) gérée par une commune ou un office de tourisme",
+STYLE = """Tu écris pour Le Média Français, un compte Instagram de 210 000 abonnés (plus de 70 % de 18-34 ans)
+qui raconte l'histoire et le patrimoine de la France en carrousels.
+
+LA FORMULE QUI MARCHE (tirée des posts du compte à 500 000 vues et plus) :
+- Partir de quelque chose que le lecteur connaît ou utilise : un objet, un geste, un mot, une habitude,
+  une chose célèbre dans le monde. Lui révéler l'origine française cachée ou l'histoire derrière.
+- Couverture : ne JAMAIS nommer le sujet (« ce Français », « cet homme », « cet objet »…). La réponse arrive dans
+  les slides, jamais sur la couverture.
+- LA COUVERTURE DOIT CONTENIR UN LIEN INATTENDU OU UN CHOC : une GUERRE, une ARMÉE, NAPOLÉON ou un grand personnage,
+  un MONTANT ou un CHIFFRE précis, un SECRET, un RECORD, un INTERDIT, un CONFLIT. Ce sont nos meilleurs posts :
+  « Cet objet dans ta cuisine existe grâce aux armées de Napoléon » (68K vues), « Le crayon de ton enfance a été
+  inventé à cause d'une guerre » (42K). Le « tu » seul ne suffit pas : c'est le lien inattendu qui fait cliquer.
+- FORMULES USÉES, INTERDITES (elles font des flops, 5 000 à 15 000 vues) : « … que le monde entier utilise »,
+  « … que tu utilises tous les jours », « … que tu utilises encore », « tu l'utilises sans le savoir »,
+  « ce mot / ce symbole / cette unité que… », « Ce Français a inventé le … le plus populaire ».
+- Exemples de couvertures qui ont cartonné (pour le TON uniquement, ne reprends jamais ces sujets) :
+  « Ce Français a inventé l'objet le plus vendu de l'histoire » ; « Pourquoi dit-on que le roi d'Espagne est français ? » ;
+  « Le pire embouteillage de France a donné naissance à une invention militaire » ; « Ce geste que les serveurs font sans vous
+  le dire… c'est une loi » ; « Le président est co-prince d'Andorre ».
+- CE QUI FAIT LE PLUS S'ABONNER (abonnés gagnés par post) : la langue française (« Ces mots français qui n'existent
+  dans aucune autre langue », « Quand un avion est en détresse, le pilote crie… en français », « Pourquoi dit-on allô ? »)
+  et un héros français méconnu montré en portrait, avec une couverture du type
+  « Grâce à lui, … », « L'homme dont le nom est devenu… », « Ce Français a inventé… ». Quand le sujet est une personne,
+  la couverture parle de lui sans le nommer et son image est son portrait.
+- PUBLIC : surtout des hommes (75 %), plus de 70 % de 18 à 34 ans. Ce qui les accroche : marques et objets célèbres, automobile, sport,
+  géopolitique, armée, records, rivalité France / grandes puissances.
+- LE NOM DU SUJET EST OBLIGATOIRE DANS LE POST : seule la couverture garde le mystère. La personne, le lieu ou l'objet
+  est nommé clairement dès la slide 2 ou 3 (en rouge). Quand le sujet est une femme, elle est nommée et mise en avant
+  (jamais « une personne », « un scientifique » pour la désigner).
+- L'IMAGE DE COUVERTURE NE DOIT PAS DÉVOILER LA RÉPONSE : si la réponse est un monument, un tableau, un objet ou une
+  marque célèbre et reconnaissable, la couverture montre autre chose (le Français méconnu, un tableau d'époque, un détail).
+- À ÉVITER (ça a fait des flops) : les sujets lointains et explicatifs (« comment X est devenu… », « pourquoi la France
+  envoie des fusées… »), les couvertures qui donnent déjà la réponse, le ton scolaire, les sujets juridiques ou
+  institutionnels abstraits (droit de grâce : flop).
+- ACCROCHES QUI MARCHENT (nos meilleurs posts) : un SECRET (« le fonds secret de l'État… »), un MONTANT ou un
+  CHIFFRE CHOC dès les premiers mots (« 6 millions d'euros pour… », « 15 654 milliards… »), un PROJET GÉANT ou MILITAIRE,
+  un RAPPORT DE FORCE chiffré avec un verbe d'action : un PETIT chiffre français face à un chiffre ÉNORME (notre record :
+  « En 1982, 800 légionnaires français font face à 80 000 soldats » : 287K vues, +908 abonnés ; « En 1978, 405
+  parachutistes français sautent au milieu de 3 000 rebelles » : 143K ; « En 1991, 10 000 soldats français écrasent
+  2 divisions en 48 h » : 159K), ou un EXPLOIT IMPOSSIBLE (« 8 commandos renversent un empereur sans tirer une seule
+  balle » : 81K). La couverture contient toujours un chiffre ET une action ou une tension, jamais un titre descriptif.
+- FORMAT QUI CONVERTIT LE PLUS (record : +400 abonnés en un jour, les légionnaires face à l'armée israélienne) :
+  le DUEL, une unité, une arme ou un exploit français comparé à une force étrangère célèbre, avec des faits et des
+  chiffres précis des deux côtés, sans parti pris politique ; et Kolwezi (+156) : un rapport de force chiffré.
+  Toujours vrai et vérifiable : le chiffre ou le secret est expliqué dans le post.
+- RÈGLE D'OR : LE POST DONNE TOUJOURS LA RÉPONSE. Le lecteur doit repartir en sachant exactement QUOI, QUI, OÙ :
+  le nom de la commune, de la personne, de l'objet, la condition exacte, le mot exact, le chiffre exact.
+  INTERDIT dans les slides et les actus : « une commune bretonne », « certaines conditions », « une langue »,
+  « un mystérieux… » sans dire lequel. Si on ne connaît pas l'info précise, on ne fait pas le post.
+Style : phrases courtes, percutantes, faciles à lire sur téléphone, en français impeccable.
+Jamais de vulgarité, jamais de parti pris politique, jamais d'emoji dans les slides."""
+
+USEE = re.compile(r"(monde entier utilise|tu utilises|que tu (utilises|envoies|portes|manges|bois|dis)|"
+                  r"utilises? (tous les jours|encore|sans le savoir)|quotidiennement|le plus populaire au monde)", re.I)
+VAGUE = re.compile(r"\b(une|un|cette|ce|certaines?|certains) (commune|village|ville|r[ée]gion|langue|conditions?|"
+                   r"personne|homme|femme|entreprise|lieu|d[ée]partement|mot|objet)\b(?! (de|du|d'|des|nomm|appel))", re.I)
+
+# Familles en rotation (poids = fréquence relative quand le programme choisit lui-même un sujet).
+# Les poids vivent dans data/poids_familles.json : Claude les ajuste chaque samedi d'après les stats de la
+# semaine (vues + abonnés gagnés). Ce qui marche monte, ce qui marche peu descend ou disparaît (poids 0).
+# Liste de secours si le fichier est absent ou illisible :
+_FAMILLES_SECOURS = [
+    ("L'État français comme tu ne le connais pas : président, institutions, lois, territoires", 5),
+    ("La France dans la culture pop : films, anime, jeux vidéo, séries", 4),
+    ("Armée, défense et souveraineté", 4),
+    ("La France face au monde", 3),
 ]
 
 
-def proposer_territoires(e, nb=20):
-    """Villes, offices de tourisme, intercommunalités, parcs… (cible du 14/12)."""
-    jour = maintenant().toordinal()
-    types = [TYPES_TERRITOIRES[(jour * 3 + i) % len(TYPES_TERRITOIRES)] for i in range(3)]
-    noms, _ = deja_vus(e)
-    prompt = f"""Le média Instagram « Le Média Français » (histoire et patrimoine de la France ; 210 000 abonnés) cherche
-des territoires français à mettre en avant : villes, villages, offices de tourisme, collectivités.
+def _charger_familles():
+    try:
+        with open(os.path.join(os.path.dirname(__file__), "..", "data", "poids_familles.json"), encoding="utf-8") as f:
+            lignes = json.load(f)["familles"]
+        familles = [(l["famille"], int(l["poids"])) for l in lignes if int(l.get("poids", 0)) > 0]
+        if familles:
+            return familles
+    except Exception as e:
+        print(f"poids_familles.json illisible ({e}) : liste de secours.")
+    return _FAMILLES_SECOURS
 
-Propose {nb} organisations françaises différentes, réparties entre :
-{chr(10).join('- ' + x for x in types)}
+
+FAMILLES = _charger_familles()
+
+THEMES_TON_MOIS = ["personnage historique français", "château français", "ville française", "plat régional français",
+                   "roi ou reine de France", "invention française", "monument français", "région française",
+                   "écrivain français", "village français", "fromage français", "île française"]
+
+
+def tendances():
+    """Ce qui marche en ce moment : recherches Google en France aujourd'hui + posts des concurrents qui ont
+    surperformé dans la dernière veille. Sert à choisir des sujets dans l'air du temps."""
+    import glob
+    import xml.etree.ElementTree as ET
+    import requests as rq
+    lignes = []
+    try:
+        r = rq.get("https://trends.google.com/trending/rss?geo=FR", timeout=20,
+                   headers={"User-Agent": "Mozilla/5.0"})
+        titres = [i.findtext("title") for i in ET.fromstring(r.content).iter("item")][:20]
+        if titres:
+            lignes.append("Recherches Google les plus fortes en France aujourd'hui : " + ", ".join(t for t in titres if t))
+    except Exception as e:
+        print(f"Google Trends indisponible : {e}")
+    try:
+        fichiers = sorted(glob.glob(os.path.join(os.path.dirname(__file__), "..", "data", "veille", "*.json")))
+        if fichiers:
+            with open(fichiers[-1], encoding="utf-8") as f:
+                posts = json.load(f).get("concurrents", [])
+            top = sorted(posts, key=lambda p: p.get("x_mediane", 0), reverse=True)[:8]
+            if top:
+                # sans les noms des comptes : on ne retient que le THÈME, et ces sujets précis sont interdits
+                lignes.append("Sujets qui ont très bien marché chez d'autres comptes cette semaine. Ils sont INTERDITS "
+                              "pour nous (ni le même sujet, ni la même anecdote, ni la même accroche) : inspire-toi "
+                              "seulement du THÈME général qui intéresse le public.\n" + "\n".join(
+                                  f"- {p['legende'][:150]}" for p in top))
+    except Exception as e:
+        print(f"Veille illisible : {e}")
+    return "\n".join(lignes)
+
+
+def proposer_sujet_tendance(titres_existants):
+    """Sujet de carrousel inspiré des tendances du moment, traité à la manière du Média Français."""
+    tend = tendances()
+    if not tend:
+        return None
+    deja = "\n".join(f"- {t}" for t in titres_existants[-150:])
+    prompt = f"""{STYLE}
+
+{tend}
+
+Propose UN sujet de carrousel du Média Français qui surfe sur une de ces tendances ou s'en inspire
+(un angle histoire, patrimoine, armée, souveraineté, marque ou record français lié à ce dont les gens parlent),
+pour un public d'hommes de 18-34 ans. JAMAIS le même sujet ni la même anecdote qu'un autre compte : notre propre sujet, surprenant et vérifiable.
+Ne cite jamais d'autre compte Instagram ou média, ni dans les slides ni dans la légende.
+Sujets interdits : {", ".join(C.SUJETS_INTERDITS)} ; pas de politique, pas de drame récent exploité.
+Différent de ces sujets déjà traités :
+{deja}
+
+Utilise la recherche Google pour rassembler 8 à 12 faits précis et vérifiés, avec leurs sources (URL).
+Réponds uniquement en JSON :
+{{"famille": "Tendance", "sujet": "...", "couverture": "...", "faits": "- fait 1\\n- fait 2 ...", "sources": "url1 ; url2"}}"""
+    try:
+        sujet = gemini.json_(prompt, temperature=0.8, recherche=True)
+    except gemini.ErreurGemini:
+        return None
+    # garde-fou anti-copie : si le sujet ressemble trop à un post concurrent de la semaine, on l'écarte
+    mots_sujet = _mots(sujet.get("sujet", "") + " " + sujet.get("couverture", ""))
+    for ligne in tend.splitlines():
+        if ligne.startswith("- ") and mots_sujet:
+            commun = mots_sujet & _mots(ligne)
+            if len(commun) >= 2 and len(commun) / len(mots_sujet) >= 0.25:
+                print(f"Sujet écarté (trop proche d'un post concurrent) : {sujet.get('sujet')}")
+                return None
+    return sujet
+
+
+def famille_du_jour(n):
+    """Choisit une famille selon une rotation pondérée (n = numéro du créneau)."""
+    # répartit chaque famille régulièrement dans la roue (pas deux fois la même d'affilée)
+    places = sorted(((k + 0.5) / poids, i) for i, (f, poids) in enumerate(FAMILLES) for k in range(poids))
+    roue = [FAMILLES[i][0] for _, i in places]
+    return roue[n % len(roue)]
+
+
+# ---------------------------------------------------------------------------
+# Carrousels
+# ---------------------------------------------------------------------------
+def rediger_carrousel(fiche):
+    n = C.SLIDES_PAR_CARROUSEL - 2
+    prompt = f"""{STYLE}
+
+Rédige un carrousel de {C.SLIDES_PAR_CARROUSEL} slides sur ce sujet.
+
+SUJET : {fiche.get('sujet')}
+COUVERTURE SUGGÉRÉE : {fiche.get('couverture', '')}
+FAITS VÉRIFIÉS (tu ne dois utiliser QUE ces faits, aucun autre chiffre, nom ou date) :
+{fiche.get('faits')}
 
 Règles :
-- organisations publiques ou parapubliques qui existent vraiment, avec un site officiel (le vrai domaine) ;
-- partout en France métropolitaine et outre-mer, varie les régions ;
-- privilégie les petites et moyennes villes, les villages de caractère et les territoires qui ont une histoire forte ;
-- n'en propose AUCUNE de cette liste (déjà contactées) : {', '.join(sorted(set(noms)))[:3500]}
+- Couverture : 6 à 12 mots MAXIMUM (4 lignes à l'écran au plus), une seule idée choc qui garde la réponse secrète.
+  Exemples de longueur : « Ce Français a inventé l'objet le plus vendu de l'histoire » ; « Ce geste des serveurs… c'est une loi ».
+- Puis exactement {n} slides de texte : une idée par slide, {C.MOTS_MAX_PAR_SLIDE} mots maximum, qui se suivent comme une histoire.
+- La dernière slide de texte conclut avec une chute marquante.
+- Pour chaque slide, 1 ou 2 mots importants à mettre en rouge (copiés exactement depuis le texte).
+- Pour chaque slide, une requête d'image : si la slide montre une personne, un lieu, un monument, un objet ou une
+  œuvre PRÉCIS, mets EXACTEMENT le titre de son article Wikipédia en français (ex. « Pierre Charles L'Enfant »,
+  « Pont du Gard », « Château de Chambord », « Mobylette ») : le robot prendra son image officielle. Sinon, une
+  requête Wikimedia Commons concrète (en anglais si c'est plus courant), sans mots abstraits. Chaque slide a une requête DIFFÉRENTE
+  (jamais deux fois la même), pour que chaque slide ait sa propre photo.
+- Images : jamais d'animal, d'objet générique ou de photo d'illustration « stock ». Toujours le vrai lieu, la vraie
+  personne, le vrai objet ou un document d'époque.
+- Si le sujet tourne autour d'une personne précise : l'image de la COUVERTURE est son portrait (« Prénom Nom portrait »)
+  et "portrait" vaut true. Sinon "portrait" vaut false.
+- Une question finale courte pour faire réagir en commentaire (ex. « Et toi, tu le savais ? »).
+- Une légende Instagram de 2 à 4 phrases qui donne envie de lire, puis « Envoie ce post à quelqu'un qui… ».
+- 5 hashtags pertinents.
 
-Réponds en JSON : {{"cibles": [{{"organisation": "...", "type": "...", "commune": "ville principale",
-"population": nombre d'habitants de la commune (entier) ou null pour un parc, un département, une intercommunalité,
-"site": "https://... (page d'accueil officielle)",
-"idee": "ce qui rend ce territoire intéressant pour l'histoire de France, en une phrase"}}]}}"""
-    try:
-        r = gemini.json_(prompt, temperature=0.9, recherche=True)
-    except Exception as ex:
-        print(f"Territoires avec recherche ratés : {ex}")
-        r = gemini.json_(prompt, temperature=0.9)
-    cibles = r.get("cibles", [])
-    for c in cibles:
-        c["famille"] = "territoire"
+Réponds uniquement en JSON :
+{{"nom_sujet": "le nom exact de la personne, du lieu ou de l'objet dont parle le post",
+  "couverture": {{"texte": "...", "rouges": ["..."], "image": "...", "portrait": false}},
+  "slides": [{{"texte": "...", "rouges": ["..."], "image": "..."}}],
+  "question_finale": {{"texte": "...", "rouges": ["..."]}},
+  "legende": "...", "hashtags": "#... #..."}}"""
+    contenu = gemini.json_(prompt, temperature=0.7)
+    contenu["slides"] = contenu.get("slides", [])[:n]
+    if len(contenu["slides"]) < n:
+        raise ValueError(f"Gemini a rendu {len(contenu['slides'])} slides au lieu de {n}")
+    return contenu
+
+
+def _normal(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", (t or "").lower())
+    return "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
+
+
+REPONSE_DONNEE = re.compile(r"(c['’]est (la|le|l['’]|les|un|une) )|(\bc['’]est\b.*$)", re.I)
+
+
+def controler_carrousel(c):
+    """Garde-fous : la couverture ne donne pas la réponse ; le nom du sujet apparaît bien dans les slides."""
+    nom = (c.get("nom_sujet") or "").strip()
+    couv = c["couverture"]["texte"]
+    mots_nom = [m for m in re.findall(r"[\wÀ-ÿ'-]{4,}", nom)]
+    revele = bool(re.search(r"c['’]est (la france|lui|elle|la|le|l['’])", couv, re.I)) or any(
+        _normal(m) in _normal(couv) for m in mots_nom if m[:1].isupper())
+    usee = bool(USEE.search(couv))
+    if revele or usee:
         try:
-            c["population"] = int(c.get("population")) if c.get("population") not in (None, "", "null") else None
-        except (TypeError, ValueError):
-            c["population"] = None
-    return cibles
+            nouveau = gemini.texte(
+                "Réécris cette accroche de couverture Instagram en 12 mots maximum pour qu'elle garde le MYSTÈRE : "
+                f"ne cite pas « {nom} », ne donne pas la réponse, finis par un suspense (« … »). "
+                "Elle doit contenir un lien inattendu tiré du sujet (une guerre, une armée, Napoléon ou un grand "
+                "personnage, un montant, un secret, un record), et JAMAIS « que le monde entier utilise », "
+                "« que tu utilises », « tous les jours », « quotidiennement ». "
+                "Réponds uniquement avec la phrase.\nAccroche : " + couv, temperature=0.5).strip().strip('"«» ')
+            if 3 <= len(nouveau.split()) <= 14 and not USEE.search(nouveau) and not any(_normal(m) in _normal(nouveau) for m in mots_nom if m[:1].isupper()):
+                c["couverture"]["texte"] = nouveau
+                c["couverture"]["rouges"] = [w for w in c["couverture"].get("rouges", []) if _normal(w) in _normal(nouveau)]
+        except Exception:
+            pass
+    # Règle d'or : pas de formulation vague (« une commune », « certaines conditions »…) sans la réponse
+    vagues = [i for i, sl in enumerate(c["slides"]) if VAGUE.search(sl.get("texte", ""))]
+    if vagues:
+        try:
+            r = gemini.json_(f"""Voici les slides d'un carrousel Instagram (JSON) :
+{json.dumps(c["slides"], ensure_ascii=False)}
+Les slides {vagues} restent vagues (« une commune », « certaines conditions », « une langue »…) au lieu de donner
+l'information. Réécris UNIQUEMENT ces slides pour qu'elles donnent le nom, le lieu, la condition ou le mot exact
+(16 mots maximum, mots rouges copiés du texte). Garde les autres telles quelles.
+Réponds en JSON : {{"slides": [...]}} (toutes les slides, dans l'ordre).""", temperature=0.3)
+            if len(r.get("slides", [])) == len(c["slides"]):
+                c["slides"] = r["slides"]
+        except Exception:
+            pass
+    if nom and mots_nom:
+        cle = max(mots_nom, key=len)
+        if not any(_normal(cle) in _normal(sl["texte"]) for sl in c["slides"]):
+            i = 1 if len(c["slides"]) > 1 else 0
+            t = c["slides"][i]["texte"]
+            c["slides"][i]["texte"] = f"{nom} : " + (t[:1].lower() + t[1:] if t[:2].istitle() else t)
+            c["slides"][i]["rouges"] = list(c["slides"][i].get("rouges", [])) + [nom]
+    return c
 
 
-def _cfemail(code):
+def verifier(textes, contexte):
+    """Garde-fou : vérification de chaque affirmation par recherche Google.
+
+    Renvoie (ok: bool, rapport: str). Au moindre doute, ok = False.
+    """
+    if not C.VERIFICATION_AUTO:
+        return True, "Vérification automatique désactivée : relis le post avant l'heure de publication."
+    lignes = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textes))
+    prompt = f"""Tu es vérificateur de faits pour un média d'histoire. Contexte : {contexte}
+
+Vérifie CHAQUE affirmation ci-dessous avec une recherche Google (dates, chiffres, noms, lieux, liens de cause).
+{lignes}
+
+Pour chaque ligne, réponds exactement : numéro | OK ou DOUTE ou FAUX | justification courte.
+- OK seulement si des sources fiables confirment clairement.
+- DOUTE si c'est discuté, approximatif, ou une anecdote non sourcée présentée comme un fait.
+- FAUX si c'est contredit.
+Termine par une dernière ligne : VERDICT: OK (tout est OK) ou VERDICT: A_VERIFIER."""
     try:
-        k = int(code[:2], 16)
-        return "".join(chr(int(code[i:i + 2], 16) ^ k) for i in range(2, len(code), 2))
-    except ValueError:
-        return ""
+        rapport = gemini.texte(prompt, recherche=True, temperature=0.1)
+    except gemini.ErreurGemini as e:
+        return False, f"Vérification impossible : {e}"
+    problemes = [l for l in rapport.splitlines() if re.search(r"\|\s*(DOUTE|FAUX)\s*\|", l)]
+    ok = "VERDICT: OK" in rapport.upper().replace(" :", ":") and not problemes
+    resume = "Tout est confirmé." if ok else ("\n".join(problemes) or rapport[-500:])
+    return ok, resume
 
 
-def _emails(html_brut):
-    trouves = set()
-    for code in re.findall(r'data-cfemail="([0-9a-fA-F]+)"', html_brut):
-        trouves.add(_cfemail(code))
-    t = html.unescape(html_brut)
-    t = re.sub(r"\s*[\[\(\{]\s*(at|arobase)\s*[\]\)\}]\s*", "@", t, flags=re.I)
-    t = re.sub(r"\s*[\[\(\{]\s*(dot|point)\s*[\]\)\}]\s*", ".", t, flags=re.I)
-    for m in re.findall(r"mailto:([^\"'?>\s]+)", t, flags=re.I):
-        trouves.add(m)
-    for m in re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", t):
-        trouves.add(m)
-    propres = set()
-    for a in trouves:
-        a = re.sub(r"^(\\?u003[ce]|\\?x3[ce]|%3[ce]|3e|3c)+", "", a.strip(), flags=re.I)
-        a = a.strip().strip(".").lower()
-        if re.search(r"\.(png|jpe?g|gif|svg|webp|css|js)$", a) or "example" in a or "sentry" in a:
-            continue
-        if re.fullmatch(r"[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}", a):
-            propres.add(a)
-    return propres
+def proposer_sujet(titres_existants, famille=None):
+    """Quand la banque de sujets est vide : propose un nouveau sujet sourcé."""
+    deja = "\n".join(f"- {t}" for t in titres_existants[-150:])
+    famille = famille or famille_du_jour(len(titres_existants))
+    prompt = f"""{STYLE}
 
+Propose UN nouveau sujet de carrousel dans cette famille : {famille}.
+Il doit être surprenant, vérifiable, sans polémique, et différent de ces sujets déjà traités :
+{deja}
 
-def _texte_page(html_brut):
-    t = re.sub(r"(?is)<(script|style|noscript|svg).*?</\1>", " ", html_brut)
-    t = re.sub(r"<[^>]+>", " ", t)
-    return re.sub(r"\s+", " ", html.unescape(t)).strip()
+Sujets interdits : {", ".join(C.SUJETS_INTERDITS)}.
+Utilise la recherche Google pour rassembler 8 à 12 faits précis et vérifiés, avec leurs sources (URL).
 
-
-def _nominative(adresse):
-    """prenom.nom@, p.nom@, prenom-nom@ : une vraie personne."""
-    brut = adresse.split("@")[0].lower()
-    return bool(re.fullmatch(r"[a-zà-ÿ]{1,20}[._-][a-zà-ÿ]{2,25}", brut)) and not any(
-        x in brut.replace(".", "").replace("-", "").replace("_", "") for x in BONNES + MOYENNES + FAIBLES)
-
-
-def _note(adresse):
-    """5 = personne de la com (voir trouver_adresse), 4 = personne nommée, 3 = com/presse/marketing,
-    2 = contact@/info@, 1 = autre, 0 = accueil/boutique/réservation, -1 = jamais."""
-    brut = adresse.split("@")[0].lower()
-    local = brut.replace(".", "").replace("-", "").replace("_", "")
-    if any(x in local for x in INTERDITES) or any(re.match(rf"{x}(\b|[._-]|\d|$)", brut) for x in TECHNIQUES):
-        return -1
-    if any(local.startswith(x) or x in local for x in BONNES if len(x) > 3) or local in ("rp", "com"):
-        return 3
-    if _nominative(adresse):
-        return 4
-    if any(local.startswith(x) for x in FAIBLES):
-        return 0
-    if any(x in local for x in MOYENNES):
-        return 2
-    return 1
-
-
-def _mx_ok(domaine):
+Réponds uniquement en JSON :
+{{"famille": "...", "sujet": "...", "couverture": "...", "faits": "- fait 1\\n- fait 2 ...", "sources": "url1 ; url2"}}"""
     try:
-        import dns.resolver
-        return bool(dns.resolver.resolve(domaine, "MX", lifetime=10))
-    except ImportError:
-        return True
+        return gemini.json_(prompt, temperature=0.9, recherche=True)
+    except gemini.ErreurGemini:
+        # quota de recherche Google épuisé : on demande des faits très établis, sans recherche
+        return gemini.json_(prompt.replace("Utilise la recherche Google pour rassembler",
+                                           "Sans recherche, rassemble uniquement des faits très connus et certains :"),
+                            temperature=0.6)
+
+
+# Série hebdomadaire « Ton département = … » : un épisode = une région (8 départements max), un thème.
+THEMES_REGION = ["sa spécialité culinaire culte", "son personnage célèbre", "son monument incontournable",
+                 "son record ou sa bizarrerie", "son mot ou son expression typique", "sa marque ou son produit célèbre"]
+REGIONS = ("Hauts-de-France, Normandie, Bretagne, Île-de-France, Grand Est, Pays de la Loire, Centre-Val de Loire, "
+           "Bourgogne-Franche-Comté, Nouvelle-Aquitaine, Auvergne-Rhône-Alpes, Occitanie, Provence-Alpes-Côte d'Azur, "
+           "Corse, Outre-mer")
+
+
+def rediger_departement(episode):
+    """Série hebdomadaire « Ta région = … » : toute la France dans un seul carrousel (chacun y trouve son coin)."""
+    theme = THEMES_REGION[episode % len(THEMES_REGION)]
+    prompt = f"""{STYLE}
+
+Écris l'épisode {episode + 1} de la série « TA RÉGION = … » : pour chaque région de France, {theme}.
+Régions, dans cet ordre : {REGIONS}.
+Un élément réel, connu et vérifiable par région, nommé précisément.
+
+- Couverture (10 mots max) : donne envie de chercher sa région, sans donner de réponse. Ex. de ton : « Chaque région
+  a {theme}… tu connais la tienne ? »
+- Puis exactement 8 slides : 7 slides de 2 régions chacune, au format « BRETAGNE : X. NORMANDIE : Y. » (16 mots max),
+  les mots rouges = les deux réponses ; et une 8e slide de conclusion qui pose une question (« Laquelle manque ? »).
+- Image de chaque slide : une requête Wikimedia Commons du premier élément de la slide.
+- Question finale : « Et dans ta région, on dit quoi ? » ou adaptée au thème.
+- Légende : 2 phrases, puis « Identifie quelqu'un de ta région 👇 », puis « Épisode {episode + 1} : abonne-toi pour la suite. »
+
+Réponds uniquement en JSON :
+{{"nom_sujet": "", "couverture": {{"texte": "...", "rouges": ["..."], "image": "map of France regions", "portrait": false}},
+  "slides": [{{"texte": "...", "rouges": ["..."], "image": "..."}}],
+  "question_finale": {{"texte": "...", "rouges": ["..."]}},
+  "legende": "...", "hashtags": "#... #..."}}"""
+    contenu = gemini.json_(prompt, temperature=0.6)
+    contenu["slides"] = contenu.get("slides", [])[:8]
+    if len(contenu["slides"]) < 6:
+        raise ValueError("Épisode « Ta région » incomplet")
+    contenu["sujet"] = f"Ton département – Ta région = {theme} (épisode {episode + 1})"
+    return contenu
+
+
+def rediger_ton_mois(titres_existants):
+    """Format « Ton mois de naissance = ton … » : 12 réponses, 2 par slide."""
+    deja = "\n".join(f"- {t}" for t in titres_existants[-150:])
+    prompt = f"""{STYLE}
+
+Crée un carrousel « TON MOIS DE NAISSANCE = TON … » (format jeu, fait pour être partagé entre amis).
+Choisis UN thème parmi : {", ".join(THEMES_TON_MOIS)}, qui ne figure pas déjà ici :
+{deja}
+
+Pour chacun des 12 mois, associe un élément réel et connu de ce thème (un nom précis, pas d'invention).
+Regroupe-les par 2 : 6 slides (janvier-février, mars-avril, etc.), au format « JANVIER : X. FÉVRIER : Y. »
+Couverture : « TON MOIS = TON … » (5 mots maximum). Pour chaque slide, le mot rouge = les deux réponses.
+Image de chaque slide : une requête Wikimedia Commons pour le PREMIER élément de la slide.
+Légende : 2 phrases, puis « Identifie quelqu'un et dis-nous ce que tu as eu 👇 ».
+
+Réponds uniquement en JSON :
+{{"theme": "...", "couverture": {{"texte": "...", "rouges": ["..."], "image": "..."}},
+  "slides": [{{"texte": "...", "rouges": ["..."], "image": "..."}}],
+  "question_finale": {{"texte": "Et toi, tu as eu quoi ?", "rouges": ["quoi"]}},
+  "legende": "...", "hashtags": "#... #..."}}"""
+    contenu = gemini.json_(prompt, temperature=0.9)
+    contenu["slides"] = contenu.get("slides", [])[:6]
+    if len(contenu["slides"]) < 6:
+        raise ValueError("Format Ton mois incomplet")
+    return contenu
+
+
+# ---------------------------------------------------------------------------
+# Images
+# ---------------------------------------------------------------------------
+def choisir_images(requetes, candidats_par_slide, sujet, strict=False):
+    """Demande à Gemini de choisir, pour chaque slide, l'image la plus pertinente."""
+    blocs = []
+    for i, (req, cands) in enumerate(zip(requetes, candidats_par_slide)):
+        options = "\n".join(f"   {j}: {c['titre']} — {c['description'][:120]}" for j, c in enumerate(cands)) or "   (aucune)"
+        blocs.append(f"Slide {i} (recherche « {req} ») :\n{options}")
+    prompt = f"""Sujet du carrousel : {sujet}
+Pour chaque slide, choisis l'image qui illustre le mieux le texte (personnage, lieu ou objet exact).
+Réponds -1 si aucune ne convient (image hors sujet, animal, photo d'illustration générique, anachronique, logo, document illisible). Dans le doute, -1.
+{"STRICT : l'image doit montrer EXACTEMENT le lieu, l'objet ou la personne de l'information (pas une vue générale de la ville ou du pays, pas un tableau ancien d'un lieu voisin). Sinon -1." if strict else ""}
+{chr(10).join(blocs)}
+
+Réponds uniquement en JSON : {{"choix": [index_slide0, index_slide1, ...]}}"""
+    try:
+        choix = gemini.json_(prompt, temperature=0.1, modele=C.GEMINI_MODELE_LEGER).get("choix", [])
     except Exception:
-        return False
+        choix = []
+    resultat = []
+    for i, cands in enumerate(candidats_par_slide):
+        j = choix[i] if i < len(choix) and isinstance(choix[i], int) else (-1 if strict else (0 if cands else -1))
+        resultat.append(cands[j] if 0 <= j < len(cands) else None)
+    return resultat
 
 
-def explorer_site(site):
-    """Renvoie (adresses trouvées avec leur contexte, texte du site)."""
-    if not site.startswith("http"):
-        site = "https://" + site
-    base = domaine_base(urlparse(site).netloc)
-    vues, a_voir, textes, adresses = set(), [site], [], {}
+# ---------------------------------------------------------------------------
+# Actualité locale
+# ---------------------------------------------------------------------------
+def _mots(t):
+    return {m for m in re.findall(r"[a-zà-ÿ]{5,}", (t or "").lower())}
+
+
+DEJA_PUBLIES = []   # titres des actus déjà publiées (remplis par actualites), pour éviter les doublons de sujet
+
+
+def actualites(liens_deja_utilises):
+    """Articles du jour, sans ceux déjà utilisés — ni le même lien, ni la même histoire reprise par un autre média."""
+    vus, titres_vus = set(), []
+    DEJA_PUBLIES.clear()
+    for x in liens_deja_utilises:
+        lien, _, titre = str(x).partition(" | ")
+        vus.add(lien.strip())
+        if titre:
+            titres_vus.append(_mots(titre))
+            DEJA_PUBLIES.append(titre.strip())
+    articles = []
+    for q in C.REQUETES_ACTU:
+        url = f"https://news.google.com/rss/search?q={quote(q + ' when:1d')}&hl=fr&gl=FR&ceid=FR:fr"
+        try:
+            racine = ET.fromstring(requests.get(url, timeout=60).content)
+        except Exception:
+            continue
+        for item in racine.iter("item"):
+            lien = item.findtext("link", "")
+            titre = item.findtext("title", "")
+            if lien in vus:
+                continue
+            m = _mots(titre)
+            if any(len(m & t) >= 3 or (m and len(m & t) / len(m) >= 0.4) for t in titres_vus):
+                continue  # même histoire déjà traitée
+            src = item.findtext("source", "")
+            if re.search(r"sortir ?[àa] ?paris|sortiraparis", src, re.I):
+                continue   # surtout des articles intemporels (« le saviez-vous »), pas des actus
+            vus.add(lien)
+            titres_vus.append(m)
+            articles.append({
+                "titre": titre,
+                "lien": lien,
+                "source": item.findtext("source", ""),
+                "resume": re.sub(r"<[^>]+>", " ", item.findtext("description", ""))[:300],
+            })
+    return articles[:40]
+
+
+def rediger_actu(articles):
+    """Choisit l'actu la plus forte, va chercher les faits précis, puis écrit un post qui DONNE l'info.
+    Si l'info précise (qui, quoi, où) est introuvable, l'actu est écartée et on passe à la suivante."""
+    liste = "\n".join(f"{i}. {a['titre']} ({a['source']}) — {a['resume']}" for i, a in enumerate(articles))
+    tend = tendances()
+    choix = gemini.json_(f"""{STYLE}
+
+{tend}
+
+Voici des actualités françaises récentes. Classe les 3 MEILLEURES pour notre audience (hommes 18-34 ans), de la
+meilleure à la moins bonne.
+UNE ACTU = UN ÉVÉNEMENT QUI VIENT DE SE PRODUIRE (ou qui est annoncé pour bientôt) : une décision, une vente, un record,
+une découverte, un chiffre publié cette semaine. ÉCARTE TOUJOURS les articles intemporels déguisés en actu : « le
+saviez-vous », anecdote historique, guide, liste, visite, rappel d'un fait connu (ex. « la Samaritaine a été imaginée
+par Frantz Jourdain », « le château de Disneyland s'inspire du Mont-Saint-Michel », « le palais présidentiel est
+l'Élysée ») : ce ne sont pas des actus. Dans le doute, écarte. PRIORITÉ (ce qui fait nos meilleurs chiffres) : armée, défense, souveraineté, secrets
+d'État, sommes d'argent folles, records, rivalité France / monde, découverte spectaculaire, histoire insolite avec
+un vrai enjeu, sujet dont tout le monde parle aujourd'hui.
+TEST OBLIGATOIRE pour chaque actu : « Un Français qui n'habite PAS cette région s'en soucie-t-il ? » Oui seulement
+s'il y a un MONTANT d'argent marquant, un INSOLITE fort, un RECORD, l'ARMÉE / la défense, un CONFLIT ou une
+célébrité (ex. une église vendue 107 500 € sur Leboncoin : 60K vues ; DJ Snake à Chambord : 35K). Sinon, écarte-la,
+même si elle est jolie (une fête de village, Jeanne d'Arc dans un village, un chantier : moins de 10K vues).
+Écarte aussi l'argent sans enjeu concret (épargne retraite, contrôle fiscal générique : 8 à 11K vues).
+À ÉVITER (flops) : petit fait local sans enjeu, fossiles et fouilles archéologiques ordinaires (sauf découverte
+vraiment spectaculaire, comme un temple romain entier), règlements, travaux, restaurations, anniversaires
+d'institutions, sujets administratifs ou morbides. Interdit : {", ".join(C.SUJETS_INTERDITS)}.
+HORS SUJET, À ÉCARTER TOUJOURS : ce qui ne se passe pas EN FRANCE et ne concerne pas directement la France
+(un Français, une entreprise française, un territoire français) ; la politique étrangère et les dirigeants étrangers
+(ex. Meloni) ; les lancements de produits, de voitures ou de modèles commerciaux (ex. une Renault vendue en Italie) ;
+la politique française et les polémiques.
+NOS MEILLEURES ACTUS RÉCENTES (le niveau à viser) : le gîte de l'île Louët face au château du Taureau complet en
+quelques heures (35K vues), Fort Boyard menacé par les vagues (28K), record d'audience de France–Afrique du Sud sur
+TF1 (27K) : un lieu ou un symbole français connu, un chiffre, une histoire qui se raconte.
+DÉJÀ PUBLIÉ récemment : n'en reprends JAMAIS le sujet, même raconté par un autre média ou sous un autre angle
+(ex. GTA 6 / Rockstar / Bibliothèque nationale de France publié deux fois : interdit) :
+{chr(10).join("- " + t for t in DEJA_PUBLIES[-60:]) or "- (rien)"}
+Si aucune ne convient, réponds {{"indices": []}}.
+
+{liste}
+
+Réponds en JSON : {{"indices": [0, 3, 5]}}""", temperature=0.3)
+    for idx in [i for i in choix.get("indices", []) if isinstance(i, int) and 0 <= i < len(articles)][:3]:
+        art = articles[idx]
+        try:
+            faits = gemini.texte(f"""Rassemble les faits précis et vérifiés de cette actualité française : « {art['titre']} »
+({art['source']}). Il me faut OBLIGATOIREMENT : le lieu exact (commune et département), les noms, le chiffre exact,
+la chose exacte (le mot, la condition, l'objet…). Liste à puces, uniquement ce que disent les sources.""",
+                                 recherche=True, temperature=0.1, rapide=True)
+        except gemini.ErreurGemini:
+            faits = art["resume"]
+        a = gemini.json_(f"""{STYLE}
+
+ACTU : {art['titre']} ({art['source']}) — {art['resume']}
+FAITS :
+{faits}
+
+Rédige un post en une seule image :
+- etiquette : « Actu · » + région ou ville (ex. « Actu · Bretagne »)
+- titre : une phrase de 15 à 30 mots, avec les majuscules normales du français, factuelle, qui DONNE l'information :
+  le nom de la commune ou du lieu, la chose exacte, le chiffre. Jamais « une commune », « certaines conditions »…
+  1 à 3 mots ou chiffres importants à mettre en rouge.
+- lieu_exact : la commune ou le lieu précis ; info_cle : la chose précise que le lecteur apprend. Si les faits ne les
+  donnent pas, mets "" (le post sera alors abandonné).
+- 2 requêtes d'image Wikimedia Commons qui montrent EXACTEMENT le sujet (l'objet, le bâtiment, le lieu précis de
+  l'info, la personne) : 1) le plus précis, 2) le lieu exact de l'info. Jamais une région en général.
+- legende : 2 à 3 phrases qui donnent tous les détails (où, quoi, combien, qui), puis « Source : <média> ».
+
+Réponds uniquement en JSON :
+{{"etiquette": "...", "titre": "...", "rouges": ["..."], "lieu_exact": "...", "info_cle": "...",
+  "images": ["...", "..."], "legende": "...", "hashtags": "#..."}}""", temperature=0.4)
+        if not a.get("lieu_exact") or not a.get("info_cle") or VAGUE.search(a.get("titre", "")):
+            print(f"Actu écartée (info trop vague) : {art['titre']}")
+            continue
+        a["index"] = idx
+        return a
+    return {"index": -1}
+
+
+# ---------------------------------------------------------------------------
+# Actu racontée en carrousel
+# ---------------------------------------------------------------------------
+def rediger_actu_carrousel(articles):
+    """Choisit l'actu locale la plus insolite et la raconte en 6 slides avec suspense."""
+    liste = "\n".join(f"{i}. {a['titre']} ({a['source']}) — {a['resume']}" for i, a in enumerate(articles))
+    choix = gemini.json_(f"""{STYLE}
+
+Voici des actualités françaises récentes. Choisis LA plus INSOLITE et LOCALE (un village, une ville, un
+personnage, une découverte, un record, une histoire décalée) qui peut se raconter comme une histoire avec du
+suspense. À ÉVITER : travaux, restaurations, anniversaires d'institutions, sujets administratifs ou morbides.
+Interdit : {", ".join(C.SUJETS_INTERDITS)}. Si aucune ne convient, réponds {{"index": -1}}.
+
+{liste}
+
+Réponds en JSON : {{"index": 0, "recherche": "requête pour retrouver cette histoire sur le web"}}""", temperature=0.4)
+    idx = choix.get("index", -1)
+    if not isinstance(idx, int) or not 0 <= idx < len(articles):
+        return None, None
+    art = articles[idx]
     try:
-        r = requests.get(site, headers=NAVIGATEUR, timeout=20)
-        accueil = r.text
-        site = r.url
-    except requests.RequestException:
-        return {}, ""
-    liens = re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', accueil, flags=re.I | re.S)
-    for href, txt in liens:
-        cible = urljoin(site, href)
-        etiquette = (href + " " + _texte_page(txt)).lower()
-        if domaine_base(urlparse(cible).netloc) == base and any(m in etiquette for m in MOTS_PAGES):
-            a_voir.append(cible)
-    a_voir += [urljoin(site, "/" + ch) for ch in CHEMINS]
-    try:  # plan du site : on y repère les pages contact / presse
-        plan = requests.get(urljoin(site, "/sitemap.xml"), headers=NAVIGATEUR, timeout=8).text
-        a_voir[1:1] = [u for u in re.findall(r"<loc>([^<]+)</loc>", plan)
-                       if any(m in u.lower() for m in ("contact", "presse", "press", "partenai"))][:4]
-    except requests.RequestException:
-        pass
-    pages = 0
-    for url in a_voir:
-        if url in vues or pages >= 9:
-            continue
-        vues.add(url)
-        try:
-            contenu = accueil if url == a_voir[0] else requests.get(url, headers=NAVIGATEUR, timeout=10).text
-        except requests.RequestException:
-            continue
-        pages += 1
-        texte = _texte_page(contenu)
-        if url == a_voir[0] or len(textes) < 3:
-            textes.append(texte[:2500])
-        for a in _emails(contenu):
-            d = domaine_base(domaine_mail(a))
-            if d != base and base.split(".")[0] not in d and d.split(".")[0] not in base:
-                continue  # adresse d'un autre site (agence, hébergeur…)
-            i = texte.lower().find(a)
-            ctx = texte[max(0, i - 300): i + 100] if i >= 0 else ""
-            adresses.setdefault(a, ctx)
-    return adresses, "\n\n".join(textes)[:6000]
+        faits = gemini.texte(f"""Rassemble les faits précis et vérifiés de cette actualité française (qui, où, quand,
+comment, chiffres, contexte historique ou local, réactions) : « {art['titre']} » ({art['source']}).
+Recherche : {choix.get('recherche', art['titre'])}. Liste à puces, 8 à 14 faits, uniquement ce que disent les sources.""",
+                             recherche=True, temperature=0.2)
+    except gemini.ErreurGemini:
+        faits = art["resume"]  # sans recherche : on s'en tient au résumé de l'article
+    c = gemini.json_(f"""{STYLE}
+
+Raconte cette actualité en carrousel Instagram de 7 slides : couverture + 5 slides de récit + slide finale.
+ACTU : {art['titre']} ({art['source']})
+FAITS (n'utilise QUE ceux-là) :
+{faits}
+
+Règles :
+- Couverture : 6 à 12 mots, une accroche qui intrigue SANS donner la fin de l'histoire.
+- 5 slides de récit, {C.MOTS_MAX_PAR_SLIDE} mots maximum chacune, qui font monter la curiosité slide après slide
+  (contexte → l'élément surprenant → le détail fou → le rebondissement → la chute). Le lieu exact est cité dès la slide 1,
+  et la chute DONNE la réponse précise (le nom, la condition, le chiffre) : jamais de mystère non résolu.
+- 1 ou 2 mots en rouge par slide (copiés exactement du texte).
+- Une requête d'image DIFFÉRENTE par slide : de préférence le titre EXACT de l'article Wikipédia français du lieu, de la
+  commune ou du monument (le robot prendra son image officielle), sinon un monument ou paysage du département (jamais une photo de presse, jamais d'animal ni d'image générique).
+- Slide finale : un appel à s'abonner court et donnant-donnant, ex. « Abonne-toi : chaque jour, une pépite de France ».
+- Région ou ville pour l'étiquette (ex. « Bretagne »).
+- Légende : 2 à 3 phrases, puis « Source : {art['source']} ».
+
+Réponds uniquement en JSON :
+{{"nom_sujet": "lieu ou personne principale", "region": "...",
+  "couverture": {{"texte": "...", "rouges": ["..."], "image": "...", "portrait": false}},
+  "slides": [{{"texte": "...", "rouges": ["..."], "image": "..."}}],
+  "question_finale": {{"texte": "...", "rouges": ["..."]}},
+  "legende": "...", "hashtags": "#... #..."}}""", temperature=0.6)
+    c["slides"] = c.get("slides", [])[:5]
+    if len(c["slides"]) < 4:
+        raise ValueError("Récit trop court")
+    return art, c
 
 
-def trouver_adresse(cible):
-    adresses, texte = explorer_site(cible["site"])
-    def note(a):
-        n = _note(a)
-        ctx = (adresses.get(a) or "").lower()
-        local = a.split("@")[0]
-        # une personne nommée, responsable com / marketing / presse / partenariats : c'est elle qu'on veut joindre
-        if n >= 0 and _nominative(a) and re.search(r"communication|marketing|presse|press|partenariat|relations|"
-                                                   r"influence|brand|digital|réseaux sociaux|social media", ctx):
-            return 5
-        if n == 4 and re.search(r"comptab|factur|recrut|ressources humaines|\brh\b|juridique|achat|logistique|sav", ctx):
-            return 1  # une personne, mais pas du bon service
-        return n
-    notees = sorted(((note(a), a) for a in adresses), reverse=True)
-    notees = [(n, a) for n, a in notees if n >= 0 and _mx_ok(domaine_mail(a))]
-    # Bonne adresse sur le site (une personne, ou com/presse/marketing) : on la prend.
-    if notees and notees[0][0] >= 3:
-        a = notees[0][1]
-        return a, adresses[a], texte
-    # Sinon (seulement contact@, accueil@…), on cherche d'abord la personne de la com ; contact@ reste en secours.
-    secours = (notees[0][1], adresses[notees[0][1]], texte) if notees else None
-    # Dernier essai : recherche Google via Gemini, acceptée seulement si l'adresse est sur le domaine officiel
-    if RECHERCHE["hs"]:
-        return secours if secours and notees[0][0] >= 2 else (None, "", texte)
-    try:
-        base = domaine_base(urlparse(cible["site"]).netloc)
-        r = gemini.json_(f"""Trouve l'adresse e-mail publique de la personne ou du service chargé de la communication,
-du marketing, de la presse ou des partenariats de « {cible['organisation']} » (site officiel : {cible['site']}).
-Idéalement une adresse nominative (prenom.nom@) d'un ou une responsable communication / marketing, publiée par
-l'organisation (site, communiqué de presse, espace presse). Pas de contact@ ni info@. Si tu n'es pas certain, mets null.
-Réponds en JSON : {{"email": "... ou null", "nom": "nom de la personne si l'adresse est nominative, sinon null"}}""",
-                         temperature=0.1, recherche=True, rapide=True)
-        a = (r.get("email") or "").lower().strip()
-        meilleure = notees[0][0] if notees else -1
-        if (a and domaine_base(domaine_mail(a)) == base and _note(a) > max(meilleure, 0)
-                and _mx_ok(domaine_mail(a))):
-            return a, f"Contact : {r.get('nom') or ''} {a}", texte
-    except Exception as ex:
-        print(f"Recherche d'adresse ratée pour {cible['organisation']} : {ex}")
-        if isinstance(ex, gemini.ErreurGemini):
-            RECHERCHE["hs"] = True
-    # contact@ / info@ acceptés en secours ; accueil@, boutique@, réservation@ : on passe à une autre cible
-    if secours and notees[0][0] >= 2:
-        return secours
-    return None, "", texte
+# ---------------------------------------------------------------------------
+# Modification d'un post préparé, d'après la consigne de Mathis (bouton « Modifier » sur Telegram)
+# ---------------------------------------------------------------------------
+def modifier_contenu(donnees, consigne):
+    contenu_actuel = donnees.get("c") if donnees.get("genre") == "carrousel" else donnees.get("a")
+    prompt = f"""{STYLE}
 
+Voici le contenu JSON d'un post Instagram du Média Français, prêt à être publié :
+{json.dumps(contenu_actuel, ensure_ascii=False)[:12000]}
 
-# --------------------------------------------------------------------------
-# Rédaction
-# --------------------------------------------------------------------------
-REGLES_STYLE = """Style : français impeccable, vouvoiement, ton direct et chaleureux, phrases courtes, aucun emoji,
-aucune formule creuse (« je me permets », « n'hésitez pas »), aucun superlatif gratuit.
-N'invente RIEN sur l'organisation : n'utilise que ce qui figure dans le texte de leur site, ou des faits historiques
-très connus et certains."""
+Mathis n'est pas satisfait. Sa consigne : « {consigne} »
 
+- Si la consigne demande clairement un AUTRE SUJET (« change de sujet », « autre actu », « pas intéressant »…),
+  réponds {{"nouveau_sujet": true}}.
+- Sinon, applique la consigne et renvoie le contenu modifié dans EXACTEMENT la même structure JSON, en gardant tel quel
+  tout ce que la consigne ne concerne pas. Mêmes règles : couverture de 6 à 12 mots, {C.MOTS_MAX_PAR_SLIDE} mots
+  maximum par slide, mots en rouge copiés exactement du texte, requêtes d'image Wikimedia concrètes et différentes
+  (si la consigne parle d'une image, change la requête d'image concernée). N'invente aucun fait.
+- NUMÉROTATION DES SLIDES (très important) : « slide 1 » = la COUVERTURE (champ "couverture"),
+  « slide 2 » = slides[0], « slide 3 » = slides[1], etc. La « première slide » = la couverture.
+- Ne change JAMAIS la requête d'image ("image") d'une slide si la consigne ne parle pas de SA photo :
+  recopie-la à l'identique, caractère pour caractère (sinon la photo change alors que Mathis ne l'a pas demandé).
+- Taille du texte : si la consigne demande un texte plus gros ou plus petit, ajoute ou ajuste le champ "taille"
+  sur l'élément concerné uniquement (1.25 = plus gros, 1.4 = beaucoup plus gros, 0.85 = plus petit ; entre 0.7
+  et 1.5), sans toucher à son texte ni à son image.
 
-def rediger(c, contexte, consigne=""):
-    """Mail de collaboration « à l'ancienne » : Mathis se présente, le média, l'audience, la proposition, un appel."""
-    t = (c.get("type", "") + " " + c.get("famille", "")).lower()
-    pop = c.get("population")
-    commune = any(x in t for x in ("mairie", "commune", "village", "petite cité", "ville"))
-    monument = any(x in t for x in ("grand site", "monument", "château", "chateau", "abbaye", "site touristique",
-                                    "parc naturel", "musée", "musee"))
-    petite = (c.get("famille") == "territoire" and commune and not monument
-              and (pop is None or pop < C.PETITE_COMMUNE))
-    if petite:
-        offre = ("venir découvrir la commune et raconter son histoire, son patrimoine et ce qui la rend unique à notre "
-                 "communauté, en publications et en stories. Dis simplement que Mathis s'intéresse particulièrement à "
-                 "la valorisation du patrimoine français, et présente la proposition comme une offre à construire "
-                 "ensemble. Jamais de ton condescendant : ni « sauver », ni « petite commune », ni « méconnue », ni "
-                 "« oubliée ». SANS AUCUN PRIX NI TARIF")
-    elif any(x in t for x in ("mairie", "ville", "région", "region", "département", "departement", "ministère",
-                            "ministere", "institution", "musée", "musee", "élysée", "elysee")):
-        offre = ("une collaboration éditoriale : interview filmée d'un ou une responsable, reportage sur place ou "
-                 "présence à l'un de leurs événements, avec publications et stories sur nos trois réseaux")
-    elif any(x in t for x in ("tourisme", "office", "hôtel", "hotel", "château", "chateau", "site", "parc",
-                              "destination", "station", "festival", "événement", "evenement")):
-        offre = ("un partenariat : venir sur place (séjour, visite ou événement) et réaliser des publications et des "
-                 "stories dédiées, relayées sur nos trois réseaux, pour faire découvrir la destination à notre public")
-    else:
-        offre = ("un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, "
-                 "avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble")
-    prompt = f"""Écris un premier mail de demande de collaboration, à l'ancienne, clair et poli, de la part de
-Mathis Pouchol, fondateur du « Le Média Français » (@lemediafrancais), média sur la France, son histoire et son
-actualité. Le destinataire ne connaît pas le média : on se présente, on dit qui nous suit, on propose une
-collaboration classique et on demande un appel. Aucune idée de carrousel, aucune anecdote historique.
-
-Destinataire : {c['organisation']} ({c.get('type', '')}), adresse {c['email']}.
-Contexte autour de l'adresse sur leur site : {c.get('contexte_adresse', '')[:400]}
-Texte de leur site (uniquement pour comprendre qui ils sont et qui est leur clientèle) :
-\"\"\"{contexte[:3000]}\"\"\"
-{"Ils exposaient au MIF Expo 2026 (salon du Made in France) : tu peux dire en une demi-phrase qu'on a vu leur marque dans la liste des exposants, sans prétendre les avoir rencontrés." if c.get("famille") == "mif" else ""}
-{"C'est une marque qui fabrique en France : si leur site le confirme, tu peux le dire en une demi-phrase (notre public est attaché au made in France)." if c.get("famille") == "heritage" else ""}
-
-Structure (90 à 140 mots en tout) :
-1. « Bonjour Madame Nom, » / « Bonjour Monsieur Nom, » UNIQUEMENT si le contexte nomme la personne derrière cette
-   adresse, sinon « Bonjour, ».
-2. « Je m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. »
-3. L'audience, une ou deux phrases, avec SEULEMENT ces chiffres :
-   « 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads », « plus de 70 % de notre audience a entre 18 et
-   34 ans », « 75 % d'hommes » (si utile). Puis une courte phrase sur pourquoi ce public les intéresse (leur clientèle,
-   d'après leur site), sans flatterie.
-4. La proposition : {offre}. Adapte en une phrase à ce qu'ils font, sans inventer de détail.
-5. La preuve, une phrase : « Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 %
-   d'engagement. » (AUCUN chiffre de vues.)
-6. Facultatif, une phrase au plus : « En parallèle, nous pourrions aussi … » (un contenu sur leur histoire ou leur
-   savoir-faire), présenté comme un à-côté.
-7. « Seriez-vous disponible pour un appel la semaine prochaine ? » (ou une variante très proche).
-8. « Bien cordialement, » (pas de signature, elle est ajoutée ensuite).
-
-Aucun media kit, aucun prix, aucun autre chiffre que ceux ci-dessus. Pas de « unique », « fascinant », « mettre en
-lumière », « valoriser », « au cœur de », « à travers », ni de tirets cadratins. Phrases simples, ton professionnel.
-{REGLES_STYLE}
-{('Consigne de Mathis pour cette version : ' + consigne) if consigne else ''}
-
-Réponds en JSON : {{"corps": "...", "nom_contact": "Madame/Monsieur Nom ou null"}}"""
-    m = gemini.json_(prompt, temperature=0.5)
-    if c.get("famille") == "territoire":
-        nom = (c.get("commune") if petite else None) or c["organisation"]
-        m["objet"] = f"{nom} : son histoire racontée à 300 000 passionnés – Le Média Français"
-    else:
-        m["objet"] = "Proposition de collaboration – Le Média Français"
-    m["corps"] = _avec_signature(m["corps"])
-    return m
-
-
-def _avec_signature(corps):
-    """Coupe une éventuelle signature écrite par Gemini APRÈS « Bien cordialement » (jamais le corps du mail :
-    « Je suis Mathis Pouchol… » doit rester !), puis ajoute la vraie signature."""
-    corps = corps.strip()
-    i = corps.rfind("Bien cordialement")
-    if i >= 0:
-        corps = corps[:i].rstrip() + "\n\nBien cordialement,"
-    else:
-        corps = re.sub(r"\n+Mathis Pouchol[^\n]*(\n[^\n]*){0,3}\s*\Z", "", corps).rstrip()
-        corps = re.sub(r"\n+(très |bien )?cordialement,?\s*\Z", "", corps, flags=re.I).rstrip() + "\n\nBien cordialement,"
-    return corps + "\n\n" + C.SIGNATURE
-
-
-def _tronque(corps):
-    return "Bien cordialement" not in (corps or "")
-
-
-def brouillon_reponse(c, leur_message, consigne=""):
-    prompt = f"""Mathis Pouchol (fondateur du Média Français) a écrit à {c['organisation']}.
-Son premier mail :
-\"\"\"{c['corps'][:2000]}\"\"\"
-
-Ils viennent de répondre :
-\"\"\"{leur_message[:3000]}\"\"\"
-
-Informations utiles (media kit) :
-{C.CHIFFRES}
-Le media kit (PDF) sera joint automatiquement à cette réponse{" (déjà envoyé avant : ne le mentionne pas)" if c.get("kit_envoye") else " : écris simplement « Je vous joins notre media kit. » si c'est utile"}.
-Process : brief → proposition de sujet et des textes, validés avant publication → publication avec story et
-diffusion TikTok → bilan complet (vues, comptes touchés, engagement). Réponse sous 24 h.
-
-1. Résume leur réponse en une ou deux phrases pour Mathis (intérêt, question, demande, refus…).
-2. Écris le brouillon de réponse de Mathis :
-- répond précisément à ce qu'ils disent ou demandent ;
-- s'ils demandent les tarifs, donne les offres du media kit ;
-- s'ils proposent un appel ou un rendez-vous, accepte et propose deux créneaux en semaine en fin de journée
-  (après 18 h) sans date précise inventée : « en début de semaine prochaine, après 18 h » ;
-- s'il manque une information que tu ne connais pas, pose la question au lieu d'inventer ;
-- s'ils refusent PAR MANQUE DE BUDGET (pas de budget, budget bouclé, trésorerie, petite structure, « on garde votre
-  contact » faute de moyens…){'' if c.get("famille") != "groupe" else ' — ne s applique pas ici : grand groupe, remercie simplement'} :
-  remercie, puis propose clairement le media for equity en 2 ou 3 phrases : « Pour les marques qui n'ont pas de budget
-  communication, je propose une autre formule : une campagne sur nos comptes, payée en parts de votre société plutôt
-  qu'en cash. Vous ne dépensez rien, et nous devenons un partenaire qui a intérêt à votre croissance. » Termine par
-  « Est-ce que ça pourrait vous intéresser ? Si oui, je vous envoie une courte présentation. » Ne joins pas le media kit
-  dans ce cas, et commence le résumé pour Mathis par « 💡 MEDIA FOR EQUITY proposé (refus budget). » ;
-- s'ils refusent pour une autre raison (pas intéressés, hors cible), remercie en deux lignes et laisse la porte ouverte ;
-- 40 à 140 mots, termine par « Bien cordialement, » puis la signature :
-{C.SIGNATURE}
-{REGLES_STYLE}
-{('Consigne de Mathis : ' + consigne) if consigne else ''}
-
-Réponds en JSON : {{"resume": "...", "brouillon": "..."}}"""
-    return gemini.json_(prompt, temperature=0.5)
-
-
-def envoyer_apercu(e, c):
-    prevu = lire_date(c["prevu_le"])
-    quand = ("demain " if prevu.date() > maintenant().date() else "") + prevu.strftime("%H:%M")
-    dire(e, f"📤 {quand} → {c['organisation']} ({c['email']})\nObjet : {c['objet']}\n\n{c['corps']}",
-         (c["id"], "apercu"),
-         boutons=[("✏️ Modifier", f"pm:{c['id']}"), ("🗑 Supprimer", f"ps:{c['id']}")])
-
-
-def generer_du_jour(e, jour=None, apercus=True):
-    """Prépare les mails d'un jour (par défaut aujourd'hui ; la veille au soir avec jour=demain)."""
-    jour = jour or maintenant().date()
-    noms, domaines = deja_vus(e)
-    retenus, essais = [], 0
-    # mails déjà préparés pour ce jour (ex. le quota est passé de 5 à 10 en cours de journée) : on complète
-    deja = sum(1 for c in e["contacts"] if str(c.get("id", "")).startswith(jour.isoformat()))
-    objectif = max(0, C.MAILS_PAR_JOUR - deja)
-    heures = list(C.HEURES_ENVOI)[deja: C.MAILS_PAR_JOUR]
-    quotas = quotas_du_jour()
-    debut = time.time()
-    while len(retenus) < objectif and essais < 12 and time.time() - debut < 34 * 60:
-        essais += 1
-        try:
-            # d'abord les exposants du MIF Expo, jusqu'à la fin de la liste ; ensuite les cibles proposées par Gemini
-            cibles = []
-            if sum(1 for x in retenus if x.get("famille") == "territoire") < quotas.get("territoire", 0):
-                cibles = proposer_territoires(e)
-            if not cibles:
-                cibles = prochaines_cibles_mif(e, 15) if C.PRIORITE_MIF else []
-            mif = bool(cibles)
-            if not cibles:
-                cibles = proposer_cibles(e)
-        except Exception as ex:
-            print(f"Propositions de cibles ratées : {ex}")
-            mif = False
-            try:
-                cibles = proposer_cibles(e)
-            except Exception:
-                continue
-        # 1) on écarte les déjà-vus, 2) on explore tous les sites en parallèle (bien plus rapide)
-        a_explorer = []
-        for cible in cibles:
-            if not cible.get("site") or not cible.get("organisation"):
-                continue
-            d = domaine_base(urlparse(cible["site"] if "//" in cible["site"] else "https://" + cible["site"]).netloc)
-            if d in domaines or cible["organisation"].lower() in noms:
-                continue
-            domaines.add(d)
-            a_explorer.append(cible)
-            if cible.get("famille") in ("mif", "heritage", "groupe"):
-                e.setdefault("mif_essayes", []).append(d)
-        from concurrent.futures import ThreadPoolExecutor
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            trouves = list(pool.map(trouver_adresse, a_explorer))
-        for cible, (adresse, ctx, texte) in zip(a_explorer, trouves):
-            if len(retenus) >= objectif or time.time() - debut > 34 * 60:
-                break
-            fam = cible.get("famille", "tourisme")
-            if fam not in ("mif", "heritage", "groupe") and sum(1 for x in retenus if x.get("famille") == fam) >= quotas.get(fam, 0):
-                continue  # quota du jour atteint pour cette famille (60 % tourisme, 40 % industrie)
-            print(f"→ {cible['organisation']} ({cible['site']}) : {adresse or 'pas d adresse'}")
-            if not adresse:
-                print("   pas d'adresse fiable, cible suivante")
-                continue
-            c = {"id": f"{jour.isoformat()}-{deja + len(retenus) + 1}-{random.randint(100, 999)}",
-                 "organisation": cible["organisation"], "type": cible.get("type", ""), "site": cible["site"],
-                 "idee": cible.get("idee", ""), "famille": cible.get("famille", "tourisme"), "email": adresse,
-                 "population": cible.get("population"), "commune": cible.get("commune"), "contexte_adresse": ctx, "contexte": texte[:3000],
-                 "cree_le": iso(maintenant()), "statut": "planifié"}
-            try:
-                m = rediger(c, texte)
-            except Exception as ex:
-                print(f"   rédaction ratée : {ex}")
-                continue
-            hh, mm = map(int, heures[len(retenus)].split(":"))
-            prevu = dt.datetime(jour.year, jour.month, jour.day, hh, mm, tzinfo=PARIS) + dt.timedelta(minutes=random.randint(0, 12))
-            if prevu < maintenant() + dt.timedelta(minutes=30):
-                prevu = maintenant() + dt.timedelta(minutes=30 + 40 * len(retenus))
-            c.update({"objet": m["objet"], "corps": m["corps"], "nom_contact": m.get("nom_contact"),
-                      "prevu_le": iso(prevu), "repondre_a": adresse})
-            c["jeton"] = f"{random.getrandbits(48):012x}"
-            e["contacts"].append(c)
-            retenus.append(c)
-            if apercus:
-                envoyer_apercu(e, c)
-            print(f"   ✓ {adresse}")
-    if jour.isoformat() not in e["jours_generes"]:
-        e["jours_generes"].append(jour.isoformat())
-    e.setdefault("jours_completes", []).append(jour.isoformat())
-    if apercus and deja + len(retenus) < C.MAILS_PAR_JOUR:
-        dire(e, f"ℹ️ Aujourd'hui {deja + len(retenus)} mail(s) prêt(s) sur {C.MAILS_PAR_JOUR} : "
-                f"pas assez d'adresses fiables trouvées.")
-    return retenus
-
-
-def annulations_du_mail(e):
-    """Prospects annulés depuis le mail récap (bouton « Annuler »)."""
-    try:
-        from . import sheet
-        annules = sheet.appel("cancelledProspects") or []
-    except Exception as ex:
-        print(f"Annulations illisibles : {ex}")
-        return
-    for a in annules:
-        c = contact(e, a.get("pid"))
-        if c and c.get("jeton") == a.get("t") and c["statut"] == "planifié":
-            c["statut"] = "annulé"
-            print(f"Annulé depuis le mail : {c['organisation']}")
-
-
-def envoyer_les_mails_dus(e):
-    for c in e["contacts"]:
-        if c["statut"] == "planifié" and lire_date(c["prevu_le"]) <= maintenant():
-            try:
-                # pas de PDF au premier mail (une pièce jointe d'un inconnu fait monter le score de spam) :
-                # le media kit part avec notre première réponse quand ils répondent
-                c["message_id"] = envoyer(c["email"], c["objet"], c["corps"], piece_jointe=False)
-                c["statut"] = "envoyé"
-                c["envoye_le"] = iso(maintenant())
-                c.pop("contexte", None)
-                print(f"Envoyé : {c['organisation']}")
-            except Exception as ex:
-                c["statut"] = "erreur"
-                c["erreur"] = str(ex)[:300]
-                dire(e, f"⚠️ Envoi impossible à {c['organisation']} : {ex}")
-            time.sleep(5)
-
-
-def relancer(e):
-    m = maintenant()
-    if m.weekday() >= 5 or not (9 <= m.hour < 17):
-        return
-    for c in e["contacts"]:
-        if c["statut"] != "envoyé" or not c.get("envoye_le"):
-            continue
-        if m - lire_date(c["envoye_le"]) < dt.timedelta(days=C.RELANCE_APRES_JOURS):
-            continue
-        salut = f"Bonjour {c['nom_contact']}," if c.get("nom_contact") else "Bonjour,"
-        corps = (f"{salut}\n\nJe reviens vers vous au sujet de ma proposition de collaboration avec "
-                 "Le Média Français, envoyée la semaine dernière.\n\n"
-                 "Seriez-vous disponible pour un court appel, ou pourriez-vous me mettre en relation avec la "
-                 "personne en charge des partenariats ?\n\n"
-                 f"Bien cordialement,\n\n{C.SIGNATURE}")
-        try:
-            c["relance_id"] = envoyer(c["email"], "Re: " + c["objet"], corps,
-                                      en_reponse_a=c["message_id"], references=c["message_id"])
-            c["statut"] = "relancé"
-            c["relance_le"] = iso(m)
-        except Exception as ex:
-            print(f"Relance ratée {c['organisation']} : {ex}")
-        time.sleep(5)
-
-
-# --------------------------------------------------------------------------
-def reparer(e):
-    """Mails coupés après « Je suis » (bug corrigé le 11/11) : on réécrit ceux qui sont prévus, et on envoie la
-    version complète, avec un mot d'excuse, dans le même fil à ceux qui sont déjà partis."""
-    m = maintenant()
-    for c in e["contacts"]:
-        c["email"] = re.sub(r"^(u003[ce]|x3[ce])+", "", c.get("email", ""))
-        c["repondre_a"] = re.sub(r"^(u003[ce]|x3[ce])+", "", c.get("repondre_a", c["email"]))
-        if not _tronque(c.get("corps")) or c.get("repare"):
-            continue
-        try:
-            if c["statut"] == "planifié":
-                nouveau = rediger(c, c.get("contexte", ""))
-                c["objet"], c["corps"] = nouveau["objet"], nouveau["corps"]
-                c["repare"] = True
-                envoyer_apercu(e, c)
-            elif c["statut"] in ("envoyé", "relancé") and c.get("message_id") and m.weekday() < 5 and 9 <= m.hour < 18:
-                nouveau = rediger(c, c.get("contexte", ""))
-                lignes = nouveau["corps"].split("\n", 1)
-                corps = (lignes[0] + "\n\nMon précédent message est parti incomplet, toutes mes excuses. Le voici en entier :"
-                         + ("\n" + lignes[1] if len(lignes) > 1 else ""))
-                envoyer(c["email"], "Re: " + c["objet"], corps, piece_jointe=True,
-                        en_reponse_a=c["message_id"], references=c["message_id"])
-                c["corps"], c["repare"] = corps, True
-                c["envoye_le"] = iso(m)  # la relance repart de zéro
-                dire(e, f"🔁 Version complète renvoyée à {c['organisation']} (le 1er mail était coupé).")
-                time.sleep(5)
-        except Exception as ex:
-            print(f"Réparation ratée pour {c['organisation']} : {ex}")
-
-
-def tick():
-    manque = [n for n in ("MAIL_SERVEUR", "MAIL_UTILISATEUR", "MAIL_MOT_DE_PASSE") if not getattr(C, n)]
-    if manque:
-        print("Prospection pas encore configurée (secrets manquants : " + ", ".join(manque) + ").")
-        return
-    C.CLE_2_EN_PREMIER = True  # la prospection consomme d'abord la 2e clé Gemini
-    e = charger()
-    try:
-        lire_telegram(e)
-        reparer(e)
-        m = maintenant()
-        aujourd = m.date().isoformat()
-        prets = sum(1 for c in e["contacts"] if str(c.get("id", "")).startswith(aujourd))
-        a_faire = (aujourd not in e["jours_generes"]
-                   or (prets < C.MAILS_PAR_JOUR and aujourd not in e.get("jours_completes", [])))
-        if C.PROSPECTION_ACTIVE and e["active"] and m.weekday() < 5 and 8 <= m.hour < 14 and a_faire:
-            try:
-                generer_du_jour(e)
-            except Exception as ex:
-                e["jours_generes"].append(aujourd)
-                e.setdefault("jours_completes", []).append(aujourd)
-                dire(e, f"⚠️ Préparation des mails du jour ratée : {ex}")
-        annulations_du_mail(e)
-        envoyer_les_mails_dus(e)
-        relancer(e)
-        try:
-            lire_reponses(e)
-        except Exception as ex:
-            print(f"Lecture de la boîte impossible : {ex}")
-    finally:
-        sauver(e)
-
-
-def test():
-    """Envoie un mail de test à toi-même et un message Telegram."""
-    e = charger()
-    lire_telegram(e)
-    envoyer(C.MAIL_UTILISATEUR, "Test prospection – Le Média Français",
-            "Si tu lis ce mail, l'envoi depuis GitHub fonctionne.\n\n" + C.SIGNATURE, piece_jointe=True)
-    print("Mail de test envoyé.")
-    dire(e, "🧪 Test : mail envoyé à ta propre adresse, regarde ta boîte Zimbra.")
-    sauver(e)
-
-
-if __name__ == "__main__":
-    (test if len(sys.argv) > 1 and sys.argv[1] == "test" else tick)()
+Réponds uniquement en JSON : {{"nouveau_sujet": false, "contenu": {{...}}}}"""
+    r = gemini.json_(prompt, temperature=0.5)
+    if donnees.get("genre") == "carrousel" and r.get("contenu") and not r["contenu"].get("slides"):
+        r["contenu"] = None  # réponse incomplète : on refera un post neuf
+    return r

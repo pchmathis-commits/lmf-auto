@@ -126,6 +126,7 @@ CHIFFRES = """- 210 000 abonnés Instagram, 82 000 sur TikTok et Threads
 # Types de cibles, en rotation pour varier
 PART_TERRITOIRES = 0.6   # 14/12 : 60 % des mails du jour vers les territoires (villes, offices de tourisme, parcs, intercommunalités…)
 PETITE_COMMUNE = 30000   # en dessous : offre « Sauvons nos communes » (sans prix)
+PROSPECTION_GEMINI = "secours"   # mails préparés par Claude (data/prospects_claude.json) d'abord ; Gemini seulement si la file est vide
 PRIORITE_MIF = True   # exposants du MIF Expo 2026 d'abord (5 par jour), jusqu'à la fin de la liste
 PART_TOURISME = 0.4   # 40 % tourisme, 60 % marques et industrie (5 mails/jour → 2 + 3) — audit du 14/11
 CATEGORIES_TOURISME = [   # 3 différentes chaque jour, en rotation
