@@ -886,6 +886,10 @@
   "1648": {
    "contact": "2026-12-16-12-489",
    "type": "apercu"
+  },
+  "1651": {
+   "contact": "m51951",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -3097,7 +3101,7 @@
    "email": "contact.web@daum.fr",
    "contexte_adresse": "tions for over 140 years. DAUM notably markets certain pieces to non-professional clients via its website www.daum.fr (hereinafter referred to as \"daum.fr\" or \"the Site\"). Each Customer can contact Daum directly by: Mailing address : Daum Company, Web Service, 126 Rue la Boétie, 75008 Paris Email : contact.web@daum.fr Publication Director : Ms. Laura Brami Host OVH 2 Kellermann Street - 59100 Roub",
    "cree_le": "2026-12-08T21:18+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Brami,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune, sensible à l'art de vivre et à la fabrication française, correspond aux amateurs des pièces et objets d'art de votre maison.\n\nJe souhaite vous proposer un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien pour mesurer les résultats, selon un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder votre savoir-faire de cristallier d'art.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Brami",
@@ -3105,7 +3109,9 @@
    "repondre_a": "contact.web@daum.fr",
    "jeton": "1036272c73e3",
    "message_id": "<179681411575.2431.1019140818012803747@lemediafrancais.fr>",
-   "envoye_le": "2026-12-09T12:01+01:00"
+   "envoye_le": "2026-12-09T12:01+01:00",
+   "relance_id": "<179741895112.2159.159334447237333392@lemediafrancais.fr>",
+   "relance_le": "2026-12-16T12:02+01:00"
   },
   {
    "id": "2026-12-09-6-730",
@@ -3117,7 +3123,7 @@
    "email": "communication@lalique.fr",
    "contexte_adresse": "00, Lalique Group is headquartered in Zurich. The Group takes its name from the iconic Lalique brand, founded in Paris in 1888 by master glassmaker and jewellery designer René Lalique, whose vision continues to inspire the Group’s commitment to artistry, craftsmanship and timeless creation. Contact communication@lalique.fr uk.lalique.com Privacy requests",
    "cree_le": "2026-12-08T21:19+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, et 75 % sont des hommes. Ce public jeune, sensible à l'artisanat d'art et à la fabrication française, correspond directement aux acheteurs de vos collections.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire de maître verrier.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3125,7 +3131,9 @@
    "repondre_a": "communication@lalique.fr",
    "jeton": "30e467036268",
    "message_id": "<179681412341.2431.8873241523741480439@lemediafrancais.fr>",
-   "envoye_le": "2026-12-09T12:02+01:00"
+   "envoye_le": "2026-12-09T12:02+01:00",
+   "relance_id": "<179741895960.2159.3046670767895477549@lemediafrancais.fr>",
+   "relance_le": "2026-12-16T12:02+01:00"
   },
   {
    "id": "2026-12-09-7-527",
@@ -4488,15 +4496,16 @@
    "population": 784,
    "commune": "Locronan",
    "contexte_adresse": "’Office de Tourisme de Locronan est actuellement fermé mais sera ouvert du 12 au 31 décembre du mardi au samedi de 10h à 13 et de 14h à 18h (fermeture à 17h les 24 et 31 décembre ; fermé les 25 décembre et 01 janvier). Vous pouvez également nous joindre par téléphone au 02 98 91 70 14 ou par mail à infos@locronan-tourisme.bzh À bientôt Bienvenue à Locronan, Petite Cité de Caractère. Classé au titr",
-   "contexte": "Accueil Locronan - Office de Tourisme de Locronan Pour nous contacter +33 (0)2 98 91 70 14 Accessibilité Changez de langue : Espace Pro Dossiers de presse Nos horaires d’ouverture Plan et Contact Menu Découvrir Locronan Locronan est l'un des sites les plus prestigieux de Bretagne, en raison de sa qualité architecturale. Véritable terre d'inspiration pour les artistes, peintres, écrivains, sculpteurs ou cinéastes, le charme de ce petit écrin breton ne laisse jamais indifférent. Locronan Petite Cité de Caractère de Bretagne La Grande Troménie Locronan, cité des tisserands Locronan et le cinéma Musée d’Art Charles Daniélou Circuits de visite La Cornouaille bretonne Quimper, Ville d’Art et d’Histoire Quimper en Pays Glazik Les lieux incontournables Terres de peintres Plan de situation Randonnées balisées sur l’agglomération de Quimper Close Activités Terre d’activités et de loisirs Activités du bord pour les marcheurs, les adeptes de la plage ou de la glisse. Activités côté campagne avec des dizaines de kilomètres de sentiers de randonnée. Une large palette de loisirs à pratiquer en Cornouaille : pêche, équitation, natation, découverte du patrimoine... Visites et Découvertes Tourisme d’entreprise Balades maritimes Balades/randonnées Loisirs nautiques Loisirs Ateliers/Stages/Cours Bien-être et beauté Sortir Close Évènements Commerces Quimper, ville du \"Fun shopping\" Les noms pittoresques des rues du centre ville : rue des Boucheries, venelle au Poivre, place au Beurre... montrent son ancrage commerçant. Quimper est une \"ville capitale du commerce\", un des plus grands centre piétonnier de Bretagne. La variété séduisante des vitrines, les cafés, restaurants et crêperies, font du shopping à Quimper une étape unique en Finistère. Shopping Artisanat et création Mode et Beauté Loisirs et culture Maison et jardin Adresses gourmandes Centres commerciaux Utiles Se déplacer Réception/Congrès séminaires Services Close Manger Découvrez nos offres de restauration Quimper et la Cornouaille, forts de leur convergence entre la terre au nord et le sud résolument tourné vers la mer sont une destination privilégiée et incontournable pour tous les gourmets. La Cornouaille est une terre d'élection pour les cuisiniers talentueux, mais aussi pour les pêcheurs qui offrent poissons, crustacés et coquillages à la fraîcheur et à la qualité indiscutables. Restaurants Crêperies Brasseries Petite restauration Salons de thé Cafés / Bars / Pubs Traiteurs Aires de pique-nique Close Dormir Nos \n\n%PDF-1.7 %���� 103 0 obj > stream x���\u0007| ��7>�{����N���t�r�YwV/�-Y>[�-[�-\u00178�� \u0018L\u00158t���c\u0002���6\u0016�$\u000e�\u0019\b��@\u001aU���%���ّ%cH����y�'��������� ��k�f�\u0005��\u0017��%�2| >����I)�\b�]�& �4�\u0011�7�q/�\u0012=�^EK� �����~t'����/ы�_x��!_�t�\u0011�@\u0016xޯ�G��\u0003�A�'b���E�9\u00113.�xR܇cW� c� 3҈e�ܳ\u0010�7 CҮ���D��>��@�ѽ�>t��˥�5�\u0011���\u000eׁ\u000ev�\u0013�t�T['�u& ����������vz8T3��������$/7';#�O󥺝V�`�k5j�R!��\u000f��\u0006_c�'\u0016��\u0002��� \u0012��CD�����\u0007�\u001a��y��l��9Ðs�I9�4gx\"'\u0016 :xɰ���\u0005u�|��\u0017v��~(4�7 \u000e^\u00103\u0005c���X��?9�\u0007bپ��X�\u0007��͞�\u0000�����3�w\u00047�\u001b�`jL�\u0014�� GD$�8�&Hg2�{�;���zɽ\\ /i��>�o�Jgl�\u0012",
    "cree_le": "2026-12-15T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Locronan : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune est particulièrement réceptif à la découverte du patrimoine et de l'architecture.\n\nJe vous propose de venir filmer Locronan pour présenter son histoire et ses paysages à notre communauté à travers des publications et des stories. C'est une offre que nous pouvons construire ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'artisanat local.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-16T11:08+01:00",
    "repondre_a": "infos@locronan-tourisme.bzh",
-   "jeton": "2ff6db8062f6"
+   "jeton": "2ff6db8062f6",
+   "message_id": "<179741891622.2159.18246669433463734065@lemediafrancais.fr>",
+   "envoye_le": "2026-12-16T12:01+01:00"
   },
   {
    "id": "2026-12-16-10-226",
@@ -4509,15 +4518,16 @@
    "population": 12938,
    "commune": "Amboise",
    "contexte_adresse": "",
-   "contexte": "Office de Tourisme Amboise Val de Loire Skip to content Amboise City Pass Webcams Billetterie Séjours en Groupe Séjours en Groupe Visites guidées Visites guidées Agenda Agenda Découvrir Histoire d’Amboise Villes et villages du Val d’Amboise Les châteaux de la Loire Léonard de Vinci à Amboise La Loire Webcams Hébergements Hôtels Chambres d’hôtes Gîtes Campings Aires de camping-cars Résidences hôtelières Gastronomie Spécialités locales Le marché d’Amboise Restaurants Producteurs et commerçants L’esprit guinguette Caves et vignobles d’Amboise Activités Balades à vélo Randonnées Balades sur l’eau Activités aériennes Activités outdoor ou insolites Zoos et parcs de loisirs Activités sportives ou artistiques Agenda culturel Visites Visiter les châteaux de la Loire Artisanat Troglodyte Musées Infos pratiques Contact Nos brochures Accès Services et transports Tourisme et Handicap L’équipe et nos bons plans X FR EN ES FR EN ES Billetterie Billetterie City Pass City Pass Webcams Webcams Noël royal à Amboise Val de Loire Noël royal à Amboise Val de Loire Noël royal à Amboise Val de Loire Noël royal à Amboise Val de Loire Amboise Val de Loire Noël royal à Amboise Val de Loire 10 activités incontournables à Amboise 10 activités incontournables à Amboise 10 activités incontournables à Amboise 10 activités incontournables à Amboise Amboise Val de Loire 10 activités incontournables à Amboise Learn more Learn more Learn more Nos actualités Menus de fêtes et réveillons à Amboise 2 décembre 2026 A l’occasion des fêtes de fin d’année, les restaurants du Val d’Amboise vous ont concocté des menus exceptionnels. A découvrir avec délectation… ... En savoir + Noël à Amboise 12 novembre 2026 Du 28 novembre 2026 au 3 janvier 2027, vivez la Magie de Noël à Amboise et dans les Châteaux de la Loire En savoir + L’été indien à Amboise 20 août 2026 L’été indien, c’est le moment idéal pour venir se ressourcer au cœur des châteaux de la Loire. Besoin d’inspiration ? L’Office de tourisme est là… ... En savoir + Toutes nos actualités Animations & émotions Illuminations de noël à Amboise et dans ses châteaux A partir du 28 novembre La magie de noël investit Amboise et les Châteaux de la Loire pour les plus grands plaisir des enfants… et des adultes ! Illuminations, spectacles, marchés de noël… une programmation féérique pour patienter jusqu’à noël Plus d'infos L'agenda Cette semaine Ce week-end Aujourd'hui Tous les évènements Nos coups de cœur du moment Pass Noël au Pays des Châteaux Profitez-e\n\nContactez l’Office de Tourisme d’Amboise - Val de Loire Skip to content Amboise City Pass Webcams Billetterie Séjours en Groupe Séjours en Groupe Visites guidées Visites guidées Agenda Agenda Découvrir Histoire d’Amboise Villes et villages du Val d’Amboise Les châteaux de la Loire Léonard de Vinci à Amboise La Loire Webcams Hébergements Hôtels Chambres d’hôtes Gîtes Campings Aires de camping-cars Résidences hôtelières Gastronomie Spécialités locales Le marché d’Amboise Restaurants Producteurs ",
    "cree_le": "2026-12-15T21:43+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Amboise : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Millet,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes actifs correspond aux visiteurs qui préparent des séjours culturels et des week-ends dans le Val de Loire.\n\nJe m'intéresse particulièrement au patrimoine français. Je vous propose de venir découvrir Amboise pour raconter son histoire, ses châteaux et ses activités à notre communauté, en publications et en stories, dans le cadre d'un projet à construire ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Millet",
    "prevu_le": "2026-12-16T11:29+01:00",
    "repondre_a": "gregory.millet@amboise-valdeloire.com",
-   "jeton": "1e4396b61f80"
+   "jeton": "1e4396b61f80",
+   "message_id": "<179741892488.2159.10999217192663934581@lemediafrancais.fr>",
+   "envoye_le": "2026-12-16T12:02+01:00"
   },
   {
    "id": "2026-12-16-11-476",
@@ -4530,15 +4540,16 @@
    "population": 1573,
    "commune": "Conques-en-Rouergue",
    "contexte_adresse": "conviviale au gré de vos envies ! Baladez-vous Slide suivante Haut de page Inscrivez-vous à notre newsletter ! Suivez-nous Facebook Instagram YouTube Consultez nos brochures Comment venir ? Nos partenaires Office de tourisme Conques-Marcillac Conques 12320 Conques-en-Rouergue Tél. +33 5 65 72 85 00 contact@tourisme-conques.fr Contactez-nous Plan du site Mentions légales",
-   "contexte": "Vacances en Aveyron - Office de tourisme Conques-Marcillac Ouvrir le menu Accueil Découvrir la Destination La destination en images Des paysages... des couleurs... Grand Site de France Conques Vallées Lot et Dourdou Vignoble AOP de Marcillac Randonnées GR 65 GR 62 Terra Trail Activités de pleine nature Sites de visite Pause gourmande Artistes & artisans d'art Balade avec un habitant Conques Découvrez Conques Comment visiter Site et histoire Abbatiale Tympan Trésor Vitraux de Soulages Village de Conques Chemin de Compostelle Expériences Rendez-vous des savoir-faire 6 expériences incontournables Soirée magique à Conques Le savoureux marché de Marcillac Dégustation au cœur des vignes Moment familial à Salles-la-Source Balade avec un habitant Séjourner Où dormir ? Où manger ? Séjours thématiques Sites naturels et culturels Loisirs et activités Producteurs locaux Artistes et artisans d'art Commerces et services Agenda Venir Rechercher Educatif GR 65 Groupes Presse Ma sélection Accès Malvoyant fr de en es Grands Sites Occitanie Aveyron Vivre Vrai Office de tourisme Conques-Marcillac UNE TERRE DE TRÉSORS ! Vous rêvez d'espace, de paysages préservés, de villages de caractère, de douceur de vivre ? La destination n'attend que vous ! Venez vous ressourcer ! actualités Slide suivante Conques INFORMATION TRESOR Le Trésor de Conques est fermé jusqu’à nouvel ordre pour des raisons de sécurité - Merci de votre compréhension - Le musée J-Fau reste ouvert (tarifs préférentiels) Découvrez Conques, classé parmi Les Plus Beaux Villages de France, sur le chemin de Saint-Jacques, le trésor d’orfèvrerie, l’abbatiale Sainte-Foy, le tympan du Jugement dernier et la lumière des vitraux de Pierre Soulages. Visiter Conques Slide suivante Trésors de paysages et d’activités Activités de pleine nature, randonnées au cœur de vastes paysages, sensations fortes pour des vacances en famille ou entre amis. Randonnées Trail Activités Compostelle Slide suivante Trésor d’arômes : vignoble de Marcillac & gastronomie Un paradis pour les épicuriens ! vin de marcillac produits locaux restaurants Slide suivante Trésors d'artisanat d'art Rencontrez nos artistes et artisans d'art artisans d'art Slide suivante Trésors du patrimoine Visitez nos villages de caractère, nos églises romanes, nos musées, nos châteaux… Sites de visite Slide suivante Balade avec un habitant Vous souhaitez découvrir notre destination autrement. Nos Greeters d’aicí (hôtes du pays) vous accueillent bénévolement pour une balade un\n\nPresse - Presse - Office de tourisme Conques-Marcillac Ouvrir le menu Presse Rechercher Educatif GR 65 Groupes Site Principal Ma sélection Accès Malvoyant fr de en es Grands Sites Occitanie Aveyron Vivre Vrai Office de tourisme Conques-Marcillac PRESSE Vous êtes journaliste, reporter ou blogueur, nous sommes à votre disposition pour organiser votre accueil personnalisé. Nous serons heureux de répondre à toutes vos interrogations, n'hésitez pas à nous solliciter ! Dossier Presse actualité Conta",
    "cree_le": "2026-12-15T21:51+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Conques-en-Rouergue : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, un public jeune et curieux qui correspond aux visiteurs cherchant à découvrir le patrimoine et la nature. Attentif à la valorisation du patrimoine français, je souhaiterais venir découvrir Conques-Marcillac pour présenter son histoire et son territoire à notre communauté, en publications et en stories, à travers une proposition à construire ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire du vignoble ou de l'artisanat local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-16T11:40+01:00",
    "repondre_a": "contact@tourisme-conques.fr",
-   "jeton": "b858d870b50d"
+   "jeton": "b858d870b50d",
+   "message_id": "<179741893370.2159.8519353733597852173@lemediafrancais.fr>",
+   "envoye_le": "2026-12-16T12:02+01:00"
   },
   {
    "id": "2026-12-16-12-489",
@@ -4551,15 +4562,16 @@
    "population": 8685,
    "commune": "Aigues-Mortes",
    "contexte_adresse": "ail Famille Sport/Assos Maison des associations Annuaire des associations Social/Socioculturel Le Centre Socioculturel Municipal (CSCM) Centre Communal Action Sociale (CCAS) Conseils d’administration CCAS Urbanisme Technique/Environnement Adresse Place Saint-Louis BP 23 30220 AIGUES-MORTES - FRANCE contact@ville-aigues-mortes.fr Téléphone 04 66 73 90 90 Horaires Lundi 9h – 12h et 13h30 – 17h30 Du ",
-   "contexte": "Accueil - Mairie d'Aigues-Mortes : Mairie d'Aigues-Mortes Accueil - Mairie d'Aigues-Mortes Recherche Mairie Élus Conseils Municipaux Arrêtés Municipaux Publications CMEJ Marchés publics État civil Organigramme Petites Villes de Demain et ORT Infos Pratiques Sécurité Police Municipale Parkings Point Justice Occupation du domaine public En cas d’urgence Enfance/Jeunesse Direction enfance jeunesse éducation Petite enfance (0-6 ans) Enfance (3-11 ans) Jeunesse (12-25 ans) CMEJ Ecole de Musique Municipale Portail Famille Sport/Assos Maison des associations Annuaire des associations Social/Socioculturel Le Centre Socioculturel Municipal (CSCM) Centre Communal Action Sociale (CCAS) Conseils d’administration CCAS Urbanisme Technique/Environnement Adresse Place Saint-Louis BP 23 30220 AIGUES-MORTES - FRANCE contact@ville-aigues-mortes.fr Téléphone 04 66 73 90 90 Horaires Lundi 9h – 12h et 13h30 – 17h30 Du mardi au jeudi 8h – 12h et 13h30 – 17h30 Vendredi 8h à 12h Nous suivre Mentions Légales Place du village la solution Web et Appli des collectivités Mairie Élus Conseils Municipaux Arrêtés Municipaux Publications CMEJ Marchés publics État civil Organigramme Petites Villes de Demain et ORT Infos Pratiques Sécurité Police Municipale Parkings Point Justice Occupation du domaine public En cas d’urgence Enfance/Jeunesse Direction enfance jeunesse éducation Petite enfance (0-6 ans) Enfance (3-11 ans) Jeunesse (12-25 ans) CMEJ Ecole de Musique Municipale Portail Famille Sport/Assos Maison des associations Annuaire des associations Social/Socioculturel Le Centre Socioculturel Municipal (CSCM) Centre Communal Action Sociale (CCAS) Conseils d’administration CCAS Urbanisme Technique/Environnement Recherche Rechercher : Offcanvas top ... Partager https://ville-aigues-mortes.fr/ × Copier le lien WhatsApp Messenger Facebook Twitter découvrir Mes services en 1 clic Office de tourisme Tournages et Cinéma Agenda État civil Conseils Municipaux Urbanisme Portail famille Carte interactive Actualités 04/12/26 INFO CONCOURS COMMERÇANTS « DÉCORATIONS DES VITRINES DE NOËL » 03/12/26 INFO CONSEIL MUNICIPAL 01/12/26 INFO HORAIRES DE LA ZONE PIETONNE INTRA-MUROS 30/11/26 INFO MUNICIPALE 10/11/26 FRIPERIE DU CCAS 29/10/26 INFO RÉGLEMENTATION TEMPORAIRE DE LA CIRCULATION – CHEMIN DE LA GRANDE ROUBINE Voir toutes les actualités Le mot du Maire \" Je vous souhaite la bienvenue et une belle découverte du site officiel de la ville d’Aigues-Mortes \" . Cédric BONATO Météo à Aigues-Mortes 15° 7° Mercr\n\nMentions Légales - Mairie d'Aigues-Mortes : Mairie d'Aigues-Mortes Mentions Légales - Mairie d'Aigues-Mortes Recherche Mairie Élus Conseils Municipaux Arrêtés Municipaux Publications CMEJ Marchés publics État civil Organigramme Petites Villes de Demain et ORT Infos Pratiques Sécurité Police Municipale Parkings Point Justice Occupation du domaine public En cas d’urgence Enfance/Jeunesse Direction enfance jeunesse éducation Petite enfance (0-6 ans) Enfance (3-11 ans) Jeunesse (12-25 ans) CMEJ Ec",
    "cree_le": "2026-12-15T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Aigues-Mortes : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes s'intéresse activement au tourisme local et aux cités historiques.\n\nJe m'intéresse de près au patrimoine français et je souhaiterais venir découvrir Aigues-Mortes pour présenter ses remparts, son histoire et ses ruelles à notre communauté, en publications et en stories. Nous pourrions construire ce projet ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "prevu_le": "2026-12-16T12:00+01:00",
    "repondre_a": "contact@ville-aigues-mortes.fr",
-   "jeton": "66288fdf5b9f"
+   "jeton": "66288fdf5b9f",
+   "message_id": "<179741894230.2159.12054598020328531609@lemediafrancais.fr>",
+   "envoye_le": "2026-12-16T12:02+01:00"
   }
  ],
  "mails_traites": [
@@ -4631,7 +4643,9 @@
   "<1391311260.287.1797332523139@mib-daemon-engine-76bd754478-sw5jm>",
   "<2c7565bb-5d04-42b7-afb2-4ca611dab5f1@EXCHCMT03.cmt-972.local>",
   "<OFD525715F.82D9FFC6-ONC1258ECE.003CBFDE-C1258ECE.003CBFDE@pontdugard.fr>",
-  "<1797349390907.839c10d0-e50e-4aac-b0ad-879e4dcfab5b@bf.eu1.r.hs-inbox.com>"
+  "<1797349390907.839c10d0-e50e-4aac-b0ad-879e4dcfab5b@bf.eu1.r.hs-inbox.com>",
+  "<JM5LNLPYZZP_6b22691ec1999_5fd4c2dc338f00_sprut@zendesk.com>",
+  "<1667995516.364.1797418928846@mib-daemon-engine-659b49c8f4-5k7hr>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -4656,7 +4670,8 @@
   "m98898": "<CALNQte03tXf50QW6Pbg9ja=BAB_Myi-qinCMB5oiA99722_ORw@mail.gmail.com>",
   "m74630": "<CALNQte2j2g-Vhs5VQHkzcAfD5n0egH71T6HxR+XHLBor9RDsAA@mail.gmail.com>",
   "m49528": "<BESP193MB2865FFF02E5E676154D1EDF3D7502@BESP193MB2865.EURP193.PROD.OUTLOOK.COM>",
-  "m33996": "<1391311260.287.1797332523139@mib-daemon-engine-76bd754478-sw5jm>"
+  "m33996": "<1391311260.287.1797332523139@mib-daemon-engine-76bd754478-sw5jm>",
+  "m51951": "<1667995516.364.1797418928846@mib-daemon-engine-659b49c8f4-5k7hr>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
