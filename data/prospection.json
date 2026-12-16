@@ -3207,7 +3207,7 @@
    "email": "contact@trudon.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-08T21:19+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune, sensible à l'art de vivre et aux produits fabriqués en France, correspond à la clientèle de vos bougies et parfums.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, intégrant un lien ou un code promo, selon un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3215,7 +3215,9 @@
    "repondre_a": "contact@trudon.com",
    "jeton": "8967875d827f",
    "message_id": "<179682851550.2500.16141516514045072386@lemediafrancais.fr>",
-   "envoye_le": "2026-12-09T16:01+01:00"
+   "envoye_le": "2026-12-09T16:01+01:00",
+   "relance_id": "<179743332809.2330.17419869930622560404@lemediafrancais.fr>",
+   "relance_le": "2026-12-16T16:02+01:00"
   },
   {
    "id": "2026-12-10-1-241",
