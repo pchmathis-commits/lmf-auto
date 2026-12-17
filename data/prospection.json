@@ -3480,7 +3480,7 @@
    "email": "benoit.david@fnacdarty.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-09T21:21+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Monsieur David,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes actifs correspond directement aux clients que vous accompagnez au quotidien dans leurs choix de consommation.\n\nJe souhaite vous proposer un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire et le savoir-faire de votre groupe.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur David",
@@ -3488,7 +3488,9 @@
    "repondre_a": "benoit.david@fnacdarty.com",
    "jeton": "60cbfaedc9e7",
    "message_id": "<179691491639.2448.13255241685851512949@lemediafrancais.fr>",
-   "envoye_le": "2026-12-10T16:01+01:00"
+   "envoye_le": "2026-12-10T16:01+01:00",
+   "relance_id": "<179751972387.2633.18381522087204522216@lemediafrancais.fr>",
+   "relance_le": "2026-12-17T16:02+01:00"
   },
   {
    "id": "2026-12-11-1-252",
