@@ -3286,7 +3286,7 @@
    "email": "media@ledger.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-09T21:19+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, et nous comptons 75 % d'hommes. Ce public jeune et connecté correspond aux utilisateurs qui cherchent à sécuriser leurs actifs numériques et à découvrir la crypto avec vos solutions.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre entreprise et votre savoir-faire français.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3294,7 +3294,9 @@
    "repondre_a": "media@ledger.com",
    "jeton": "1379196ecaf2",
    "message_id": "<179689339230.2243.8141066225604351765@lemediafrancais.fr>",
-   "envoye_le": "2026-12-10T10:03+01:00"
+   "envoye_le": "2026-12-10T10:03+01:00",
+   "relance_id": "<179750177281.2155.2581310826450497712@lemediafrancais.fr>",
+   "relance_le": "2026-12-17T11:02+01:00"
   },
   {
    "id": "2026-12-10-2-218",
@@ -3326,7 +3328,7 @@
    "email": "press@withings.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-09T21:19+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience ayant entre 18 et 34 ans et 75 % d'hommes. Ce public jeune et connecté correspond directement aux utilisateurs de vos objets de santé innovants.\n\nNous vous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre entreprise et votre savoir-faire français.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3334,7 +3336,9 @@
    "repondre_a": "press@withings.com",
    "jeton": "79ab85ecd446",
    "message_id": "<179689691695.2242.4949372534439548223@lemediafrancais.fr>",
-   "envoye_le": "2026-12-10T11:02+01:00"
+   "envoye_le": "2026-12-10T11:02+01:00",
+   "relance_id": "<179750178082.2155.693552712910135237@lemediafrancais.fr>",
+   "relance_le": "2026-12-17T11:02+01:00"
   },
   {
    "id": "2026-12-10-4-688",
@@ -3346,7 +3350,7 @@
    "email": "je.griveau@longchamp.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-09T21:20+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, une cible jeune et attentive aux marques de maroquinerie française.\n\nJe souhaiterais vous proposer un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre maison ou votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3354,7 +3358,9 @@
    "repondre_a": "je.griveau@longchamp.com",
    "jeton": "5bb1274d6dab",
    "message_id": "<179689692514.2242.15439961885892385116@lemediafrancais.fr>",
-   "envoye_le": "2026-12-10T11:02+01:00"
+   "envoye_le": "2026-12-10T11:02+01:00",
+   "relance_id": "<179750178875.2155.14531913052166801830@lemediafrancais.fr>",
+   "relance_le": "2026-12-17T11:02+01:00"
   },
   {
    "id": "2026-12-10-5-461",
@@ -4733,15 +4739,16 @@
    "population": null,
    "commune": "Saint-Brisson",
    "contexte_adresse": "3 30 – elodie.couailler@gmail.com – cheminsdouroux@gmail.com – 26 septembre Arnay-le-Duc (Centre Social ou Arts de la Table) Centre Social Frédérique Depoil - 03 80 90 17 55 – depoil.frederique@csarnayleduc.fr 3 et 4 octobre St-Brisson (Maison du Parc) PNR Morvan Olivier Thiébaut : 03 86 78 79 22 – olivier.thiebaut@parcdumorvan.org 7 octobre Autun (CCIAS Saint-Jean) Centre Social Carole Mongouacho",
-   "contexte": "Le Parc Naturel Régional du Morvan, une autre vie s'invente ici Espace Presse FAQ A • A Le Morvan Carte d’identité Un territoire de patrimoines L’organisation territoriale Une identité affirmée La petite montagne bourguignonne Un territoire agricole et forestier Une destination touristique La population L’eau omniprésente Entre unité et diversité Une mosaïque de milieux Des espèces remarquables Des sites d’intérêt écologique Des richesses culturelles Pays et communautés de communes Le Parc Présentation Les communes Les élus L’équipe technique Le conseil scientifique Le conseil associatif et citoyen Le centre de ressources La Maison du Parc Histoire Les missions Appui aux collectivités Services aux habitants La charte La gouvernance Les délibérations du syndicat mixte Les moyens financiers En savoir plus > En savoir plus > En savoir plus > En savoir plus > Le budget participatif L'Observatoire du Morvan Les observatoires de nos partenaires Zoom sur l'Ofab La base Flora La base Fauna L’observatoire de l’eau Patrimoine du Morvan Un peu d’histoire La sculpture cheval Le pôle biodiversité de Saint-Brisson Les musées La Maison du tourisme Le bistrot du Parc La Réserve naturelle régionale Les sentiers de découverte L’herbularium Les vergers Une transformation historique des fruits La tournée du pressoir 2026 Adresses utiles Le rucher école Les animations/expositions La Fête de l'Automne et des Associations du Morvan Gestion des espaces verts Le Parc en actions Éducation et sensibilisation au territoire Écomusée et patrimoine Nature et biodiversité Paysages L'eau et les milieux aquatiques La forêt et la filière bois L’agriculture Tourisme et activités de pleine nature Transition énergétique et ciel étoilé Climat Architecture/Urbanisme Accueil de nouvelles populations Les programmes LEADER Le grand public Des activités nature à faire chez soi Balades, veillées et animations natures La Maison du Parc Les scolaires Écoles en Morvan Les maternelles Les primaires Les collèges et lycées, l’enseignement supérieur Les ressources pédagogiques Les livrets et outils pédagogiques Les expositions Bourgogne nature junior L’Écomusée du Morvan Présentation Les actualités Le projet scientifique, culturel et territorial La clé des Musées Les groupes et scolaires Les ateliers de l’Écomusée : le mois de la pléchie Les Ateliers de l'Ecomusée : les stages pierre sèche Les sites de l’Écomusée La Maison des Hommes et des Paysages La Maison du Seigle Le Musée Vauban Le Musée des Nourrices\n\nEspace Presse - Parc Naturel Régional du Morvan Espace Presse FAQ A • A Le Morvan Carte d’identité Un territoire de patrimoines L’organisation territoriale Une identité affirmée La petite montagne bourguignonne Un territoire agricole et forestier Une destination touristique La population L’eau omniprésente Entre unité et diversité Une mosaïque de milieux Des espèces remarquables Des sites d’intérêt écologique Des richesses culturelles Pays et communautés de communes Le Parc Présentation Les co",
    "cree_le": "2026-12-16T21:32+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Parc Naturel Régional du Morvan : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Thiébaut,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et curieux correspond aux visiteurs qui cherchent à découvrir vos activités nature, votre patrimoine culturel et vos musées.\n\nNous aimerions vous proposer une collaboration éditoriale, comme un reportage sur place ou une interview filmée d'un responsable, déclinée en publications et stories sur nos trois réseaux.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi réaliser un contenu sur l'histoire de l'Écomusée du Morvan.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Thiébaut",
    "prevu_le": "2026-12-17T10:12+01:00",
    "repondre_a": "olivier.thiebaut@parcdumorvan.org",
-   "jeton": "431a57af07a6"
+   "jeton": "431a57af07a6",
+   "message_id": "<179750171840.2155.9701936730781316522@lemediafrancais.fr>",
+   "envoye_le": "2026-12-17T11:02+01:00"
   },
   {
    "id": "2026-12-17-6-370",
@@ -4754,15 +4761,16 @@
    "population": null,
    "commune": "Arles",
    "contexte_adresse": ".fr 1 assistante de direction Myriam Dardour , assistance de direction gestion conseil consultatif et commissions E-mail : m.dardour@parc-camargue.fr 3 missions rattachées Communication et évènementiel Emily Casenaz E-mail : e.casenaz@parc-camargue.fr Charte et évaluation Morgane Hernandez E-mail : m.hernandez@parc-camargue.fr Education au territoire Julien Faure E-mail : j.faure@parc-camargue.fr ",
-   "contexte": "Parc naturel régional de Camargue Enquête publique préalable à la déclaration d'utilité publique (DUP) Du 9 novembre au 11 décembre 2026 Participer à l'enquête × Menu Le Parc établissement public Le Parc, établissement public Introduction Son histoire Ses missions Ses actions Sa charte révision Les observatoires Ses partenaires Gouvernance et fonctionnement Son équipe Ses labels / programmes Suivez le parc L'homme et le territoire L'homme et le terriroire Introduction Histoire du delta du Rhône Situation géographique Biodiversité Activités / traditions Le Parc de Camargue en mer Suivez le parc Découvrir et sensibiliser Découvrir et sensibiliser Découvrir la Camargue Points d'accueil du Parc Les plages, étangs, marais et phares Les bons comportements à adopter Ressources pédagogiques Une carte touristique à télécharger Les cartes du Parc Suivez le parc #Camargue2041 Fermer Le Parc établissement public Introduction Son histoire Ses missions Ses actions Sa charte révision Les observatoires Ses partenaires Gouvernance et fonctionnement Son équipe Ses labels / programmes L'homme et le territoire Introduction Histoire du delta du Rhône Situation géographique Biodiversité Activités / traditions Le Parc de Camargue en mer Découvrir et sensibiliser Découvrir la Camargue Points d'accueil du Parc Les plages, étangs, marais et phares Les bons comportements à adopter Ressources pédagogiques Une carte touristique à télécharger Les cartes du Parc #Camargue2041 Suivez le parc --> Une autre vie s’invente ici BIENVENUE AU PARC NATUREL RÉGIONAL DE CAMARGUE Un territoire façonné par la main de l’homme Le parc , un organisme public au service des camarguais Comme tous les autres Parcs naturels régionaux, le Parc naturel régional de Camargue s’organise autour d’un projet concerté de développement durable fondé sur la protection et la valorisation du patrimoine naturel, culturel et humain de son territoire. Ne disposant pas de pouvoir règlementaire, le Parc a comme mode d’action essentiel la concertation avec les acteurs locaux. En savoir plus Découvrir, éduquer et sensibiliser Le Parc naturel régional de Camargue met à disposition des internautes une série d'outils pour mieux tirer partie des ressources en information de son site Internet : moteurs de recherche internes, espace de téléchargement,… La quarantaine de techniciens et de chargés de mission employés par le Parc naturel régional de Camargue forment une équipe pluridisciplinaire au service du territoire et de ses usage\n\nPrésentation de l'équipe du Parc de Camargue - Parc Régional de Camargue Enquête publique préalable à la déclaration d'utilité publique (DUP) Du 9 novembre au 11 décembre 2026 Participer à l'enquête × Menu Le Parc établissement public Le Parc, établissement public Introduction Son histoire Ses missions Ses actions Sa charte révision Les observatoires Ses partenaires Gouvernance et fonctionnement Son équipe Ses labels / programmes Suivez le parc L'homme et le territoire L'homme et le terriroire",
    "cree_le": "2026-12-16T21:33+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Parc Naturel Régional de Camargue : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Hernandez,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et curieux correspond aux visiteurs que vous cherchez à sensibiliser à la protection du territoire et aux bons comportements à adopter.\n\nNous aimerions vous proposer une collaboration éditoriale sous la forme d'un reportage sur place ou d'une interview d'un responsable du Parc, décliné sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi produire un contenu sur les traditions du delta du Rhône.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Hernandez",
    "prevu_le": "2026-12-17T10:26+01:00",
    "repondre_a": "m.hernandez@parc-camargue.fr",
-   "jeton": "1719eeeb6581"
+   "jeton": "1719eeeb6581",
+   "message_id": "<179750172639.2155.238324306217697420@lemediafrancais.fr>",
+   "envoye_le": "2026-12-17T11:02+01:00"
   },
   {
    "id": "2026-12-17-7-339",
@@ -4775,15 +4783,16 @@
    "population": null,
    "commune": "Arvieux",
    "contexte_adresse": "s Parc 06 38 93 92 55 y.diter@pnr-queyras.fr Anne-Gaëlle MICHON Secrétariat 04 92 46 88 20 ou 06 38 93 93 05 pnrq@pnr-queyras.fr ou ag.michon@pnr-queyras.fr Marie LAMANNA Ressources humaines et financières 06 86 68 52 34 m.lamanna@pnr-queyras.fr Rémi MOUGENOT Comptabilité et finances 06 71 48 12 29 r.mougenot@pnr-queyras.fr Émeline GUIGNÉ Communication et animation 06 38 93 77 70 e.guigne@pnr-quey",
-   "contexte": "Accueil - Parc naturel régional du Queyras 04 92 46 88 20 pnrq@pnr-queyras.fr Un territoire remarquable Histoire Nature et Paysage Architecture Culture et Traditions Le Parc Missions et rôles des parcs Historique Carte de visite Le fonctionnement du Parc La charte 2026-2041 Les élus L’équipe technique Conseil scientifique Ressources et téléchargements Le Parc en action Biodiversité Natura 2000 La Réserve de biosphère Écotourisme Activités de pleine nature Développement économique Agriculture Forêt Éducation au territoire Eau et risques naturels Énergie Mobilité Urbanisme, paysage Mission de médiation : soutien au pastoralisme en présence de prédation Réserve de Ristolas Mont Viso Actualités Découvrir Qu’est-ce que la réserve naturelle ? Carte et accès Gérer Protéger Sensibiliser FAQ Réglementation du bivouac dans la Réserve naturelle Visiter le parc Toute l’offre “Marque Valeurs Parc” Se loger et se restaurer Activités et découvertes Produits locaux & artisanat Idées séjours Espaces muséographiques du Parc Agenda Réglementation et informations pratiques Venir au Parc : accès et transports Pour des vacances dans le Queyras en toute sécurité Cartographie des troupeaux Activités de pleine nature ✕ Une île dans l’océan des Alpes. Région de terres libres, riches en couleurs, de paysages de haute montagne émaillés de nombreux villages, parmi les plus beaux et les plus hauts des Alpes où vivre pleinement les émotions et les rencontres qu’offre cette montagne. Découvrez les réflexes à adopter pour un séjour dans le Queyras en toute sécurité. À LA UNE 3 décembre 2026 Retour sur les 3 premiers ateliers de concertation du plan d’adaptation au changement climatique Lire plus 9 novembre 2026 Journées nationales des éco-acteurs des Réserves de biosphère Lire plus 26 octobre 2026 Fermeture hivernale du tunnel de la Traversette Lire plus 18 août 2026 Changement climatique, vers un plan d’adaptation concerté Lire plus 7 août 2026 Représentation de la pièce de théâtre “Garder” à l’Ogival Lire plus 16 juillet 2026 Comité technique sur l’eau du 8 juillet 2026 Lire plus 16 juillet 2026 Réunion du Conseil Scientifique Lire plus 15 juillet 2026 2 étoiles au Guide Michelin Voyages & Cultures 2026 pour le musée du Soum ! Lire plus 13 juillet 2026 Le mélèze nous raconte… Lire plus 4 juin 2026 Participez aux trophées de la Réserve de biosphère 2026 ! Lire plus AGENDA À venir Aujourd'hui Cette semaine Ce mois-ci Sélectionner une commune Abriès-Ristolas Aiguilles Arvieux Briançon Ceil\n\nL'équipe technique - Parc naturel régional du Queyras 04 92 46 88 20 pnrq@pnr-queyras.fr Un territoire remarquable Histoire Nature et Paysage Architecture Culture et Traditions Le Parc Missions et rôles des parcs Historique Carte de visite Le fonctionnement du Parc La charte 2026-2041 Les élus L’équipe technique Conseil scientifique Ressources et téléchargements Le Parc en action Biodiversité Natura 2000 La Réserve de biosphère Écotourisme Activités de pleine nature Développement économique Ag",
    "cree_le": "2026-12-16T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Parc Naturel Régional du Queyras : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Mougenot,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes correspond aux visiteurs recherchant des activités de pleine nature et de l'écotourisme dans votre région.\n\nJe vous propose une collaboration éditoriale sous la forme d'un reportage sur place ou d'une interview d'un responsable du Parc, relayés sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire locale de la région du Queyras.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Mougenot",
    "prevu_le": "2026-12-17T10:43+01:00",
    "repondre_a": "r.mougenot@pnr-queyras.fr",
-   "jeton": "6baedbeae039"
+   "jeton": "6baedbeae039",
+   "message_id": "<179750175704.2155.17598534108021421099@lemediafrancais.fr>",
+   "envoye_le": "2026-12-17T11:02+01:00"
   },
   {
    "id": "2026-12-17-8-655",
@@ -4796,15 +4805,16 @@
    "population": null,
    "commune": "Carentan-les-Marais",
    "contexte_adresse": "tilde DESPLANQUES-CAILLIEZ cdesplanques@parc-cotentin-bessin.fr facturation@parc-cotentin-bessin.fr 02 33 71 61 90 - choix 2 Gestionnaire budgétaire et comptable Roselyne LAMBERTON rlamberton@parc-cotentin-bessin.fr 02 33 71 61 92 Agent technique : entretien des locaux Nathalie QUESNEL-LECHEVALLIER nquesnel-lechevallier@parc-cotentin-bessin.fr 02 33 71 62 48 Service Communication et Information Re",
-   "contexte": "Bienvenue sur le site du Parc Naturel Régional des Marais du Cotentin et du Bessin Aller au contenu principal --> Les Marais du Cotentin et du Bessin Découvrez le Parc naturel régional Découvrir les marais Agenda Réserver une animation Randonnées/Balades Visite Oiseaux hivernants de la Réserve SAINTE-MARIE-DU-MONT 15 Jan Conférence Marais du Bauptois, l'or des communs MONTSENELLE 20 Jan Atelier / Stage Taille de fruitiers et arbustes à fleurs au Château de Colombières COLOMBIERES 27 Fév Les Rendez-vous du Parc Téléchargez la brochure complète Tous les événements Actualités --> Jussie, la vigilance reste essentielle --> --> Où voir les marais blancs ? --> --> Natura 2000 et moi --> Toutes les actualités Suivez le Parc des Marais sur Instagram : @marais_cotentin_bessin Suivez-nous également sur : La newsletter du Parc Pour ne rien rater des actualités du Parc, abonnez-vous à la newsletter : Courriel The subscriber's email address. Leave this field blank La Maison du Parc Organisez votre découverte des Marais Sur près de 500 m², la Maison du Parc naturel régional est le point de départ idéal pour organiser votre découverte des Marais du Cotentin et du Bessin. Fermé aujourd’hui Télécharger le dépliant de la Maison du Parc Découvrez la Maison du Parc Découvrir À faire / à voir Où manger ? Où dormir ? Carte interactive Accéder à la carte interactive À votre service Conseil Savoir Aide financière Expertise Contenus pédagogiques Élus En images Accéder à notre sélection de photos La newsletter du Parc Pour ne rien rater des actualités du Parc, abonnez-vous à la newsletter : Courriel The subscriber's email address. Leave this field blank Espace presse Pour nous contacter ou consulter les dossiers et communiqués de presse : Accéder à l’espace presse Maison du Parc 3 village Ponts d’Ouve Saint-Côme-du-Mont 50500 CARENTAN-LES-MARAIS Information visiteur 02 33 71 65 30 accueil@parc-cotentin-bessin.fr Contact administratif 02 33 71 61 90 info@parc-cotentin-bessin.fr Mentions légales Presse Extranet Marchés publics Recrutement Select Language French Afrikaans Albanian Arabic Armenian Azerbaijani Basque Belarusian Bengali Bosnian Bulgarian Catalan Cebuano Chinese (Simplified) Chinese (Traditional) Croatian Czech Danish Dutch English Esperanto Estonian Filipino Finnish Galician Georgian German Greek Gujarati Haitian Creole Hausa Hebrew Hindi Hmong Hungarian Icelandic Igbo Indonesian Irish Italian Japanese Javanese Kannada Khmer Korean Lao Latin Latvian Lithuanian Macedonian\n\nEspace presse | Parc des Marais du Cotentin Aller au contenu principal --> Fil d'Ariane Parc des Marais du Cotentin Presse Fil d'Ariane Parc des Marais du Cotentin Presse Espace presse Communiqués de presse Valeurs Parcs pour La Guilberdière à Isigny-sur-Mer , décembre 2026. \"Taillepied, doté de ses panneaux d’appartenance au PNR\" , décembre 2026 \"Tout ce qui reste à venir\", un spectacle pour imaginer l'avenir du territoire de la tourbière de Sèves , décembre 2026 Rendez-vous du Parc, été #11 ",
    "cree_le": "2026-12-16T21:40+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "objet": "Parc Naturel Régional des Marais du Cotentin et du Bessin : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Quesnel-Lechevallier,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes correspond aux visiteurs qui cherchent à organiser des balades ou des sorties en nature dans le parc.\n\nNous aimerions réaliser un reportage sur place ou une interview d'un responsable lors de l'un de vos événements, avec des publications et des stories diffusées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder le savoir-faire local lié aux marais.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Quesnel-Lechevallier",
    "prevu_le": "2026-12-17T10:59+01:00",
    "repondre_a": "nquesnel-lechevallier@parc-cotentin-bessin.fr",
-   "jeton": "8dccbec3aac5"
+   "jeton": "8dccbec3aac5",
+   "message_id": "<179750176496.2155.304295726475138348@lemediafrancais.fr>",
+   "envoye_le": "2026-12-17T11:02+01:00"
   },
   {
    "id": "2026-12-17-9-971",
