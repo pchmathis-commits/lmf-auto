@@ -3436,7 +3436,7 @@
    "email": "contact@tissage-moutet.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-09T21:20+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience située entre 18 et 34 ans. Nos abonnés sont très attachés aux marques qui fabriquent en France et à l'art de la table.\n\nJe souhaiterais vous proposer un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats. En parallèle, nous pourrions aussi aborder l'histoire de votre maison familiale.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3444,7 +3444,9 @@
    "repondre_a": "contact@tissage-moutet.com",
    "jeton": "9dc357ba0658",
    "message_id": "<179691133173.2424.110384365778200883@lemediafrancais.fr>",
-   "envoye_le": "2026-12-10T15:02+01:00"
+   "envoye_le": "2026-12-10T15:02+01:00",
+   "relance_id": "<179751612184.2382.14335411533217973640@lemediafrancais.fr>",
+   "relance_le": "2026-12-17T15:02+01:00"
   },
   {
    "id": "2026-12-10-9-503",
@@ -3456,7 +3458,7 @@
    "email": "contact@leminor.fr",
    "contexte_adresse": "TELIER 🎨 MUSÉE DE LA MARINIÈRE HISTOIRE SAVOIR-FAIRE ENTREPRISE DU PATRIMOINE VIVANT FAQ Mon compte MES FAVORIS Recherche Fermer Recherche Fermer Voir plus Mentions Légales Édition / Publication du site : Le Minor 10 rue Nicolas Appert, ZI des 5 chemins 56520 Guidel Tél. : 02 97 65 97 67 Courriel : contact@leminor.fr Dénomination sociale : Bonneterie Le Minor Forme juridique : SAS Capital social :",
    "cree_le": "2026-12-09T21:20+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune recherche des produits de qualité et s'intéresse à la fabrication française.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo, pour vous faire connaître auprès d'eux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi présenter votre savoir-faire textile et votre fabrication bretonne.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3464,7 +3466,9 @@
    "repondre_a": "contact@leminor.fr",
    "jeton": "16619c5d75b0",
    "message_id": "<179691133942.2424.11343458373369300081@lemediafrancais.fr>",
-   "envoye_le": "2026-12-10T15:02+01:00"
+   "envoye_le": "2026-12-10T15:02+01:00",
+   "relance_id": "<179751612964.2382.7518956135614876251@lemediafrancais.fr>",
+   "relance_le": "2026-12-17T15:02+01:00"
   },
   {
    "id": "2026-12-10-10-778",
