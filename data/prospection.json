@@ -3583,7 +3583,7 @@
    "email": "clients.professionnels@labelleiloise.fr",
    "contexte_adresse": " Visite Accueil Contactez-nous Aide & contact Vous n'avez pas trouvé de réponses dans notre FAQ ? Notre service clients professionnels est à votre écoute du lundi au vendredi de 9h à 12h et de 14h à 17h. Coordonnées Du lundi au vendredi : 9h-12h / 14h-17h Service clients France : ☏ 02 97 50 08 77 ✉ clients.professionnels@labelleiloise.fr Service clients Export : ☏ +33 2 97 50 51 17 ✉ export@labell",
    "cree_le": "2026-12-10T21:26+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et actif est particulièrement sensible aux produits gastronomiques français et à la fabrication locale.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les ventes. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder votre savoir-faire ou l'histoire de votre conserverie familiale.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3591,7 +3591,9 @@
    "repondre_a": "clients.professionnels@labelleiloise.fr",
    "jeton": "759ff53b41de",
    "message_id": "<179697972026.2459.13332424379420945620@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T10:02+01:00"
+   "envoye_le": "2026-12-11T10:02+01:00",
+   "relance_id": "<179758455384.2362.15108541959097898718@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T10:02+01:00"
   },
   {
    "id": "2026-12-11-2-238",
@@ -3603,7 +3605,7 @@
    "email": "tom.wright@orange.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-10T21:26+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Monsieur Wright,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et connecté correspond directement aux utilisateurs de vos services de télécommunications et du numérique.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Wright",
@@ -3611,7 +3613,9 @@
    "repondre_a": "tom.wright@orange.com",
    "jeton": "f367800c7264",
    "message_id": "<179697972891.2459.6414338881592618155@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T10:02+01:00"
+   "envoye_le": "2026-12-11T10:02+01:00",
+   "relance_id": "<179758456164.2362.3133021072855003437@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T10:02+01:00"
   },
   {
    "id": "2026-12-11-3-680",
@@ -4984,16 +4988,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://saint-gobain.com/en/press/press-contact",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Saint-Gobain racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime l'industrie française et ses entreprises les plus anciennes.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de Saint-Gobain, ou un format sur mesure lié à votre actualité (un site industriel, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "press@saint-gobain.com",
    "prevu_le": "2026-12-18T09:15+01:00",
-   "jeton": "a72d6bf2b28b"
+   "jeton": "a72d6bf2b28b",
+   "message_id": "<179758452261.2362.15053065970415018764@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T10:02+01:00"
   },
   {
    "id": "2026-12-18-2-902",
@@ -5006,16 +5011,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.alstom.com/fr/media/contacts-presse",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Alstom racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public prend le train et aime l'histoire du TGV.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de Alstom, ou un format sur mesure lié à votre actualité (un lancement ou un site, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "mediarelations@alstomgroup.com",
    "prevu_le": "2026-12-18T09:31+01:00",
-   "jeton": "55a7ca2aee33"
+   "jeton": "55a7ca2aee33",
+   "message_id": "<179758453043.2362.16126593508430993278@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T10:02+01:00"
   },
   {
    "id": "2026-12-18-3-468",
@@ -5028,16 +5034,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/contactez-le-service-de-presse",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de EDF racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Tasserie,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime les grands chantiers de la France.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de EDF, ou un format sur mesure lié à votre actualité (un barrage ou une centrale, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Tasserie",
    "repondre_a": "agathe.tasserie@edf.fr",
    "prevu_le": "2026-12-18T09:36+01:00",
-   "jeton": "44212edb1e4d"
+   "jeton": "44212edb1e4d",
+   "message_id": "<179758453817.2362.12925154390160526198@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T10:02+01:00"
   },
   {
    "id": "2026-12-18-4-754",
@@ -5050,16 +5057,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.danone.com/fr/media.html",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Danone racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public connaît vos marques depuis l'enfance.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de Danone et de ses marques, ou un format sur mesure lié à votre actualité (un lancement ou un site, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "press@danone.com",
    "prevu_le": "2026-12-18T09:59+01:00",
-   "jeton": "242c479d1312"
+   "jeton": "242c479d1312",
+   "message_id": "<179758454599.2362.8661950988268116065@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T10:02+01:00"
   },
   {
    "id": "2026-12-18-5-573",
