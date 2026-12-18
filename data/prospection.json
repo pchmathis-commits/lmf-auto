@@ -3715,7 +3715,7 @@
    "email": "contact@rhummartinon.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-10T21:29+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Ayant repéré votre marque dans la liste des exposants du MIF Expo 2026, je vous contacte car notre communauté correspond à vos consommateurs d'épicerie fine et de spiritueux artisanaux.\n\nNotre audience rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, et nous comptons 75 % d'hommes.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, intégrant un lien ou un code promo pour mesurer les résultats de cette présentation de vos liqueurs. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3723,7 +3723,9 @@
    "repondre_a": "contact@rhummartinon.com",
    "jeton": "0ac3aed6645e",
    "message_id": "<179699411953.2229.10577080977347281367@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T14:02+01:00"
+   "envoye_le": "2026-12-11T14:02+01:00",
+   "relance_id": "<179759892949.2140.87732297222658199@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T14:02+01:00"
   },
   {
    "id": "2026-12-11-8-609",
@@ -5272,16 +5274,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.bretagne.bzh/app/uploads/266-DP-Rentree-Transports-2025.pdf",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Région Bretagne : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public est très attaché aux régions françaises, à leur culture et à leurs langues, et la Bretagne fait partie des sujets qu'il suit le plus.\n\nJe vous propose une collaboration éditoriale : une interview filmée d'un ou une responsable, un reportage sur place ou ma présence à l'un de vos événements, avec des publications et des stories sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "presse@bretagne.bzh",
    "prevu_le": "2026-12-18T13:56+01:00",
-   "jeton": "817cd9492fa0"
+   "jeton": "817cd9492fa0",
+   "message_id": "<179759892172.2140.17084743486072037717@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T14:02+01:00"
   },
   {
    "id": "2026-12-18-14-225",
