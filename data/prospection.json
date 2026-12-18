@@ -3627,7 +3627,7 @@
    "email": "info@mariagefreres.com",
    "contexte_adresse": "",
    "cree_le": "2026-12-10T21:27+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, un public jeune et attaché au savoir-faire français qui correspond à vos clients.\n\nNous aimerions vous proposer un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats. En parallèle, nous pourrions aussi réaliser un contenu sur l'histoire de votre maison fondée en 1854.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3635,7 +3635,9 @@
    "repondre_a": "info@mariagefreres.com",
    "jeton": "cede9b390258",
    "message_id": "<179698331789.2433.3288648677680473753@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T11:02+01:00"
+   "envoye_le": "2026-12-11T11:02+01:00",
+   "relance_id": "<179758814938.2149.16480125533485904511@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T11:02+01:00"
   },
   {
    "id": "2026-12-11-4-545",
@@ -3647,7 +3649,7 @@
    "email": "puiforcat.matignon@puiforcat.com",
    "contexte_adresse": "1 535 205 157 Tél. : +33 (0)1 45 63 10 10 Directeur de la publication : Madame Jessica BERREZAIE FRACASSI, Président Notre Service Clients est à votre disposition pour répondre à vos questions. Vous avez la possibilité de nous contacter à tout moment par courrier électronique, à l’adresse suivante: puiforcat.matignon@puiforcat.com . VENDEUR L’Etablissement responsable du service, vendeur des produ",
    "cree_le": "2026-12-10T21:27+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Notre public est très attaché au savoir-faire artisanal et au bel usage, et votre maison, qui fabrique en France, correspond à leurs centres d'intérêt.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées à vos collections d'orfèvrerie, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre maison.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3655,7 +3657,9 @@
    "repondre_a": "puiforcat.matignon@puiforcat.com",
    "jeton": "7c7538166842",
    "message_id": "<179698332572.2433.8492442162104839322@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T11:02+01:00"
+   "envoye_le": "2026-12-11T11:02+01:00",
+   "relance_id": "<179758815714.2149.5232321518430465719@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T11:02+01:00"
   },
   {
    "id": "2026-12-11-5-245",
@@ -5080,16 +5084,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.media.stellantis.com/fr-fr/peugeot/staff",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Peugeot racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Pradignac,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public, à 75 % masculin, se passionne pour l'automobile.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de Peugeot, ou un format sur mesure lié à votre actualité (un nouveau modèle, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Pradignac",
    "repondre_a": "martine.pradignac@stellantis.com",
    "prevu_le": "2026-12-18T10:17+01:00",
-   "jeton": "f168bda716b9"
+   "jeton": "f168bda716b9",
+   "message_id": "<179758811793.2149.4920394203692896453@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T11:02+01:00"
   },
   {
    "id": "2026-12-18-6-200",
@@ -5102,16 +5107,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.societegenerale.com/en/node/6727",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Société Générale racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Grison,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes actifs choisit aujourd'hui sa banque.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de Société Générale, ou un format sur mesure lié à votre actualité (un anniversaire, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Grison",
    "repondre_a": "amandine.grison@socgen.com",
    "prevu_le": "2026-12-18T10:25+01:00",
-   "jeton": "74b72157dc6f"
+   "jeton": "74b72157dc6f",
+   "message_id": "<179758812615.2149.9538133189517001483@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T11:02+01:00"
   },
   {
    "id": "2026-12-18-7-341",
@@ -5124,16 +5130,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.carrefour.com/sites/default/files/2023-09/Communiqu%C3%A9%20de%20presse_Carrefour%20lance%20une%20coalition%20internationale%20pour%20acc%C3%A9l%C3%A9rer%20les%20ventes%20d%E2%80%99alternatives%20v%C3%A9g%C3%A9tales%20avec%207%20partenaires%20industriels.pdf",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Carrefour racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public fait ses courses chez vous chaque semaine.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de Carrefour, ou un format sur mesure lié à votre actualité (un lancement, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "presse_france@carrefour.com",
    "prevu_le": "2026-12-18T10:36+01:00",
-   "jeton": "4e0f92c9dd9e"
+   "jeton": "4e0f92c9dd9e",
+   "message_id": "<179758813386.2149.14601619172472619068@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T11:02+01:00"
   },
   {
    "id": "2026-12-18-8-415",
@@ -5146,16 +5153,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.groupeseb.com/sites/default/files/2026-02/Groupe%20SEB%20-%20Communiqu%C3%A9%20de%20Presse%20-%20R%C3%A9sultats%20annuels%202025%20-%2025022026.pdf",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Groupe SEB racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'équipe avec Tefal, Seb ou Moulinex.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose une série sur l'histoire et le savoir-faire de Groupe SEB et de ses marques, ou un format sur mesure lié à votre actualité (une usine en France, par exemple), en publications et stories sur nos trois réseaux, défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "presse@groupeseb.com",
    "prevu_le": "2026-12-18T10:51+01:00",
-   "jeton": "992560308a0e"
+   "jeton": "992560308a0e",
+   "message_id": "<179758814179.2149.15064823414750619928@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T11:02+01:00"
   },
   {
    "id": "2026-12-18-9-226",
