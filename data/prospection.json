@@ -1030,6 +1030,10 @@
   "1753": {
    "contact": "m43244",
    "type": "mail"
+  },
+  "1754": {
+   "contact": "2026-12-18-16-466",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -5354,7 +5358,7 @@
    "commune": "Avignon",
    "contexte_adresse": "https://avignon-tourisme.com/en/press-room",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "envoyé",
+   "statut": "répondu",
    "ecrit_par": "claude",
    "objet": "Avignon Tourisme : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Bonfiglio,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public voyage en France pour son histoire, et la cité des papes en fait partie.\n\nJe vous propose de venir sur place pour une collaboration éditoriale, avec un reportage au Palais des Papes ou ma présence à l'un de vos événements, relayés en publications et en stories sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -5363,7 +5367,18 @@
    "prevu_le": "2026-12-18T14:43+01:00",
    "jeton": "52afc1273d6c",
    "message_id": "<179760254306.2142.11036073869851699431@lemediafrancais.fr>",
-   "envoye_le": "2026-12-18T15:02+01:00"
+   "envoye_le": "2026-12-18T15:02+01:00",
+   "reponse_id": "<be3095c7b9f9482fbcc56a6ee0dfcad3@avignon-tourisme.com>",
+   "objet_reponse": "RE: Avignon Tourisme : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "derniere_reponse": "Bonjour M POUCHOL \n\nJe vous remercie de votre intérêt pour Avignon. \n\nPour études, je transmets votre mail à notre Service Communication en charge de nos actions de promotion sur les réseaux sociaux.  \n\nEn vous souhaitant beaucoup de succès dans vos démarches \n\nCordialement \n\nPhilippe BONFIGLIO\nResponsable Promotion et Commercialisation\nSales and Marketing Manager \n\nT.+33 (0)4 90 27 51 15\nM.+33 (0)6 25 96 40 56\np.bonfiglio@avignon-tourisme.com\n \n \n\n \n\n-----Message d'origine-----",
+   "echanges": [
+    {
+     "le": "2026-12-18T17:02+01:00",
+     "sens": "reçu",
+     "id": "<be3095c7b9f9482fbcc56a6ee0dfcad3@avignon-tourisme.com>"
+    }
+   ],
+   "brouillon": "Bonjour Monsieur Bonfiglio,\n\nJe vous remercie pour votre retour et pour la transmission de mon message au Service Communication.\n\nJe reste à leur entière disposition pour échanger sur nos opportunités de collaboration et leur présenter nos formats dédiés à la mise en valeur du patrimoine. Je vous joins notre media kit.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-18-17-427",
@@ -5515,7 +5530,8 @@
   "<6b2512b2.0ee59264.21e02b.9383.GMR@mx.google.com>",
   "<7a0678a25794478e9164c5fe5dfc2843@PR0P264MB2187.FRAP264.PROD.OUTLOOK.COM>",
   "<ca3f263f1b574299a659d3f95b4b98f6@SRVMSG2.avgnt.local>",
-  "<2065396546.293.1797606131203@mib-daemon-engine-bdbdf684-pfn2w>"
+  "<2065396546.293.1797606131203@mib-daemon-engine-bdbdf684-pfn2w>",
+  "<be3095c7b9f9482fbcc56a6ee0dfcad3@avignon-tourisme.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
