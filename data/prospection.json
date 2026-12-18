@@ -1026,6 +1026,10 @@
   "1751": {
    "contact": "m23064",
    "type": "mail"
+  },
+  "1753": {
+   "contact": "m43244",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -3781,7 +3785,7 @@
    "email": "contact@pompom-calvados.fr",
    "contexte_adresse": "des Profil Nombre total d’articles dans le panier: 0 0 Votre panier est vide Vous possédez un compte ? Connectez-vous pour payer plus vite. Continuer les achats Mentions légales Ce site est publié par: NORPOM Allée des Paitis Blancs 14320 Saint André sur Orne SASU with capital of 20 000 € Contact : contact@pompom-calvados.fr 0614688574 contact@pompom-calvados.fr 918 895 368 R.C.S. Caen Publication",
    "cree_le": "2026-12-10T21:29+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque dans la liste des exposants du MIF Expo.\n\nNous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et amateur de produits régionaux correspond à vos acheteurs de Calvados arrangé.\n\nJe vous propose un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi publier un contenu sur votre savoir-faire artisanale.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3789,7 +3793,9 @@
    "repondre_a": "contact@pompom-calvados.fr",
    "jeton": "f83b65ad4086",
    "message_id": "<179700131780.2446.9878124529562075918@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T16:02+01:00"
+   "envoye_le": "2026-12-11T16:02+01:00",
+   "relance_id": "<179760626578.2366.10556931385821833172@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T16:04+01:00"
   },
   {
    "id": "2026-12-14-1-546",
@@ -5393,16 +5399,17 @@
    "population": null,
    "commune": "Maincy",
    "contexte_adresse": "https://vaux-le-vicomte.com/wp-content/uploads/2026/06/CP-Vaux-le-Vicomte-Les-Soirees-aux-Chandelles-ete-2026.pdf",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Daniel,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime le Grand Siècle et l'histoire de Fouquet et de Louis XIV, qui commence chez vous.\n\nJe vous propose de venir à Vaux-le-Vicomte, par exemple lors des Soirées aux Chandelles, et de réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Daniel",
    "repondre_a": "communication@vaux-le-vicomte.fr",
    "prevu_le": "2026-12-18T15:16+01:00",
-   "jeton": "da9f2ac93e1d"
+   "jeton": "da9f2ac93e1d",
+   "message_id": "<179760611950.2366.3847140831563075664@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T16:02+01:00"
   },
   {
    "id": "2026-12-18-19-953",
@@ -5415,16 +5422,17 @@
    "population": null,
    "commune": "Amboise",
    "contexte_adresse": "https://www.vinci-closluce.com/wp-content/uploads/2026/06/cp-exposition-leo-les-coulisses-du-film-d-animation-clos-luce-compressed-1.pdf",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Germain,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux grandes figures de l'histoire, et la dernière demeure de Léonard de Vinci l'attire naturellement.\n\nJe vous propose de venir au Clos Lucé et de réaliser des publications et des stories dédiées à la demeure et au parc, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Germain",
    "repondre_a": "nina.germain@vinci-closluce.com",
    "prevu_le": "2026-12-18T15:32+01:00",
-   "jeton": "797babf6d224"
+   "jeton": "797babf6d224",
+   "message_id": "<179760612717.2366.3329886495982347835@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T16:04+01:00"
   }
  ],
  "mails_traites": [
@@ -5506,7 +5514,8 @@
   "<010301a285840430-14320943-5d7e-4fce-b0b5-fa8efd6a7dd0-000000@sa-east-1.amazonses.com>",
   "<6b2512b2.0ee59264.21e02b.9383.GMR@mx.google.com>",
   "<7a0678a25794478e9164c5fe5dfc2843@PR0P264MB2187.FRAP264.PROD.OUTLOOK.COM>",
-  "<ca3f263f1b574299a659d3f95b4b98f6@SRVMSG2.avgnt.local>"
+  "<ca3f263f1b574299a659d3f95b4b98f6@SRVMSG2.avgnt.local>",
+  "<2065396546.293.1797606131203@mib-daemon-engine-bdbdf684-pfn2w>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -5536,7 +5545,8 @@
   "m97534": "<1545921535.844872.1797485034097@talent-manage-task-8d9657bc6-thzrb>",
   "m88941": "<395893790.561.1797498127515@mib-daemon-engine-7f554c6487-26rhr>",
   "m82057": "<1807591226.345.1797498133964@mib-daemon-engine-7f554c6487-68n6t>",
-  "m23064": "<010301a285840430-14320943-5d7e-4fce-b0b5-fa8efd6a7dd0-000000@sa-east-1.amazonses.com>"
+  "m23064": "<010301a285840430-14320943-5d7e-4fce-b0b5-fa8efd6a7dd0-000000@sa-east-1.amazonses.com>",
+  "m43244": "<2065396546.293.1797606131203@mib-daemon-engine-bdbdf684-pfn2w>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
