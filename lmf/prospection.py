@@ -971,7 +971,7 @@ Structure (90 à 140 mots en tout) :
    « 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads », « plus de 70 % de notre audience a entre 18 et
    34 ans », « 75 % d'hommes » (si utile). Puis une courte phrase sur pourquoi ce public les intéresse (leur clientèle,
    d'après leur site), sans flatterie.
-4. La proposition : {offre}. Adapte en une phrase à ce qu'ils font, sans inventer de détail.
+4. La proposition : {offre}. Adapte en une phrase à ce qu'ils font, sans inventer de détail.{"" if "SANS AUCUN PRIX" in offre else " Fais comprendre clairement, en quelques mots, qu'il s'agit d'un partenariat rémunéré construit sur mesure (ex. « dans le cadre d'un partenariat rémunéré, construit selon vos objectifs »), sans donner de prix."}
 5. La preuve, une phrase : « Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 %
    d'engagement. » (AUCUN chiffre de vues.)
 6. Facultatif, une phrase au plus : « En parallèle, nous pourrions aussi … » (un contenu sur leur histoire ou leur
