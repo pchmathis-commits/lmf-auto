@@ -3737,7 +3737,7 @@
    "email": "contact@maisonthuel.com",
    "contexte_adresse": "Firefox. Aller au contenu Pas d’expédition pendant les fêtes : les envois reprennent le 5 janvier. Retrait à la distillerie possible jusqu’au 14 décembre. La boutique La distillerie Où nous trouver Conseils FAQ Contact Panier 0 Accueil La boutique La distillerie Où nous trouver Conseils FAQ Contact contact@maisonthuel.com L’abus d’alcool est dangereux pour la santé, à consommer avec modération. Sp",
    "cree_le": "2026-12-10T21:29+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons repéré votre distillerie parmi les exposants du MIF Expo 2026.\n\nNotre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et actif correspond parfaitement à la cible de vos spiritueux et liqueurs artisanaux.\n\nNous vous proposons un partenariat de marque comprenant des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre distillerie ou votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3745,7 +3745,9 @@
    "repondre_a": "contact@maisonthuel.com",
    "jeton": "96b8eccdffaf",
    "message_id": "<179699771755.2224.11271437793842770678@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T15:02+01:00"
+   "envoye_le": "2026-12-11T15:02+01:00",
+   "relance_id": "<179760256015.2142.539972573971558538@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T15:02+01:00"
   },
   {
    "id": "2026-12-11-9-286",
@@ -3757,7 +3759,7 @@
    "email": "contact@manufacture-jacquemin.com",
    "contexte_adresse": "Idées cadeaux Objets en bois personnalisables La manufacture L’équipe Notre Showroom Histoire & savoir-faire Traçabilité & Environnement Professionnel L’équipe Notre Showroom Histoire & savoir-faire Traçabilité & Environnement Professionnel Contact Manufacture Jacquemin Rue des Vignes 39600 CRAMANS contact@manufacture-jacquemin.com +33 (0)3 84 37 70 47 Du lundi au samedi de 10h à 13h et de 14h à 1",
    "cree_le": "2026-12-10T21:29+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJ'ai vu votre marque dans la liste des exposants du MIF Expo. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, un public intéressé par la décoration et les objets artisanaux en bois.\n\nNous proposons un partenariat de marque incluant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les résultats, sur un format défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi évoquer votre histoire et votre savoir-faire.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -3765,7 +3767,9 @@
    "repondre_a": "contact@manufacture-jacquemin.com",
    "jeton": "b408cb9cace2",
    "message_id": "<179699772517.2224.3659783176790171945@lemediafrancais.fr>",
-   "envoye_le": "2026-12-11T15:02+01:00"
+   "envoye_le": "2026-12-11T15:02+01:00",
+   "relance_id": "<179760256889.2142.7129247604555488588@lemediafrancais.fr>",
+   "relance_le": "2026-12-18T15:02+01:00"
   },
   {
    "id": "2026-12-11-10-564",
@@ -5297,16 +5301,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.gironde.fr/sites/default/files/2026-06/29062026%20dossier%20de%20presse%20pleniere%20departement%20gironde%20V2.pdf",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Département de la Gironde : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Cornacchiari,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public voyage en France et s'intéresse aux territoires qui ont une histoire forte, comme la Gironde, de Bordeaux au littoral atlantique.\n\nJe vous propose une collaboration éditoriale : une interview filmée d'un ou une responsable, un reportage sur place ou ma présence à l'un de vos événements, avec des publications et des stories sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Cornacchiari",
    "repondre_a": "typhaine.cornacchiari@gironde.fr",
    "prevu_le": "2026-12-18T14:12+01:00",
-   "jeton": "970ac38cff5f"
+   "jeton": "970ac38cff5f",
+   "message_id": "<179760252541.2142.3694536969989367786@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T15:02+01:00"
   },
   {
    "id": "2026-12-18-15-517",
@@ -5319,16 +5324,17 @@
    "population": null,
    "commune": "Carcassonne",
    "contexte_adresse": "https://www.tourisme-carcassonne.fr/en/press/",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Office de tourisme de Carcassonne : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Seguy,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime le Moyen Âge et les grands sites français, et la Cité de Carcassonne fait partie de ceux qu'il rêve de visiter.\n\nJe vous propose de venir sur place pour une collaboration éditoriale, avec un reportage dans la Cité et une interview filmée d'un ou une responsable, relayés en publications et en stories sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Seguy",
    "repondre_a": "seguy@carcassonne-tourisme.com",
    "prevu_le": "2026-12-18T14:26+01:00",
-   "jeton": "1d1cb5a00afc"
+   "jeton": "1d1cb5a00afc",
+   "message_id": "<179760253431.2142.14094738321606265613@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T15:02+01:00"
   },
   {
    "id": "2026-12-18-16-466",
@@ -5341,16 +5347,17 @@
    "population": null,
    "commune": "Avignon",
    "contexte_adresse": "https://avignon-tourisme.com/en/press-room",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Avignon Tourisme : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Bonfiglio,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public voyage en France pour son histoire, et la cité des papes en fait partie.\n\nJe vous propose de venir sur place pour une collaboration éditoriale, avec un reportage au Palais des Papes ou ma présence à l'un de vos événements, relayés en publications et en stories sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Bonfiglio",
    "repondre_a": "p.bonfiglio@avignon-tourisme.com",
    "prevu_le": "2026-12-18T14:43+01:00",
-   "jeton": "52afc1273d6c"
+   "jeton": "52afc1273d6c",
+   "message_id": "<179760254306.2142.11036073869851699431@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T15:02+01:00"
   },
   {
    "id": "2026-12-18-17-427",
@@ -5363,16 +5370,17 @@
    "population": null,
    "commune": "Les Epesses",
    "contexte_adresse": "https://www.puydufou.com/france/fr/presse",
-   "contexte": "",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour l'histoire de France et aime la voir racontée en grand, ce que font vos spectacles.\n\nJe vous propose de venir au Puy du Fou et de réaliser des publications et des stories dédiées à vos spectacles, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "servicepresse@puydufou.com",
    "prevu_le": "2026-12-18T14:57+01:00",
-   "jeton": "3951c0d14df3"
+   "jeton": "3951c0d14df3",
+   "message_id": "<179760255160.2142.12627943097352876900@lemediafrancais.fr>",
+   "envoye_le": "2026-12-18T15:02+01:00"
   },
   {
    "id": "2026-12-18-18-221",
@@ -5497,7 +5505,8 @@
   "<1807591226.345.1797498133964@mib-daemon-engine-7f554c6487-68n6t>",
   "<010301a285840430-14320943-5d7e-4fce-b0b5-fa8efd6a7dd0-000000@sa-east-1.amazonses.com>",
   "<6b2512b2.0ee59264.21e02b.9383.GMR@mx.google.com>",
-  "<7a0678a25794478e9164c5fe5dfc2843@PR0P264MB2187.FRAP264.PROD.OUTLOOK.COM>"
+  "<7a0678a25794478e9164c5fe5dfc2843@PR0P264MB2187.FRAP264.PROD.OUTLOOK.COM>",
+  "<ca3f263f1b574299a659d3f95b4b98f6@SRVMSG2.avgnt.local>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
