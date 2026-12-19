@@ -1,0 +1,50 @@
+{
+ "file_serie": [
+  {
+   "serie": "MONTAGES FISCAUX",
+   "sujet": "LMNP",
+   "detail": "le statut de loueur en meublé non professionnel : amortir le bien pour ne presque pas payer d'impôt sur les loyers (dernier épisode de la série Montages fiscaux)"
+  },
+  {
+   "serie": "RACHATS D'ENTREPRISE",
+   "sujet": "OBO avec fonds",
+   "detail": "Owner Buy Out quand un fonds d'investissement entre au capital à côté du dirigeant"
+  },
+  {
+   "serie": "RACHATS D'ENTREPRISE",
+   "sujet": "LBO",
+   "detail": "Leveraged Buy Out : racheter une entreprise avec de la dette remboursée par l'entreprise elle-même"
+  },
+  {
+   "serie": "RACHATS D'ENTREPRISE",
+   "sujet": "MBO",
+   "detail": "Management Buy Out : les managers rachètent la société qu'ils dirigent"
+  },
+  {
+   "serie": "RACHATS D'ENTREPRISE",
+   "sujet": "MBI",
+   "detail": "Management Buy In : des managers extérieurs rachètent une entreprise"
+  },
+  {
+   "serie": "RACHATS D'ENTREPRISE",
+   "sujet": "La revente",
+   "detail": "la sortie : comment le dirigeant et le fonds revendent et ce qu'ils gagnent"
+  }
+ ],
+ "episode_MONTAGES FISCAUX": 5,
+ "episode_RACHATS D'ENTREPRISE": 1,
+ "publies": [
+  "Holding",
+  "SCI",
+  "Apport-cession",
+  "Démembrement",
+  "Pacte Dutreil",
+  "OBO (ép. 1 rachats d'entreprise)",
+  "IPO Anthropic",
+  "Buy Borrow Die",
+  "Pension ou demi-part",
+  "Les ETF expliqués",
+  "GTA 6 et la Bourse"
+ ],
+ "derniers": []
+}
