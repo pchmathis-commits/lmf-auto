@@ -303,6 +303,56 @@ Termine par une dernière ligne : VERDICT: OK (tout est OK) ou VERDICT: A_VERIFI
     return ok, resume
 
 
+# --- Anti-doublon de sujet et marques prospectées -------------------------------------------------
+_MOTS_COMMUNS = {"france", "français", "française", "françaises", "paris", "histoire", "monde", "guerre", "grande",
+                 "petit", "petite", "comment", "pourquoi", "cette", "celui", "celle", "leurs", "avant", "après",
+                 "depuis", "pendant", "jamais", "toujours", "secret", "secrète", "incroyable", "vraie", "vraiment"}
+
+
+def _mots_cles(texte):
+    mots = re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ'-]+", texte or "")
+    return {m.lower().strip("'-") for m in mots if len(m) >= 5 and m.lower() not in _MOTS_COMMUNS}
+
+
+def trop_proche(sujet, titres, n=120):
+    """Vrai si le sujet reprend au moins 2 mots-clés d'un sujet récent (ex. « Palais Farnèse » 3 fois en 4 jours)."""
+    cle = _mots_cles(sujet)
+    for t in (titres or [])[-n:]:
+        if len(cle & _mots_cles(t)) >= 2:
+            return t
+    return None
+
+
+def marques_prospectees():
+    """Organisations contactées ou à contacter en prospection : jamais de post gratuit sur elles."""
+    noms = []
+    base = os.path.join(os.path.dirname(__file__), "..", "data")
+    for fichier, cle in (("prospection.json", "contacts"), ("prospects_claude.json", "prospects")):
+        try:
+            with open(os.path.join(base, fichier), encoding="utf-8") as f:
+                noms += [x.get("organisation", "") for x in json.load(f).get(cle, [])]
+        except (OSError, ValueError, AttributeError):
+            pass
+    vus, propres = set(), []
+    for n in noms:
+        n = re.sub(r"\s*\(.*?\)", "", n or "").strip()
+        if len(n) >= 3 and n.lower() not in vus:
+            vus.add(n.lower())
+            propres.append(n)
+    return propres
+
+
+def cite_une_marque_prospectee(texte):
+    t = (texte or "").lower()
+    for n in marques_prospectees():
+        mots = [m for m in re.findall(r"[a-zà-öø-ÿ0-9]+", n.lower()) if len(m) >= 4
+                and m not in {"office", "tourisme", "ville", "groupe", "maison", "atelier", "région", "département",
+                              "château", "france", "paris", "communauté", "mairie"}]
+        if mots and all(re.search(r"\b" + re.escape(m) + r"\b", t) for m in mots):
+            return n
+    return None
+
+
 def proposer_sujet(titres_existants, famille=None):
     """Quand la banque de sujets est vide : propose un nouveau sujet sourcé."""
     deja = "\n".join(f"- {t}" for t in titres_existants[-150:])
@@ -314,6 +364,8 @@ Il doit être surprenant, vérifiable, sans polémique, et différent de ces suj
 {deja}
 
 Sujets interdits : {", ".join(C.SUJETS_INTERDITS)}.
+N'écris JAMAIS sur une de ces marques ou organisations (ce sont des clients potentiels : aucun post gratuit sur elles) :
+{", ".join(marques_prospectees()[:250]) or "(aucune)"}.
 Utilise la recherche Google pour rassembler 8 à 12 faits précis et vérifiés, avec leurs sources (URL).
 
 Réponds uniquement en JSON :

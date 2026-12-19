@@ -1,46 +1,46 @@
 {
-  "maj": "2026-12-12",
-  "pourquoi": "Semaine du 05 au 11/12 : +953 abonnés (meilleure semaine du robot). Beyrouth 1982, 800 légionnaires face à 80 000 soldats : 287K vues, +908 abonnés ; Division Daguet 1991 : 159K ; bombes atomiques US 1954 : 117K ; Kolwezi 405 paras : 143K. Militaire + héroïsme passent à ~50 % des tirages. Nouvelle famille « histoire d'une grande marque » (Bic : 807K vues, +3 700 abonnés). Flops : couteau suisse Levasseur 11K, images d'actu sans enjeu. ",
-  "familles": [
-    {
-      "famille": "L'influence cachée de la France à l'étranger : une propriété, un héritage, un privilège, une trace ou un pouvoir que la France possède encore hors de ses frontières et que presque personne ne connaît (niveau : l'empire immobilier de la France à Rome, le domaine national français à Jérusalem, l'île des Faisans)",
-      "poids": 6
-    },
-    {
-      "famille": "L'État français comme tu ne le connais pas : un pouvoir, un titre, une loi, un territoire ou une règle de la République que presque personne ne connaît (ex. de niveau : le président est co-prince d'Andorre, la loi de 1905 ne s'applique pas partout, les premiers métiers des présidents). Jamais de prise de position politique, jamais de sujet juridique ou de procédure (droit de grâce, lois, textes) : uniquement des titres, territoires ou pouvoirs concrets.",
-      "poids": 2
-    },
-    {
-      "famille": "La France dans la culture pop : un film, un anime, un jeu vidéo, une série, un artiste ou un créateur mondialement connu et son lien caché avec la France (tournage, inspiration, studio, personnage)",
-      "poids": 5
-    },
-    {
-      "famille": "La France face au monde : un classement, un record, une rivalité ou une décision où la France pèse (langue, puissance, influence), avec le chiffre exact",
-      "poids": 1
-    },
-    {
-      "famille": "Argent, héritages et fortunes : une affaire d'argent française étonnante (héritage, trésor, fortune, faillite, impôt historique) racontée comme une histoire, chiffres exacts",
-      "poids": 4
-    },
-    {
-      "famille": "Armée, défense et souveraineté : porte-avions, Rafale, nucléaire, spatial, secrets et fonds d'État, projets géants français",
-      "poids": 12
-    },
-    {
-      "famille": "Héroïsme et unités d'élite : un acte de bravoure, une unité (Légion étrangère, GIGN, commandos, pilotes) ou un héros français méconnu et ce qu'il a accompli de fou (jamais d'événement tragique récent ni de sujet politique)",
-      "poids": 14
-    },
-    {
-      "famille": "Le héros français méconnu derrière un objet célèbre : une personne précise grâce à qui un objet existe (accroche SANS « chaque jour tu utilises », formule usée)",
-      "poids": 3
-    },
-    {
-      "famille": "La langue française : un mot ou une expression que tout le monde connaît et son origine surprenante",
-      "poids": 1
-    },
-    {
-      "famille": "L'histoire d'une grande marque française : comment une marque connue de tous (Bic, Opinel, Michelin, Lacoste, Peugeot…) est née, avec le fondateur nommé, la date, le chiffre qui surprend et le moment où tout a basculé (record : l'histoire de Bic, 807K vues et 3 700 abonnés)",
-      "poids": 5
-    }
-  ]
+ "maj": "2026-12-19",
+ "pourquoi": "Semaine du 12 au 18/12 : +240 abonnés. Top : Chauvin, soldat blessé 17 fois (108,7K, +92) ; frères Michelin 43,7K. Flop : Palais Farnèse publié 3 fois en 4 jours (9,9K). Héroïsme monte (15), langue française liée à un héros monte (3), influence cachée baisse (3). Militaire + héroïsme restent sous la moitié des tirages (25/53) pour garder un mélange visible par les marques. Semaine du 05 au 11/12 : +953 abonnés (meilleure semaine du robot). Beyrouth 1982, 800 légionnaires face à 80 000 soldats : 287K vues, +908 abonnés ; Division Daguet 1991 : 159K ; bombes atomiques US 1954 : 117K ; Kolwezi 405 paras : 143K. Militaire + héroïsme passent à ~50 % des tirages. Nouvelle famille « histoire d'une grande marque » (Bic : 807K vues, +3 700 abonnés). Flops : couteau suisse Levasseur 11K, images d'actu sans enjeu. ",
+ "familles": [
+  {
+   "famille": "L'influence cachée de la France à l'étranger : une propriété, un héritage, un privilège, une trace ou un pouvoir que la France possède encore hors de ses frontières et que presque personne ne connaît (niveau : l'empire immobilier de la France à Rome, le domaine national français à Jérusalem, l'île des Faisans)",
+   "poids": 3
+  },
+  {
+   "famille": "L'État français comme tu ne le connais pas : un pouvoir, un titre, une loi, un territoire ou une règle de la République que presque personne ne connaît (ex. de niveau : le président est co-prince d'Andorre, la loi de 1905 ne s'applique pas partout, les premiers métiers des présidents). Jamais de prise de position politique, jamais de sujet juridique ou de procédure (droit de grâce, lois, textes) : uniquement des titres, territoires ou pouvoirs concrets.",
+   "poids": 3
+  },
+  {
+   "famille": "La France dans la culture pop : un film, un anime, un jeu vidéo, une série, un artiste ou un créateur mondialement connu et son lien caché avec la France (tournage, inspiration, studio, personnage)",
+   "poids": 5
+  },
+  {
+   "famille": "La France face au monde : un classement, un record, une rivalité ou une décision où la France pèse (langue, puissance, influence), avec le chiffre exact",
+   "poids": 1
+  },
+  {
+   "famille": "Argent, héritages et fortunes : une affaire d'argent française étonnante (héritage, trésor, fortune, faillite, impôt historique) racontée comme une histoire, chiffres exacts",
+   "poids": 4
+  },
+  {
+   "famille": "Armée, défense et souveraineté : porte-avions, Rafale, nucléaire, spatial, secrets et fonds d'État, projets géants français",
+   "poids": 10
+  },
+  {
+   "famille": "Héroïsme et unités d'élite : un acte de bravoure, une unité (Légion étrangère, GIGN, commandos, pilotes) ou un héros français méconnu et ce qu'il a accompli de fou (jamais d'événement tragique récent ni de sujet politique)",
+   "poids": 15
+  },
+  {
+   "famille": "Le héros français méconnu derrière un objet célèbre : une personne précise grâce à qui un objet existe (accroche SANS « chaque jour tu utilises », formule usée)",
+   "poids": 3
+  },
+  {
+   "famille": "La langue française : un mot ou une expression que tout le monde connaît et son origine surprenante",
+   "poids": 3
+  },
+  {
+   "famille": "L'histoire d'une grande marque française : comment une marque connue de tous (Bic, Opinel, Michelin, Lacoste, Peugeot…) est née, avec le fondateur nommé, la date, le chiffre qui surprend et le moment où tout a basculé (record : l'histoire de Bic, 807K vues et 3 700 abonnés)",
+   "poids": 6
+  }
+ ]
 }
