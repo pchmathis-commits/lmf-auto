@@ -123,13 +123,20 @@ Réponds en JSON : {{"serie": "NOM EN MAJUSCULES (2-3 mots)", "episodes": ["suje
         s["label"] = f"ÉP.{n:02d} · {s['sujet'][:18].upper()}"
         s["suivant"] = e["file_serie"][1]["sujet"] if len(e["file_serie"]) > 1 else "une nouvelle série"
         return s
-    prop = gemini.json_(f"""Trouve UN sujet hors-série pour une vidéo TikTok finance d'une minute (« La Finance Expliquée »).
+    prop = _json_secours(f"""Trouve UN sujet hors-série pour une vidéo TikTok finance d'une minute (« La Finance Expliquée »).
 Il doit faire réagir des 18-30 ans : une actualité économique ou financière de la semaine en France ou dans le monde (cherche-la),
 ou une question d'argent qui divise. Exemples déjà faits : IPO Anthropic, milliardaires « Buy Borrow Die », GTA 6 et la Bourse,
 ETF expliqués, pension ou demi-part. Pas de crypto, pas de produit à risque à promouvoir, pas de politique partisane.
 Déjà publiés : {", ".join(e.get("publies", [])[-60:])}.
-Réponds en JSON : {{"sujet": "...", "theme": "2 mots en majuscules pour l'étiquette"}}""", temperature=0.9, recherche=True)
+Réponds en JSON : {{"sujet": "...", "theme": "2 mots en majuscules pour l'étiquette"}}""", temperature=0.9)
     return {"sujet": prop["sujet"], "serie": None, "label": (prop.get("theme") or "HORS-SÉRIE").upper()[:24]}
+
+
+def _json_secours(prompt, temperature):
+    try:
+        return gemini.json_(prompt, temperature=temperature, recherche=True)
+    except gemini.ErreurGemini:
+        return gemini.json_(prompt, temperature=temperature)
 
 
 def _mots(t):
@@ -138,7 +145,11 @@ def _mots(t):
 
 def ecrire(sujet, e):
     C.CLE_2_EN_PREMIER = True   # la 2e clé Gemini d'abord : le quota du Média Français reste aux posts
-    s = gemini.json_(_prompt(sujet, e), temperature=0.6, recherche=True)
+    try:
+        s = gemini.json_(_prompt(sujet, e), temperature=0.6, recherche=True)
+    except gemini.ErreurGemini as ex:
+        print(f"Recherche Google saturée ({ex}) : script écrit sans recherche.")
+        s = gemini.json_(_prompt(sujet, e), temperature=0.6)
     for _ in range(2):
         n = sum(_mots(sc.get("voix")) for sc in s.get("scenes", []))
         if 145 <= n <= 172:
@@ -589,8 +600,50 @@ def envoyer_telegram(video, script, sujet, restant, limite):
 
 
 # --------------------------------------------------------------------------- commande
+ATTENTE = os.path.join(RACINE, "data", "finance_attente")
+
+
+def _voix_en_attente(creneau):
+    """Voix déjà payée lors d'un essai raté : on la réutilise au lieu de la régénérer."""
+    try:
+        with open(os.path.join(ATTENTE, "script.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        if d.get("creneau") == creneau and os.path.exists(os.path.join(ATTENTE, "voix.mp3")):
+            return d
+    except (OSError, ValueError):
+        pass
+    return None
+
+
+def _mettre_de_cote(creneau, sujet, script, mp3, debuts, fins):
+    os.makedirs(ATTENTE, exist_ok=True)
+    with open(mp3, "rb") as src, open(os.path.join(ATTENTE, "voix.mp3"), "wb") as dst:
+        dst.write(src.read())
+    with open(os.path.join(ATTENTE, "script.json"), "w", encoding="utf-8") as f:
+        json.dump({"creneau": creneau, "sujet": sujet, "script": script, "debuts": debuts, "fins": fins}, f, ensure_ascii=False)
+    # sauvegardé tout de suite dans le dépôt : si la suite plante, l'essai suivant le retrouve
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    subprocess.run("git add data/finance_attente && git -c user.name=lmf-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com "
+                   "commit -qm 'Voix finance mise de côté' && (git pull --rebase -q; git push -q)", shell=True, cwd=RACINE)
+
+
+def _vider_attente():
+    for n in ("voix.mp3", "script.json"):
+        try:
+            os.remove(os.path.join(ATTENTE, n))
+        except OSError:
+            pass
+
+
 def produire(creneau):
     e = charger()
+    attente = _voix_en_attente(creneau)
+    if attente:
+        print("Voix déjà payée lors d'un essai raté : réutilisée (0 crédit).")
+        sujet, script = attente["sujet"], attente["script"]
+        produire_video(creneau, e, sujet, script, os.path.join(ATTENTE, "voix.mp3"), attente["debuts"], attente["fins"])
+        return
     sujet = choisir_sujet(creneau, e)
     print(f"Sujet : {sujet['sujet']} ({sujet.get('label')})")
     script = ecrire(sujet, e)
@@ -605,6 +658,12 @@ def produire(creneau):
         return
     with tempfile.TemporaryDirectory() as dossier:
         mp3, debuts, fins = generer_voix(texte, dossier)
+        _mettre_de_cote(creneau, sujet, script, mp3, debuts, fins)
+        produire_video(creneau, e, sujet, script, mp3, debuts, fins)
+
+
+def produire_video(creneau, e, sujet, script, mp3, debuts, fins):
+    with tempfile.TemporaryDirectory() as dossier:
         wav = os.path.join(dossier, "voix.wav")
         duree_voix = vers_wav(mp3, wav)
         tempo = 1.0
@@ -654,3 +713,4 @@ def produire(creneau):
     with open(os.path.join(RACINE, "finance_derniere.json"), "w", encoding="utf-8") as f:
         json.dump({"sujet": sujet, "script": script}, f, ensure_ascii=False, indent=1)
     sauver(e)
+    _vider_attente()
