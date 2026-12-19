@@ -1,11 +1,6 @@
 {
  "file_serie": [
   {
-   "serie": "MONTAGES FISCAUX",
-   "sujet": "LMNP",
-   "detail": "le statut de loueur en meublé non professionnel : amortir le bien pour ne presque pas payer d'impôt sur les loyers (dernier épisode de la série Montages fiscaux)"
-  },
-  {
    "serie": "RACHATS D'ENTREPRISE",
    "sujet": "OBO avec fonds",
    "detail": "Owner Buy Out quand un fonds d'investissement entre au capital à côté du dirigeant"
@@ -31,7 +26,7 @@
    "detail": "la sortie : comment le dirigeant et le fonds revendent et ce qu'ils gagnent"
   }
  ],
- "episode_MONTAGES FISCAUX": 5,
+ "episode_MONTAGES FISCAUX": 6,
  "episode_RACHATS D'ENTREPRISE": 1,
  "publies": [
   "Holding",
@@ -44,7 +39,8 @@
   "Buy Borrow Die",
   "Pension ou demi-part",
   "Les ETF expliqués",
-  "GTA 6 et la Bourse"
+  "GTA 6 et la Bourse",
+  "Ne paye plus d'impôts sur tes loyers"
  ],
  "derniers": []
 }
