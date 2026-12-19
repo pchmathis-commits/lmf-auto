@@ -21,7 +21,9 @@ r = requests.get("https://api.elevenlabs.io/v1/voices", headers=h, timeout=30)
 print("Voix :", r.status_code)
 if r.ok:
     noms = [(v.get("name"), v.get("voice_id")) for v in r.json().get("voices", [])]
-    g = [n for n in noms if "guillaume" in (n[0] or "").lower()]
-    print("  Guillaume trouvé :" if g else "  Guillaume ABSENT de My Voices.", g[:3])
+    voulu = os.environ.get("VOIX", "Nicolas").lower()
+    g = [n for n in noms if voulu in (n[0] or "").lower()]
+    print(f"  {voulu} trouvé :" if g else f"  {voulu} ABSENT de My Voices.", g[:3])
+    print("  Voix disponibles :", [n[0] for n in noms][:40])
 else:
     print("  ", r.text[:300])
