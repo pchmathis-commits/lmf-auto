@@ -19,6 +19,13 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m lmf.main prolonger-jeton
 
+      - name: Alerte Telegram en cas d'échec
+        if: failure()
+        continue-on-error: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: pip install -q requests 2>/dev/null; python outils/alerte.py "${{ github.workflow }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
       - name: Relevé vers La Carte
         if: always()
         continue-on-error: true
