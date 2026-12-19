@@ -16,7 +16,6 @@ Règle : on ne passe au palier suivant que quand le précédent est atteint. Un 
 | Vidéos finance automatiques | 20/12 | 20 vidéos/mois, vues moyennes > 5 000 |
 | Décryptage face caméra (compte perso) | semaine du 21/12 | 1 vidéo/semaine, puis 2 dès février |
 | Media for equity (startups qui ont levé) | janvier, si ok | 1 accord de principe |
-| Soirée « Paris secret » | janvier | 40 places vendues en 72 h |
 → Palier atteint : 1er contrat signé + machine sans panne 4 semaines. Objectif : fin janvier.
 
 ## Palier 2 — « Le visage » (février – mars 2027)
