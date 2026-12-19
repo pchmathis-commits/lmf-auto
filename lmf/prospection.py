@@ -1104,12 +1104,16 @@ def generer_du_jour(e, jour=None, apercus=True):
         d = domaine_base(urlparse(site if "//" in site else "https://" + site).netloc) if site else ""
         if not adresse or not p.get("corps") or not p.get("organisation"):
             continue
-        if d in domaines or p["organisation"].lower() in noms or adresse in {x.get("email") for x in e["contacts"]}:
+        agence = p.get("famille") == "agence"   # agences de talents : plusieurs interlocuteurs par agence (dédoublonné par adresse)
+        if adresse in {x.get("email") for x in e["contacts"]}:
+            continue
+        if not agence and (d in domaines or p["organisation"].lower() in noms):
             continue
         if not _mx_ok(adresse.split("@")[-1]):
             print(f"   {adresse} : domaine sans serveur mail, ignoré")
             continue
-        domaines.add(d)
+        if not agence:
+            domaines.add(d)
         print(f"→ {p['organisation']} (Claude) : {adresse}")
         c = {"id": f"{jour.isoformat()}-{deja + len(retenus) + 1}-{random.randint(100, 999)}",
              "organisation": p["organisation"], "type": p.get("type", ""), "site": site,
@@ -1119,6 +1123,8 @@ def generer_du_jour(e, jour=None, apercus=True):
              "cree_le": iso(maintenant()), "statut": "planifié", "ecrit_par": "claude",
              "objet": p.get("objet") or "Proposition de collaboration – Le Média Français",
              "corps": _avec_signature(p["corps"]), "nom_contact": p.get("nom_contact"), "repondre_a": adresse}
+        if p.get("relance_jours"):
+            c["relance_jours"] = int(p["relance_jours"])
         _planifier(c)
     mode = getattr(C, "PROSPECTION_GEMINI", True)
     if mode is False or (mode == "secours" and retenus):
@@ -1239,14 +1245,21 @@ def relancer(e):
     for c in e["contacts"]:
         if c["statut"] != "envoyé" or not c.get("envoye_le"):
             continue
-        if m - lire_date(c["envoye_le"]) < dt.timedelta(days=C.RELANCE_APRES_JOURS):
+        if m - lire_date(c["envoye_le"]) < dt.timedelta(days=c.get("relance_jours") or C.RELANCE_APRES_JOURS):
             continue
         salut = f"Bonjour {c['nom_contact']}," if c.get("nom_contact") else "Bonjour,"
-        corps = (f"{salut}\n\nJe reviens vers vous au sujet de ma proposition de collaboration avec "
-                 "Le Média Français, envoyée la semaine dernière.\n\n"
-                 "Seriez-vous disponible pour un court appel, ou pourriez-vous me mettre en relation avec la "
-                 "personne en charge des partenariats ?\n\n"
-                 f"Bien cordialement,\n\n{C.SIGNATURE}")
+        if c.get("famille") == "agence":
+            corps = (f"{salut}\n\nJe me permets de revenir vers vous au sujet de mon message de la semaine dernière : "
+                     "je cherche une agence pour représenter Le Média Français (300 000 abonnés cumulés) "
+                     "auprès des marques.\n\n"
+                     "Auriez-vous 15 minutes pour en parler cette semaine ?\n\n"
+                     f"Bien cordialement,\n\n{C.SIGNATURE}")
+        else:
+            corps = (f"{salut}\n\nJe reviens vers vous au sujet de ma proposition de collaboration avec "
+                     "Le Média Français, envoyée la semaine dernière.\n\n"
+                     "Seriez-vous disponible pour un court appel, ou pourriez-vous me mettre en relation avec la "
+                     "personne en charge des partenariats ?\n\n"
+                     f"Bien cordialement,\n\n{C.SIGNATURE}")
         try:
             c["relance_id"] = envoyer(c["email"], "Re: " + c["objet"], corps,
                                       en_reponse_a=c["message_id"], references=c["message_id"])
