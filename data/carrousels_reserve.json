@@ -649,6 +649,428 @@
     "legende": "Septembre 1914 : faute de trains, le général Gallieni réquisitionne les taxis parisiens pour envoyer des renforts sur la Marne. Plus de 3 000 soldats partent au front… et l'État paie la course au compteur 🚕🇫🇷\n\nEnvoie ce post à quelqu'un qui prend toujours le taxi 👇",
     "hashtags": "#TaxisDeLaMarne #1914 #PremiereGuerreMondiale #Paris #LeMediaFrancais"
    }
+  },
+  {
+   "fiche": {
+    "sujet": "Bir Hakeim, mai-juin 1942 : la 1re brigade française libre de Kœnig face à Rommel",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "herodote.net (3 700 hommes de Koenig, 27 mai-10 juin 1942, deux tiers venus de l'Empire, Bataillon du Pacifique, 13e DBLE, réponse « Nous ne sommes pas ici pour nous rendre ! ») ; worldhistory.org (Rommel pensait prendre la position en une journée, environ 2 700 hommes sortis, Susan Travers chauffeur de Koenig, pont de Bir-Hakeim à Paris) ; cheminsdememoire.gouv.fr (dossier sur la bataille de Bir Hakeim)"
+   },
+   "c": {
+    "nom_sujet": "Bir Hakeim",
+    "couverture": {
+     "texte": "En 1942, 3 700 Français ont tenu tête à Rommel…",
+     "rouges": [
+      "3 700 Français"
+     ],
+     "image": "Bataille de Bir Hakeim",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "Mai 1942, en Libye : la 1re brigade française libre défend Bir Hakeim.",
+      "rouges": [
+       "Bir Hakeim"
+      ],
+      "image": "Bir Hakeim"
+     },
+     {
+      "texte": "Légionnaires, soldats d'Afrique et du Pacifique : deux tiers viennent de l'Empire colonial.",
+      "rouges": [
+       "deux tiers"
+      ],
+      "image": "Bataillon du Pacifique"
+     },
+     {
+      "texte": "En face, l'Afrikakorps de Rommel pense prendre la position en une seule journée.",
+      "rouges": [
+       "une seule journée"
+      ],
+      "image": "Erwin Rommel"
+     },
+     {
+      "texte": "Kœnig refuse de capituler : « Nous ne sommes pas ici pour nous rendre ! »",
+      "rouges": [
+       "pas ici pour nous rendre"
+      ],
+      "image": "Pierre Kœnig"
+     },
+     {
+      "texte": "Ils tiennent jusqu'au 10 juin. La nuit venue, Susan Travers, seule femme légionnaire, conduit Kœnig.",
+      "rouges": [
+       "Susan Travers"
+      ],
+      "image": "Susan Travers"
+     },
+     {
+      "texte": "Environ 2 700 hommes percent l'encerclement. À Paris, un pont porte aujourd'hui le nom de Bir-Hakeim.",
+      "rouges": [
+       "2 700 hommes",
+       "un pont"
+      ],
+      "image": "Pont de Bir-Hakeim"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais l'histoire de Bir Hakeim ?",
+     "rouges": [
+      "Bir Hakeim"
+     ]
+    },
+    "legende": "Mai 1942, en plein désert libyen : 3 700 soldats de la France libre, venus de la Légion, d'Afrique et du Pacifique, tiennent Bir Hakeim face à l'Afrikakorps. Rommel pensait en finir en un jour… ils tiennent jusqu'au 10 juin 🇫🇷\n\nEnvoie ce post à quelqu'un qui passe tous les jours sur le pont de Bir-Hakeim 👇",
+    "hashtags": "#BirHakeim #FranceLibre #1942 #SecondeGuerreMondiale #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Hermès, du harnais au sac : Thierry Hermès en 1837, sacs Kelly et Birkin",
+    "famille": "L'histoire d'une grande marque française",
+    "sources": "hermes.com (atelier de harnais de Thierry Hermès rue Basse-du-Rempart en 1837, récompense à l'Exposition universelle de 1867, installation au 24 Faubourg Saint-Honoré en 1880, sac dessiné par Robert Dumas dans les années 1930 et baptisé Kelly en 1956, Birkin créé en 1984 par Jean-Louis Dumas pour Jane Birkin)"
+   },
+   "c": {
+    "nom_sujet": "Hermès",
+    "couverture": {
+     "texte": "Avant les sacs de luxe, cette maison équipait… les chevaux",
+     "rouges": [
+      "les chevaux"
+     ],
+     "image": "Hermès International",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "1837 : Thierry Hermès ouvre un atelier de harnais à Paris.",
+      "rouges": [
+       "harnais"
+      ],
+      "image": "Thierry Hermès"
+     },
+     {
+      "texte": "Ses harnais sont récompensés à l'Exposition universelle de 1867.",
+      "rouges": [
+       "1867"
+      ],
+      "image": "Exposition universelle de 1867"
+     },
+     {
+      "texte": "1880 : la maison s'installe au 24, rue du Faubourg-Saint-Honoré. Elle y est toujours.",
+      "rouges": [
+       "Faubourg-Saint-Honoré"
+      ],
+      "image": "Rue du Faubourg-Saint-Honoré"
+     },
+     {
+      "texte": "Dans les années 1930, Robert Dumas, de la famille Hermès, dessine un sac.",
+      "rouges": [
+       "Robert Dumas"
+      ],
+      "image": "Sac Kelly"
+     },
+     {
+      "texte": "1956 : une photo de Grace Kelly le rend célèbre. Il est rebaptisé « Kelly ».",
+      "rouges": [
+       "Grace Kelly"
+      ],
+      "image": "Grace Kelly"
+     },
+     {
+      "texte": "Détail fou : en 1984, Jean-Louis Dumas dessine un sac pour Jane Birkin.",
+      "rouges": [
+       "Jane Birkin"
+      ],
+      "image": "Jane Birkin"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu savais qu'Hermès fabriquait des harnais ?",
+     "rouges": [
+      "harnais"
+     ]
+    },
+    "legende": "En 1837, Thierry Hermès ouvre à Paris un atelier de harnais pour chevaux. Plus d'un siècle plus tard, la maison donne naissance au Kelly, rebaptisé en 1956 grâce à Grace Kelly, puis au Birkin, dessiné en 1984 pour Jane Birkin 👜🇫🇷\n\nEnvoie ce post à quelqu'un qui rêve d'un Birkin 👇",
+    "hashtags": "#Hermes #Luxe #MadeInFrance #Paris #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Georges Guynemer, refusé par l'armée avant de devenir un as",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "herodote.net (refusé dans l'infanterie puis la cavalerie pour constitution fragile, engagé comme mécanicien, 53 victoires, disparu le 11 septembre 1917 vers Poelkapelle à 22 ans, avion « Vieux Charles ») ; cheminsdememoire.gouv.fr (53 victoires homologuées, escadrille des Cigognes, Vieux Charles conservé au musée de l'Air et de l'Espace) ; techno-science.net (engagé à Pau le 22 novembre 1914, brevet militaire en avril 1915, première victoire le 19 juillet 1915, abattu sept fois)"
+   },
+   "c": {
+    "nom_sujet": "Georges Guynemer",
+    "couverture": {
+     "texte": "L'armée l'a jugé trop fragile. Il est devenu une légende…",
+     "rouges": [
+      "trop fragile"
+     ],
+     "image": "Georges Guynemer",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "1914 : Georges Guynemer est refusé par l'infanterie, puis par la cavalerie. Trop fragile physiquement.",
+      "rouges": [
+       "refusé"
+      ],
+      "image": "Aviation durant la Première Guerre mondiale"
+     },
+     {
+      "texte": "Il insiste et s'engage le 22 novembre 1914 à Pau… comme simple élève mécanicien.",
+      "rouges": [
+       "élève mécanicien"
+      ],
+      "image": "Base aérienne 119 Pau"
+     },
+     {
+      "texte": "En 1915, il devient pilote et remporte sa première victoire le 19 juillet.",
+      "rouges": [
+       "19 juillet"
+      ],
+      "image": "Morane-Saulnier Type L"
+     },
+     {
+      "texte": "Avec l'escadrille des Cigognes, il aligne 53 victoires homologuées.",
+      "rouges": [
+       "53 victoires"
+      ],
+      "image": "Escadrille des Cigognes"
+     },
+     {
+      "texte": "Détail fou : abattu sept fois selon ses biographes, il repart toujours en mission.",
+      "rouges": [
+       "sept fois"
+      ],
+      "image": "SPAD S.VII"
+     },
+     {
+      "texte": "11 septembre 1917 : il disparaît au-dessus de Poelkapelle, en Belgique. Il avait 22 ans.",
+      "rouges": [
+       "22 ans"
+      ],
+      "image": "Poelcappelle"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais l'histoire de Guynemer ?",
+     "rouges": [
+      "Guynemer"
+     ]
+    },
+    "legende": "Refusé par l'infanterie puis par la cavalerie parce que trop fragile, Georges Guynemer s'engage comme simple mécanicien en 1914. Trois ans plus tard, il compte 53 victoires homologuées et devient l'un des plus grands as français ✈️🇫🇷\n\nEnvoie ce post à quelqu'un à qui on a dit « tu n'y arriveras pas » 👇",
+    "hashtags": "#Guynemer #PremiereGuerreMondiale #Aviation #1917 #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le régiment Normandie-Niémen, pilotes français sur le front de l'Est",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "cheminsdememoire.gouv.fr (création à Rayak le 1er septembre 1942, départ vers Ivanovo, nom « Niémen » attribué par le commandant suprême soviétique pour la bataille du Niémen en juillet 1944, 273 victoires officielles, plus de 5 000 sorties, 46 pilotes morts ou disparus, 40 Yak-3 offerts, arrivée au Bourget le 20 juin 1945, Croix de la Libération)"
+   },
+   "c": {
+    "nom_sujet": "Normandie-Niémen",
+    "couverture": {
+     "texte": "Ces pilotes français ont combattu… dans des avions soviétiques",
+     "rouges": [
+      "avions soviétiques"
+     ],
+     "image": "Régiment de chasse 2/30 Normandie-Niémen",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "1er septembre 1942 : le groupe de chasse « Normandie » naît à Rayak, au Liban.",
+      "rouges": [
+       "Rayak"
+      ],
+      "image": "Rayak"
+     },
+     {
+      "texte": "Fin 1942, une soixantaine de volontaires rejoignent Ivanovo, en URSS. Direction : le front de l'Est.",
+      "rouges": [
+       "front de l'Est"
+      ],
+      "image": "Ivanovo"
+     },
+     {
+      "texte": "Juillet 1944 : après les combats du Niémen, Staline les rebaptise « Normandie-Niémen ».",
+      "rouges": [
+       "Normandie-Niémen"
+      ],
+      "image": "Bataille de la rivière Niémen"
+     },
+     {
+      "texte": "Bilan : 273 victoires officielles. Selon les Armées, 46 pilotes morts ou disparus.",
+      "rouges": [
+       "273 victoires"
+      ],
+      "image": "Ordre de la Libération"
+     },
+     {
+      "texte": "Détail fou : en 1945, l'URSS leur offre leurs 40 Yak-3 pour rentrer en France.",
+      "rouges": [
+       "40 Yak-3"
+      ],
+      "image": "Yakovlev Yak-3"
+     },
+     {
+      "texte": "Le 20 juin 1945, ils atterrissent au Bourget… aux commandes d'avions soviétiques.",
+      "rouges": [
+       "au Bourget"
+      ],
+      "image": "Aéroport de Paris - Le Bourget"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais Normandie-Niémen ?",
+     "rouges": [
+      "Normandie-Niémen"
+     ]
+    },
+    "legende": "1942 : une soixantaine de volontaires de la France libre partent pour l'URSS. Le groupe « Normandie » devient « Normandie-Niémen », totalise 273 victoires officielles… et rentre au Bourget en 1945 à bord de Yak-3 offerts par les Soviétiques ✈️🇫🇷\n\nEnvoie ce post à un passionné d'aviation 👇",
+    "hashtags": "#NormandieNiemen #FranceLibre #Aviation #SecondeGuerreMondiale #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Opinel : Joseph Opinel, la main couronnée et la reconnaissance du design",
+    "famille": "L'histoire d'une grande marque française",
+    "sources": "letribunaldunet.fr (Joseph Opinel, 18 ans en 1890, gamme numérotée de 1 à 12 en 1897, n°8 le plus populaire, main couronnée déposée en 1909 : doigts liés aux armoiries de Saint-Jean-de-Maurienne et couronne de la Savoie, classé par le Victoria and Albert Museum en 1985, mot entré au dictionnaire en 1989, environ 6,5 millions de couteaux par an) ; opinel.com (histoire de la marque depuis 1890, siège à Chambéry)"
+   },
+   "c": {
+    "nom_sujet": "Opinel",
+    "couverture": {
+     "texte": "Ce couteau culte a été inventé à 18 ans…",
+     "rouges": [
+      "18 ans"
+     ],
+     "image": "Opinel",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "1890, Savoie : Joseph Opinel, 18 ans, fabrique son premier couteau pliant.",
+      "rouges": [
+       "Joseph Opinel"
+      ],
+      "image": "Joseph Opinel"
+     },
+     {
+      "texte": "Dès 1897, il crée une gamme numérotée de 1 à 12. Le n°8 devient star.",
+      "rouges": [
+       "de 1 à 12"
+      ],
+      "image": "Maurienne"
+     },
+     {
+      "texte": "1909 : il dépose son logo, une main couronnée aux trois doigts levés.",
+      "rouges": [
+       "main couronnée"
+      ],
+      "image": "Saint-Jean-de-Maurienne"
+     },
+     {
+      "texte": "Les doigts viennent des armoiries de Saint-Jean-de-Maurienne, la couronne rappelle le duché de Savoie.",
+      "rouges": [
+       "duché de Savoie"
+      ],
+      "image": "Duché de Savoie"
+     },
+     {
+      "texte": "1985 : un musée londonien le classe parmi les 100 plus beaux produits du monde.",
+      "rouges": [
+       "100 plus beaux produits"
+      ],
+      "image": "Victoria and Albert Museum"
+     },
+     {
+      "texte": "En 1989, « opinel » entre dans le dictionnaire. Environ 6,5 millions sortent chaque année.",
+      "rouges": [
+       "6,5 millions"
+      ],
+      "image": "Chambéry"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu as un Opinel dans ta poche ?",
+     "rouges": [
+      "Opinel"
+     ]
+    },
+    "legende": "En 1890, Joseph Opinel, 18 ans, fabrique son premier couteau pliant en Savoie. Sa main couronnée vient des armoiries de Saint-Jean-de-Maurienne, et en 1985, le Victoria and Albert Museum le range parmi les 100 plus beaux produits du monde 🔪🇫🇷\n\nEnvoie ce post à quelqu'un qui ne part jamais sans son Opinel 👇",
+    "hashtags": "#Opinel #Savoie #MadeInFrance #Design #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Peugeot avant l'automobile : aciérie, moulins à café et à poivre, lion",
+    "famille": "L'histoire d'une grande marque française",
+    "sources": "largus.fr (moulin familial transformé en aciérie en 1810, premier moulin à café en 1840, 6 000 rubans d'acier par jour pour crinolines en 1852, grands bis d'Armand Peugeot en 1882, premier véhicule commercialisé en 1890) ; peugeot-saveurs.com (moulin à café modèle R en 1840, premier moulin à poivre de table en 1874, lion sur les lames de scie en 1850, marque déposée le 20 novembre 1858) ; mondial.paris (lion symbolisant souplesse de la lame, robustesse des dents et rapidité de coupe des scies)"
+   },
+   "c": {
+    "nom_sujet": "Peugeot avant l'automobile",
+    "couverture": {
+     "texte": "Avant les voitures, cette marque vendait des moulins à café…",
+     "rouges": [
+      "moulins à café"
+     ],
+     "image": "Peugeot",
+     "portrait": false
+    },
+    "slides": [
+     {
+      "texte": "1810 : les frères Peugeot transforment le moulin familial en aciérie, en Franche-Comté.",
+      "rouges": [
+       "aciérie"
+      ],
+      "image": "Famille Peugeot"
+     },
+     {
+      "texte": "1840 : premier moulin à café Peugeot. Le moulin à poivre suit en 1874.",
+      "rouges": [
+       "moulin à café"
+      ],
+      "image": "Moulin à café"
+     },
+     {
+      "texte": "Détail fou : en 1852, ils produisent 6 000 rubans d'acier par jour… pour des crinolines.",
+      "rouges": [
+       "6 000",
+       "crinolines"
+      ],
+      "image": "Crinoline"
+     },
+     {
+      "texte": "1858 : la marque au lion est déposée. Il symbolise leurs lames de scie.",
+      "rouges": [
+       "lion"
+      ],
+      "image": "Établissements Peugeot Frères"
+     },
+     {
+      "texte": "1882 : Armand Peugeot se lance dans le vélo, avec les grands bis à roue géante.",
+      "rouges": [
+       "vélo"
+      ],
+      "image": "Grand bi"
+     },
+     {
+      "texte": "1890 : premier véhicule Peugeot commercialisé, 50 ans après le premier moulin à café.",
+      "rouges": [
+       "50 ans"
+      ],
+      "image": "Armand Peugeot"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu savais que Peugeot faisait des moulins à café ?",
+     "rouges": [
+      "moulins à café"
+     ]
+    },
+    "legende": "Avant les voitures, Peugeot c'était de l'acier : scies, ressorts, rubans de crinoline… et dès 1840 des moulins à café, puis à poivre en 1874. Le lion, déposé en 1858, symbolisait leurs lames de scie 🦁🇫🇷\n\nEnvoie ce post à quelqu'un qui a un moulin Peugeot dans sa cuisine 👇",
+    "hashtags": "#Peugeot #MadeInFrance #HistoireDeFrance #Industrie #LeMediaFrancais"
+   }
   }
  ]
 }

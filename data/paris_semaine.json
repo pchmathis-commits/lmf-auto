@@ -1,5 +1,5 @@
 {
-  "semaine": "2026-12-12 au 2026-12-19",
+  "semaine": "2026-12-12 au 2026-12-27",
   "note": "Rétabli le 12/12 : le fichier avait été remplacé par les poids de familles du Média Français.",
   "posts": [
     {
@@ -516,9 +516,533 @@
       },
       "legende": "Ouvert en 1686, le Procope a vu passer Voltaire, Diderot et Franklin ☕\n\nEnvoie ce post à la personne avec qui tu veux y aller 👇",
       "hashtags": "#paris #procope #histoiredeparis #parisinsolite #cafe"
+    },
+    {
+      "date": "2026-12-20",
+      "couverture": {
+        "texte": "Ce soldat de pierre a les pieds dans la Seine",
+        "rouges": [
+          "soldat de pierre"
+        ],
+        "image": "Zouave du pont de l'Alma"
+      },
+      "slides": [
+        {
+          "texte": "C'est le Zouave du pont de l'Alma, sculpté par Georges Diebolt.",
+          "rouges": [
+            "Zouave",
+            "Georges Diebolt"
+          ],
+          "image": "Georges Diebolt"
+        },
+        {
+          "texte": "Le pont rend hommage à la bataille de l'Alma, en Crimée, en 1854.",
+          "rouges": [
+            "bataille de l'Alma",
+            "1854"
+          ],
+          "image": "Bataille de l'Alma"
+        },
+        {
+          "texte": "Napoléon III inaugure le pont en 1856.",
+          "rouges": [
+            "Napoléon III",
+            "1856"
+          ],
+          "image": "Napoléon III"
+        },
+        {
+          "texte": "Depuis, les Parisiens s'en servent comme repère pour suivre les crues.",
+          "rouges": [
+            "repère",
+            "crues"
+          ],
+          "image": "Seine à Paris"
+        },
+        {
+          "texte": "En 1910, la Seine lui arrive jusqu'aux épaules.",
+          "rouges": [
+            "1910",
+            "épaules"
+          ],
+          "image": "Crue de la Seine de 1910"
+        },
+        {
+          "texte": "Le pont est reconstruit de 1970 à 1974 : seul le Zouave reste en place.",
+          "rouges": [
+            "seul le Zouave"
+          ],
+          "image": "Pont de l'Alma"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu regardes ses pieds quand la Seine monte ?",
+        "rouges": [
+          "Seine monte"
+        ]
+      },
+      "legende": "Le Zouave du pont de l'Alma surveille la Seine depuis plus de 150 ans, et en 1910 il avait de l'eau jusqu'aux épaules 🌊\n\nEnvoie ce post à quelqu'un qui passe souvent par l'Alma 👇",
+      "hashtags": "#paris #histoiredeparis #zouave #parisinsolite #seine"
+    },
+    {
+      "date": "2026-12-21",
+      "couverture": {
+        "texte": "Ces fontaines vertes sont le cadeau d'un Anglais",
+        "rouges": [
+          "fontaines vertes",
+          "Anglais"
+        ],
+        "image": "Fontaine Wallace"
+      },
+      "slides": [
+        {
+          "texte": "Après le siège de 1870 et la Commune, l'eau devient chère à Paris.",
+          "rouges": [
+            "l'eau devient chère"
+          ],
+          "image": "Commune de Paris"
+        },
+        {
+          "texte": "Le Britannique Richard Wallace décide d'offrir de l'eau potable gratuite aux Parisiens.",
+          "rouges": [
+            "Richard Wallace",
+            "gratuite"
+          ],
+          "image": "Richard Wallace (collectionneur)"
+        },
+        {
+          "texte": "La première fontaine est installée en 1872, boulevard de la Villette.",
+          "rouges": [
+            "1872"
+          ],
+          "image": "Boulevard de la Villette"
+        },
+        {
+          "texte": "Le sculpteur Charles-Auguste Lebourg y place quatre cariatides : bonté, simplicité, charité, sobriété.",
+          "rouges": [
+            "quatre cariatides"
+          ],
+          "image": "Charles-Auguste Lebourg"
+        },
+        {
+          "texte": "Elles sont coulées en fonte à la fonderie du Val d'Osne, en Haute-Marne.",
+          "rouges": [
+            "fonte"
+          ],
+          "image": "Fonderie d'art du Val d'Osne"
+        },
+        {
+          "texte": "Leurs gobelets attachés par une chaînette sont retirés en 1952, par hygiène.",
+          "rouges": [
+            "gobelets",
+            "1952"
+          ],
+          "image": "Fontaines Wallace de la place Louis-Lépine"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu as déjà bu à une fontaine Wallace ?",
+        "rouges": [
+          "fontaine Wallace"
+        ]
+      },
+      "legende": "Depuis 1872, les fontaines Wallace offrent de l'eau potable gratuite aux Parisiens, grâce à un philanthrope britannique 💧\n\nEnvoie ce post à quelqu'un qui remplit toujours sa gourde dans la rue 👇",
+      "hashtags": "#paris #histoiredeparis #fontainewallace #parisinsolite #patrimoine"
+    },
+    {
+      "date": "2026-12-22",
+      "couverture": {
+        "texte": "Cette flamme parisienne est ravivée chaque soir depuis 1923",
+        "rouges": [
+          "flamme",
+          "chaque soir"
+        ],
+        "image": "Tombe du Soldat inconnu (France)"
+      },
+      "slides": [
+        {
+          "texte": "En novembre 1920, huit cercueils de soldats non identifiés sont réunis à Verdun.",
+          "rouges": [
+            "huit cercueils",
+            "Verdun"
+          ],
+          "image": "Citadelle souterraine de Verdun"
+        },
+        {
+          "texte": "Le soldat Auguste Thin, 21 ans, désigne le sixième cercueil.",
+          "rouges": [
+            "Auguste Thin",
+            "sixième"
+          ],
+          "image": "Auguste Thin"
+        },
+        {
+          "texte": "Le Soldat inconnu est inhumé sous l'Arc de triomphe le 28 janvier 1921.",
+          "rouges": [
+            "Soldat inconnu",
+            "28 janvier 1921"
+          ],
+          "image": "Arc de triomphe de l'Étoile"
+        },
+        {
+          "texte": "Le 11 novembre 1923, André Maginot allume la flamme pour la première fois.",
+          "rouges": [
+            "11 novembre 1923"
+          ],
+          "image": "André Maginot"
+        },
+        {
+          "texte": "Depuis, elle est ravivée chaque soir à 18 h 30.",
+          "rouges": [
+            "18 h 30"
+          ],
+          "image": "Flamme éternelle"
+        },
+        {
+          "texte": "Ce rituel quotidien avait été proposé par Gabriel Boissy et Jacques Péricard.",
+          "rouges": [
+            "rituel quotidien"
+          ],
+          "image": "Gabriel Boissy"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu as déjà assisté au ravivage de la flamme ?",
+        "rouges": [
+          "ravivage"
+        ]
+      },
+      "legende": "Sous l'Arc de triomphe, la flamme du Soldat inconnu est ravivée chaque soir à 18 h 30 depuis 1923 🕯️\n\nEnvoie ce post à quelqu'un qui passe bientôt sur les Champs-Élysées 👇",
+      "hashtags": "#paris #histoiredeparis #arcdetriomphe #soldatinconnu #patrimoine"
+    },
+    {
+      "date": "2026-12-23",
+      "couverture": {
+        "texte": "Cette maison de Paris porte une date gravée : 1407",
+        "rouges": [
+          "1407"
+        ],
+        "image": "Maison de Nicolas Flamel"
+      },
+      "slides": [
+        {
+          "texte": "Elle se trouve au 51, rue de Montmorency, dans le Marais.",
+          "rouges": [
+            "51, rue de Montmorency"
+          ],
+          "image": "Rue de Montmorency"
+        },
+        {
+          "texte": "Elle a été construite pour Nicolas Flamel, écrivain public et libraire parisien.",
+          "rouges": [
+            "Nicolas Flamel"
+          ],
+          "image": "Nicolas Flamel"
+        },
+        {
+          "texte": "Sa boutique était près de l'église Saint-Jacques-de-la-Boucherie, dont subsiste la tour Saint-Jacques.",
+          "rouges": [
+            "tour Saint-Jacques"
+          ],
+          "image": "Tour Saint-Jacques"
+        },
+        {
+          "texte": "Les étages logeaient des pauvres, en échange de prières pour Flamel et son épouse.",
+          "rouges": [
+            "des pauvres",
+            "prières"
+          ],
+          "image": "3e arrondissement de Paris"
+        },
+        {
+          "texte": "La maison du 3, rue Volta passait pour plus vieille, avant d'être datée plus tard.",
+          "rouges": [
+            "3, rue Volta"
+          ],
+          "image": "Rue Volta"
+        },
+        {
+          "texte": "Selon la légende, Flamel aurait percé le secret de la pierre philosophale.",
+          "rouges": [
+            "Selon la légende",
+            "pierre philosophale"
+          ],
+          "image": "Pierre philosophale"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu savais que Flamel avait vraiment existé ?",
+        "rouges": [
+          "vraiment existé"
+        ]
+      },
+      "legende": "Au 51, rue de Montmorency, la maison de Nicolas Flamel (1407) est la plus ancienne maison datée de Paris 🏠\n\nEnvoie ce post à un fan de Harry Potter 👇",
+      "hashtags": "#paris #histoiredeparis #nicolasflamel #parisinsolite #lemarais"
+    },
+    {
+      "date": "2026-12-24",
+      "couverture": {
+        "texte": "Cette rue parisienne fait à peine 1,80 m de large",
+        "rouges": [
+          "1,80 m"
+        ],
+        "image": "Rue du Chat-qui-Pêche"
+      },
+      "slides": [
+        {
+          "texte": "C'est la rue du Chat-qui-Pêche, dans le 5e arrondissement.",
+          "rouges": [
+            "Chat-qui-Pêche"
+          ],
+          "image": "5e arrondissement de Paris"
+        },
+        {
+          "texte": "Elle relie le quai Saint-Michel à la rue de la Huchette.",
+          "rouges": [
+            "rue de la Huchette"
+          ],
+          "image": "Rue de la Huchette"
+        },
+        {
+          "texte": "Elle ne mesure que 29 mètres de long.",
+          "rouges": [
+            "29 mètres"
+          ],
+          "image": "Quartier latin (Paris)"
+        },
+        {
+          "texte": "Avant l'aménagement du quai, elle débouchait directement sur la Seine.",
+          "rouges": [
+            "directement sur la Seine"
+          ],
+          "image": "Quai Saint-Michel"
+        },
+        {
+          "texte": "Selon la légende, un chanoine y avait un chat noir qui pêchait d'un coup de patte.",
+          "rouges": [
+            "Selon la légende",
+            "chat noir"
+          ],
+          "image": "Place Saint-Michel (Paris)"
+        },
+        {
+          "texte": "Son titre de rue la plus étroite est disputé par le sentier des Merisiers.",
+          "rouges": [
+            "sentier des Merisiers"
+          ],
+          "image": "Sentier des Merisiers"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu y es déjà passé sans la remarquer ?",
+        "rouges": [
+          "sans la remarquer"
+        ]
+      },
+      "legende": "La rue du Chat-qui-Pêche, dans le Quartier latin, ne fait que 1,80 m de large au maximum 🐈‍⬛\n\nEnvoie ce post à quelqu'un qui connaît Paris par cœur 👇",
+      "hashtags": "#paris #histoiredeparis #rueduchatquipeche #parisinsolite #quartierlatin"
+    },
+    {
+      "date": "2026-12-25",
+      "couverture": {
+        "texte": "Ce Noël-là, le menu des Parisiens sortait du zoo",
+        "rouges": [
+          "Noël-là",
+          "zoo"
+        ],
+        "image": "Castor et Pollux (éléphants)"
+      },
+      "slides": [
+        {
+          "texte": "Fin 1870, Paris est encerclée par l'armée prussienne depuis le 19 septembre.",
+          "rouges": [
+            "19 septembre"
+          ],
+          "image": "Enceinte de Thiers"
+        },
+        {
+          "texte": "Les vivres manquent : on mange du cheval, puis chiens, chats et rats.",
+          "rouges": [
+            "chiens, chats et rats"
+          ],
+          "image": "Rationnement"
+        },
+        {
+          "texte": "Les animaux de la ménagerie du Jardin des plantes finissent chez le boucher.",
+          "rouges": [
+            "Jardin des plantes"
+          ],
+          "image": "Ménagerie du Jardin des plantes"
+        },
+        {
+          "texte": "Les éléphants Castor et Pollux sont vendus 27 000 francs à une boucherie du boulevard Haussmann.",
+          "rouges": [
+            "Castor et Pollux",
+            "27 000 francs"
+          ],
+          "image": "Boulevard Haussmann"
+        },
+        {
+          "texte": "Le 25 décembre, le Café Voisin sert un consommé d'éléphant.",
+          "rouges": [
+            "25 décembre",
+            "consommé d'éléphant"
+          ],
+          "image": "Café Voisin"
+        },
+        {
+          "texte": "Au menu aussi : chameau rôti, civet de kangourou et chat flanqué de rats.",
+          "rouges": [
+            "civet de kangourou"
+          ],
+          "image": "Rue Saint-Honoré"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu aurais goûté le consommé d'éléphant ?",
+        "rouges": [
+          "consommé d'éléphant"
+        ]
+      },
+      "legende": "Le 25 décembre 1870, en plein siège de Paris, le Café Voisin servait un réveillon à base d'animaux du zoo 🐘\n\nEnvoie ce post à la personne qui cuisine le repas de Noël 👇",
+      "hashtags": "#paris #histoiredeparis #noel #parisinsolite #siegedeparis"
+    },
+    {
+      "date": "2026-12-26",
+      "couverture": {
+        "texte": "Ces boîtes vertes sur les quais ont des siècles d'histoire",
+        "rouges": [
+          "boîtes vertes"
+        ],
+        "image": "Bouquinistes de Paris"
+      },
+      "slides": [
+        {
+          "texte": "Les bouquinistes vendent des livres le long de la Seine depuis le XVIe siècle.",
+          "rouges": [
+            "XVIe siècle"
+          ],
+          "image": "Rives de la Seine à Paris"
+        },
+        {
+          "texte": "D'abord, ce sont des colporteurs qui remballent leurs caisses chaque soir.",
+          "rouges": [
+            "colporteurs"
+          ],
+          "image": "Quai de Conti"
+        },
+        {
+          "texte": "En 1891, la Ville les autorise à laisser leur marchandise sur place la nuit.",
+          "rouges": [
+            "1891"
+          ],
+          "image": "Quai Voltaire"
+        },
+        {
+          "texte": "Les boîtes doivent être peintes en « vert wagon », comme les colonnes Morris.",
+          "rouges": [
+            "vert wagon"
+          ],
+          "image": "Colonne Morris"
+        },
+        {
+          "texte": "Règle : sur quatre boîtes, une seule peut vendre des souvenirs.",
+          "rouges": [
+            "une seule"
+          ],
+          "image": "Quai de Montebello"
+        },
+        {
+          "texte": "En 2019, leur savoir-faire entre à l'inventaire du patrimoine culturel immatériel.",
+          "rouges": [
+            "2019",
+            "patrimoine culturel immatériel"
+          ],
+          "image": "Inventaire national du patrimoine culturel immatériel en France"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu as déjà trouvé un trésor chez un bouquiniste ?",
+        "rouges": [
+          "trésor"
+        ]
+      },
+      "legende": "Plus de 200 bouquinistes font vivre les quais de Seine, une tradition née au XVIe siècle 📚\n\nEnvoie ce post à quelqu'un qui ne sort jamais sans un livre 👇",
+      "hashtags": "#paris #histoiredeparis #bouquinistes #quaisdeseine #patrimoine"
+    },
+    {
+      "date": "2026-12-27",
+      "couverture": {
+        "texte": "Ce passage parisien doit son nom à deux rotondes disparues",
+        "rouges": [
+          "deux rotondes"
+        ],
+        "image": "Passage des Panoramas"
+      },
+      "slides": [
+        {
+          "texte": "Construit en 1799, c'est l'un des plus anciens passages couverts de Paris.",
+          "rouges": [
+            "1799",
+            "plus anciens"
+          ],
+          "image": "Passages couverts de Paris"
+        },
+        {
+          "texte": "Son nom vient de deux rotondes où l'on exposait d'immenses panoramas peints.",
+          "rouges": [
+            "panoramas peints"
+          ],
+          "image": "Panorama (peinture)"
+        },
+        {
+          "texte": "Elles étaient exploitées par l'inventeur américain Robert Fulton.",
+          "rouges": [
+            "Robert Fulton"
+          ],
+          "image": "Robert Fulton"
+        },
+        {
+          "texte": "Il fait partie des premiers lieux de Paris éclairés au gaz.",
+          "rouges": [
+            "éclairés au gaz"
+          ],
+          "image": "Philippe Lebon"
+        },
+        {
+          "texte": "Une de ses galeries mène à l'entrée des artistes du théâtre des Variétés.",
+          "rouges": [
+            "entrée des artistes"
+          ],
+          "image": "Théâtre des Variétés"
+        },
+        {
+          "texte": "Il relie toujours le boulevard Montmartre à la rue Saint-Marc.",
+          "rouges": [
+            "boulevard Montmartre"
+          ],
+          "image": "Boulevard Montmartre"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu t'es déjà perdu dans ses galeries ?",
+        "rouges": [
+          "perdu"
+        ]
+      },
+      "legende": "Ouvert à la fin du XVIIIe siècle, le passage des Panoramas est l'un des plus anciens passages couverts de Paris 🏮\n\nEnvoie ce post à quelqu'un qui adore flâner dans les passages 👇",
+      "hashtags": "#paris #histoiredeparis #passagedespanoramas #parisinsolite #patrimoine"
     }
   ],
   "sources": [
-    "Wikipédia FR : Pont Neuf, Tour Eiffel, Catacombes de Paris, Statue de la Liberté (Paris), Point zéro des routes de France, Mètre étalon, Hommage à Arago, Le Procope"
+    "Wikipédia FR : Pont Neuf, Tour Eiffel, Catacombes de Paris, Statue de la Liberté (Paris), Point zéro des routes de France, Mètre étalon, Hommage à Arago, Le Procope",
+    "Wikipédia FR : Zouave du pont de l'Alma, Crue de la Seine de 1910 ; autre source : napoleon.org (Pont de l'Alma, 1854-1856, reconstruction 1970-1974)",
+    "Wikipédia FR : Fontaine Wallace ; autre source : paris.fr (Tout savoir sur les fontaines Wallace : 1872, boulevard de la Villette, gobelets retirés en 1952)",
+    "Wikipédia FR : Tombe du Soldat inconnu (France), Auguste Thin ; autre source : sortiraparis.com (inhumation le 28 janvier 1921, flamme allumée le 11 novembre 1923, ravivage à 18 h 30)",
+    "Wikipédia FR : Maison de Nicolas Flamel, Nicolas Flamel",
+    "Wikipédia FR : Rue du Chat-qui-Pêche ; autre source : sortiraparis.com (largeur 1,80 m, légende de Dom Perlet)",
+    "Wikipédia FR : Castor et Pollux (éléphants), Café Voisin ; autre source : atlasobscura.com (menu de Noël 1870)",
+    "Wikipédia FR : Bouquinistes de Paris ; autre source : culture.gouv.fr (fiche d'inventaire PCI), actualitte.com (21 février 2019)",
+    "Wikipédia FR : Passage des Panoramas ; autre source : visitparisregion.com, parisjetaime.com"
   ]
 }
