@@ -50,7 +50,7 @@ jobs:
         run: |
           git config user.name "lmf-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/finance.json
+          git add data/finance.json; git add -A data/finance_attente 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Vidéo finance du jour"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
