@@ -3,27 +3,32 @@
   {
    "serie": "RACHATS D'ENTREPRISE",
    "sujet": "OBO avec fonds",
-   "detail": "Owner Buy Out quand un fonds d'investissement entre au capital à côté du dirigeant"
+   "detail": "Owner Buy Out quand un fonds d'investissement entre au capital à côté du dirigeant",
+   "gauche": "RACHATS D'ENTREPRISE"
   },
   {
    "serie": "RACHATS D'ENTREPRISE",
    "sujet": "LBO",
-   "detail": "Leveraged Buy Out : racheter une entreprise avec de la dette remboursée par l'entreprise elle-même"
+   "detail": "Leveraged Buy Out : racheter une entreprise avec de la dette remboursée par l'entreprise elle-même",
+   "gauche": "RACHATS D'ENTREPRISE"
   },
   {
    "serie": "RACHATS D'ENTREPRISE",
    "sujet": "MBO",
-   "detail": "Management Buy Out : les managers rachètent la société qu'ils dirigent"
+   "detail": "Management Buy Out : les managers rachètent la société qu'ils dirigent",
+   "gauche": "RACHATS D'ENTREPRISE"
   },
   {
    "serie": "RACHATS D'ENTREPRISE",
    "sujet": "MBI",
-   "detail": "Management Buy In : des managers extérieurs rachètent une entreprise"
+   "detail": "Management Buy In : des managers extérieurs rachètent une entreprise",
+   "gauche": "RACHATS D'ENTREPRISE"
   },
   {
    "serie": "RACHATS D'ENTREPRISE",
    "sujet": "La revente",
-   "detail": "la sortie : comment le dirigeant et le fonds revendent et ce qu'ils gagnent"
+   "detail": "la sortie : comment le dirigeant et le fonds revendent et ce qu'ils gagnent",
+   "gauche": "RACHATS D'ENTREPRISE"
   }
  ],
  "episode_MONTAGES FISCAUX": 6,
@@ -40,7 +45,8 @@
   "Pension ou demi-part",
   "Les ETF expliqués",
   "GTA 6 et la Bourse",
-  "Ne paye plus d'impôts sur tes loyers"
+  "Ne paye plus d'impôts sur tes loyers",
+  "LMNP"
  ],
  "derniers": []
 }
