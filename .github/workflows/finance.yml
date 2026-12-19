@@ -1,0 +1,63 @@
+name: Vidéo finance (TikTok)
+
+on:
+  schedule:
+    - cron: '27 10 * * *'   # ~11 h 30 Paris : épisode de la série, prêt pour midi
+    - cron: '27 16 * * *'   # ~17 h 30 Paris : hors-série, prêt pour 18 h
+  workflow_dispatch:
+    inputs:
+      creneau:
+        description: "serie ou hors_serie"
+        default: "serie"
+
+concurrency:
+  group: finance
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      FINANCE_CRENEAU: ${{ github.event.inputs.creneau || (github.event.schedule == '27 16 * * *' && 'hors_serie' || 'serie') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow numpy num2words imageio-ffmpeg
+      - name: Écrire, enregistrer la voix, monter, envoyer sur Telegram
+        run: python -m lmf.main finance "$FINANCE_CRENEAU"
+      - name: Garder la vidéo (secours si Telegram ne passe pas)
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-finance
+          path: |
+            finance_video.mp4
+            finance_derniere.json
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Sauvegarder l'avancement de la série
+        if: success()
+        run: |
+          git config user.name "lmf-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/finance.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Vidéo finance du jour"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+
+      - name: Alerte Telegram en cas d'échec
+        if: failure()
+        continue-on-error: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: pip install -q requests 2>/dev/null; python outils/alerte.py "${{ github.workflow }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

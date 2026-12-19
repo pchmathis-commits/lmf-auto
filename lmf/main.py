@@ -808,6 +808,8 @@ COMMANDES = {
     "prolonger-jeton": lambda: __import__("lmf.instagram", fromlist=["x"]).prolonger_jeton(),
     "paris": lambda: __import__("lmf.paris", fromlist=["x"]).publier_du_jour(),
     "paris-test": lambda: __import__("lmf.paris", fromlist=["x"]).publier_du_jour(test=True),
+    "finance": lambda: __import__("lmf.finance", fromlist=["x"]).produire(
+        (sys.argv[2] if len(sys.argv) > 2 else os.environ.get("FINANCE_CRENEAU", "serie"))),
 }
 
 if __name__ == "__main__":
