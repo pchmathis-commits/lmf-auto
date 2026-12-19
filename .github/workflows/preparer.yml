@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "lmf-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prospection.json data/reels.json 2>/dev/null || git add data/prospection.json 2>/dev/null || exit 0
+          git add data/prospection.json data/rates_du_jour.json 2>/dev/null; git add data/reels.json 2>/dev/null; true
           git diff --cached --quiet && exit 0
           git commit -q -m "Préparation de demain"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done

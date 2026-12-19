@@ -15,7 +15,11 @@ def appel(action, **donnees):
     if not C.SHEET_URL or not C.SHEET_SECRET:
         raise ErreurSheet("SHEET_URL ou SHEET_SECRET manquant dans les secrets GitHub")
     corps = {"secret": C.SHEET_SECRET, "action": action, **donnees}
-    r = requests.post(C.SHEET_URL, json=corps, timeout=120, allow_redirects=True)
+    try:
+        r = requests.post(C.SHEET_URL, json=corps, timeout=120, allow_redirects=True)
+    except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
+        # Google Apps Script répond parfois trop lentement : un second essai suffit le plus souvent
+        r = requests.post(C.SHEET_URL, json=corps, timeout=150, allow_redirects=True)
     if r.status_code != 200:
         raise ErreurSheet(f"Sheet {r.status_code} : {r.text[:300]}")
     try:

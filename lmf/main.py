@@ -315,9 +315,28 @@ def _carrousel_banque(sheet):
             sujet = contenu.proposer_sujet_tendance(titres)
         except Exception as e:
             print(f"Sujet tendance impossible ({e}).")
-    for essai in range(2 if not (sujet and sujet.get("faits")) else 0):
+    def _refus(s):
+        if not (s and s.get("sujet")):
+            return None
+        proche = contenu.trop_proche(s["sujet"], titres)
+        if proche:
+            return f"trop proche d'un sujet récent (« {proche} »)"
+        marque = contenu.cite_une_marque_prospectee(s["sujet"] + " " + s.get("faits", "")[:400])
+        if marque:
+            return f"parle de {marque}, contactée en prospection (pas de post gratuit)"
+        return None
+    if sujet and _refus(sujet):
+        print(f"Sujet tendance écarté : {_refus(sujet)}")
+        sujet = None
+    for essai in range(3 if not (sujet and sujet.get("faits")) else 0):
         try:
             sujet = contenu.proposer_sujet(titres)
+            raison = _refus(sujet)
+            if raison:
+                print(f"Sujet « {sujet.get('sujet')} » écarté : {raison}")
+                titres = titres + [sujet.get("sujet", "")]
+                sujet = None
+                continue
             if sujet.get("sujet") and sujet.get("faits"):
                 break
         except Exception as e:
@@ -523,7 +542,7 @@ def commande_preparer():
     from . import prospection as P
     demain = (_maintenant() + dt.timedelta(days=1)).date()
     e = P.charger()
-    bilan, rates = [], 0
+    bilan, rates, creneaux_rates = [], 0, []
     # Le Reel est préparé EN DERNIER : il consomme beaucoup de quota Gemini ; s'il en manque, seul lui saute.
     for heure, type_ in sorted(C.PLANNING, key=lambda x: x[1] == "reel"):
         hh, mm = map(int, heure.split(":"))
@@ -549,8 +568,10 @@ def commande_preparer():
         except Exception as ex:
             traceback.print_exc()
             rates += 1
+            creneaux_rates.append({"heure": heure, "type": type_})
             bilan.append(f"❌ {heure} · {type_} : {str(ex)[:150]}")
     CONTEXTE.update(quand=None, prevu=None, silencieux=False)
+    _ecrire_rates({"date": demain.isoformat(), "creneaux": creneaux_rates})
     try:
         from . import reels
         reels.nettoyer()
@@ -569,8 +590,60 @@ def commande_preparer():
     P.dire(e, f"📋 Demain ({demain.strftime('%d/%m')}) :\n" + "\n".join(bilan)
               + (f"\n📤 {nb_prospects} prospects" if nb_prospects else "")
               + "\n\nSans action de ta part, tout part aux heures prévues."
-              + ("\nPour un post raté, lance « Carrousel » ou « Actualité » à la main dans GitHub si tu veux le remplacer."
+              + ("\nLes posts ratés seront recréés automatiquement demain vers 9 h 15 (rattrapage)."
                  if rates else ""))
+    P.sauver(e)
+
+
+RATES = os.path.join(os.path.dirname(__file__), "..", "data", "rates_du_jour.json")
+
+
+def _ecrire_rates(etat):
+    with open(RATES, "w", encoding="utf-8") as f:
+        json.dump(etat, f, ensure_ascii=False, indent=1)
+
+
+def commande_rattrapage():
+    """Vers 9 h 15 (quota Gemini rechargé) : recrée les créneaux ratés la veille au soir.
+    Un créneau déjà passé est décalé à dans 30 min, puis espacé de 40 min."""
+    from . import prospection as P
+    try:
+        with open(RATES, encoding="utf-8") as f:
+            etat = json.load(f)
+    except (OSError, ValueError):
+        print("Rien à rattraper.")
+        return
+    aujourd = _maintenant().date()
+    if etat.get("date") != aujourd.isoformat() or not etat.get("creneaux"):
+        print("Rien à rattraper aujourd'hui.")
+        return
+    e = P.charger()
+    bilan, restants, decale = [], [], 0
+    for c in etat["creneaux"]:
+        hh, mm = map(int, c["heure"].split(":"))
+        prevu = dt.datetime.combine(aujourd, dt.time(hh, mm), PARIS)
+        if prevu < _maintenant() + dt.timedelta(minutes=25):
+            prevu = _maintenant() + dt.timedelta(minutes=30 + 40 * decale)
+            decale += 1
+        types = ["reel"] if c["type"] == "reel" else [c["type"], "reserve"]
+        post = None
+        for t in types:
+            try:
+                post = _creer(t, prevu)
+            except Exception as ex:
+                traceback.print_exc()
+                print(f"{t} raté au rattrapage ({ex})")
+            if post:
+                break
+        if post:
+            apercu_telegram(e, post)
+            bilan.append(f"✅ {c['heure']} → {prevu.strftime('%H:%M')} · {post['type']}")
+        else:
+            restants.append(c)
+            bilan.append(f"❌ {c['heure']} · {c['type']} : toujours impossible")
+    CONTEXTE.update(quand=None, prevu=None, silencieux=False)
+    _ecrire_rates({"date": aujourd.isoformat(), "creneaux": restants})
+    P.dire(e, "🔁 Rattrapage des posts ratés hier soir :\n" + "\n".join(bilan))
     P.sauver(e)
 
 
@@ -729,7 +802,7 @@ def commande_demo():
 
 COMMANDES = {
     "carrousel": commande_carrousel, "actu": commande_actu, "notifier": commande_notifier,
-    "actu_carrousel": commande_actu_carrousel, "preparer": commande_preparer, "modifier": commande_modifier,
+    "actu_carrousel": commande_actu_carrousel, "preparer": commande_preparer, "rattrapage": commande_rattrapage, "modifier": commande_modifier,
     "publier": commande_publier, "tester": commande_tester, "demo": commande_demo,
     "reel": commande_reel, "reel-test": commande_reel_test, "youtube-test": commande_youtube_test,
     "prolonger-jeton": lambda: __import__("lmf.instagram", fromlist=["x"]).prolonger_jeton(),
