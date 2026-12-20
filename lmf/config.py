@@ -118,7 +118,7 @@ informations de l'entreprise, dans sa charte graphique ; Mathis installe et suit
 Tarifs (HT) : installation 1 700 € une fois (échange, charte réglée, comptes branchés, premier mois de posts calé ensemble),
 puis Essentiel 990 €/mois (12 posts/mois, envoyés prêts à publier, l'entreprise les poste où elle veut) ou Pro 1 490 €/mois
 (20 posts/mois, publiés automatiquement sur Instagram et Facebook après validation) ; Sur mesure sur devis au-delà de 20 posts/mois
-ou pour plusieurs comptes, sites ou établissements ; engagement 3 mois minimum, –10 % sur l'abonnement pour 6 mois ; paiement sur facture.
+ou pour plusieurs comptes, sites ou établissements ; engagement 3 mois minimum ; paiement sur facture ; les réseaux restent au client.
 Site : groupependragon.fr. Démonstration en appel de 15 minutes sur le Média Français."""
 EXPEDITEUR_NOM = "Mathis Pouchol – Le Média Français"
 SIGNATURE = """Mathis Pouchol
