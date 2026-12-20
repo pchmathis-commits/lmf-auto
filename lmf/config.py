@@ -115,7 +115,9 @@ RELANCE_APRES_JOURS = 7                   # une seule relance si pas de réponse
 OFFRE_COM = """Pendragon installe chez une entreprise le même système d'IA que celui qui fait tourner Le Média Français
 (300 000 abonnés, 5 posts par jour publiés automatiquement) : posts réseaux sociaux et actualités rédigés à partir des
 informations de l'entreprise, dans sa charte graphique, publiés après sa validation ; Mathis installe et suit le système.
-Tarifs : installation 1 000 € (une fois), puis abonnement de 600 € par mois, sans engagement au-delà de 3 mois.
+Tarifs (19/12) : installation 1 490 € (une fois), engagement 3 mois minimum puis au mois. Trois formules :
+Essentiel 690 €/mois (1 réseau, 3 posts par semaine) ; Pro 990 €/mois (3 réseaux, 5 posts par semaine + actualités du
+site) ; Premium 1 490 €/mois (Pro + vidéos courtes avec voix). Tous les posts sont validés par le client avant publication.
 Démonstration en appel de 15 minutes sur le Média Français."""
 EXPEDITEUR_NOM = "Mathis Pouchol – Le Média Français"
 SIGNATURE = """Mathis Pouchol
