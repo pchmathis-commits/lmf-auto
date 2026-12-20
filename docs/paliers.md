@@ -12,6 +12,7 @@ Règle : on ne passe au palier suivant que quand le précédent est atteint. Un 
 | Projet | Lancement | Réussite |
 |---|---|---|
 | Prospection grands groupes (20/jour) | lancé 18/12 | 5 vraies discussions, 1er contrat signé |
+| Campagne agences de talents (10 agences) | 4-8 janvier | 2 rendez-vous, 1 agence signée |
 | Relances des discussions en cours | 4-5 janvier | 2 appels tenus |
 | Vidéos finance automatiques | 20/12 | 20 vidéos/mois, vues moyennes > 5 000 |
 | Compte YouTube finance (Shorts, mêmes vidéos) | à lancer à l'audit du 26/12 | vidéos postées chaque jour, vues suivies à l'audit |
@@ -23,6 +24,7 @@ Règle : on ne passe au palier suivant que quand le précédent est atteint. Un 
 | Projet | Lancement | Réussite |
 |---|---|---|
 | Visites d'entreprises (marque employeur) | prospection dès janvier, tournages à partir de mars | 2 visites tournées, 1 payée |
+| Pilotes « Échec et Mat » (salle fond vert de l'ESSEC, accessible jusqu'en juillet) | février | 2 pilotes tournés, invités : fondateurs / startups ESSEC |
 | Compte perso Mathis Pouchol | — | 5 000 abonnés |
 → Palier atteint : 2 contrats par mois (~2 500 €/mois).
 
