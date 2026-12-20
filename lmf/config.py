@@ -123,6 +123,7 @@ Site : groupependragon.fr. Démonstration en appel de 15 minutes sur le Média F
 EXPEDITEUR_NOM = "Mathis Pouchol – Le Média Français"
 EXPEDITEUR_NOM_COM = "Mathis Pouchol"           # offre « com IA » : mail d'une personne, pas d'un média
 SIGNATURE_COM = """Mathis Pouchol
+Fondateur du Média Français
 Pendragon · groupependragon.fr"""
 SIGNATURE = """Mathis Pouchol
 Fondateur – Le Média Français
