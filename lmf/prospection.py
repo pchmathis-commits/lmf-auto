@@ -356,7 +356,8 @@ def envoyer_reponse(c, corps):
     objet = c.get("objet_reponse") or c["objet"]
     if not objet.lower().startswith("re"):
         objet = "Re: " + objet
-    kit = not c.get("kit_envoye") and "parts de votre société" not in corps   # pas de media kit sur une proposition media for equity
+    kit = (not c.get("kit_envoye") and "parts de votre société" not in corps   # pas de media kit sur une proposition media for equity
+           and c.get("famille") != "com")                                     # ni sur l'offre « com IA »
     mid = envoyer(c["repondre_a"], objet, corps, piece_jointe=kit, en_reponse_a=c.get("reponse_id"),
                   references=c.get("message_id"))
     c["kit_envoye"] = bool(c.get("kit_envoye") or kit)
@@ -1013,6 +1014,30 @@ def _tronque(corps):
 
 
 def brouillon_reponse(c, leur_message, consigne=""):
+    if c.get("famille") == "com":
+        return gemini.json_(f"""Mathis Pouchol (fondateur du Média Français) a proposé à {c['organisation']} son offre « com IA » (Pendragon).
+Son premier mail :
+\"\"\"{c['corps'][:2000]}\"\"\"
+
+Ils viennent de répondre :
+\"\"\"{leur_message[:3000]}\"\"\"
+
+L'offre :
+{C.OFFRE_COM}
+
+1. Résume leur réponse en une ou deux phrases pour Mathis (intérêt, question, demande, refus…).
+2. Écris le brouillon de réponse de Mathis :
+- répond précisément à ce qu'ils disent ou demandent ; ne promets rien qui ne soit pas dans l'offre ;
+- s'ils demandent les tarifs, donne-les tels quels ;
+- s'ils proposent un appel, accepte et propose « en début de semaine prochaine, après 18 h » sans date inventée ;
+- s'il manque une information, pose la question au lieu d'inventer ;
+- s'ils refusent, remercie en deux lignes et laisse la porte ouverte ; ne parle JAMAIS de media for equity ni de media kit ;
+- 40 à 140 mots, termine par « Bien cordialement, » puis la signature :
+{C.SIGNATURE}
+{REGLES_STYLE}
+{('Consigne de Mathis : ' + consigne) if consigne else ''}
+
+Réponds en JSON : {{"resume": "...", "brouillon": "..."}}""", temperature=0.5)
     prompt = f"""Mathis Pouchol (fondateur du Média Français) a écrit à {c['organisation']}.
 Son premier mail :
 \"\"\"{c['corps'][:2000]}\"\"\"
@@ -1248,7 +1273,13 @@ def relancer(e):
         if m - lire_date(c["envoye_le"]) < dt.timedelta(days=c.get("relance_jours") or C.RELANCE_APRES_JOURS):
             continue
         salut = f"Bonjour {c['nom_contact']}," if c.get("nom_contact") else "Bonjour,"
-        if c.get("famille") == "agence":
+        if c.get("famille") == "com":
+            corps = (f"{salut}\n\nJe me permets de revenir vers vous au sujet de mon message de la semaine dernière : "
+                     "le système d'IA qui publie chaque jour pour Le Média Français, que je propose d'installer pour "
+                     "votre communication.\n\n"
+                     "Auriez-vous 15 minutes pour une démonstration ?\n\n"
+                     f"Bien cordialement,\n\n{C.SIGNATURE}")
+        elif c.get("famille") == "agence":
             corps = (f"{salut}\n\nJe me permets de revenir vers vous au sujet de mon message de la semaine dernière : "
                      "je cherche une agence pour représenter Le Média Français (300 000 abonnés cumulés) "
                      "auprès des marques.\n\n"
