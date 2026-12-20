@@ -111,14 +111,14 @@ PROSPECTION_ACTIVE = True
 MAILS_PAR_JOUR = 30                       # 20 partenariats média + 10 offre « com IA » Pendragon (19/12)
 HEURES_ENVOI = ["08:35", "08:50", "09:05", "09:20", "09:35", "09:50", "10:05", "10:20", "10:35", "10:50", "11:05", "11:20", "11:35", "11:50", "13:50", "14:05", "14:20", "14:35", "14:50", "15:05", "15:20", "15:35", "15:50", "16:05", "16:20", "16:35", "16:50", "17:05", "17:20", "17:35"]  # partent au passage suivant de l'horloge
 RELANCE_APRES_JOURS = 7                   # une seule relance si pas de réponse
-# Offre « com IA » de Pendragon (famille "com" dans la file de prospection) — tarifs proposés le 19/12, à confirmer par Mathis
+# Offre « com IA » de Pendragon (famille "com" dans la file de prospection) — tarifs fixés par Mathis le 19/12
 OFFRE_COM = """Pendragon installe chez une entreprise le même système d'IA que celui qui fait tourner Le Média Français
 (300 000 abonnés, 5 posts par jour publiés automatiquement) : posts réseaux sociaux et actualités rédigés à partir des
-informations de l'entreprise, dans sa charte graphique, publiés après sa validation ; Mathis installe et suit le système.
-Tarifs (19/12) : installation 1 490 € (une fois), engagement 3 mois minimum puis au mois. Trois formules :
-Essentiel 690 €/mois (1 réseau, 3 posts par semaine) ; Pro 990 €/mois (3 réseaux, 5 posts par semaine + actualités du
-site) ; Premium 1 490 €/mois (Pro + vidéos courtes avec voix). Tous les posts sont validés par le client avant publication.
-Démonstration en appel de 15 minutes sur le Média Français."""
+informations de l'entreprise, dans sa charte graphique ; Mathis installe et suit le système.
+Tarifs : installation 1 700 € (une fois), puis deux formules, engagement 3 mois minimum (–10 % sur l'abonnement pour 6 mois) :
+Essentiel 990 €/mois : les posts sont rédigés, mis en page et envoyés prêts à publier, l'entreprise les poste elle-même ;
+Pro 1 490 €/mois : publication automatique sur ses réseaux, après sa validation.
+Site : groupependragon.fr. Démonstration en appel de 15 minutes sur le Média Français."""
 EXPEDITEUR_NOM = "Mathis Pouchol – Le Média Français"
 SIGNATURE = """Mathis Pouchol
 Fondateur – Le Média Français
