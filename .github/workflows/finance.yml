@@ -2,8 +2,8 @@ name: Vidéo finance (TikTok)
 
 on:
   schedule:
-    - cron: '27 10 * * *'   # ~11 h 30 Paris : épisode de la série, prêt pour midi
-    - cron: '27 16 * * *'   # ~17 h 30 Paris : hors-série, prêt pour 18 h
+    - cron: '47 7 * * *'    # ~8 h 47 Paris : épisode de la série, prêt bien avant midi (GitHub retarde parfois de plusieurs heures)
+    - cron: '47 12 * * *'   # ~13 h 47 Paris : finance de marché, prête bien avant 18 h
   workflow_dispatch:
     inputs:
       creneau:
@@ -25,7 +25,7 @@ jobs:
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-      FINANCE_CRENEAU: ${{ github.event.inputs.creneau || (github.event.schedule == '27 16 * * *' && 'hors_serie' || 'serie') }}
+      FINANCE_CRENEAU: ${{ github.event.inputs.creneau || (github.event.schedule == '47 12 * * *' && 'hors_serie' || 'serie') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
