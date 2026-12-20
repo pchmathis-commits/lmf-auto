@@ -30,7 +30,8 @@ DUREE_MIN, DUREE_MAX, DUREE_CIBLE = 61.3, 64.6, 62.8
 MOTS_MIN, MOTS_MAX = 176, 196
 MOTS_PAR_S = 2.99          # mesuré sur Nicolas (151 mots → 50,4 s) ; recalibré après chaque vidéo
 VOIX = os.environ.get("FINANCE_VOIX", "Nicolas")
-MODELE_TTS = os.environ.get("FINANCE_MODELE_TTS", "eleven_multilingual_v2")
+MODELE_TTS = os.environ.get("FINANCE_MODELE_TTS", "eleven_v3")      # v3 : intonation naturelle + français forcé
+MODELE_SECOURS = "eleven_multilingual_v2"                               # seulement si v3 refuse la requête
 MARGE = 0.10   # 10 % du quota mensuel jamais dépensés
 
 
@@ -76,8 +77,11 @@ LONGUEUR : la voix entière fait ENTRE 180 ET 192 MOTS (c'est ce qui donne 1 min
 
 Chaque scène = {{"titre": "...", "phrases": [{{"voix": "...", "ecran": "..."}}, ...], "visuel": {{...}}}}
 - titre : 2 à 5 mots, grand titre en haut, UN mot entouré [+mot] (vert, positif) ou [-mot] (rouge, négatif).
-- voix : UNE phrase lue. Nombres ÉCRITS EN LETTRES (« deux cent treize mille euros », « trente et un virgule quatre pour
-  cent »), sigles avec des points (« L.B.O. », « E.T.F. »). Pas de parenthèses, pas d'abréviation.
+- voix : UNE phrase lue, écrite comme on la DIT à l'oral, avec du rythme : phrases courtes, virgules et points pour
+  respirer, questions pour relancer (« Et là, qui paie ? »), « … » avant une révélation. Nombres ÉCRITS EN LETTRES
+  (« deux cent treize mille euros », « trente et un virgule quatre pour cent »). Sigles : seulement ceux qui s'épellent,
+  avec des points (« L.B.O. », « E.T.F. ») ; jamais un mot courant épelé. Pas de parenthèses, pas d'abréviation,
+  apostrophes normales (« c'est », « s'effondre »).
 - ecran : EXACTEMENT la même phrase, mots dans le même ordre, mais nombres en chiffres (« 213 000 € », « 31,4 % »)
   et 1 ou 2 mots-clés entourés [+mot] ou [-mot]. Rien d'autre ne change.
 
@@ -197,7 +201,7 @@ garde les champs, garde « ecran » identique à « voix » avec les nombres en 
         raise RuntimeError("script invalide : " + valide(s))
     for sc in s["scenes"]:
         for ph in sc["phrases"]:
-            ph["voix"] = en_lettres(ph["voix"]).strip()
+            ph["voix"] = texte_pour_voix(en_lettres(ph["voix"]))
             if not ph.get("ecran"):
                 ph["ecran"] = ph["voix"]
     print(f"Script : {nb_mots(s)} mots, {len(s['scenes'])} scènes")
@@ -205,7 +209,7 @@ garde les champs, garde « ecran » identique à « voix » avec les nombres en 
 
 
 def texte_voix(script):
-    return " ".join(ph["voix"].strip() for sc in script["scenes"] for ph in sc["phrases"])
+    return texte_pour_voix(" ".join(ph["voix"].strip() for sc in script["scenes"] for ph in sc["phrases"]))
 
 
 def en_lettres(t):
@@ -261,14 +265,37 @@ def voix_id():
     raise RuntimeError(f"voix « {VOIX} » absente de My Voices")
 
 
+def texte_pour_voix(texte):
+    """Apostrophes droites et espaces propres : évite que « c’est » soit lu « C… est »."""
+    t = texte.replace("’", "'").replace("‘", "'").replace("ʼ", "'")
+    t = re.sub(r"\s*'\s*", "'", t)
+    return re.sub(r"[ \u00a0\u202f]{2,}", " ", t).strip()
+
+
 def generer_voix(texte, dossier, vitesse=1.0):
-    """Réglages par défaut de l'interface ElevenLabs (ceux que Mathis utilisait) + vitesse calibrée."""
-    r = _eleven(f"/v1/text-to-speech/{voix_id()}/with-timestamps", methode="POST", timeout=180,
-                json={"text": texte, "model_id": MODELE_TTS,
-                      "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0,
-                                         "use_speaker_boost": True, "speed": round(vitesse, 3)}})
+    """Voix Nicolas en français FORCÉ (language_code=fr). multilingual_v2 ignore language_code et lit parfois
+    le français comme de l'anglais (« C… est », « S… effondre ») : on passe donc par eleven_v3 (plus expressif).
+    Un refus (4xx) ne coûte aucun crédit : on retombe alors sur l'ancien modèle."""
+    essais = [
+        {"model_id": MODELE_TTS, "language_code": "fr", "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}},
+        {"model_id": MODELE_SECOURS, "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0,
+                                                        "use_speaker_boost": True, "speed": round(vitesse, 3)}},
+    ]
+    derniere = ""
+    for corps in essais:
+        r = _eleven(f"/v1/text-to-speech/{voix_id()}/with-timestamps", methode="POST", timeout=240,
+                    json={"text": texte_pour_voix(texte), **corps})
+        if r.ok:
+            print(f"Voix générée avec {corps['model_id']}")
+            break
+        derniere = f"{corps['model_id']} → {r.status_code} : {r.text[:200]}"
+        print("ElevenLabs refuse :", derniere)
+        if r.status_code >= 500 or r.status_code in (401, 429):
+            break
+    else:
+        raise RuntimeError(f"ElevenLabs : {derniere}")
     if not r.ok:
-        raise RuntimeError(f"ElevenLabs {r.status_code} : {r.text[:200]}")
+        raise RuntimeError(f"ElevenLabs : {derniere}")
     d = r.json()
     mp3 = os.path.join(dossier, "voix.mp3")
     with open(mp3, "wb") as f:
@@ -422,6 +449,9 @@ def produire(creneau):
 
 
 def produire_video(creneau, e, sujet, script, mp3, debuts, fins, vitesse=1.0):
+    for sc in script["scenes"]:   # même texte que celui envoyé à la voix, pour caler les sous-titres
+        for ph in sc["phrases"]:
+            ph["voix"] = texte_pour_voix(ph["voix"])
     texte = texte_voix(script)
     with tempfile.TemporaryDirectory() as dossier:
         wav = os.path.join(dossier, "voix.wav")

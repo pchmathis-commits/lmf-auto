@@ -1,0 +1,24 @@
+name: Test voix finance
+
+on:
+  workflow_dispatch:
+    inputs:
+      texte:
+        description: "Texte à lire (facultatif)"
+        default: ""
+
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TEXTE: ${{ github.event.inputs.texte }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow numpy num2words imageio-ffmpeg
+      - run: python outils/test_voix.py
