@@ -269,6 +269,7 @@ def texte_pour_voix(texte):
     """Apostrophes droites et espaces propres : évite que « c’est » soit lu « C… est »."""
     t = texte.replace("’", "'").replace("‘", "'").replace("ʼ", "'")
     t = re.sub(r"\s*'\s*", "'", t)
+    t = re.sub(r"\s+([,.…])", r"\1", t)
     return re.sub(r"[ \u00a0\u202f]{2,}", " ", t).strip()
 
 
