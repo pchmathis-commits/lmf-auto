@@ -14,6 +14,7 @@ Règle : on ne passe au palier suivant que quand le précédent est atteint. Un 
 | Prospection grands groupes (20/jour) | lancé 18/12 | 5 vraies discussions, 1er contrat signé |
 | Relances des discussions en cours | 4-5 janvier | 2 appels tenus |
 | Vidéos finance automatiques | 20/12 | 20 vidéos/mois, vues moyennes > 5 000 |
+| Compte YouTube finance (Shorts, mêmes vidéos) | à lancer à l'audit du 26/12 | vidéos postées chaque jour, vues suivies à l'audit |
 | Décryptage face caméra (compte perso) | semaine du 21/12 | 1 vidéo/semaine, puis 2 dès février |
 | Media for equity (startups qui ont levé) | janvier, si ok | 1 accord de principe |
 → Palier atteint : 1er contrat signé + machine sans panne 4 semaines. Objectif : fin janvier.
