@@ -121,6 +121,9 @@ puis Essentiel 990 €/mois (12 posts/mois, envoyés prêts à publier, l'entrep
 ou pour plusieurs comptes, sites ou établissements ; engagement 3 mois minimum ; paiement sur facture ; les réseaux restent au client.
 Site : groupependragon.fr. Démonstration en appel de 15 minutes sur le Média Français."""
 EXPEDITEUR_NOM = "Mathis Pouchol – Le Média Français"
+EXPEDITEUR_NOM_COM = "Mathis Pouchol"           # offre « com IA » : mail d'une personne, pas d'un média
+SIGNATURE_COM = """Mathis Pouchol
+Pendragon · groupependragon.fr"""
 SIGNATURE = """Mathis Pouchol
 Fondateur – Le Média Français
 lemediafrancais.fr · instagram.com/lemediafrancais"""

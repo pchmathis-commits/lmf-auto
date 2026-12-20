@@ -326,13 +326,13 @@ def _ranger_dans_envoyes(msg):
         print(f"Copie dans « Envoyés » impossible : {ex}")
 
 
-def envoyer(dest, objet, corps, piece_jointe=False, en_reponse_a=None, references=None):
+def envoyer(dest, objet, corps, piece_jointe=False, en_reponse_a=None, references=None, expediteur=None):
     def _ligne(x):   # un en-tête ne doit contenir aucun retour à la ligne (objets et References repliés sur plusieurs lignes)
         return " ".join(str(x).split()) if x else x
     objet, dest = _ligne(objet), _ligne(dest)
     en_reponse_a, references = _ligne(en_reponse_a), _ligne(references)
     msg = EmailMessage()
-    msg["From"] = email.utils.formataddr((C.EXPEDITEUR_NOM, C.MAIL_UTILISATEUR))
+    msg["From"] = email.utils.formataddr((expediteur or C.EXPEDITEUR_NOM, C.MAIL_UTILISATEUR))
     msg["To"] = dest
     msg["Subject"] = objet
     msg["Date"] = email.utils.formatdate(localtime=True)
@@ -359,7 +359,7 @@ def envoyer_reponse(c, corps):
     kit = (not c.get("kit_envoye") and "parts de votre société" not in corps   # pas de media kit sur une proposition media for equity
            and c.get("famille") != "com")                                     # ni sur l'offre « com IA »
     mid = envoyer(c["repondre_a"], objet, corps, piece_jointe=kit, en_reponse_a=c.get("reponse_id"),
-                  references=c.get("message_id"))
+                  references=c.get("message_id"), expediteur=_expediteur(c))
     c["kit_envoye"] = bool(c.get("kit_envoye") or kit)
     c.setdefault("echanges", []).append({"le": iso(maintenant()), "sens": "envoyé", "id": mid})
 
@@ -996,7 +996,11 @@ Réponds en JSON : {{"corps": "...", "nom_contact": "Madame/Monsieur Nom ou null
     return m
 
 
-def _avec_signature(corps):
+def _expediteur(c):
+    return C.EXPEDITEUR_NOM_COM if c.get("famille") == "com" else C.EXPEDITEUR_NOM
+
+
+def _avec_signature(corps, famille=None):
     """Coupe une éventuelle signature écrite par Gemini APRÈS « Bien cordialement » (jamais le corps du mail :
     « Je suis Mathis Pouchol… » doit rester !), puis ajoute la vraie signature."""
     corps = corps.strip()
@@ -1006,6 +1010,10 @@ def _avec_signature(corps):
     else:
         corps = re.sub(r"\n+Mathis Pouchol[^\n]*(\n[^\n]*){0,3}\s*\Z", "", corps).rstrip()
         corps = re.sub(r"\n+(très |bien )?cordialement,?\s*\Z", "", corps, flags=re.I).rstrip() + "\n\nBien cordialement,"
+    if famille == "com":   # offre « com IA » : ton direct, signature personnelle Pendragon
+        corps = re.sub(r"\n\nBien cordialement,\Z", "", corps).rstrip()
+        corps = re.sub(r"\n+(bonne journée|belle journée|à bientôt),?\s*\Z", "", corps, flags=re.I).rstrip()
+        return corps + "\n\nBonne journée,\n\n" + C.SIGNATURE_COM
     return corps + "\n\n" + C.SIGNATURE
 
 
@@ -1032,8 +1040,8 @@ L'offre :
 - s'ils proposent un appel, accepte et propose « en début de semaine prochaine, après 18 h » sans date inventée ;
 - s'il manque une information, pose la question au lieu d'inventer ;
 - s'ils refusent, remercie en deux lignes et laisse la porte ouverte ; ne parle JAMAIS de media for equity ni de media kit ;
-- 40 à 140 mots, termine par « Bien cordialement, » puis la signature :
-{C.SIGNATURE}
+- 40 à 140 mots, ton humain et direct (pas de formules de politesse à rallonge), termine par « Bonne journée, » puis la signature :
+{C.SIGNATURE_COM}
 {REGLES_STYLE}
 {('Consigne de Mathis : ' + consigne) if consigne else ''}
 
@@ -1147,7 +1155,7 @@ def generer_du_jour(e, jour=None, apercus=True):
              "contexte_adresse": p.get("source_adresse", ""), "contexte": p.get("contexte", "")[:3000],
              "cree_le": iso(maintenant()), "statut": "planifié", "ecrit_par": "claude",
              "objet": p.get("objet") or "Proposition de collaboration – Le Média Français",
-             "corps": _avec_signature(p["corps"]), "nom_contact": p.get("nom_contact"), "repondre_a": adresse}
+             "corps": _avec_signature(p["corps"], p.get("famille")), "nom_contact": p.get("nom_contact"), "repondre_a": adresse}
         if p.get("relance_jours"):
             c["relance_jours"] = int(p["relance_jours"])
         _planifier(c)
@@ -1251,7 +1259,8 @@ def envoyer_les_mails_dus(e):
             try:
                 # pas de PDF au premier mail (une pièce jointe d'un inconnu fait monter le score de spam) :
                 # le media kit part avec notre première réponse quand ils répondent
-                c["message_id"] = envoyer(c["email"], c["objet"], c["corps"], piece_jointe=False)
+                c["message_id"] = envoyer(c["email"], c["objet"], c["corps"], piece_jointe=False,
+                                          expediteur=_expediteur(c))
                 c["statut"] = "envoyé"
                 c["envoye_le"] = iso(maintenant())
                 c.pop("contexte", None)
@@ -1274,11 +1283,10 @@ def relancer(e):
             continue
         salut = f"Bonjour {c['nom_contact']}," if c.get("nom_contact") else "Bonjour,"
         if c.get("famille") == "com":
-            corps = (f"{salut}\n\nJe me permets de revenir vers vous au sujet de mon message de la semaine dernière : "
-                     "le système d'IA qui publie chaque jour pour Le Média Français, que je propose d'installer pour "
-                     "votre communication.\n\n"
-                     "Auriez-vous 15 minutes pour une démonstration ?\n\n"
-                     f"Bien cordialement,\n\n{C.SIGNATURE}")
+            corps = (f"{salut}\n\nJe remonte mon message de la semaine dernière, au cas où il serait passé sous la pile.\n\n"
+                     "Si ce n'est pas le bon moment, ou pas la bonne personne, dites-le-moi simplement : "
+                     "je ne vous relancerai pas.\n\n"
+                     f"Bonne journée,\n\n{C.SIGNATURE_COM}")
         elif c.get("famille") == "agence":
             corps = (f"{salut}\n\nJe me permets de revenir vers vous au sujet de mon message de la semaine dernière : "
                      "je cherche une agence pour représenter Le Média Français (300 000 abonnés cumulés) "
@@ -1293,7 +1301,8 @@ def relancer(e):
                      f"Bien cordialement,\n\n{C.SIGNATURE}")
         try:
             c["relance_id"] = envoyer(c["email"], "Re: " + c["objet"], corps,
-                                      en_reponse_a=c["message_id"], references=c["message_id"])
+                                      en_reponse_a=c["message_id"], references=c["message_id"],
+                                      expediteur=_expediteur(c))
             c["statut"] = "relancé"
             c["relance_le"] = iso(m)
         except Exception as ex:
