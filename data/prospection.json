@@ -5950,16 +5950,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.lvmh.com/fr/presse/contacts-presse",
-   "contexte": "",
    "cree_le": "2026-12-20T22:04+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de LVMH racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJ'ai 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux maisons françaises et à leurs artisans.\n\nJe raconte l'histoire des grandes marques françaises. Mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post. Je vous propose un partenariat rémunéré, construit sur mesure : une série sur l'histoire et au savoir-faire de vos maisons comme Louis Vuitton, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "press@lvmh.com",
    "prevu_le": "2026-12-21T13:53+01:00",
-   "jeton": "2be6929bde04"
+   "jeton": "2be6929bde04",
+   "message_id": "<179785812631.2180.411474313780164033@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T14:02+01:00"
   },
   {
    "id": "2026-12-21-16-314",
