@@ -5593,9 +5593,8 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.imprimerie-chirat.fr/contact/",
-   "contexte": "",
    "cree_le": "2026-12-20T21:59+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et actif correspond aux entreprises et éditeurs qui cherchent à imprimer leurs ouvrages ou leurs catalogues.\n\nJe vous propose de réaliser des publications et des stories dédiées sur nos trois réseaux, avec un lien pour mesurer les résultats, dans le cadre d'un partenariat rémunéré construit selon vos objectifs. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire de votre imprimerie et votre savoir-faire français.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -5603,7 +5602,9 @@
    "repondre_a": "contact@imp-chirat.fr",
    "prevu_le": "2026-12-21T08:47+01:00",
    "jeton": "cd9191106998",
-   "repare": true
+   "repare": true,
+   "message_id": "<179784012367.2176.10230056303977224432@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T09:02+01:00"
   },
   {
    "id": "2026-12-21-2-796",
@@ -5616,9 +5617,8 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.cristel.com/fr/mentions-legales",
-   "contexte": "",
    "cree_le": "2026-12-20T22:00+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes s'intéresse aux produits durables et de qualité pour leur équipement au quotidien.\n\nJe vous propose une collaboration sous la forme d'un partenariat rémunéré, construit selon vos objectifs. Nous pourrions concevoir des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi présenter l'histoire de votre entreprise et votre savoir-faire fabriquant.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -5626,7 +5626,9 @@
    "repondre_a": "cristel@cristel.com",
    "prevu_le": "2026-12-21T08:51+01:00",
    "jeton": "2fa5f23b7dc3",
-   "repare": true
+   "repare": true,
+   "message_id": "<179784013179.2176.4962290132912414167@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T09:02+01:00"
   },
   {
    "id": "2026-12-21-3-136",
