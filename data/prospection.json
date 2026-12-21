@@ -1166,6 +1166,10 @@
   "1889": {
    "contact": "2026-12-21-10-736",
    "type": "apercu"
+  },
+  "1890": {
+   "contact": "2026-12-18-19-953",
+   "type": "reponse"
   }
  },
  "jours_generes": [
@@ -3988,7 +3992,7 @@
    "email": "contact@daodavy.com",
    "contexte_adresse": "I-APRÈS «LE SITE»): https://daodavy.com/ ÉDITEUR (CI-APRÈS «L’ÉDITEUR»): SARL DELTA DKJ, au capital de 10 000€, dont le siège social est situé : 19, rue Héré 54000 Nancy et représentée par Davy Dao, en qualité de dirigeant, immatriculée au RCS de Nancy n° de téléphone: 03 55 20 75 41, adresse mail: contact@daodavy.com ACCÈS AU SITE L’accès au site et son utilisation sont réservés à un usage strict",
    "cree_le": "2026-12-13T21:18+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Monsieur Dao,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque en consultant la liste des exposants du MIF Expo.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune et actif correspond directement aux acheteurs de vos jeans écoresponsables.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un lien ou un code promo pour mesurer vos retours.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire et le savoir-faire de votre maison.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Dao",
@@ -3996,7 +4000,9 @@
    "repondre_a": "contact@daodavy.com",
    "jeton": "d57d2232a224",
    "message_id": "<179724244261.2525.16087677891113068622@lemediafrancais.fr>",
-   "envoye_le": "2026-12-14T11:00+01:00"
+   "envoye_le": "2026-12-14T11:00+01:00",
+   "relance_id": "<179784735119.2174.12793113590354908468@lemediafrancais.fr>",
+   "relance_le": "2026-12-21T11:02+01:00"
   },
   {
    "id": "2026-12-14-4-711",
@@ -5575,16 +5581,27 @@
    "commune": "Amboise",
    "contexte_adresse": "https://www.vinci-closluce.com/wp-content/uploads/2026/06/cp-exposition-leo-les-coulisses-du-film-d-animation-clos-luce-compressed-1.pdf",
    "cree_le": "2026-12-17T21:56+01:00",
-   "statut": "envoyé",
+   "statut": "répondu",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Germain,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe compte 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux grandes figures de l'histoire, et la dernière demeure de Léonard de Vinci l'attire naturellement.\n\nJe vous propose de venir au Clos Lucé et de réaliser des publications et des stories dédiées à la demeure et au parc, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Germain",
-   "repondre_a": "nina.germain@vinci-closluce.com",
+   "repondre_a": "contact.communication@vinci-closluce.com",
    "prevu_le": "2026-12-18T15:32+01:00",
    "jeton": "797babf6d224",
    "message_id": "<179760612717.2366.3329886495982347835@lemediafrancais.fr>",
-   "envoye_le": "2026-12-18T16:04+01:00"
+   "envoye_le": "2026-12-18T16:04+01:00",
+   "reponse_id": "<PATP264MB749865ADA2374882E0140D12C1592@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>",
+   "objet_reponse": "Proposition de collaboration Clos Lucé ",
+   "derniere_reponse": "Bonjour Mathis,\n\nJe prends le relai sur votre proposition de collaboration au château du Clos Lucé et vous propose un appel téléphonique aujourd'hui dans l'après midi à l'horaire qui vous conviendra le mieux, peut-être 16h ?\nJe serai assez occupée le reste de la semaine, mais si vous n’avez pas d’autres disponibilités en journée, j’essaierai de m’organiser en conséquence.\nPourriez-vous également me transmettre vos coordonnées pour l'appel svp ?\nBelle journée à vous,\n\nAlyssia Joubert\n\nService Communication\n\nChâteau du Clos Lucé - Parc Leonardo da Vinci\n\n2 rue du Clos Lucé\n\n37400 Amboise\n\nTel. +33 (0)2 47 57 55 78\n\nalyssia.joubert@vinci-closluce.com\nwww.vinci-closluce.com<http://www.vinci-closluce.com/>\n\n[facebook-flat-vector-logo-400x400]<https://www.facebook.com/closluce.chateaudu/>[Twitter_Bird]<https://twitter.com/closluce> [ig-logo-email] <https://www.instagram.com/chateauclosluce/?hl=fr> [TA_550x370] <https://www.tripadvisor.fr/Attraction_Review-g187116-d230647-Reviews-Le_Chateau_du_Clos_Luce_Parc_Leonardo_da_Vinci-Amboise_Indre_et_Loire_Centre_Val_d.html>  [cid:image012.png@01D60741.5D35E490]\n\n[cid:acf87b60-e68b-422e-b79e-0fb7b17a5c24]<https://www.vinci-closluce.com/2026/04/15/automates-et-merveilles-mecaniques/>",
+   "echanges": [
+    {
+     "le": "2026-12-21T11:02+01:00",
+     "sens": "reçu",
+     "id": "<PATP264MB749865ADA2374882E0140D12C1592@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>"
+    }
+   ],
+   "brouillon": "Bonjour Madame Joubert,\n\nJe vous remercie pour votre retour. Je serais ravi d'échanger avec vous de vive voix.\n\nÉtant indisponible cet après-midi, je vous propose deux créneaux : en début de semaine prochaine, après 18 h, ou en milieu de semaine prochaine, après 18 h également. Dites-moi ce qui conviendrait le mieux à votre planning.\n\nVous pouvez me joindre au [Votre numéro de téléphone].\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-21-1-750",
@@ -5741,9 +5758,8 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.achalon.com/app/uploads/chalon-sur-saone/2026/06/Magazine-touristique-2026-Web.pdf",
-   "contexte": "",
    "cree_le": "2026-12-20T22:02+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public d'actifs et de jeunes voyageurs correspond directement aux visiteurs que vous cherchez à attirer dans le Grand Chalon.\n\nJe vous propose de venir sur place pour réaliser des publications et des stories dédiées sur nos réseaux afin de faire découvrir votre destination à notre public, dans le cadre d'un partenariat rémunéré construit selon vos objectifs.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -5751,7 +5767,9 @@
    "repondre_a": "officedetourisme@achalon.com",
    "prevu_le": "2026-12-21T10:10+01:00",
    "jeton": "b30ac10c1289",
-   "repare": true
+   "repare": true,
+   "message_id": "<179784732121.2174.756096822605672541@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T11:02+01:00"
   },
   {
    "id": "2026-12-21-8-492",
@@ -5764,9 +5782,8 @@
    "population": 12659,
    "commune": "Bayeux",
    "contexte_adresse": "https://lesmedievales.bayeux.fr/wp-content/uploads/2026/05/WEB-Dossier-de-presse-Medievales-2026-FR.pdf",
-   "contexte": "",
    "cree_le": "2026-12-20T22:02+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et passionné par le patrimoine correspond aux visiteurs de vos événements culturels et historiques.\n\nJe vous propose un partenariat de marque rémunéré, construit selon vos objectifs, avec des publications et des stories dédiées relayées sur nos trois réseaux, intégrant un lien pour mesurer les résultats.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -5774,7 +5791,9 @@
    "repondre_a": "communication@mairie-bayeux.fr",
    "prevu_le": "2026-12-21T10:28+01:00",
    "jeton": "70f6676c0e16",
-   "repare": true
+   "repare": true,
+   "message_id": "<179784732884.2174.8729609810249422514@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T11:02+01:00"
   },
   {
    "id": "2026-12-21-9-555",
@@ -5787,9 +5806,8 @@
    "population": 22678,
    "commune": "Millau",
    "contexte_adresse": "https://www.millau.fr/informations-pratiques/mentions-legales/pdf",
-   "contexte": "",
    "cree_le": "2026-12-20T22:03+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et actif correspond aux visiteurs et nouveaux résidents que vous cherchez à toucher pour votre commune.\n\nJe vous propose de réaliser des publications et des stories dédiées sur nos trois réseaux, avec un lien pour mesurer les résultats, dans le cadre d'un partenariat rémunéré construit selon vos objectifs.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi réaliser un contenu sur l'histoire ou le savoir-faire de votre ville.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -5797,7 +5815,9 @@
    "repondre_a": "communication@millau.fr",
    "prevu_le": "2026-12-21T10:45+01:00",
    "jeton": "fbed7851a638",
-   "repare": true
+   "repare": true,
+   "message_id": "<179784733620.2174.12922094417123366576@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T11:02+01:00"
   },
   {
    "id": "2026-12-21-10-736",
@@ -5810,9 +5830,8 @@
    "population": 17500,
    "commune": "Guérande",
    "contexte_adresse": "https://www.ville-guerande.fr/informations-pratiques/mentions-legales/pdf",
-   "contexte": "",
    "cree_le": "2026-12-20T22:03+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, avec plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et curieux correspond aux visiteurs que vous cherchez à attirer dans votre cité médiévale.\n\nJe vous propose de réaliser des publications et des stories dédiées sur nos trois réseaux, avec un lien pour mesurer les résultats, dans le cadre d'un partenariat rémunéré construit selon vos objectifs. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi produire un contenu sur votre patrimoine fortifié.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -5820,7 +5839,9 @@
    "repondre_a": "communication@ville-guerande.fr",
    "prevu_le": "2026-12-21T10:53+01:00",
    "jeton": "a8a5f50825b7",
-   "repare": true
+   "repare": true,
+   "message_id": "<179784734368.2174.11138468033916938032@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T11:02+01:00"
   },
   {
    "id": "2026-12-21-11-292",
@@ -6324,7 +6345,8 @@
   "<2065396546.293.1797606131203@mib-daemon-engine-bdbdf684-pfn2w>",
   "<be3095c7b9f9482fbcc56a6ee0dfcad3@avignon-tourisme.com>",
   "<010001a28f68d6c0-3f100294-472b-4501-9f0f-6800470761a2-000000@email.amazonses.com>",
-  "<CAJiYG8fuPD1whTyEC1RzX523TnbitrxTrVy5_bkNmWHqc7eC5w@mail.gmail.com>"
+  "<CAJiYG8fuPD1whTyEC1RzX523TnbitrxTrVy5_bkNmWHqc7eC5w@mail.gmail.com>",
+  "<PATP264MB749865ADA2374882E0140D12C1592@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
