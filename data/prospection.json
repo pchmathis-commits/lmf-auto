@@ -6255,16 +6255,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.compagniedesalpes.com/sites/default/files/documents/2025-12/Sport4LuxCP%20V%20def.pdf",
-   "contexte": "",
    "cree_le": "2026-12-20T22:04+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de partenariat – Le Média Français",
    "corps": "Bonjour Madame Picard,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJ'ai 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune voyage en France, ce qui rejoint vos domaines skiables et vos parcs, comme le Parc Astérix ou le Grévin.\n\nJe vous propose un partenariat rémunéré, construit sur mesure : venir sur place et réaliser des publications et des stories dédiées à l'un de vos sites, par exemple un domaine skiable ou un parc, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Picard",
    "repondre_a": "sandra.picard@compagniedesalpes.fr",
    "prevu_le": "2026-12-21T17:05+01:00",
-   "jeton": "819d1675d4aa"
+   "jeton": "819d1675d4aa",
+   "message_id": "<179787252490.2409.9544085032723605822@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T18:02+01:00"
   },
   {
    "id": "2026-12-21-29-553",
@@ -6277,16 +6278,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.groupepvcp.com/app/uploads/2026/01/gouvernance-pvcp-communique-nomination-diane-jaylac-_-comex-fr.pdf",
-   "contexte": "",
    "cree_le": "2026-12-20T22:04+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de partenariat – Le Média Français",
    "corps": "Bonjour Madame Lauthier,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJ'ai 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune voyage en France, ce qui rejoint l'activité de vos marques, de Pierre & Vacances à Center Parcs.\n\nJe vous propose un partenariat rémunéré, construit sur mesure : venir sur place et réaliser des publications et des stories dédiées à l'un de vos sites, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Lauthier",
    "repondre_a": "valerie.lauthier@groupepvcp.com",
    "prevu_le": "2026-12-21T17:30+01:00",
-   "jeton": "6080cfb1c730"
+   "jeton": "6080cfb1c730",
+   "message_id": "<179787253251.2409.4937352270681304811@lemediafrancais.fr>",
+   "envoye_le": "2026-12-21T18:02+01:00"
   }
  ],
  "mails_traites": [
