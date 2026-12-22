@@ -4523,7 +4523,7 @@
    "commune": null,
    "contexte_adresse": "C Bump Polos Femme ML Swing Polos Homme Lordson Polos Homme MC Chukker Polos Homme ML Hook Opération spéciale Notre histoire Broderies Initiales 00 Accueil Mentions légales Mentions légales Mentions légales Crédits URL du site: www.lordson.fr Propriétaire du site: CBN Email du propriétaire du site: contact@lordson.fr Statut du propriétaire du site: SAS au capital de 37 000€ TVA intra: FR20 452 727",
    "cree_le": "2026-12-14T21:47+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre maison parmi les exposants du salon MIF Expo.\n\nNotre communauté réunit 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes, un public attentif à l'élégance et aux belles chemises de confection française.\n\nNous proposons un partenariat de marque comprenant des publications et des stories dédiées sur nos trois réseaux, avec un code promo pour mesurer les retombées. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder votre savoir-faire d'atelier.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4531,7 +4531,9 @@
    "repondre_a": "contact@lordson.fr",
    "jeton": "c59373337e5d",
    "message_id": "<179733971906.2465.4031446707940155737@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T14:02+01:00"
+   "envoye_le": "2026-12-15T14:02+01:00",
+   "relance_id": "<179794453489.2175.4073400910154634143@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T14:02+01:00"
   },
   {
    "id": "2026-12-15-14-751",
@@ -6704,16 +6706,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.valeo.com/en/in-etaples-valeo-combines-long-standing-expertise-with-new-technologies-to-shape-the-future-of-high-voltage-electrification-made-in-france/",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Valeo racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à l'automobile et à l'industrie française.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Valeo, ou un format tourné sur un site industriel, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "press-contact.mailbox@valeo.com",
    "prevu_le": "2026-12-22T13:59+01:00",
-   "jeton": "fd48d4b4b4ad"
+   "jeton": "fd48d4b4b4ad",
+   "message_id": "<179794452685.2175.1340715879483204221@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T14:02+01:00"
   },
   {
    "id": "2026-12-22-16-259",
