@@ -7028,16 +7028,17 @@
    "population": null,
    "commune": "Saint-Aignan",
    "contexte_adresse": "https://s3.eu-west-3.amazonaws.com/presse.zoobeauval.com/2026/01/dp-zpdb-2026-a4-vf-web2-696de9708d17d.pdf",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de partenariat – Le Média Français",
    "corps": "Bonjour Madame Janvier,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public, jeune, cherche des idées de sorties et de week-ends en France.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir sur place et réaliser des publications et des stories dédiées au parc, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Janvier",
    "repondre_a": "audrey.janvier@zoobeauval.com",
    "prevu_le": "2026-12-22T17:11+01:00",
-   "jeton": "9f0c7be82380"
+   "jeton": "9f0c7be82380",
+   "message_id": "<179795892987.2369.2246219609498031879@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T18:02+01:00"
   }
  ],
  "mails_traites": [
