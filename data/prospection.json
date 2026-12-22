@@ -6334,9 +6334,8 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://paccard.com/contact-fonderie-paccard/",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Cette communauté s'intéresse de près au patrimoine et aux métiers traditionnels.\n\nDans le cadre d'un partenariat rémunéré, construit selon vos objectifs, nous pourrions concevoir des publications et des stories dédiées à vos créations campanaires, relayées sur nos trois réseaux avec un lien pour mesurer les résultats. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire de fondeur.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -6344,7 +6343,9 @@
    "repondre_a": "fondeurcampaniste@paccard.fr",
    "prevu_le": "2026-12-22T08:43+01:00",
    "jeton": "14e9311714db",
-   "repare": true
+   "repare": true,
+   "message_id": "<179792652821.2399.7208839074914512973@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T09:02+01:00"
   },
   {
    "id": "2026-12-22-2-825",
@@ -6357,9 +6358,8 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.deconcarneauapontaven.com/contact/",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, un public curieux en recherche d'idées de séjours et d'escapades en France.\n\nJe vous propose d'organiser une visite sur place pour réaliser des publications et des stories dédiées sur nos trois réseaux, dans le cadre d'un partenariat rémunéré, construit selon vos objectifs. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire locale et le patrimoine maritime de votre territoire.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -6367,7 +6367,9 @@
    "repondre_a": "info@destinationccpa.bzh",
    "prevu_le": "2026-12-22T08:54+01:00",
    "jeton": "14105bd7f42d",
-   "repare": true
+   "repare": true,
+   "message_id": "<179792653741.2399.6403705135794676765@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T09:02+01:00"
   },
   {
    "id": "2026-12-22-3-737",
