@@ -3,10 +3,6 @@
  "telegram_chat": 5843826791,
  "telegram_offset": 576319863,
  "telegram_messages": {
-  "532": {
-   "contact": "m68423",
-   "type": "mail"
-  },
   "533": {
    "contact": "m18896",
    "type": "mail"
@@ -1201,6 +1197,10 @@
   },
   "1967": {
    "contact": "2026-12-22-14-262",
+   "type": "reponse"
+  },
+  "1968": {
+   "contact": "2026-12-15-9-161",
    "type": "reponse"
   }
  },
@@ -4429,7 +4429,7 @@
    "commune": "Blois",
    "contexte_adresse": "",
    "cree_le": "2026-12-14T21:37+01:00",
-   "statut": "relancé",
+   "statut": "répondu",
    "objet": "Blois racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, une cible réceptive à vos propositions de séjours et d'activités nature dans le Val de Loire.\n\nJe vous propose une collaboration éditoriale : un reportage sur place ou l'interview d'un responsable, relayés par des publications et stories sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre patrimoine local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4439,7 +4439,18 @@
    "message_id": "<179733251874.2528.156764936548044204@lemediafrancais.fr>",
    "envoye_le": "2026-12-15T12:02+01:00",
    "relance_id": "<179793736187.2394.1589222470920047871@lemediafrancais.fr>",
-   "relance_le": "2026-12-22T12:02+01:00"
+   "relance_le": "2026-12-22T12:02+01:00",
+   "reponse_id": "<PAZP264MB385030C7A948825FA30ADFA8B358A@PAZP264MB3850.FRAP264.PROD.OUTLOOK.COM>",
+   "objet_reponse": "RE: Blois racontée à 300 000 passionnés – Le Média Français",
+   "derniere_reponse": "Bonjour,\nje n'ai pas reçu votre premier message, pourriez-vous me renvoyer ? Merci.\n\nCordialement.\n\n[cid:7749fe25-a319-4bfd-a339-abecd77ab541]\n    [cid:b743cb2b-2c55-460a-8a70-6484d31a7873] <https://www.facebook.com/OTBloisChambord>  [cid:b13c3c31-b7fa-44cf-9ef7-d6e02875b071] <https://www.instagram.com/bloischambord/>  [cid:59a38e44-3890-4d44-add7-c5dbea10f0d4] <https://twitter.com/bloischambord>\n\nAnabelle PAILLISSON\nRESPONSABLE COMMUNICATION\n\nOFFICE DE TOURISME\nBLOIS CHAMBORD - VAL DE LOIRE\n5 rue de la voûte - 41000 Blois\nTél. : 02 54 90 41 46\ncom@bloischambord.com<mailto:com@bloischambord.com>\nwww.bloischambord.com<https://www.bloischambord.com>\n\n[cid:fc389709-ac69-430b-a4b4-5aa36fc7d133]<https://www.bloischambord.com/lactu/carnet-dambiances/les-fabuleux-week-ends-de-blois-chambord/>\n________________________________",
+   "echanges": [
+    {
+     "le": "2026-12-22T15:04+01:00",
+     "sens": "reçu",
+     "id": "<PAZP264MB385030C7A948825FA30ADFA8B358A@PAZP264MB3850.FRAP264.PROD.OUTLOOK.COM>"
+    }
+   ],
+   "brouillon": "Bonjour Anabelle,\n\nMerci pour votre retour. Je vous renvoie ci-dessous mon message initial et vous joins notre media kit.\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média axé sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, ainsi que 82 000 sur TikTok et Threads. Plus de 70 % de notre audience a entre 18 et 34 ans.\n\nJe vous propose une collaboration éditoriale pour valoriser le patrimoine de Blois et du Val de Loire. Seriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-15-10-642",
@@ -4547,7 +4558,7 @@
    "commune": null,
    "contexte_adresse": " artisanal à Nevers pièces uniques et très petites séries Collection d'étoles découvrir Collection de linges de vaisselle découvrir Inspirations Voir plus Les fils tissés et leur entretien Conditions générales de vente Politique de confidentialité Mentions légales Article de Presse Contact E-mail : contact@maitisse.fr Tél : (+ 33) 07 68 10 67 17 Laurence Tavernier Abonnez-vous à la lettre mensuell",
    "cree_le": "2026-12-14T21:48+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Tavernier,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai repéré votre atelier dans la liste des exposants du MIF Expo 2026.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public recherche des créations artisanales françaises durables, comme vos pièces tissées à la main.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble autour de vos créations. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Tavernier",
@@ -4555,7 +4566,9 @@
    "repondre_a": "contact@maitisse.fr",
    "jeton": "ee05017805e9",
    "message_id": "<179734331984.2155.7394939176403493385@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T15:02+01:00"
+   "envoye_le": "2026-12-15T15:02+01:00",
+   "relance_id": "<179794816694.2404.842657699510807674@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-15-15-765",
@@ -4569,7 +4582,7 @@
    "commune": null,
    "contexte_adresse": " Linkedin-in La maison Notre histoire Nos engagements Fabrication française Visiter l'atelier Nous recrutons Aide Livraison et retours Questions fréquentes Mon compte Nous contacter Pour les pros La boutique 20 rue Sainte-Ursule 31000 Toulouse Du mardi au samedi 11h – 13h · 14h – 19h Infos boutique contact@maison-carrillo.com © Maison Carrillo · Vêtements fabriqués en France Mentions légales CGV C",
    "cree_le": "2026-12-14T21:48+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai repéré votre marque parmi les exposants du salon MIF Expo. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes sensibles à la fabrication française et aux vêtements durables.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les retombées de votre vestiaire masculin ou féminin. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi présenter le savoir-faire de votre atelier toulousain.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4577,7 +4590,9 @@
    "repondre_a": "contact@maison-carrillo.com",
    "jeton": "eb9329e945e8",
    "message_id": "<179734332757.2155.280220695005226002@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T15:02+01:00"
+   "envoye_le": "2026-12-15T15:02+01:00",
+   "relance_id": "<179794817557.2404.15942152123246968233@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-15-16-833",
@@ -4591,7 +4606,7 @@
    "commune": null,
    "contexte_adresse": "dans le monde entier. Découvrir Livraison rapide Livraison en France métropolitaine et DOM Paiement sécurisé Achetez en toute sécurité par carte bancaire, paypal ou virement Service client N'hésitez pas à nous contacter si vous avez la moindre question Contact 47 Grande Rue 42470 - Fourneaux FRANCE contact@maisonlucmarie.fr Informations Informations A propos Contact Livraison Mentions légales Cond",
    "cree_le": "2026-12-14T21:50+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous avons découvert votre marque parmi la liste des exposants du MIF Expo 2026.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et engagé recherche des produits fabriqués en France comme vos écharpes et carré de soie.\n\nJe vous propose un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter l'histoire de votre maison et votre savoir-faire textile.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4599,7 +4614,9 @@
    "repondre_a": "contact@maisonlucmarie.fr",
    "jeton": "8ac54f8123c2",
    "message_id": "<179734334995.2155.13174498191009980495@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T15:02+01:00"
+   "envoye_le": "2026-12-15T15:02+01:00",
+   "relance_id": "<179794820694.2404.13906493865287893347@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-15-17-518",
@@ -4613,7 +4630,7 @@
    "commune": null,
    "contexte_adresse": "s s’inspirent de son enfance et de ses balades, de la culture et des traditions françaises. Ainsi, de la ville à la campagne, elle cueille le temps qui passe, glane les souvenirs , collectionne les instants de la vie quotidienne . La créatrice Made In France En savoir plus Les Nouvelles Coordonnées contact@maronbouillie.com Où trouvez les produits : Mon compte Mon compte Historique des commandes A",
    "cree_le": "2026-12-14T21:51+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. J'ai découvert votre marque parmi les exposants du MIF Expo.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse de près à la culture française et aux objets du quotidien fabriqués en France.\n\nNous proposons un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien ou un code promo pour mesurer les résultats, sur un format défini ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi présenter votre savoir-faire artisanal.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4621,7 +4638,9 @@
    "repondre_a": "contact@maronbouillie.com",
    "jeton": "96004d424390",
    "message_id": "<179734335743.2155.12486975833468377831@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T15:02+01:00"
+   "envoye_le": "2026-12-15T15:02+01:00",
+   "relance_id": "<179794823827.2404.2719810792642713004@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-15-18-759",
@@ -6729,16 +6748,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://cdn-group.bnpparibas.com/uploads/file/20260526_CP_BNP Paribas x Mistral AI.pdf",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de BNP Paribas racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Salinas,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public entre dans la vie active et choisit aujourd'hui sa banque.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire de BNP Paribas, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Salinas",
    "repondre_a": "indira.salinas@bnpparibas.com",
    "prevu_le": "2026-12-22T14:10+01:00",
-   "jeton": "28900d20c7c3"
+   "jeton": "28900d20c7c3",
+   "message_id": "<179794813199.2404.11827415896664706478@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-22-17-179",
@@ -6751,16 +6771,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.lapostegroupe.com/assets/media/le-groupe-laposte/1pJmraAAgQrdae0v_CP_Reussir_ensemble_Ambitions_2031_010726_groupe_la_poste.pdf",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de La Poste racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public utilise vos services sans toujours connaître votre histoire.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de La Poste, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "service.presse@laposte.fr",
    "prevu_le": "2026-12-22T14:28+01:00",
-   "jeton": "b0f3d849cba1"
+   "jeton": "b0f3d849cba1",
+   "message_id": "<179794814090.2404.17654599100689971685@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-22-18-936",
@@ -6773,16 +6794,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.nexans.com/app/uploads/2026/05/2026-05-18-cp-nexans-celebre-la-remise-officielle-du-navire-cablier-clv-nexans-electra.pdf",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Nexans racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Daban,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à l'industrie française.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Nexans, ou un format lié au navire câblier Nexans Electra, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Daban",
    "repondre_a": "olivier.daban@nexans.com",
    "prevu_le": "2026-12-22T14:42+01:00",
-   "jeton": "21e36240b49c"
+   "jeton": "21e36240b49c",
+   "message_id": "<179794814958.2404.15352901464338516996@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-22-19-116",
@@ -6795,16 +6817,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2026/03/CP_Dassault-Aviation_Falcon-10X-Roll-Out_final.pdf",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Dassault Aviation racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Fort,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour l'aviation.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Dassault Aviation, ou un format lié au nouveau Falcon, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Fort",
    "repondre_a": "stephane.fort@dassault-aviation.com",
    "prevu_le": "2026-12-22T14:58+01:00",
-   "jeton": "39bd7fb2a51e"
+   "jeton": "39bd7fb2a51e",
+   "message_id": "<179794815845.2404.1007803766610627773@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T15:02+01:00"
   },
   {
    "id": "2026-12-22-20-570",
@@ -7098,7 +7121,10 @@
   "<4jtrJg3vjMz425P@mo540.mail-out.ovh.net>",
   "<1433678578.232.1797937365315@mib-daemon-engine-65996bc664-j59bd>",
   "<OF09DAF21F.4E3BBBFB-ONC1258ED5.003CFA08-C1258ED5.003CFA07@pontdugard.fr>",
-  "<AM0PR02MB1914339A74B7ED30230B2115B3AC58A@AM0PR02MB191433.eurprd02.prod.outlook.com>"
+  "<AM0PR02MB1914339A74B7ED30230B2115B3AC58A@AM0PR02MB191433.eurprd02.prod.outlook.com>",
+  "<PAZP264MB385030C7A948825FA30ADFA8B358A@PAZP264MB3850.FRAP264.PROD.OUTLOOK.COM>",
+  "<c721f52a1f6a455fa9f6b76f4fe5d7d1@PASP264MB4978.FRAP264.PROD.OUTLOOK.COM>",
+  "<022df9e1dc11492c8437c3daf2a0f3c4@datex534.dassault-avion.fr>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
