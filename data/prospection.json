@@ -4429,7 +4429,7 @@
    "commune": "Blois",
    "contexte_adresse": "",
    "cree_le": "2026-12-14T21:37+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Blois racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, une cible réceptive à vos propositions de séjours et d'activités nature dans le Val de Loire.\n\nJe vous propose une collaboration éditoriale : un reportage sur place ou l'interview d'un responsable, relayés par des publications et stories sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre patrimoine local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4437,7 +4437,9 @@
    "repondre_a": "com@bloischambord.com",
    "jeton": "4eaedb1602bf",
    "message_id": "<179733251874.2528.156764936548044204@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T12:02+01:00"
+   "envoye_le": "2026-12-15T12:02+01:00",
+   "relance_id": "<179793736187.2394.1589222470920047871@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T12:02+01:00"
   },
   {
    "id": "2026-12-15-10-642",
@@ -4451,7 +4453,7 @@
    "commune": "Vers-Pont-du-Gard",
    "contexte_adresse": " 66 37 50 99 Fax : 04 66 37 50 51 N°SIRET : 448 279 844 00014 Responsable de la publication : M. Sébastien ARNAUX, Directeur Général. Le responsable de la publication est responsable du traitement au sens de la loi informatique et libertés. Adresse du webmaster et du responsable de la publication : contact@pontdugard.fr Cette adresse est l'adresse à utiliser pour l'exercice du droit de réponse con",
    "cree_le": "2026-12-14T21:42+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Sauvons nos communes – Le Média Français × Vers-Pont-du-Gard",
    "corps": "Bonjour Monsieur Arnaux,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce lectorat jeune et curieux correspond aux visiteurs que vous accueillez pour vos activités culturelles et vos visites en plein air.\n\nDans le cadre de notre programme « Sauvons nos communes », nous venons sur place raconter le patrimoine d'un lieu à notre communauté, en publications et en stories. Nous pourrions construire ensemble ce projet autour du site du Pont du Gard. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Arnaux",
@@ -4459,7 +4461,9 @@
    "repondre_a": "contact@pontdugard.fr",
    "jeton": "7ca64b428988",
    "message_id": "<179733252724.2528.16645678095499774@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T12:02+01:00"
+   "envoye_le": "2026-12-15T12:02+01:00",
+   "relance_id": "<179793736972.2394.8243280298531192650@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T12:02+01:00"
   },
   {
    "id": "2026-12-15-11-230",
@@ -6595,16 +6599,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.airliquide.com/group/press-releases-news/2026-06-11/air-liquide-and-arianegroup-renew-strategic-industrial-partnership-two-major-ariane-6-contracts",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Air Liquide racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à l'industrie et à l'innovation françaises.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire d'Air Liquide, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "media@airliquide.com",
    "prevu_le": "2026-12-22T11:10+01:00",
-   "jeton": "07efd95292ad"
+   "jeton": "07efd95292ad",
+   "message_id": "<179793732970.2394.6483761038327934595@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T12:02+01:00"
   },
   {
    "id": "2026-12-22-12-550",
@@ -6617,16 +6622,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.engie.com/espace-journalistes",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de ENGIE racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public suit de près les questions d'énergie.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire d'ENGIE, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "engiepress@engie.com",
    "prevu_le": "2026-12-22T11:24+01:00",
-   "jeton": "46cdf8b37d49"
+   "jeton": "46cdf8b37d49",
+   "message_id": "<179793733802.2394.14603124993494666147@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T12:02+01:00"
   },
   {
    "id": "2026-12-22-13-542",
@@ -6639,16 +6645,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.bouygues.com/app/uploads/2026/06/CP_BouyguesForResilience_FR.pdf",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Bouygues racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux grands chantiers français.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Bouygues, ou un format lié à un grand chantier, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "presse@bouygues.com",
    "prevu_le": "2026-12-22T11:43+01:00",
-   "jeton": "8fdb07cbd58b"
+   "jeton": "8fdb07cbd58b",
+   "message_id": "<179793734601.2394.16585744667564867006@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T12:02+01:00"
   },
   {
    "id": "2026-12-22-14-262",
@@ -6661,16 +6668,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.groupe-bel.com/wp-content/uploads/2026/07/2026.07.30-CP-H1-2026.pdf",
-   "contexte": "",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Bel racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Rigaud,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public connaît vos marques depuis l'enfance.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Bel et de ses marques, ou un format lié à un lancement, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Rigaud",
    "repondre_a": "melanie.rigaud@groupe-bel.com",
    "prevu_le": "2026-12-22T11:58+01:00",
-   "jeton": "e929e2160f9b"
+   "jeton": "e929e2160f9b",
+   "message_id": "<179793735393.2394.15692112384697793852@lemediafrancais.fr>",
+   "envoye_le": "2026-12-22T12:02+01:00"
   },
   {
    "id": "2026-12-22-15-628",
