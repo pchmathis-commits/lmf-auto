@@ -2,12 +2,6 @@
  "file_serie": [
   {
    "serie": "RACHATS D'ENTREPRISE",
-   "sujet": "LBO",
-   "detail": "Leveraged Buy Out : racheter une entreprise avec de la dette remboursée par l'entreprise elle-même",
-   "gauche": "RACHATS D'ENTREPRISE"
-  },
-  {
-   "serie": "RACHATS D'ENTREPRISE",
    "sujet": "MBO",
    "detail": "Management Buy Out : les managers rachètent la société qu'ils dirigent",
    "gauche": "RACHATS D'ENTREPRISE"
@@ -26,7 +20,7 @@
   }
  ],
  "episode_MONTAGES FISCAUX": 6,
- "episode_RACHATS D'ENTREPRISE": 2,
+ "episode_RACHATS D'ENTREPRISE": 3,
  "publies": [
   "Holding",
   "SCI",
@@ -44,8 +38,9 @@
   "GameStop : Le Short Squeeze",
   "La Vente à Découvert",
   "Toucher le pactole sans vendre sa boîte",
-  "Le jour où le pétrole valait moins que zéro"
+  "Le jour où le pétrole valait moins que zéro",
+  "Racheter une boîte avec zéro euro"
  ],
  "derniers": [],
- "mots_par_s": 2.889
+ "mots_par_s": 3.172
 }
