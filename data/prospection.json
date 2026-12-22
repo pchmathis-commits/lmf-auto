@@ -3,118 +3,6 @@
  "telegram_chat": 5843826791,
  "telegram_offset": 576319863,
  "telegram_messages": {
-  "622": {
-   "contact": "2026-11-20-1-336",
-   "type": "apercu"
-  },
-  "623": {
-   "contact": "2026-11-20-2-213",
-   "type": "apercu"
-  },
-  "624": {
-   "contact": "2026-11-20-3-727",
-   "type": "apercu"
-  },
-  "625": {
-   "contact": "2026-11-20-4-304",
-   "type": "apercu"
-  },
-  "626": {
-   "contact": "2026-11-20-5-884",
-   "type": "apercu"
-  },
-  "628": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "633": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "635": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "637": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "639": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "641": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "646": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "648": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "649": {
-   "contact": "m37446",
-   "type": "mail"
-  },
-  "652": {
-   "contact": "m37446",
-   "type": "mail"
-  },
-  "653": {
-   "contact": "2026-11-10-1-674",
-   "type": "reponse"
-  },
-  "793": {
-   "contact": "2026-11-23-1-872",
-   "type": "apercu"
-  },
-  "794": {
-   "contact": "2026-11-23-2-729",
-   "type": "apercu"
-  },
-  "795": {
-   "contact": "2026-11-23-3-908",
-   "type": "apercu"
-  },
-  "796": {
-   "contact": "2026-11-23-4-370",
-   "type": "apercu"
-  },
-  "797": {
-   "contact": "2026-11-23-5-603",
-   "type": "apercu"
-  },
-  "799": {
-   "contact": "2026-11-23-1-872",
-   "type": "reponse"
-  },
-  "800": {
-   "contact": "m46359",
-   "type": "mail"
-  },
-  "802": {
-   "contact": "m46359",
-   "type": "mail"
-  },
-  "854": {
-   "contact": "2026-11-24-1-769",
-   "type": "apercu"
-  },
-  "855": {
-   "contact": "2026-11-24-2-740",
-   "type": "apercu"
-  },
-  "856": {
-   "contact": "2026-11-24-3-668",
-   "type": "apercu"
-  },
-  "857": {
-   "contact": "2026-11-24-4-109",
-   "type": "apercu"
-  },
   "858": {
    "contact": "2026-11-24-5-902",
    "type": "apercu"
@@ -1202,6 +1090,118 @@
   "1977": {
    "contact": "m92197",
    "type": "mail"
+  },
+  "2004": {
+   "contact": "2026-12-23-1-909",
+   "type": "apercu"
+  },
+  "2005": {
+   "contact": "2026-12-23-2-665",
+   "type": "apercu"
+  },
+  "2006": {
+   "contact": "2026-12-23-3-777",
+   "type": "apercu"
+  },
+  "2007": {
+   "contact": "2026-12-23-4-396",
+   "type": "apercu"
+  },
+  "2008": {
+   "contact": "2026-12-23-5-372",
+   "type": "apercu"
+  },
+  "2009": {
+   "contact": "2026-12-23-6-913",
+   "type": "apercu"
+  },
+  "2010": {
+   "contact": "2026-12-23-7-824",
+   "type": "apercu"
+  },
+  "2011": {
+   "contact": "2026-12-23-8-689",
+   "type": "apercu"
+  },
+  "2012": {
+   "contact": "2026-12-23-9-119",
+   "type": "apercu"
+  },
+  "2013": {
+   "contact": "2026-12-23-10-819",
+   "type": "apercu"
+  },
+  "2014": {
+   "contact": "2026-12-23-11-616",
+   "type": "apercu"
+  },
+  "2015": {
+   "contact": "2026-12-23-12-431",
+   "type": "apercu"
+  },
+  "2016": {
+   "contact": "2026-12-23-13-128",
+   "type": "apercu"
+  },
+  "2017": {
+   "contact": "2026-12-23-14-234",
+   "type": "apercu"
+  },
+  "2018": {
+   "contact": "2026-12-23-15-207",
+   "type": "apercu"
+  },
+  "2019": {
+   "contact": "2026-12-23-16-792",
+   "type": "apercu"
+  },
+  "2020": {
+   "contact": "2026-12-23-17-552",
+   "type": "apercu"
+  },
+  "2021": {
+   "contact": "2026-12-23-18-698",
+   "type": "apercu"
+  },
+  "2022": {
+   "contact": "2026-12-23-19-301",
+   "type": "apercu"
+  },
+  "2023": {
+   "contact": "2026-12-23-20-106",
+   "type": "apercu"
+  },
+  "2024": {
+   "contact": "2026-12-23-21-662",
+   "type": "apercu"
+  },
+  "2025": {
+   "contact": "2026-12-23-22-363",
+   "type": "apercu"
+  },
+  "2026": {
+   "contact": "2026-12-23-23-886",
+   "type": "apercu"
+  },
+  "2027": {
+   "contact": "2026-12-23-24-770",
+   "type": "apercu"
+  },
+  "2028": {
+   "contact": "2026-12-23-25-242",
+   "type": "apercu"
+  },
+  "2029": {
+   "contact": "2026-12-23-26-234",
+   "type": "apercu"
+  },
+  "2030": {
+   "contact": "2026-12-23-27-760",
+   "type": "apercu"
+  },
+  "2031": {
+   "contact": "2026-12-23-28-615",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -1236,7 +1236,8 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "contacts": [
   {
@@ -7039,6 +7040,622 @@
    "jeton": "9f0c7be82380",
    "message_id": "<179795892987.2369.2246219609498031879@lemediafrancais.fr>",
    "envoye_le": "2026-12-22T18:02+01:00"
+  },
+  {
+   "id": "2026-12-23-1-909",
+   "organisation": "Office de Tourisme Menton, Riviera & Merveilles",
+   "type": "office de tourisme",
+   "site": "https://www.menton-riviera-merveilles.fr",
+   "idee": "",
+   "famille": "com",
+   "email": "j.martin@menton-riviera-merveilles.fr",
+   "population": null,
+   "commune": "Menton",
+   "contexte_adresse": "https://www.menton-riviera-merveilles.fr/espace-presse/",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:38+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "La Fête du Citron sur Instagram",
+   "corps": "Bonjour Joëlle,\n\nJ'ai vu que la 93e Fête du Citron se prépare sur le thème « Douce France », du 13 au 28 février.\n\nDes mois de travail pour monter les motifs d'agrumes et les corsos, et un rendez-vous que beaucoup attendent toute l'année. Le raconter au fil des semaines, en plus de tout organiser, n'a rien d'évident.\n\nJe prépare des posts Instagram et Facebook à partir de vos actualités, dans votre charte : vous validez, et vos comptes restent les vôtres. C'est ce qui fait tourner mon propre média.\n\nAccepteriez-vous un appel de 15 minutes pour voir à quoi ressembleraient quelques semaines de posts avant la fête ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": "Joëlle Martin",
+   "repondre_a": "j.martin@menton-riviera-merveilles.fr",
+   "prevu_le": "2026-12-23T08:36+01:00",
+   "jeton": "0350bbfb4643"
+  },
+  {
+   "id": "2026-12-23-2-665",
+   "organisation": "Office de Tourisme et des Congrès de Dunkerque",
+   "type": "office de tourisme",
+   "site": "https://www.dunkerque-tourisme.fr",
+   "idee": "",
+   "famille": "com",
+   "email": "emilie.douhi@dunkerque-tourisme.fr",
+   "population": null,
+   "commune": "Dunkerque",
+   "contexte_adresse": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2026/02/DP_Dunkerque_Paysage_VF_2026.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:38+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Le carnaval, bande après bande",
+   "corps": "Bonjour Emilie,\n\nJ'ai vu que la saison du carnaval reprend le 2 janvier avec la bande de Steene, jusqu'aux Trois Joyeuses début février.\n\nDes semaines de bandes, de chapelles et le jet de harengs : un patrimoine vivant que les Dunkerquois retrouvent chaque année, et que bien des visiteurs ne connaissent pas encore. Le suivre sortie après sortie demande pourtant du temps.\n\nJe peux préparer vos publications Instagram et Facebook à partir de votre agenda, dans vos couleurs. Vous validez, et les comptes restent entre vos mains ; mon propre média fonctionne ainsi.\n\nSeriez-vous d'accord pour un échange de 15 minutes afin de voir une semaine de posts ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": "Emilie Douhi",
+   "repondre_a": "emilie.douhi@dunkerque-tourisme.fr",
+   "prevu_le": "2026-12-23T08:59+01:00",
+   "jeton": "de8a45eae0f7"
+  },
+  {
+   "id": "2026-12-23-3-777",
+   "organisation": "Office de Tourisme Epernay en Champagne",
+   "type": "office de tourisme",
+   "site": "https://www.epernay-tourisme.com",
+   "idee": "",
+   "famille": "com",
+   "email": "laurence@ot-epernay.fr",
+   "population": null,
+   "commune": "Épernay",
+   "contexte_adresse": "https://www.epernay-tourisme.com/assets/uploads/2026/05/communique-2026-en-francais.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:38+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Votre Saint-Vincent en images",
+   "corps": "Bonjour Laurence,\n\nJ'ai vu que le grand défilé de l'Archiconfrérie Saint-Vincent traversera Épernay le samedi 16 janvier.\n\nUne fête de tradition en plein hiver : c'est le genre de moment qui donne envie de découvrir la Champagne en dehors de l'été. Encore faut-il trouver le temps de le raconter.\n\nJe rédige vos posts Instagram et Facebook à partir de vos actualités, dans votre charte : chaque post passe par vous, et vos comptes ne changent pas de mains. C'est la méthode de mon propre média.\n\nÇa vous dirait que je vous montre en 15 minutes ce que ça donnerait pour l'office ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": "Laurence Prévot",
+   "repondre_a": "laurence@ot-epernay.fr",
+   "prevu_le": "2026-12-23T09:06+01:00",
+   "jeton": "9b601edb150f"
+  },
+  {
+   "id": "2026-12-23-4-396",
+   "organisation": "Ville d'Épône",
+   "type": "commune",
+   "site": "https://epone.fr/",
+   "idee": "",
+   "famille": "com",
+   "email": "communication@epone.fr",
+   "population": 7031,
+   "commune": "Épône",
+   "contexte_adresse": "https://epone.fr/print/pdf/node/6",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:38+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Les vœux d'Épône",
+   "corps": "Bonjour Caroline,\n\nJ'ai vu que la cérémonie des vœux 2027 aura lieu le 3 janvier, salle du Bout du Monde.\n\nDerrière ce rendez-vous, il y a une année de projets, d'associations et d'habitants qui méritent qu'on en parle bien au-delà d'une après-midi. Mais entre l'agenda, les supports et les urgences, les réseaux passent souvent en dernier.\n\nJe prépare les posts Instagram et Facebook à partir des actualités de la ville, dans sa charte : vous validez, et les comptes restent ceux de la mairie. C'est ce qui fait tourner mon propre média.\n\nAuriez-vous 15 minutes en janvier pour que je vous montre une semaine de posts pour Épône ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": "Caroline Soumat",
+   "repondre_a": "communication@epone.fr",
+   "prevu_le": "2026-12-23T09:32+01:00",
+   "jeton": "85e7d5c47dcf"
+  },
+  {
+   "id": "2026-12-23-5-372",
+   "organisation": "Ville d'Uzès",
+   "type": "commune",
+   "site": "https://www.uzes.fr/",
+   "idee": "",
+   "famille": "com",
+   "email": "communication@uzes.fr",
+   "population": 8500,
+   "commune": "Uzès",
+   "contexte_adresse": "https://www.uzes.fr/demarches-administratives/diffusion-via-les-panneaux-lumineux/",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:38+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Le week-end Truffe à Uzès",
+   "corps": "Bonjour,\n\nJ'ai vu que le salon Malraux accueillera le 17 janvier les dégustations commentées du week-end Truffe, avec les producteurs du Duché d'Uzès.\n\nC'est tout le savoir-faire du territoire mis à l'honneur, et une fierté partagée par la ville. Un rendez-vous comme celui-là mérite d'être annoncé bien en amont, puis raconté une fois passé.\n\nJ'écris des posts Instagram et Facebook à partir des actualités de la commune, dans ses couleurs ; le service communication valide, et les comptes restent ceux de la Ville. Mon propre média tourne exactement comme ça.\n\nPourrions-nous en parler 15 minutes, pour que je vous montre une semaine de posts pour Uzès ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": null,
+   "repondre_a": "communication@uzes.fr",
+   "prevu_le": "2026-12-23T09:44+01:00",
+   "jeton": "0805960314c9"
+  },
+  {
+   "id": "2026-12-23-6-913",
+   "organisation": "Ville de Belley",
+   "type": "commune",
+   "site": "https://www.belley.fr/",
+   "idee": "",
+   "famille": "com",
+   "email": "com@belley.fr",
+   "population": 9388,
+   "commune": "Belley",
+   "contexte_adresse": "https://www.belley.fr/vie-municipale/services-municipaux/",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:38+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Une question sur vos réseaux",
+   "corps": "Bonjour,\n\nJ'ai vu que la cérémonie des vœux du maire se tiendra le 14 janvier à L'Intégral.\n\nC'est le moment où une ville fait le point sur son année, et le travail des services comme la vie des associations méritent d'être vus. Les raconter toute l'année, en plus du reste, prend du temps.\n\nJe m'occupe de préparer des posts Instagram et Facebook à partir des actualités de Belley, dans votre charte. Rien ne part sans votre accord, et vos comptes restent les vôtres ; mon propre média tourne ainsi.\n\nAccepteriez-vous un appel de 15 minutes pour voir à quoi ressemblerait une semaine de posts ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": null,
+   "repondre_a": "com@belley.fr",
+   "prevu_le": "2026-12-23T10:02+01:00",
+   "jeton": "53a91ddf1bbe"
+  },
+  {
+   "id": "2026-12-23-7-824",
+   "organisation": "École Matile",
+   "type": "PME école privée",
+   "site": "https://www.ecole-matile.com/",
+   "idee": "",
+   "famille": "com",
+   "email": "secretariat@ecole-matile.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.ecole-matile.com/mentions-legales/",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:38+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Vos portes ouvertes du 9 janvier",
+   "corps": "Bonjour,\n\nJ'ai vu que vos premières portes ouvertes de 2027 ont lieu le samedi 9 janvier, à La Rochelle et à Jaunay-Marigny.\n\nPour beaucoup de jeunes, c'est là que se décide un métier. Et vos apprenantes montrent déjà ce dont elles sont capables, comme avec leur journée de soins de décembre pour aller au Congrès de l'Esthétique.\n\nJe prépare vos posts Instagram et Facebook à partir de la vie de l'école, dans votre charte : vous validez, et vos comptes restent à vous. C'est ce qui fait tourner mon propre média.\n\nÇa vous dirait que je vous montre en 15 minutes une semaine de posts pour l'école ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": null,
+   "repondre_a": "secretariat@ecole-matile.com",
+   "prevu_le": "2026-12-23T10:10+01:00",
+   "jeton": "d89927cc2d9e"
+  },
+  {
+   "id": "2026-12-23-8-689",
+   "organisation": "JMRP Industries",
+   "type": "PME industrie",
+   "site": "https://www.jmrp.fr/",
+   "idee": "",
+   "famille": "com",
+   "email": "contact@jmrp.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.jmrp.fr/mentions",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Votre certification ISO 9001",
+   "corps": "Bonjour Guillaume,\n\nJ'ai lu que JMRP Industries vient de renouveler sa certification ISO 9001, en saluant l'engagement de ses salariés.\n\nUsinage de grandes pièces, chaudronnerie, machines spéciales : c'est un savoir-faire normand qu'on voit trop rarement, alors qu'il parlerait autant aux clients qu'aux futures recrues. Le montrer régulièrement passe pourtant après la production, et c'est bien normal.\n\nJe transforme vos actualités en posts Instagram et Facebook, dans votre charte. Vous gardez la validation et la propriété de vos comptes. C'est le système qui fait tourner mon propre média.\n\nAccepteriez-vous un appel de 15 minutes pour voir ce que donnerait une semaine de posts pour JMRP ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": "Guillaume Lentier",
+   "repondre_a": "contact@jmrp.fr",
+   "prevu_le": "2026-12-23T10:22+01:00",
+   "jeton": "9b7aeb162353"
+  },
+  {
+   "id": "2026-12-23-9-119",
+   "organisation": "FP Géomètre Expert",
+   "type": "PME cabinet de géomètres-experts",
+   "site": "https://fp-geometre-expert.fr/",
+   "idee": "",
+   "famille": "com",
+   "email": "contact@fp-geometre-expert.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://fp-geometre-expert.fr/",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Le cabinet de Vitry-le-François",
+   "corps": "Bonjour Ambroise,\n\nJ'ai vu que FP Géomètre Expert a repris en septembre le cabinet de Vitry-le-François et ses sept collaborateurs.\n\nUne équipe qui s'agrandit, et un métier de terrain que les habitants de l'Aube et de la Marne croisent sans le connaître. Il y a de quoi raconter, mais entre les bornages et les dossiers, ce n'est jamais la priorité.\n\nJe prépare vos publications Instagram et Facebook à partir de vos actualités, dans votre charte : vous validez, et vos comptes restent les vôtres. Mon propre média fonctionne ainsi.\n\nAuriez-vous 15 minutes pour que je vous montre une semaine de posts pour le cabinet ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": "Ambroise Piechowski",
+   "repondre_a": "contact@fp-geometre-expert.fr",
+   "prevu_le": "2026-12-23T10:40+01:00",
+   "jeton": "ce43b111e624"
+  },
+  {
+   "id": "2026-12-23-10-819",
+   "organisation": "BLP & associés Architectes",
+   "type": "PME cabinet d'architecture",
+   "site": "https://www.blp.archi/",
+   "idee": "",
+   "famille": "com",
+   "email": "architectes@blp.archi",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.blp.archi/agence",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Le centre bus de Baud-Chardonnet",
+   "corps": "Bonjour Nicolas,\n\nJ'ai vu qu'en octobre, l'agence a accompagné Rennes Métropole pour l'inauguration du centre de maintenance de Baud-Chardonnet, conçu pour 180 bus électriques.\n\nDes années d'études et de chantier pour un bâtiment que peu verront de l'intérieur. Ce genre de projet mérite d'être raconté, mais quand les concours et les chantiers s'enchaînent, la communication attend.\n\nJe prépare vos posts Instagram et Facebook à partir de vos projets, dans votre identité graphique. Vous validez tout, et vos comptes restent les vôtres : c'est ce qui fait tourner mon propre média.\n\nÇa vous dirait que je vous montre en 15 minutes une semaine de posts pour BLP ?\n\nBonne journée,\n\nMathis Pouchol\nFondateur du Média Français\nPendragon · groupependragon.fr",
+   "nom_contact": "Nicolas Merlo",
+   "repondre_a": "architectes@blp.archi",
+   "prevu_le": "2026-12-23T11:02+01:00",
+   "jeton": "338afaf7fd9b"
+  },
+  {
+   "id": "2026-12-23-11-616",
+   "organisation": "Thales",
+   "type": "grand groupe CAC 40",
+   "site": "https://www.thalesgroup.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "philomene.emptaz@thalesgroup.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.thalesgroup.com/fr/relations-medias-et-reseaux-sociaux/contacts-medias",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Thales racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à la défense, à l'innovation et à la souveraineté françaises.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Thales, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "philomene.emptaz@thalesgroup.com",
+   "prevu_le": "2026-12-23T11:15+01:00",
+   "jeton": "38b68bb55ec3"
+  },
+  {
+   "id": "2026-12-23-12-431",
+   "organisation": "Capgemini",
+   "type": "grand groupe CAC 40",
+   "site": "https://www.capgemini.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "victoire.grux@capgemini.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.nasdaq.com/press-release/full-year-2025-results-2026-02-13",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Capgemini racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à la tech et aux entreprises françaises du numérique.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Capgemini, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "victoire.grux@capgemini.com",
+   "prevu_le": "2026-12-23T11:30+01:00",
+   "jeton": "47b14f1cf35c"
+  },
+  {
+   "id": "2026-12-23-13-128",
+   "organisation": "Eiffage",
+   "type": "grand groupe BTP",
+   "site": "https://www.eiffage.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "emma.lortsch@eiffage.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/06/FCECO082319_20260618.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Eiffage racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux grands chantiers et au savoir-faire industriel français.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Eiffage, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "emma.lortsch@eiffage.com",
+   "prevu_le": "2026-12-23T11:47+01:00",
+   "jeton": "dc133d286b13"
+  },
+  {
+   "id": "2026-12-23-14-234",
+   "organisation": "Accor",
+   "type": "grand groupe CAC 40",
+   "site": "https://group.accor.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "alexis.blottiere@accor.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/06/FCECO082402_20260629.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Accor racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime voyager et découvrir l'art de vivre à la française.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Accor, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "alexis.blottiere@accor.com",
+   "prevu_le": "2026-12-23T12:00+01:00",
+   "jeton": "5636aea00cca"
+  },
+  {
+   "id": "2026-12-23-15-207",
+   "organisation": "Office de Tourisme de Colmar et sa région",
+   "type": "office de tourisme",
+   "site": "https://www.tourisme-colmar.com",
+   "idee": "",
+   "famille": "territoire",
+   "email": "presse@tourisme-colmar.com",
+   "population": null,
+   "commune": "Colmar",
+   "contexte_adresse": "https://www.tourisme-colmar.com/staticfiles/tourisme_colmar_complet_FR.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour le patrimoine français, et Colmar l'intéresse directement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir sur place et réaliser des publications et des stories dédiées à Colmar et sa région, relayés sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "presse@tourisme-colmar.com",
+   "prevu_le": "2026-12-23T13:59+01:00",
+   "jeton": "cb0b8eb3aa49"
+  },
+  {
+   "id": "2026-12-23-16-792",
+   "organisation": "Grand Annecy",
+   "type": "agglomération",
+   "site": "https://www.grandannecy.fr",
+   "idee": "",
+   "famille": "territoire",
+   "email": "presse@grandannecy.fr",
+   "population": null,
+   "commune": "Annecy",
+   "contexte_adresse": "https://www.grandannecy.fr/fileadmin/mediatheque/kiosque/Espace_presse/CP_Journee_Mondiale_de_l_Eau__un_199eme_macaron_Ici_commence_le_lac_a_ete_pose_presse.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime découvrir les plus beaux lieux de France, et le lac d'Annecy l'intéresse directement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir sur place et réaliser des publications et des stories dédiées au territoire, relayés sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "presse@grandannecy.fr",
+   "prevu_le": "2026-12-23T14:15+01:00",
+   "jeton": "72c46643cfa0"
+  },
+  {
+   "id": "2026-12-23-17-552",
+   "organisation": "Région Occitanie",
+   "type": "région",
+   "site": "https://www.laregion.fr",
+   "idee": "",
+   "famille": "territoire",
+   "email": "service.presse@laregion.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.prefectures-regions.gouv.fr/irecontenu/telechargement/142488/1035560/file/20261113_CP_EtatRégionacteurs éco_VF-1.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour l'histoire et les régions de France.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et les savoir-faire de la région, une interview filmée d'un ou une élue, ou un reportage sur place, en publications et stories, relayés sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "service.presse@laregion.fr",
+   "prevu_le": "2026-12-23T14:32+01:00",
+   "jeton": "9d61457a55aa"
+  },
+  {
+   "id": "2026-12-23-18-698",
+   "organisation": "Région Nouvelle-Aquitaine",
+   "type": "région",
+   "site": "https://www.nouvelle-aquitaine.fr",
+   "idee": "",
+   "famille": "territoire",
+   "email": "presse@nouvelle-aquitaine.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.prefectures-regions.gouv.fr/nouvelle-aquitaine/irecontenu/telechargement/135859/994065/file/2026-02-25- CP_DispositifInterventionFonciere-VignobleGironde_Financement.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour l'histoire et les régions de France.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et les savoir-faire de la région, une interview filmée d'un ou une élue, ou un reportage sur place, en publications et stories, relayés sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "presse@nouvelle-aquitaine.fr",
+   "prevu_le": "2026-12-23T14:37+01:00",
+   "jeton": "0b2ef632ff23"
+  },
+  {
+   "id": "2026-12-23-19-301",
+   "organisation": "Région Pays de la Loire",
+   "type": "région",
+   "site": "https://www.paysdelaloire.fr",
+   "idee": "",
+   "famille": "territoire",
+   "email": "gwenola.cariou-huet@paysdelaloire.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://dechets-economiecirculaire.paysdelaloire.fr/sites/default/files/2026-03/CP-260212-%20Osez%20l%27international.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour l'histoire et les régions de France.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et les savoir-faire de la région, une interview filmée d'un ou une élue, ou un reportage sur place, en publications et stories, relayés sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "gwenola.cariou-huet@paysdelaloire.fr",
+   "prevu_le": "2026-12-23T14:58+01:00",
+   "jeton": "9380ad15325c"
+  },
+  {
+   "id": "2026-12-23-20-106",
+   "organisation": "AXA France",
+   "type": "grand groupe CAC 40 (assurance)",
+   "site": "https://www.axa.fr",
+   "idee": "",
+   "famille": "groupe",
+   "email": "helicia.chalon@axa.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://media.axa.fr/content/dam/axa-fr/image/espace-presse/2026/gbc/2026_06_01_CP_GBC_VF.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de AXA racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Chalon,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public fait ses premiers choix d'assurance.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire d'AXA, ou un format lié à votre actualité, comme le rugby, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Chalon",
+   "repondre_a": "helicia.chalon@axa.fr",
+   "prevu_le": "2026-12-23T15:06+01:00",
+   "jeton": "cff64d4a974c"
+  },
+  {
+   "id": "2026-12-23-21-662",
+   "organisation": "Legrand",
+   "type": "grand groupe CAC 40 (équipement électrique)",
+   "site": "https://www.legrand.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "delphine.camilleri@legrand.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.legrand.com/en/press",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Legrand racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Camilleri,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à l'industrie française.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Legrand, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Camilleri",
+   "repondre_a": "delphine.camilleri@legrand.com",
+   "prevu_le": "2026-12-23T15:32+01:00",
+   "jeton": "36a791e93820"
+  },
+  {
+   "id": "2026-12-23-22-363",
+   "organisation": "Kering",
+   "type": "grand groupe CAC 40 (luxe)",
+   "site": "https://www.kering.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "emilie.gargatte@kering.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2026/07/FCMKW132928_20260715.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Kering racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Gargatte,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public suit de près la mode et le luxe.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Kering, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Gargatte",
+   "repondre_a": "emilie.gargatte@kering.com",
+   "prevu_le": "2026-12-23T15:35+01:00",
+   "jeton": "321e643c2e70"
+  },
+  {
+   "id": "2026-12-23-23-886",
+   "organisation": "Air France",
+   "type": "grand groupe SBF 120 (transport aérien, groupe Air France-KLM)",
+   "site": "https://corporate.airfrance.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "mail.relationspresse@airfrance.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://corporate.airfrance.com/sites/default/files/media-document/2026/07/dossier-de-presse-30-ans-du-hub-paris-charles-de-gaulle.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Air France racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public voyage beaucoup.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire d'Air France, ou un format lié à votre actualité, comme les 30 ans du hub de Paris-Charles de Gaulle, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "mail.relationspresse@airfrance.fr",
+   "prevu_le": "2026-12-23T16:02+01:00",
+   "jeton": "8900419be2d8"
+  },
+  {
+   "id": "2026-12-23-24-770",
+   "organisation": "Bonduelle",
+   "type": "grande marque (agroalimentaire, Euronext)",
+   "site": "https://www.bonduelle.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "bonduelle@fhcom.net",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.bonduelle.com/app/uploads/2026/04/1.-DP-RELANCEMENT-BONDUELLE-FRANCE-1.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Bonduelle racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Monsieur Henry,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime les marques françaises.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Bonduelle, ou un format lié à votre actualité, comme le relancement de la marque, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Henry",
+   "repondre_a": "bonduelle@fhcom.net",
+   "prevu_le": "2026-12-23T16:10+01:00",
+   "jeton": "19bd8249961c"
+  },
+  {
+   "id": "2026-12-23-25-242",
+   "organisation": "L'Occitane en Provence (Groupe L'Occitane)",
+   "type": "grande marque (cosmétique)",
+   "site": "https://group.loccitane.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "groupcommunication@loccitane.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://group.loccitane.com/sites/default/files/2026-01/Groupe%20L%E2%80%99OCCITANE%20c%C3%A9l%C3%A8bre%20les%2050%20ans%20de%20LOEP.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de L'Occitane en Provence racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Fellmann,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime les marques françaises.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de L'Occitane en Provence, ou un format lié aux 50 ans de la marque, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Fellmann",
+   "repondre_a": "groupcommunication@loccitane.com",
+   "prevu_le": "2026-12-23T16:32+01:00",
+   "jeton": "d596e594a9c9"
+  },
+  {
+   "id": "2026-12-23-26-234",
+   "organisation": "Parc du Petit Prince",
+   "type": "parc de loisirs",
+   "site": "https://www.parcdupetitprince.com",
+   "idee": "",
+   "famille": "tourisme",
+   "email": "contact@parcdupetitprince.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://parcdupetitprince.com/content/medias/R2/W9GH/original.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour Madame Wrobel,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public part souvent en week-end et cherche des sorties à faire en France.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir au parc et réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Le format serait défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Wrobel",
+   "repondre_a": "contact@parcdupetitprince.com",
+   "prevu_le": "2026-12-23T16:40+01:00",
+   "jeton": "fcddbb102b9f"
+  },
+  {
+   "id": "2026-12-23-27-760",
+   "organisation": "La Mer de Sable (Groupe Looping)",
+   "type": "parc d'attractions",
+   "site": "https://www.merdesable.fr",
+   "idee": "",
+   "famille": "tourisme",
+   "email": "capucine@oxygen-rp.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.merdesable.fr/fileadmin/user_upload/la_mer_de_sable/Espace_Presse/MDS26-DOSSIER_DE_PRESSE-BD.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour Madame Wacogne,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public part souvent en week-end et cherche des sorties à faire en France.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir au parc et réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Le format serait défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Wacogne",
+   "repondre_a": "capucine@oxygen-rp.com",
+   "prevu_le": "2026-12-23T16:57+01:00",
+   "jeton": "07eed644b9f7"
+  },
+  {
+   "id": "2026-12-23-28-615",
+   "organisation": "Vulcania",
+   "type": "parc (propriété de la Région Auvergne-Rhône-Alpes)",
+   "site": "https://www.vulcania.com",
+   "idee": "",
+   "famille": "tourisme",
+   "email": "presse@vulcania.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.vulcania.com/wp-content/uploads/2026/07/CP-PROGRAMMATION-ESTIVALE-2026-V2.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-22T21:39+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour Madame Magnol,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime les sciences, la nature et les sorties qui font apprendre.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir au parc et réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Le format serait défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Magnol",
+   "repondre_a": "presse@vulcania.com",
+   "prevu_le": "2026-12-23T17:07+01:00",
+   "jeton": "9a08cadf0ff0"
   }
  ],
  "mails_traites": [
@@ -7540,6 +8157,7 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ]
 }
