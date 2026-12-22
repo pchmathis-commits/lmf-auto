@@ -3,14 +3,6 @@
  "telegram_chat": 5843826791,
  "telegram_offset": 576319863,
  "telegram_messages": {
-  "481": {
-   "contact": "2026-11-17-5-270",
-   "type": "apercu"
-  },
-  "531": {
-   "contact": "m66842",
-   "type": "mail"
-  },
   "532": {
    "contact": "m68423",
    "type": "mail"
@@ -1201,6 +1193,14 @@
   },
   "1963": {
    "contact": "2026-12-18-19-953",
+   "type": "reponse"
+  },
+  "1966": {
+   "contact": "m44675",
+   "type": "mail"
+  },
+  "1967": {
+   "contact": "2026-12-22-14-262",
    "type": "reponse"
   }
  },
@@ -4499,7 +4499,7 @@
    "commune": "Troyes",
    "contexte_adresse": " Photothèque Nous contacter Accueil presse et demande de visuels Service communication de Troyes La Champagne Tourisme Signitic Pp Logo Tlct 11 © Signitic Pp Logo Tlct 11 Apollonia Gontero Directrice Adjointe, chargée de la communication, évènementiel et éditions 16 rue Aristide Briand 10000 Troyes a.gontero@troyeslachampagne.com 03 10 64 13 22 Insertions presse et publicités Troyes Champagne Métr",
    "cree_le": "2026-12-14T21:44+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Troyes racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Gontero,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public dynamique recherche activement des idées d'escapades culturelles, de terroir et de plein air.\n\nJe vous propose un partenariat : venir découvrir Troyes et son vignoble afin de réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire du patrimoine local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Gontero",
@@ -4507,7 +4507,9 @@
    "repondre_a": "a.gontero@troyeslachampagne.com",
    "jeton": "3a7b051be893",
    "message_id": "<179733256618.2528.12475801212816113664@lemediafrancais.fr>",
-   "envoye_le": "2026-12-15T12:03+01:00"
+   "envoye_le": "2026-12-15T12:03+01:00",
+   "relance_id": "<179794092784.2373.7030996252413417441@lemediafrancais.fr>",
+   "relance_le": "2026-12-22T13:02+01:00"
   },
   {
    "id": "2026-12-15-13-484",
@@ -6669,7 +6671,7 @@
    "commune": null,
    "contexte_adresse": "https://www.groupe-bel.com/wp-content/uploads/2026/07/2026.07.30-CP-H1-2026.pdf",
    "cree_le": "2026-12-21T21:37+01:00",
-   "statut": "envoyé",
+   "statut": "répondu",
    "ecrit_par": "claude",
    "objet": "L'histoire de Bel racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Rigaud,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public connaît vos marques depuis l'enfance.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série consacrée à l'histoire et au savoir-faire de Bel et de ses marques, ou un format lié à un lancement, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -6678,7 +6680,18 @@
    "prevu_le": "2026-12-22T11:58+01:00",
    "jeton": "e929e2160f9b",
    "message_id": "<179793735393.2394.15692112384697793852@lemediafrancais.fr>",
-   "envoye_le": "2026-12-22T12:02+01:00"
+   "envoye_le": "2026-12-22T12:02+01:00",
+   "reponse_id": "<AM0PR02MB1914339A74B7ED30230B2115B3AC58A@AM0PR02MB191433.eurprd02.prod.outlook.com>",
+   "objet_reponse": "Re: L'histoire de Bel racontée à 300 000 passionnés – Le Média Français",
+   "derniere_reponse": "Bonjour,\n\nJe vous remercie pour votre proposition.\nJe suis en congés jusqu’à la rentrée. Je reviendrai vers vous si nous avons une opportunité qui se présente l’année prochaine pour une collaboration ensemble.\n\nBien à vous,\nMélanie Rigaud\n\nEnvoyé à partir de Outlook pour iOS<https://aka.ms/o0ukef>\n\nC2 - Internal\n\n________________________________",
+   "echanges": [
+    {
+     "le": "2026-12-22T13:02+01:00",
+     "sens": "reçu",
+     "id": "<AM0PR02MB1914339A74B7ED30230B2115B3AC58A@AM0PR02MB191433.eurprd02.prod.outlook.com>"
+    }
+   ],
+   "brouillon": "Bonjour Madame Rigaud,\n\nJe vous remercie pour votre retour.\n\nJe vous souhaite d'excellents congés. Je vous joins notre media kit pour que vous ayez tous les éléments sous la main le moment venu. Nous serons ravis d'échanger avec vous à la rentrée ou l'année prochaine selon vos projets.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-22-15-628",
@@ -7079,7 +7092,10 @@
   "<e7745b7a8c614366bc0f32f15d826caa@CLEXD102.cus.fr>",
   "<856044550.5898.1797877053124@mib-daemon-engine-large-7d9d64c4f-bszps>",
   "<PATP264MB74985F9FA0BC395EF71C9F86C158A@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>",
-  "<4jtrJg3vjMz425P@mo540.mail-out.ovh.net>"
+  "<4jtrJg3vjMz425P@mo540.mail-out.ovh.net>",
+  "<1433678578.232.1797937365315@mib-daemon-engine-65996bc664-j59bd>",
+  "<OF09DAF21F.4E3BBBFB-ONC1258ED5.003CFA08-C1258ED5.003CFA07@pontdugard.fr>",
+  "<AM0PR02MB1914339A74B7ED30230B2115B3AC58A@AM0PR02MB191433.eurprd02.prod.outlook.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -7112,7 +7128,8 @@
   "m23064": "<010301a285840430-14320943-5d7e-4fce-b0b5-fa8efd6a7dd0-000000@sa-east-1.amazonses.com>",
   "m43244": "<2065396546.293.1797606131203@mib-daemon-engine-bdbdf684-pfn2w>",
   "m67813": "<010001a28f68d6c0-3f100294-472b-4501-9f0f-6800470761a2-000000@email.amazonses.com>",
-  "m51277": "<856044550.5898.1797877053124@mib-daemon-engine-large-7d9d64c4f-bszps>"
+  "m51277": "<856044550.5898.1797877053124@mib-daemon-engine-large-7d9d64c4f-bszps>",
+  "m44675": "<1433678578.232.1797937365315@mib-daemon-engine-65996bc664-j59bd>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
