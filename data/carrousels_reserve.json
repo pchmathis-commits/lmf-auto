@@ -3,71 +3,63 @@
  "carrousels": [
   {
    "fiche": {
-    "sujet": "Le domaine national français en Terre sainte",
-    "famille": "L'influence cachée de la France à l'étranger",
-    "sources": "Assemblée nationale (question écrite 55716) ; aleteia.org (22/01/2020) ; Wikipédia (Église Sainte-Anne de Jérusalem)"
+    "sujet": "GIGN, l'assaut de Marignane le 26 décembre 1994",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "Wikipédia (Vol 8969 Air France) ; gendarmerie.interieur.gouv.fr (histoire du GIGN)"
    },
    "c": {
-    "nom_sujet": "Domaine national français en Terre sainte",
+    "nom_sujet": "Assaut du GIGN à Marignane",
     "couverture": {
-     "texte": "La France possède 4 territoires en plein Jérusalem",
+     "texte": "En 1994, le GIGN prend d'assaut un Airbus détourné à Marseille",
      "rouges": [
-      "4 territoires",
-      "Jérusalem"
+      "GIGN",
+      "Airbus détourné"
      ],
-     "image": "Église Sainte-Anne de Jérusalem"
+     "image": "Vol 8969 Air France"
     },
     "slides": [
      {
-      "texte": "On les appelle le « domaine national français en Terre sainte ».",
+      "texte": "Le 24 décembre 1994, quatre terroristes du GIA détournent le vol Air France 8969 à Alger.",
       "rouges": [
-       "domaine national français"
+       "24 décembre 1994",
+       "vol Air France 8969"
       ],
-      "image": "Jérusalem"
+      "image": "Aéroport d'Alger"
      },
      {
-      "texte": "Il compte quatre sites : l'église Sainte-Anne, l'Éléona, le tombeau des Rois et l'abbaye d'Abou Gosh.",
+      "texte": "Avant que l'avion ne décolle, ils tuent trois otages.",
       "rouges": [
-       "quatre sites"
+       "trois otages"
       ],
-      "image": "Église du Pater Noster"
+      "image": "Airbus A300 Air France"
      },
      {
-      "texte": "Le premier, l'église Sainte-Anne, est offert à Napoléon III en 1856 par le sultan ottoman.",
+      "texte": "Le 26 décembre, l'Airbus se pose à Marseille-Marignane.",
       "rouges": [
-       "Napoléon III",
-       "1856"
+       "Marseille-Marignane"
       ],
-      "image": "Napoléon III"
+      "image": "Aéroport de Marseille Provence"
      },
      {
-      "texte": "Un cadeau pour remercier la France de son aide pendant la guerre de Crimée.",
+      "texte": "En fin d'après-midi, les gendarmes du GIGN donnent l'assaut, sous les yeux des télévisions.",
       "rouges": [
-       "guerre de Crimée"
+       "donnent l'assaut"
       ],
-      "image": "Abdülmecid Ier"
+      "image": "GIGN"
      },
      {
-      "texte": "En 1996, Jacques Chirac refuse d'entrer à Sainte-Anne tant que des soldats israéliens s'y trouvent.",
+      "texte": "Les quatre terroristes sont abattus. Les otages encore à bord ressortent vivants.",
       "rouges": [
-       "Jacques Chirac",
-       "refuse"
+       "ressortent vivants"
       ],
-      "image": "Jacques Chirac"
+      "image": "GIGN"
      },
      {
-      "texte": "En 2020, Emmanuel Macron demande à son tour aux policiers israéliens de sortir de l'église.",
+      "texte": "Plusieurs gendarmes sont blessés, aucun n'est tué. L'opération entre dans l'histoire des forces spéciales.",
       "rouges": [
-       "Emmanuel Macron"
+       "aucun n'est tué"
       ],
-      "image": "Emmanuel Macron"
-     },
-     {
-      "texte": "Depuis 1856, le drapeau français flotte au-dessus de Sainte-Anne.",
-      "rouges": [
-       "drapeau français"
-      ],
-      "image": "Vieille ville de Jérusalem"
+      "image": "Gendarmerie nationale"
      }
     ],
     "question_finale": {
@@ -76,787 +68,503 @@
       "savais"
      ]
     },
-    "legende": "En plein Jérusalem, quatre lieux appartiennent à la France : l'église Sainte-Anne, l'Éléona, le tombeau des Rois et l'abbaye d'Abou Gosh. Le premier a été offert à Napoléon III en 1856. Et deux présidents français ont défendu ce statut sur place, Jacques Chirac en 1996 et Emmanuel Macron en 2020.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#HistoireDeFrance #Jérusalem #NapoléonIII #Patrimoine #LeMediaFrancais"
+    "legende": "Le 24 décembre 1994, quatre terroristes du GIA détournent le vol Air France 8969 à Alger et tuent trois otages. Deux jours plus tard, à Marseille-Marignane, le GIGN donne l'assaut : les quatre preneurs d'otages sont abattus, les otages encore à bord ressortent vivants et aucun gendarme n'est tué.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#GIGN #HistoireDeFrance #Gendarmerie #ForcesSpéciales #LeMediaFrancais"
    }
   },
   {
    "fiche": {
-    "sujet": "L'île des Faisans, française six mois par an",
-    "famille": "L'influence cachée de la France à l'étranger",
-    "sources": "Public Sénat ; herodote.net (7 novembre 1659) ; seloger.com (dates d'alternance) ; RTBF"
-   },
-   "c": {
-    "nom_sujet": "Île des Faisans",
-    "couverture": {
-     "texte": "Cette île change de pays tous les six mois",
-     "rouges": [
-      "six mois"
-     ],
-     "image": "Île des Faisans"
-    },
-    "slides": [
-     {
-      "texte": "C'est l'île des Faisans, au milieu de la Bidassoa, le fleuve qui sépare la France de l'Espagne.",
-      "rouges": [
-       "île des Faisans",
-       "Bidassoa"
-      ],
-      "image": "Bidassoa"
-     },
-     {
-      "texte": "Elle est espagnole du 1er février au 31 juillet, puis française du 1er août au 31 janvier.",
-      "rouges": [
-       "espagnole",
-       "française"
-      ],
-      "image": "Hendaye"
-     },
-     {
-      "texte": "C'est le plus petit condominium du monde : un territoire partagé par deux pays.",
-      "rouges": [
-       "plus petit condominium"
-      ],
-      "image": "Irun"
-     },
-     {
-      "texte": "Le 7 novembre 1659, la France et l'Espagne y signent le traité des Pyrénées, après 24 ans de guerre.",
-      "rouges": [
-       "1659",
-       "traité des Pyrénées"
-      ],
-      "image": "Traité des Pyrénées"
-     },
-     {
-      "texte": "En 1660, Louis XIV et Philippe IV d'Espagne s'y retrouvent pour sceller la paix et le mariage du roi avec l'infante Marie-Thérèse.",
-      "rouges": [
-       "Louis XIV",
-       "Marie-Thérèse"
-      ],
-      "image": "Louis XIV"
-     },
-     {
-      "texte": "Aujourd'hui, deux commandants de marine, un français et un espagnol, y portent tour à tour le titre de « vice-roi ».",
-      "rouges": [
-       "vice-roi"
-      ],
-      "image": "Marie-Thérèse d'Autriche (1638-1683)"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu la connaissais ?",
-     "rouges": [
-      "connaissais"
-     ]
-    },
-    "legende": "L'île des Faisans est espagnole du 1er février au 31 juillet, et française du 1er août au 31 janvier. C'est là que la France et l'Espagne ont signé le traité des Pyrénées en 1659 🇫🇷🇪🇸\n\nTague quelqu'un du Pays basque 👇",
-    "hashtags": "#HistoireDeFrance #PaysBasque #LouisXIV #Insolite #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Camerone, la bataille fondatrice de la Légion étrangère",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "herodote.net (30 avril 1863) ; cheminsdememoire.gouv.fr ; Wikipédia (Bataille de Camerone, Jean Danjou)"
-   },
-   "c": {
-    "nom_sujet": "Bataille de Camerone",
-    "couverture": {
-     "texte": "65 soldats français contre 2 000 : la bataille qui a créé une légende",
-     "rouges": [
-      "65",
-      "2 000"
-     ],
-     "image": "Bataille de Camerone"
-    },
-    "slides": [
-     {
-      "texte": "Le 30 avril 1863, au Mexique, une compagnie de la Légion étrangère escorte un convoi de l'armée française.",
-      "rouges": [
-       "30 avril 1863",
-       "Légion étrangère"
-      ],
-      "image": "Expédition du Mexique"
-     },
-     {
-      "texte": "Attaqués par environ 2 000 Mexicains, les 65 hommes du capitaine Danjou se retranchent dans une ferme.",
-      "rouges": [
-       "2 000",
-       "Danjou"
-      ],
-      "image": "Jean Danjou"
-     },
-     {
-      "texte": "On leur propose de se rendre. Ils refusent. Danjou est tué peu après.",
-      "rouges": [
-       "refusent"
-      ],
-      "image": "Légion étrangère"
-     },
-     {
-      "texte": "Le soir, il ne reste que cinq légionnaires en état de combattre, à court de munitions.",
-      "rouges": [
-       "cinq"
-      ],
-      "image": "Camarón de Tejeda"
-     },
-     {
-      "texte": "Ils chargent à la baïonnette. Les survivants ne se rendent qu'à une condition : garder leurs armes et soigner leurs blessés.",
-      "rouges": [
-       "baïonnette",
-       "garder leurs armes"
-      ],
-      "image": "Képi blanc"
-     },
-     {
-      "texte": "Chaque 30 avril, toute la Légion célèbre Camerone et présente la main de bois du capitaine Danjou.",
-      "rouges": [
-       "main de bois"
-      ],
-      "image": "Musée de la Légion étrangère"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu connaissais Camerone ?",
-     "rouges": [
-      "Camerone"
-     ]
-    },
-    "legende": "Le 30 avril 1863, 65 légionnaires tiennent tête à environ 2 000 soldats mexicains à Camerone. Les cinq derniers chargent à la baïonnette. Depuis, chaque 30 avril, la Légion étrangère présente la main de bois de leur capitaine, Jean Danjou ⚔️\n\nEnvoie-le à quelqu'un qui a déjà pensé à la Légion 👇",
-    "hashtags": "#LégionÉtrangère #Camerone #HistoireDeFrance #Armée #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le français, première langue officielle des Jeux olympiques",
-    "famille": "L'influence cachée de la France à l'étranger",
-    "sources": "Charte olympique (règle 23) ; Assemblée nationale (questions écrites) ; sports.gouv.fr ; culture.gouv.fr (20/02/2024)"
-   },
-   "c": {
-    "nom_sujet": "Langue française aux Jeux olympiques",
-    "couverture": {
-     "texte": "Aux Jeux olympiques, une langue passe avant l'anglais",
-     "rouges": [
-      "Jeux olympiques",
-      "avant l'anglais"
-     ],
-     "image": "Anneaux olympiques"
-    },
-    "slides": [
-     {
-      "texte": "Les langues officielles du Comité international olympique sont le français et l'anglais.",
-      "rouges": [
-       "français",
-       "anglais"
-      ],
-      "image": "Comité international olympique"
-     },
-     {
-      "texte": "Et en cas de désaccord entre les deux textes, c'est la version française qui fait foi.",
-      "rouges": [
-       "version française"
-      ],
-      "image": "Charte olympique"
-     },
-     {
-      "texte": "On le doit à Pierre de Coubertin, qui fonde le CIO à Paris en 1894.",
-      "rouges": [
-       "Pierre de Coubertin",
-       "1894"
-      ],
-      "image": "Pierre de Coubertin"
-     },
-     {
-      "texte": "À l'époque, le français est la grande langue de la diplomatie et des élites dans le monde.",
-      "rouges": [
-       "diplomatie"
-      ],
-      "image": "Sorbonne"
-     },
-     {
-      "texte": "Résultat : aux Jeux, les communications officielles, les cérémonies et la signalétique se font aussi en français.",
-      "rouges": [
-       "cérémonies"
-      ],
-      "image": "Jeux olympiques d'été de 2024"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu l'avais remarqué ?",
-     "rouges": [
-      "remarqué"
-     ]
-    },
-    "legende": "Aux Jeux olympiques, le français est l'une des deux langues officielles. Et si les textes français et anglais ne disent pas la même chose, c'est le français qui l'emporte. Merci Pierre de Coubertin 🏅\n\nEnvoie-le à ton pote fan de sport 👇",
-    "hashtags": "#JeuxOlympiques #Coubertin #LangueFrançaise #HistoireDeFrance #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le cimetière américain de Colleville-sur-Mer n'est pas un territoire américain",
-    "famille": "L'État français comme tu ne le connais pas",
-    "sources": "abmc.gov ; Wikipédia (Normandy American Cemetery : concession illimitée, gratuite, sans taxe) ; tendanceouest.com (9 387 soldats)"
-   },
-   "c": {
-    "nom_sujet": "Cimetière américain de Colleville-sur-Mer",
-    "couverture": {
-     "texte": "Ce cimetière de Normandie est-il un morceau des États-Unis ?",
-     "rouges": [
-      "Normandie",
-      "États-Unis"
-     ],
-     "image": "Cimetière américain de Colleville-sur-Mer"
-    },
-    "slides": [
-     {
-      "texte": "Le cimetière américain de Colleville-sur-Mer domine Omaha Beach, l'une des plages du Débarquement.",
-      "rouges": [
-       "Colleville-sur-Mer",
-       "Omaha Beach"
-      ],
-      "image": "Omaha Beach"
-     },
-     {
-      "texte": "9 387 soldats américains y reposent.",
-      "rouges": [
-       "9 387"
-      ],
-      "image": "Débarquement de Normandie"
-     },
-     {
-      "texte": "On entend souvent que c'est un territoire américain. C'est faux.",
-      "rouges": [
-       "faux"
-      ],
-      "image": "Calvados (département)"
-     },
-     {
-      "texte": "La France a accordé aux États-Unis une concession sur le terrain, pour une durée illimitée, gratuite et sans impôt.",
-      "rouges": [
-       "durée illimitée",
-       "gratuite"
-      ],
-      "image": "American Battle Monuments Commission"
-     },
-     {
-      "texte": "Le terrain reste français. Il est géré par une agence du gouvernement américain, qui entretient chaque tombe.",
-      "rouges": [
-       "reste français"
-      ],
-      "image": "Colleville-sur-Mer"
-     },
-     {
-      "texte": "Le cimetière a été inauguré en 1956.",
-      "rouges": [
-       "1956"
-      ],
-      "image": "Bataille de Normandie"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu y es déjà allé ?",
-     "rouges": [
-      "allé"
-     ]
-    },
-    "legende": "Non, le cimetière américain de Colleville-sur-Mer n'est pas un morceau des États-Unis. La France a accordé aux Américains une concession illimitée, gratuite et sans impôt. 9 387 soldats y reposent, face à Omaha Beach 🇫🇷🇺🇸\n\nEnvoie-le à quelqu'un qui croyait le contraire 👇",
-    "hashtags": "#Normandie #OmahaBeach #Débarquement #HistoireDeFrance #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le crocodile Lacoste, né d'un pari perdu",
-    "famille": "L'histoire d'une grande marque française",
-    "sources": "lacoste.com/lacoste-heritage (pari de la valise à Boston en 1923, surnom donné par un journaliste américain, dessin de Robert George en 1927, société avec André Gillier en 1933, premier logo visible sur un vêtement)"
-   },
-   "c": {
-    "nom_sujet": "Lacoste",
-    "couverture": {
-     "texte": "Ce logo célèbre est né d'un pari perdu…",
-     "rouges": [
-      "pari perdu"
-     ],
-     "image": "René Lacoste",
-     "portrait": false
-    },
-    "slides": [
-     {
-      "texte": "En 1923, à Boston, le joueur de tennis français René Lacoste a 19 ans.",
-      "rouges": [
-       "René Lacoste",
-       "19 ans"
-      ],
-      "image": "Boston"
-     },
-     {
-      "texte": "Son capitaine lui promet une valise en crocodile s'il gagne son match.",
-      "rouges": [
-       "valise en crocodile"
-      ],
-      "image": "Coupe Davis"
-     },
-     {
-      "texte": "Il perd. Mais un journaliste américain le surnomme « le crocodile » pour sa ténacité.",
-      "rouges": [
-       "le crocodile"
-      ],
-      "image": "Quatre Mousquetaires"
-     },
-     {
-      "texte": "En 1927, son ami Robert George lui dessine un crocodile, brodé sur ses blazers.",
-      "rouges": [
-       "Robert George"
-      ],
-      "image": "Lacoste (entreprise)"
-     },
-     {
-      "texte": "En 1933, il fonde la marque avec l'industriel André Gillier et lance son polo.",
-      "rouges": [
-       "1933",
-       "polo"
-      ],
-      "image": "Polo (vêtement)"
-     },
-     {
-      "texte": "Lacoste devient la première marque à afficher son logo sur un vêtement.",
-      "rouges": [
-       "première marque"
-      ],
-      "image": "Internationaux de France de tennis"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu connaissais l'histoire du crocodile ?",
-     "rouges": [
-      "crocodile"
-     ]
-    },
-    "legende": "Un pari sur une valise en crocodile, perdu à Boston en 1923. Un surnom donné par un journaliste américain. Et en 1933, René Lacoste lance le premier logo visible sur un vêtement 🐊🇫🇷\n\nEnvoie ce post à quelqu'un qui porte du Lacoste 👇",
-    "hashtags": "#Lacoste #ReneLacoste #Tennis #MadeInFrance #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Les 177 Français du commando Kieffer le 6 juin 1944",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "defense.gouv.fr (177 commandos, 7 h 31 à La Brèche de Colleville, casino de Ouistreham, 25 % de pertes) ; normandie-tourisme.fr (seule plage où des Français ont débarqué) ; bibliotheques-numeriques.defense.gouv.fr (Kieffer banquier) ; europe1.fr (plus de 130 000 soldats)"
-   },
-   "c": {
-    "nom_sujet": "Commando Kieffer",
-    "couverture": {
-     "texte": "Le 6 juin 1944, ils n'étaient que 177 Français…",
-     "rouges": [
-      "177"
-     ],
-     "image": "Philippe Kieffer",
-     "portrait": false
-    },
-    "slides": [
-     {
-      "texte": "Le 6 juin 1944, plus de 130 000 soldats alliés débarquent en Normandie.",
-      "rouges": [
-       "130 000"
-      ],
-      "image": "Débarquement de Normandie"
-     },
-     {
-      "texte": "Parmi eux, seulement 177 Français sur les plages : le commando Kieffer.",
-      "rouges": [
-       "177",
-       "commando Kieffer"
-      ],
-      "image": "1er bataillon de fusiliers marins commandos"
-     },
-     {
-      "texte": "Leur chef, Philippe Kieffer, était banquier avant la guerre.",
-      "rouges": [
-       "banquier"
-      ],
-      "image": "Forces navales françaises libres"
-     },
-     {
-      "texte": "À 7 h 31, ils posent le pied sur Sword Beach, à Colleville.",
-      "rouges": [
-       "7 h 31",
-       "Sword Beach"
-      ],
-      "image": "Sword Beach"
-     },
-     {
-      "texte": "Leur mission : prendre le casino de Ouistreham, devenu un point fort allemand.",
-      "rouges": [
-       "casino de Ouistreham"
-      ],
-      "image": "Ouistreham"
-     },
-     {
-      "texte": "Ils perdent 25 % de leurs hommes, mais la mission est un succès.",
-      "rouges": [
-       "25 %",
-       "succès"
-      ],
-      "image": "Colleville-Montgomery"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu connaissais le commando Kieffer ?",
-     "rouges": [
-      "Kieffer"
-     ]
-    },
-    "legende": "Le 6 juin 1944, sur plus de 130 000 soldats alliés, seuls 177 Français débarquent sur les plages de Normandie. Le commando Kieffer prend pied à Sword Beach à 7 h 31 et s'empare du casino de Ouistreham 🇫🇷\n\nEnvoie ce post à quelqu'un qui doit connaître leur nom 👇",
-    "hashtags": "#CommandoKieffer #6juin1944 #Debarquement #Normandie #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Les taxis de la Marne en septembre 1914",
+    "sujet": "Les pompiers de Paris sont des militaires depuis 1811",
     "famille": "Armée, défense et souveraineté",
-    "sources": "slate.fr (taxis partis des Invalides, quatre à cinq soldats par voiture, 3 000 à 6 000 soldats) ; musee-armee.fr (taxi Renault 2862-G7 exposé) ; lesvoitures.fr (compagnies payées d'après le compteur, ordre de Gallieni)"
+    "sources": "pompiersparis.fr (histoire de la BSPP) ; Wikipédia (Brigade de sapeurs-pompiers de Paris)"
    },
    "c": {
-    "nom_sujet": "Taxis de la Marne",
+    "nom_sujet": "Pompiers de Paris militaires",
     "couverture": {
-     "texte": "En 1914, l'armée française a pris le taxi…",
+     "texte": "Les pompiers de Paris sont des soldats",
      "rouges": [
-      "le taxi"
+      "soldats"
      ],
-     "image": "Taxis de la Marne",
-     "portrait": false
+     "image": "Brigade de sapeurs-pompiers de Paris"
     },
     "slides": [
      {
-      "texte": "Septembre 1914 : l'armée allemande s'approche dangereusement de Paris.",
+      "texte": "Le 1er juillet 1810, un incendie ravage le bal de l'ambassade d'Autriche à Paris.",
+      "rouges": [
+       "1er juillet 1810",
+       "ambassade d'Autriche"
+      ],
+      "image": "Incendie de l'ambassade d'Autriche 1810"
+     },
+     {
+      "texte": "Le bal fêtait le mariage de Napoléon avec Marie-Louise. Napoléon lui-même est présent.",
+      "rouges": [
+       "Napoléon"
+      ],
+      "image": "Napoléon Ier"
+     },
+     {
+      "texte": "Furieux du manque d'organisation des secours, il crée en 1811 un bataillon de sapeurs-pompiers.",
+      "rouges": [
+       "1811"
+      ],
+      "image": "Napoléon Ier"
+     },
+     {
+      "texte": "Depuis, les pompiers de Paris sont des militaires, rattachés à l'arme du génie.",
+      "rouges": [
+       "militaires",
+       "génie"
+      ],
+      "image": "Brigade de sapeurs-pompiers de Paris"
+     },
+     {
+      "texte": "Leur unité est devenue une brigade en 1967 : la BSPP.",
+      "rouges": [
+       "BSPP"
+      ],
+      "image": "Caserne de pompiers Paris"
+     },
+     {
+      "texte": "Elle protège Paris et les Hauts-de-Seine, la Seine-Saint-Denis et le Val-de-Marne.",
       "rouges": [
        "Paris"
       ],
-      "image": "Première bataille de la Marne"
-     },
-     {
-      "texte": "Le général Gallieni, gouverneur militaire de Paris, manque de trains pour envoyer des renforts.",
-      "rouges": [
-       "trains"
-      ],
-      "image": "Joseph Gallieni"
-     },
-     {
-      "texte": "Il réquisitionne les taxis parisiens, qui partent des Invalides en pleine nuit.",
-      "rouges": [
-       "taxis parisiens"
-      ],
-      "image": "Hôtel des Invalides"
-     },
-     {
-      "texte": "Plus de 3 000 soldats sont emmenés vers le front, quatre ou cinq par voiture.",
-      "rouges": [
-       "3 000"
-      ],
-      "image": "Renault AG1"
-     },
-     {
-      "texte": "Détail fou : les compteurs tournent, et l'État paie la course.",
-      "rouges": [
-       "l'État paie"
-      ],
-      "image": "Nanteuil-le-Haudouin"
-     },
-     {
-      "texte": "Un de ces taxis Renault est aujourd'hui exposé au musée de l'Armée.",
-      "rouges": [
-       "musée de l'Armée"
-      ],
-      "image": "Musée de l'Armée"
+      "image": "Brigade de sapeurs-pompiers de Paris"
      }
     ],
     "question_finale": {
-     "texte": "Tu connaissais cette course de taxi ?",
+     "texte": "Tu le savais ?",
      "rouges": [
-      "taxi"
+      "savais"
      ]
     },
-    "legende": "Septembre 1914 : faute de trains, le général Gallieni réquisitionne les taxis parisiens pour envoyer des renforts sur la Marne. Plus de 3 000 soldats partent au front… et l'État paie la course au compteur 🚕🇫🇷\n\nEnvoie ce post à quelqu'un qui prend toujours le taxi 👇",
-    "hashtags": "#TaxisDeLaMarne #1914 #PremiereGuerreMondiale #Paris #LeMediaFrancais"
+    "legende": "Tout part d'un incendie, le 1er juillet 1810, au bal de l'ambassade d'Autriche donné pour le mariage de Napoléon et Marie-Louise. En 1811, Napoléon crée un bataillon militaire de sapeurs-pompiers. Aujourd'hui encore, la Brigade de sapeurs-pompiers de Paris est une unité de l'armée de Terre.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#PompiersDeParis #BSPP #Napoléon #HistoireDeFrance #LeMediaFrancais"
    }
   },
   {
    "fiche": {
-    "sujet": "Bir Hakeim, mai-juin 1942 : la 1re brigade française libre de Kœnig face à Rommel",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "herodote.net (3 700 hommes de Koenig, 27 mai-10 juin 1942, deux tiers venus de l'Empire, Bataillon du Pacifique, 13e DBLE, réponse « Nous ne sommes pas ici pour nous rendre ! ») ; worldhistory.org (Rommel pensait prendre la position en une journée, environ 2 700 hommes sortis, Susan Travers chauffeur de Koenig, pont de Bir-Hakeim à Paris) ; cheminsdememoire.gouv.fr (dossier sur la bataille de Bir Hakeim)"
-   },
-   "c": {
-    "nom_sujet": "Bir Hakeim",
-    "couverture": {
-     "texte": "En 1942, 3 700 Français ont tenu tête à Rommel…",
-     "rouges": [
-      "3 700 Français"
-     ],
-     "image": "Bataille de Bir Hakeim",
-     "portrait": false
-    },
-    "slides": [
-     {
-      "texte": "Mai 1942, en Libye : la 1re brigade française libre défend Bir Hakeim.",
-      "rouges": [
-       "Bir Hakeim"
-      ],
-      "image": "Bir Hakeim"
-     },
-     {
-      "texte": "Légionnaires, soldats d'Afrique et du Pacifique : deux tiers viennent de l'Empire colonial.",
-      "rouges": [
-       "deux tiers"
-      ],
-      "image": "Bataillon du Pacifique"
-     },
-     {
-      "texte": "En face, l'Afrikakorps de Rommel pense prendre la position en une seule journée.",
-      "rouges": [
-       "une seule journée"
-      ],
-      "image": "Erwin Rommel"
-     },
-     {
-      "texte": "Kœnig refuse de capituler : « Nous ne sommes pas ici pour nous rendre ! »",
-      "rouges": [
-       "pas ici pour nous rendre"
-      ],
-      "image": "Pierre Kœnig"
-     },
-     {
-      "texte": "Ils tiennent jusqu'au 10 juin. La nuit venue, Susan Travers, seule femme légionnaire, conduit Kœnig.",
-      "rouges": [
-       "Susan Travers"
-      ],
-      "image": "Susan Travers"
-     },
-     {
-      "texte": "Environ 2 700 hommes percent l'encerclement. À Paris, un pont porte aujourd'hui le nom de Bir-Hakeim.",
-      "rouges": [
-       "2 700 hommes",
-       "un pont"
-      ],
-      "image": "Pont de Bir-Hakeim"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu connaissais l'histoire de Bir Hakeim ?",
-     "rouges": [
-      "Bir Hakeim"
-     ]
-    },
-    "legende": "Mai 1942, en plein désert libyen : 3 700 soldats de la France libre, venus de la Légion, d'Afrique et du Pacifique, tiennent Bir Hakeim face à l'Afrikakorps. Rommel pensait en finir en un jour… ils tiennent jusqu'au 10 juin 🇫🇷\n\nEnvoie ce post à quelqu'un qui passe tous les jours sur le pont de Bir-Hakeim 👇",
-    "hashtags": "#BirHakeim #FranceLibre #1942 #SecondeGuerreMondiale #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Hermès, du harnais au sac : Thierry Hermès en 1837, sacs Kelly et Birkin",
-    "famille": "L'histoire d'une grande marque française",
-    "sources": "hermes.com (atelier de harnais de Thierry Hermès rue Basse-du-Rempart en 1837, récompense à l'Exposition universelle de 1867, installation au 24 Faubourg Saint-Honoré en 1880, sac dessiné par Robert Dumas dans les années 1930 et baptisé Kelly en 1956, Birkin créé en 1984 par Jean-Louis Dumas pour Jane Birkin)"
-   },
-   "c": {
-    "nom_sujet": "Hermès",
-    "couverture": {
-     "texte": "Avant les sacs de luxe, cette maison équipait… les chevaux",
-     "rouges": [
-      "les chevaux"
-     ],
-     "image": "Hermès International",
-     "portrait": false
-    },
-    "slides": [
-     {
-      "texte": "1837 : Thierry Hermès ouvre un atelier de harnais à Paris.",
-      "rouges": [
-       "harnais"
-      ],
-      "image": "Thierry Hermès"
-     },
-     {
-      "texte": "Ses harnais sont récompensés à l'Exposition universelle de 1867.",
-      "rouges": [
-       "1867"
-      ],
-      "image": "Exposition universelle de 1867"
-     },
-     {
-      "texte": "1880 : la maison s'installe au 24, rue du Faubourg-Saint-Honoré. Elle y est toujours.",
-      "rouges": [
-       "Faubourg-Saint-Honoré"
-      ],
-      "image": "Rue du Faubourg-Saint-Honoré"
-     },
-     {
-      "texte": "Dans les années 1930, Robert Dumas, de la famille Hermès, dessine un sac.",
-      "rouges": [
-       "Robert Dumas"
-      ],
-      "image": "Sac Kelly"
-     },
-     {
-      "texte": "1956 : une photo de Grace Kelly le rend célèbre. Il est rebaptisé « Kelly ».",
-      "rouges": [
-       "Grace Kelly"
-      ],
-      "image": "Grace Kelly"
-     },
-     {
-      "texte": "Détail fou : en 1984, Jean-Louis Dumas dessine un sac pour Jane Birkin.",
-      "rouges": [
-       "Jane Birkin"
-      ],
-      "image": "Jane Birkin"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu savais qu'Hermès fabriquait des harnais ?",
-     "rouges": [
-      "harnais"
-     ]
-    },
-    "legende": "En 1837, Thierry Hermès ouvre à Paris un atelier de harnais pour chevaux. Plus d'un siècle plus tard, la maison donne naissance au Kelly, rebaptisé en 1956 grâce à Grace Kelly, puis au Birkin, dessiné en 1984 pour Jane Birkin 👜🇫🇷\n\nEnvoie ce post à quelqu'un qui rêve d'un Birkin 👇",
-    "hashtags": "#Hermes #Luxe #MadeInFrance #Paris #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Georges Guynemer, refusé par l'armée avant de devenir un as",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "herodote.net (refusé dans l'infanterie puis la cavalerie pour constitution fragile, engagé comme mécanicien, 53 victoires, disparu le 11 septembre 1917 vers Poelkapelle à 22 ans, avion « Vieux Charles ») ; cheminsdememoire.gouv.fr (53 victoires homologuées, escadrille des Cigognes, Vieux Charles conservé au musée de l'Air et de l'Espace) ; techno-science.net (engagé à Pau le 22 novembre 1914, brevet militaire en avril 1915, première victoire le 19 juillet 1915, abattu sept fois)"
-   },
-   "c": {
-    "nom_sujet": "Georges Guynemer",
-    "couverture": {
-     "texte": "L'armée l'a jugé trop fragile. Il est devenu une légende…",
-     "rouges": [
-      "trop fragile"
-     ],
-     "image": "Georges Guynemer",
-     "portrait": false
-    },
-    "slides": [
-     {
-      "texte": "1914 : Georges Guynemer est refusé par l'infanterie, puis par la cavalerie. Trop fragile physiquement.",
-      "rouges": [
-       "refusé"
-      ],
-      "image": "Aviation durant la Première Guerre mondiale"
-     },
-     {
-      "texte": "Il insiste et s'engage le 22 novembre 1914 à Pau… comme simple élève mécanicien.",
-      "rouges": [
-       "élève mécanicien"
-      ],
-      "image": "Base aérienne 119 Pau"
-     },
-     {
-      "texte": "En 1915, il devient pilote et remporte sa première victoire le 19 juillet.",
-      "rouges": [
-       "19 juillet"
-      ],
-      "image": "Morane-Saulnier Type L"
-     },
-     {
-      "texte": "Avec l'escadrille des Cigognes, il aligne 53 victoires homologuées.",
-      "rouges": [
-       "53 victoires"
-      ],
-      "image": "Escadrille des Cigognes"
-     },
-     {
-      "texte": "Détail fou : abattu sept fois selon ses biographes, il repart toujours en mission.",
-      "rouges": [
-       "sept fois"
-      ],
-      "image": "SPAD S.VII"
-     },
-     {
-      "texte": "11 septembre 1917 : il disparaît au-dessus de Poelkapelle, en Belgique. Il avait 22 ans.",
-      "rouges": [
-       "22 ans"
-      ],
-      "image": "Poelcappelle"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu connaissais l'histoire de Guynemer ?",
-     "rouges": [
-      "Guynemer"
-     ]
-    },
-    "legende": "Refusé par l'infanterie puis par la cavalerie parce que trop fragile, Georges Guynemer s'engage comme simple mécanicien en 1914. Trois ans plus tard, il compte 53 victoires homologuées et devient l'un des plus grands as français ✈️🇫🇷\n\nEnvoie ce post à quelqu'un à qui on a dit « tu n'y arriveras pas » 👇",
-    "hashtags": "#Guynemer #PremiereGuerreMondiale #Aviation #1917 #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le régiment Normandie-Niémen, pilotes français sur le front de l'Est",
+    "sujet": "Depuis 1972, un sous-marin nucléaire français est toujours en mer",
     "famille": "Armée, défense et souveraineté",
-    "sources": "cheminsdememoire.gouv.fr (création à Rayak le 1er septembre 1942, départ vers Ivanovo, nom « Niémen » attribué par le commandant suprême soviétique pour la bataille du Niémen en juillet 1944, 273 victoires officielles, plus de 5 000 sorties, 46 pilotes morts ou disparus, 40 Yak-3 offerts, arrivée au Bourget le 20 juin 1945, Croix de la Libération)"
+    "sources": "Marine nationale (defense.gouv.fr, Force océanique stratégique) ; Wikipédia (Le Redoutable, classe Triomphant)"
    },
    "c": {
-    "nom_sujet": "Normandie-Niémen",
+    "nom_sujet": "Permanence des SNLE",
     "couverture": {
-     "texte": "Ces pilotes français ont combattu… dans des avions soviétiques",
+     "texte": "Depuis 1972, un sous-marin nucléaire français est toujours caché en mer",
      "rouges": [
-      "avions soviétiques"
+      "1972",
+      "toujours caché en mer"
      ],
-     "image": "Régiment de chasse 2/30 Normandie-Niémen",
-     "portrait": false
+     "image": "Le Triomphant sous-marin"
     },
     "slides": [
      {
-      "texte": "1er septembre 1942 : le groupe de chasse « Normandie » naît à Rayak, au Liban.",
+      "texte": "En janvier 1972, Le Redoutable part pour la première patrouille de la dissuasion française.",
       "rouges": [
-       "Rayak"
+       "Le Redoutable",
+       "1972"
       ],
-      "image": "Rayak"
+      "image": "Le Redoutable sous-marin"
      },
      {
-      "texte": "Fin 1942, une soixantaine de volontaires rejoignent Ivanovo, en URSS. Direction : le front de l'Est.",
+      "texte": "Depuis, au moins un sous-marin lanceur d'engins est en plongée, sans interruption.",
       "rouges": [
-       "front de l'Est"
+       "sans interruption"
       ],
-      "image": "Ivanovo"
+      "image": "Sous-marin nucléaire lanceur d'engins"
      },
      {
-      "texte": "Juillet 1944 : après les combats du Niémen, Staline les rebaptise « Normandie-Niémen ».",
+      "texte": "Sa position exacte est l'un des secrets les mieux gardés de France.",
       "rouges": [
-       "Normandie-Niémen"
+       "secrets les mieux gardés"
       ],
-      "image": "Bataille de la rivière Niémen"
+      "image": "Océan Atlantique"
      },
      {
-      "texte": "Bilan : 273 victoires officielles. Selon les Armées, 46 pilotes morts ou disparus.",
+      "texte": "Aujourd'hui, la France en compte quatre : Le Triomphant, Le Téméraire, Le Vigilant et Le Terrible.",
       "rouges": [
-       "273 victoires"
+       "quatre"
+      ],
+      "image": "Classe Triomphant"
+     },
+     {
+      "texte": "Ils partent de l'île Longue, dans la rade de Brest.",
+      "rouges": [
+       "île Longue"
+      ],
+      "image": "Île Longue"
+     },
+     {
+      "texte": "C'est la garantie qu'une riposte nucléaire reste possible, quoi qu'il arrive.",
+      "rouges": [
+       "riposte nucléaire"
+      ],
+      "image": "Force océanique stratégique"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Depuis la première patrouille du Redoutable en janvier 1972, la Marine nationale garde au moins un sous-marin nucléaire lanceur d'engins en mer, sans interruption. Ils sont quatre aujourd'hui, basés à l'île Longue, près de Brest : la base de la dissuasion française.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#Dissuasion #MarineNationale #SousMarin #Défense #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le Charles de Gaulle, seul porte-avions nucléaire hors des États-Unis",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "Marine nationale (defense.gouv.fr) ; Wikipédia (Charles de Gaulle (porte-avions))"
+   },
+   "c": {
+    "nom_sujet": "Porte-avions Charles de Gaulle",
+    "couverture": {
+     "texte": "La France a le seul porte-avions nucléaire du monde qui ne soit pas américain",
+     "rouges": [
+      "seul porte-avions nucléaire"
+     ],
+     "image": "Charles de Gaulle porte-avions"
+    },
+    "slides": [
+     {
+      "texte": "Le Charles de Gaulle est mis en service en 2001.",
+      "rouges": [
+       "2001"
+      ],
+      "image": "Charles de Gaulle porte-avions"
+     },
+     {
+      "texte": "Il mesure 261 mètres de long et avance grâce à deux réacteurs nucléaires.",
+      "rouges": [
+       "261 mètres",
+       "deux réacteurs nucléaires"
+      ],
+      "image": "Charles de Gaulle porte-avions"
+     },
+     {
+      "texte": "Hors des États-Unis, aucun autre pays n'a de porte-avions à propulsion nucléaire.",
+      "rouges": [
+       "aucun autre pays"
+      ],
+      "image": "Porte-avions"
+     },
+     {
+      "texte": "Des Rafale Marine décollent de son pont, propulsés par des catapultes.",
+      "rouges": [
+       "Rafale Marine"
+      ],
+      "image": "Rafale Marine"
+     },
+     {
+      "texte": "Son port d'attache est Toulon.",
+      "rouges": [
+       "Toulon"
+      ],
+      "image": "Rade de Toulon"
+     },
+     {
+      "texte": "Son successeur, aussi à propulsion nucléaire, est attendu vers 2038.",
+      "rouges": [
+       "2038"
+      ],
+      "image": "Marine nationale"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Mis en service en 2001, le Charles de Gaulle est le seul porte-avions à propulsion nucléaire en service hors des États-Unis. 261 mètres, deux réacteurs, des Rafale Marine catapultés depuis son pont, et Toulon pour port d'attache.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#CharlesDeGaulle #PorteAvions #MarineNationale #Rafale #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le Chant des partisans, écrit à Londres en 1943",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "Wikipédia (Le Chant des partisans) ; Ordre de la Libération (ordredelaliberation.fr)"
+   },
+   "c": {
+    "nom_sujet": "Chant des partisans",
+    "couverture": {
+     "texte": "L'hymne de la Résistance a été écrit à Londres",
+     "rouges": [
+      "Londres"
+     ],
+     "image": "Le Chant des partisans"
+    },
+    "slides": [
+     {
+      "texte": "En 1941, Anna Marly, réfugiée à Londres, compose une mélodie.",
+      "rouges": [
+       "Anna Marly",
+       "1941"
+      ],
+      "image": "Anna Marly"
+     },
+     {
+      "texte": "En 1943, Joseph Kessel et son neveu Maurice Druon écrivent les paroles françaises.",
+      "rouges": [
+       "Joseph Kessel",
+       "Maurice Druon"
+      ],
+      "image": "Joseph Kessel"
+     },
+     {
+      "texte": "« Ami, entends-tu le vol noir des corbeaux sur nos plaines ? »",
+      "rouges": [
+       "vol noir des corbeaux"
+      ],
+      "image": "Résistance française"
+     },
+     {
+      "texte": "Sa mélodie sifflée sert d'indicatif à une émission de la France libre sur la BBC.",
+      "rouges": [
+       "sifflée",
+       "BBC"
+      ],
+      "image": "BBC Radio Londres"
+     },
+     {
+      "texte": "Les paroles circulent aussi en France, parachutées et recopiées en secret.",
+      "rouges": [
+       "en secret"
+      ],
+      "image": "Résistance française"
+     },
+     {
+      "texte": "Il devient l'hymne de la Résistance.",
+      "rouges": [
+       "hymne de la Résistance"
       ],
       "image": "Ordre de la Libération"
-     },
-     {
-      "texte": "Détail fou : en 1945, l'URSS leur offre leurs 40 Yak-3 pour rentrer en France.",
-      "rouges": [
-       "40 Yak-3"
-      ],
-      "image": "Yakovlev Yak-3"
-     },
-     {
-      "texte": "Le 20 juin 1945, ils atterrissent au Bourget… aux commandes d'avions soviétiques.",
-      "rouges": [
-       "au Bourget"
-      ],
-      "image": "Aéroport de Paris - Le Bourget"
      }
     ],
     "question_finale": {
-     "texte": "Tu connaissais Normandie-Niémen ?",
+     "texte": "Tu le savais ?",
      "rouges": [
-      "Normandie-Niémen"
+      "savais"
      ]
     },
-    "legende": "1942 : une soixantaine de volontaires de la France libre partent pour l'URSS. Le groupe « Normandie » devient « Normandie-Niémen », totalise 273 victoires officielles… et rentre au Bourget en 1945 à bord de Yak-3 offerts par les Soviétiques ✈️🇫🇷\n\nEnvoie ce post à un passionné d'aviation 👇",
-    "hashtags": "#NormandieNiemen #FranceLibre #Aviation #SecondeGuerreMondiale #LeMediaFrancais"
+    "legende": "La mélodie est d'Anna Marly, composée à Londres en 1941. Les paroles françaises sont écrites en 1943 par Joseph Kessel et Maurice Druon. Sifflé sur les ondes de la BBC, le Chant des partisans est devenu l'hymne de la Résistance.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#ChantDesPartisans #Résistance #HistoireDeFrance #FranceLibre #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Verdun, 300 jours de bataille en 1916",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "Mémorial de Verdun (memorial-verdun.fr) ; Wikipédia (Bataille de Verdun)"
+   },
+   "c": {
+    "nom_sujet": "Bataille de Verdun",
+    "couverture": {
+     "texte": "Verdun : 300 jours sans reculer",
+     "rouges": [
+      "300 jours"
+     ],
+     "image": "Bataille de Verdun"
+    },
+    "slides": [
+     {
+      "texte": "Le 21 février 1916, l'armée allemande lance une offensive massive sur Verdun.",
+      "rouges": [
+       "21 février 1916"
+      ],
+      "image": "Bataille de Verdun"
+     },
+     {
+      "texte": "La bataille dure jusqu'en décembre 1916 : environ 300 jours.",
+      "rouges": [
+       "300 jours"
+      ],
+      "image": "Fort de Douaumont"
+     },
+     {
+      "texte": "Pour ravitailler le front, une seule route relie Bar-le-Duc à Verdun : la Voie sacrée.",
+      "rouges": [
+       "Voie sacrée"
+      ],
+      "image": "Voie sacrée"
+     },
+     {
+      "texte": "Les camions y roulent jour et nuit, sans arrêt.",
+      "rouges": [
+       "jour et nuit"
+      ],
+      "image": "Voie sacrée"
+     },
+     {
+      "texte": "Au printemps, Pétain lance aux soldats : « Courage ! On les aura ! »",
+      "rouges": [
+       "On les aura"
+      ],
+      "image": "Philippe Pétain 1916"
+     },
+     {
+      "texte": "Environ 300 000 soldats français et allemands y meurent. Les Allemands ne passent pas.",
+      "rouges": [
+       "300 000",
+       "ne passent pas"
+      ],
+      "image": "Ossuaire de Douaumont"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Du 21 février à décembre 1916, Français et Allemands s'affrontent à Verdun pendant environ 300 jours. Ravitaillés par la Voie sacrée, les soldats français tiennent. Environ 300 000 hommes y sont morts, des deux côtés.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#Verdun #PremièreGuerreMondiale #Poilus #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "La Marseillaise est née à Strasbourg",
+    "famille": "L'État français comme tu ne le connais pas",
+    "sources": "Assemblée nationale (La Marseillaise) ; elysee.fr (symboles de la République)"
+   },
+   "c": {
+    "nom_sujet": "La Marseillaise née à Strasbourg",
+    "couverture": {
+     "texte": "La Marseillaise a été écrite à Strasbourg",
+     "rouges": [
+      "Strasbourg"
+     ],
+     "image": "Rouget de Lisle chantant la Marseillaise"
+    },
+    "slides": [
+     {
+      "texte": "Dans la nuit du 25 au 26 avril 1792, Rouget de Lisle compose un chant de guerre à Strasbourg.",
+      "rouges": [
+       "Rouget de Lisle",
+       "1792"
+      ],
+      "image": "Rouget de Lisle"
+     },
+     {
+      "texte": "Son vrai titre : « Chant de guerre pour l'armée du Rhin ».",
+      "rouges": [
+       "Chant de guerre pour l'armée du Rhin"
+      ],
+      "image": "Strasbourg"
+     },
+     {
+      "texte": "En juillet 1792, des volontaires venus de Marseille le chantent en arrivant à Paris.",
+      "rouges": [
+       "Marseille"
+      ],
+      "image": "Fédérés marseillais"
+     },
+     {
+      "texte": "Les Parisiens l'appellent alors « la Marseillaise ».",
+      "rouges": [
+       "la Marseillaise"
+      ],
+      "image": "La Marseillaise"
+     },
+     {
+      "texte": "Elle devient chant national le 14 juillet 1795, puis est interdite sous l'Empire et la Restauration.",
+      "rouges": [
+       "14 juillet 1795",
+       "interdite"
+      ],
+      "image": "Napoléon Ier"
+     },
+     {
+      "texte": "Elle redevient l'hymne national en 1879. La Constitution de 1958 la grave dans son article 2.",
+      "rouges": [
+       "1879",
+       "article 2"
+      ],
+      "image": "Constitution de 1958"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Écrite à Strasbourg en avril 1792 par Rouget de Lisle sous le nom de « Chant de guerre pour l'armée du Rhin », elle prend le nom de Marseillaise grâce aux volontaires marseillais qui la chantent en arrivant à Paris. Hymne national depuis 1879, elle figure dans l'article 2 de la Constitution.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LaMarseillaise #Strasbourg #RévolutionFrançaise #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "La statue de la Liberté a été construite à Paris",
+    "famille": "L'influence cachée de la France à l'étranger",
+    "sources": "National Park Service (nps.gov, Statue of Liberty) ; Wikipédia (Statue de la Liberté)"
+   },
+   "c": {
+    "nom_sujet": "Statue de la Liberté construite à Paris",
+    "couverture": {
+     "texte": "La statue de la Liberté a été construite en plein Paris",
+     "rouges": [
+      "en plein Paris"
+     ],
+     "image": "Statue de la Liberté construction Paris"
+    },
+    "slides": [
+     {
+      "texte": "Elle est l'œuvre du sculpteur français Auguste Bartholdi.",
+      "rouges": [
+       "Auguste Bartholdi"
+      ],
+      "image": "Auguste Bartholdi"
+     },
+     {
+      "texte": "Sa structure intérieure en fer a été conçue par Gustave Eiffel.",
+      "rouges": [
+       "Gustave Eiffel"
+      ],
+      "image": "Gustave Eiffel"
+     },
+     {
+      "texte": "Elle est assemblée dans un atelier du 17e arrondissement de Paris, où elle domine les toits.",
+      "rouges": [
+       "17e arrondissement"
+      ],
+      "image": "Statue de la Liberté Paris 1884"
+     },
+     {
+      "texte": "En 1885, elle est démontée et traverse l'Atlantique en pièces détachées, dans 214 caisses.",
+      "rouges": [
+       "214 caisses"
+      ],
+      "image": "Frégate Isère"
+     },
+     {
+      "texte": "Elle est inaugurée à New York le 28 octobre 1886.",
+      "rouges": [
+       "28 octobre 1886"
+      ],
+      "image": "Statue de la Liberté inauguration 1886"
+     },
+     {
+      "texte": "Un cadeau du peuple français, financé par une souscription publique.",
+      "rouges": [
+       "souscription publique"
+      ],
+      "image": "Statue de la Liberté"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Conçue par Auguste Bartholdi, avec une structure intérieure signée Gustave Eiffel, la statue de la Liberté a d'abord été assemblée à Paris. Démontée en 1885, elle traverse l'Atlantique dans 214 caisses avant d'être inaugurée à New York le 28 octobre 1886.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#StatueDeLaLiberté #Bartholdi #Eiffel #NewYork #LeMediaFrancais"
    }
   }
  ]
