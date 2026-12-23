@@ -3,10 +3,6 @@
  "telegram_chat": 5843826791,
  "telegram_offset": 576319863,
  "telegram_messages": {
-  "955": {
-   "contact": "2026-11-26-5-502",
-   "type": "apercu"
-  },
   "958": {
    "contact": "m43175",
    "type": "mail"
@@ -1201,6 +1197,10 @@
   },
   "2052": {
    "contact": "2026-12-16-9-253",
+   "type": "reponse"
+  },
+  "2053": {
+   "contact": "2026-12-18-19-953",
    "type": "reponse"
   }
  },
@@ -5739,9 +5739,9 @@
    "jeton": "797babf6d224",
    "message_id": "<179760612717.2366.3329886495982347835@lemediafrancais.fr>",
    "envoye_le": "2026-12-18T16:04+01:00",
-   "reponse_id": "<PATP264MB7498987CF9700C14BBE4E6ADC127A@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>",
+   "reponse_id": "<PATP264MB7498179C6B05B5798804821CC127A@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>",
    "objet_reponse": "RE: Proposition de collaboration Clos Lucé ",
-   "derniere_reponse": "Bonjour Mathis,\nJe vais finalement devoir décaler notre rendez-vous. Seriez-vous disponible dans l'après-midi du lundi 28, aux alentours de 15h, si cela vous convient ?\nDésolé pour ce contretemps.\nBien à vous,\nAlyssia\n\n________________________________",
+   "derniere_reponse": "Mathis,\nParfait, si cela vous convient, je bloque le créneau de 16h !\nÀ lundi !\nAlyssia\n________________________________",
    "echanges": [
     {
      "le": "2026-12-21T11:02+01:00",
@@ -5757,9 +5757,14 @@
      "le": "2026-12-23T11:03+01:00",
      "sens": "reçu",
      "id": "<PATP264MB7498987CF9700C14BBE4E6ADC127A@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>"
+    },
+    {
+     "le": "2026-12-23T16:02+01:00",
+     "sens": "reçu",
+     "id": "<PATP264MB7498179C6B05B5798804821CC127A@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>"
     }
    ],
-   "brouillon": "Bonjour Alyssia,\n\nMerci pour votre retour. Le lundi 28 à 15h ne sera malheureusement pas possible pour moi.\n\nSeriez-vous disponible en début de semaine prochaine, après 18 h, ou éventuellement un autre jour à un horaire similaire ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
+   "brouillon": "Bonjour Alyssia,\n\nC'est parfait pour moi, le créneau de lundi à 16h est bien noté.\n\nJe vous passerai un appel à l'heure convenue. Quel est le meilleur numéro pour vous joindre ?\n\nJe vous joins notre media kit pour que vous puissiez consulter nos chiffres et nos formats avant notre échange.\n\nÀ lundi !\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-21-1-750",
@@ -7561,16 +7566,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://media.axa.fr/content/dam/axa-fr/image/espace-presse/2026/gbc/2026_06_01_CP_GBC_VF.pdf",
-   "contexte": "",
    "cree_le": "2026-12-22T21:39+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de AXA racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Chalon,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public fait ses premiers choix d'assurance.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire d'AXA, ou un format lié à votre actualité, comme le rugby, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Chalon",
    "repondre_a": "helicia.chalon@axa.fr",
    "prevu_le": "2026-12-23T15:06+01:00",
-   "jeton": "cff64d4a974c"
+   "jeton": "cff64d4a974c",
+   "message_id": "<179803812546.2177.16927057054892633534@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T16:02+01:00"
   },
   {
    "id": "2026-12-23-21-662",
@@ -7583,16 +7589,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.legrand.com/en/press",
-   "contexte": "",
    "cree_le": "2026-12-22T21:39+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Legrand racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Camilleri,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à l'industrie française.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Legrand, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Camilleri",
    "repondre_a": "delphine.camilleri@legrand.com",
    "prevu_le": "2026-12-23T15:32+01:00",
-   "jeton": "36a791e93820"
+   "jeton": "36a791e93820",
+   "message_id": "<179803813337.2177.18425612294744253101@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T16:02+01:00"
   },
   {
    "id": "2026-12-23-22-363",
@@ -7605,16 +7612,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2026/07/FCMKW132928_20260715.pdf",
-   "contexte": "",
    "cree_le": "2026-12-22T21:39+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Kering racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Gargatte,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public suit de près la mode et le luxe.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Kering, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Gargatte",
    "repondre_a": "emilie.gargatte@kering.com",
    "prevu_le": "2026-12-23T15:35+01:00",
-   "jeton": "321e643c2e70"
+   "jeton": "321e643c2e70",
+   "message_id": "<179803814122.2177.6555610932910053221@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T16:02+01:00"
   },
   {
    "id": "2026-12-23-23-886",
@@ -7627,16 +7635,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://corporate.airfrance.com/sites/default/files/media-document/2026/07/dossier-de-presse-30-ans-du-hub-paris-charles-de-gaulle.pdf",
-   "contexte": "",
    "cree_le": "2026-12-22T21:39+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "L'histoire de Air France racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public voyage beaucoup.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire d'Air France, ou un format lié à votre actualité, comme les 30 ans du hub de Paris-Charles de Gaulle, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "mail.relationspresse@airfrance.fr",
    "prevu_le": "2026-12-23T16:02+01:00",
-   "jeton": "8900419be2d8"
+   "jeton": "8900419be2d8",
+   "message_id": "<179803814935.2177.4633963040028384243@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T16:02+01:00"
   },
   {
    "id": "2026-12-23-24-770",
@@ -7854,7 +7863,9 @@
   "<PA0P264MB718556A9C4FF1DF3376F02719C27A@PA0P264MB7185.FRAP264.PROD.OUTLOOK.COM>",
   "<1798020173.8032.blah>",
   "<5da634d1fcee4de58e2e41afecce3d8b@ags-exchmb02.ags-cloud.fr>",
-  "<007901dd92d0$5cfd4d20$16f7e760$@locronan-tourisme.bzh>"
+  "<007901dd92d0$5cfd4d20$16f7e760$@locronan-tourisme.bzh>",
+  "<PATP264MB7498179C6B05B5798804821CC127A@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>",
+  "<7c55876276354990ab4702b638ff70ab@GV2PR04MB353331.eurprd04.prod.outlook.com>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
