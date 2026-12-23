@@ -3,74 +3,6 @@
  "telegram_chat": 5843826791,
  "telegram_offset": 576319863,
  "telegram_messages": {
-  "958": {
-   "contact": "m43175",
-   "type": "mail"
-  },
-  "978": {
-   "contact": "2026-11-27-1-647",
-   "type": "apercu"
-  },
-  "979": {
-   "contact": "2026-11-27-2-604",
-   "type": "apercu"
-  },
-  "980": {
-   "contact": "2026-11-27-3-287",
-   "type": "apercu"
-  },
-  "981": {
-   "contact": "2026-11-27-4-899",
-   "type": "apercu"
-  },
-  "982": {
-   "contact": "2026-11-27-5-260",
-   "type": "apercu"
-  },
-  "989": {
-   "contact": "2026-11-20-5-884",
-   "type": "reponse"
-  },
-  "990": {
-   "contact": "2026-11-20-5-884",
-   "type": "reponse"
-  },
-  "1007": {
-   "contact": "m33556",
-   "type": "mail"
-  },
-  "1064": {
-   "contact": "2026-11-30-1-788",
-   "type": "apercu"
-  },
-  "1065": {
-   "contact": "2026-11-30-2-587",
-   "type": "apercu"
-  },
-  "1066": {
-   "contact": "2026-11-30-3-203",
-   "type": "apercu"
-  },
-  "1067": {
-   "contact": "2026-11-30-4-515",
-   "type": "apercu"
-  },
-  "1068": {
-   "contact": "2026-11-30-5-325",
-   "type": "apercu"
-  },
-  "1072": {
-   "contact": "2026-11-30-4-515",
-   "type": "reponse"
-  },
-  "1084": {
-   "contact": "2026-12-01-1-257",
-   "type": "apercu"
-  },
-  "1085": {
-   "contact": "2026-12-01-2-844",
-   "type": "apercu"
-  },
   "1086": {
    "contact": "2026-12-01-3-243",
    "type": "apercu"
@@ -1202,6 +1134,74 @@
   "2053": {
    "contact": "2026-12-18-19-953",
    "type": "reponse"
+  },
+  "2087": {
+   "contact": "2026-12-24-1-177",
+   "type": "apercu"
+  },
+  "2088": {
+   "contact": "2026-12-24-2-206",
+   "type": "apercu"
+  },
+  "2089": {
+   "contact": "2026-12-24-3-926",
+   "type": "apercu"
+  },
+  "2090": {
+   "contact": "2026-12-24-4-708",
+   "type": "apercu"
+  },
+  "2091": {
+   "contact": "2026-12-24-5-797",
+   "type": "apercu"
+  },
+  "2092": {
+   "contact": "2026-12-24-6-345",
+   "type": "apercu"
+  },
+  "2093": {
+   "contact": "2026-12-24-7-796",
+   "type": "apercu"
+  },
+  "2094": {
+   "contact": "2026-12-24-8-531",
+   "type": "apercu"
+  },
+  "2095": {
+   "contact": "2026-12-24-9-875",
+   "type": "apercu"
+  },
+  "2096": {
+   "contact": "2026-12-24-10-810",
+   "type": "apercu"
+  },
+  "2097": {
+   "contact": "2026-12-24-11-447",
+   "type": "apercu"
+  },
+  "2098": {
+   "contact": "2026-12-24-12-994",
+   "type": "apercu"
+  },
+  "2099": {
+   "contact": "2026-12-24-13-558",
+   "type": "apercu"
+  },
+  "2100": {
+   "contact": "2026-12-24-14-853",
+   "type": "apercu"
+  },
+  "2101": {
+   "contact": "2026-12-24-15-615",
+   "type": "apercu"
+  },
+  "2102": {
+   "contact": "2026-12-24-16-585",
+   "type": "apercu"
+  },
+  "2103": {
+   "contact": "2026-12-24-17-928",
+   "type": "apercu"
   }
  },
  "jours_generes": [
@@ -1237,7 +1237,8 @@
   "2026-12-18",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "contacts": [
   {
@@ -7761,6 +7762,380 @@
    "jeton": "9a08cadf0ff0",
    "message_id": "<179804534029.2361.2981813302122974958@lemediafrancais.fr>",
    "envoye_le": "2026-12-23T18:02+01:00"
+  },
+  {
+   "id": "2026-12-24-1-177",
+   "organisation": "Forvia",
+   "type": "grand groupe SBF 120 (équipementier automobile)",
+   "site": "https://www.forvia.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "christophe.malbranque@forvia.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.forvia.com/sites/default/files/2026-01/Yancheng%20Lighthouse%20communiqu%C3%A9%20fr.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Forvia racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Monsieur Malbranque,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime l'automobile et s'intéresse à l'industrie française.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Forvia, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Malbranque",
+   "repondre_a": "christophe.malbranque@forvia.com",
+   "prevu_le": "2026-12-24T08:44+01:00",
+   "jeton": "6ef8219b7bdc"
+  },
+  {
+   "id": "2026-12-24-2-206",
+   "organisation": "Safran",
+   "type": "grand groupe CAC 40 (aéronautique et défense)",
+   "site": "https://www.safran-group.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "catherine.malek@safrangroup.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/07/FCECO082737_20260728.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Safran racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Malek,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à l'aviation et à l'espace.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Safran, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Malek",
+   "repondre_a": "catherine.malek@safrangroup.com",
+   "prevu_le": "2026-12-24T09:02+01:00",
+   "jeton": "f16bf9440177"
+  },
+  {
+   "id": "2026-12-24-3-926",
+   "organisation": "EssilorLuxottica",
+   "type": "grand groupe CAC 40 (optique)",
+   "site": "https://www.essilorluxottica.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "media@essilorluxottica.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2026/07/FCMKW114841_20260728.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire d'Essilor racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Monsieur Catalani,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public est attentif aux marques qu'il porte au quotidien, lunettes comprises.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire d'Essilor, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Catalani",
+   "repondre_a": "media@essilorluxottica.com",
+   "prevu_le": "2026-12-24T09:16+01:00",
+   "jeton": "ce0bc00575e9"
+  },
+  {
+   "id": "2026-12-24-4-708",
+   "organisation": "Groupe BPCE",
+   "type": "grand groupe bancaire (Banque Populaire, Caisse d'Epargne)",
+   "site": "https://www.groupebpce.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "fanny.kerecki@bpce.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://newsroom.groupebpce.fr/download-pdf/6a9da9ed13b0addf410d8273",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de la Banque Populaire et de la Caisse d'Epargne racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Kerecki,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public ouvre ses premiers comptes.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de la Banque Populaire et de la Caisse d'Epargne, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Kerecki",
+   "repondre_a": "fanny.kerecki@bpce.fr",
+   "prevu_le": "2026-12-24T09:32+01:00",
+   "jeton": "c79cf80bae25"
+  },
+  {
+   "id": "2026-12-24-5-797",
+   "organisation": "Lactalis",
+   "type": "grand groupe agroalimentaire",
+   "site": "https://www.lactalis.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "valerie.lechevillier@fr.lactalis.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://assets.ctfassets.net/c4xiawjy3foe/5S6G8N35tW1BtZR9pUKIRN/d370cea382d154493cfdbb6feea1153f/Lactalis_Press_release_-_Agropur_Fine_Cheeses_Acquisition.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Lactalis racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Le Chevillier,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public connaît vos marques et aime les fromages français.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Lactalis, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Le Chevillier",
+   "repondre_a": "valerie.lechevillier@fr.lactalis.com",
+   "prevu_le": "2026-12-24T09:46+01:00",
+   "jeton": "3f19524f275e"
+  },
+  {
+   "id": "2026-12-24-6-345",
+   "organisation": "Clarins",
+   "type": "grande marque (cosmétique)",
+   "site": "https://www.groupeclarins.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "severine.brezillon@clarins.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://tools.prnewswire.com/en-us/live/20817/release/20260618EN87195",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Clarins racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Brezillon,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux marques françaises de soin et de beauté.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Clarins, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Brezillon",
+   "repondre_a": "severine.brezillon@clarins.com",
+   "prevu_le": "2026-12-24T09:54+01:00",
+   "jeton": "b92b59237bb5"
+  },
+  {
+   "id": "2026-12-24-7-796",
+   "organisation": "Lacoste",
+   "type": "grande marque (mode)",
+   "site": "https://corporate.lacoste.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "rmimoun@lacoste.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://corporate.lacoste.com/app/uploads/2026/02/FR-CP-Corp_CafeLacoste_Euros.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Lacoste racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public suit de près la mode et le sport.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Lacoste, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "rmimoun@lacoste.com",
+   "prevu_le": "2026-12-24T10:09+01:00",
+   "jeton": "e00eaf479c88"
+  },
+  {
+   "id": "2026-12-24-8-531",
+   "organisation": "SNCF Gares & Connexions",
+   "type": "grand groupe public (transport, groupe SNCF)",
+   "site": "https://www.garesetconnexions.sncf",
+   "idee": "",
+   "famille": "groupe",
+   "email": "anna.berard@sncf.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.garesetconnexions.sncf/sites/default/files/2026-11/CP---SERM---La-Societe-des-grands-projets--SNCF-Reseau-et-SNCF-Gares---Connexions-saluent-une-etape-decisive-pour-les-mobilites-du-quotidien_0.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de SNCF Gares & Connexions racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Bérard,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public voyage souvent en train.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de SNCF Gares & Connexions, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Bérard",
+   "repondre_a": "anna.berard@sncf.fr",
+   "prevu_le": "2026-12-24T10:25+01:00",
+   "jeton": "8b40a679371c"
+  },
+  {
+   "id": "2026-12-24-9-875",
+   "organisation": "Arkema",
+   "type": "grand groupe SBF 120 (chimie)",
+   "site": "https://www.arkema.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "anne.plaisance@arkema.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/06/FCBWR168336_20260623.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire d'Arkema racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Plaisance,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse à l'industrie, à l'innovation et aux métiers scientifiques.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire d'Arkema, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Plaisance",
+   "repondre_a": "anne.plaisance@arkema.com",
+   "prevu_le": "2026-12-24T10:35+01:00",
+   "jeton": "7c6a70e7aa93"
+  },
+  {
+   "id": "2026-12-24-10-810",
+   "organisation": "Coopérative U (Magasins U)",
+   "type": "grande enseigne de distribution",
+   "site": "https://www.magasins-u.com",
+   "idee": "",
+   "famille": "groupe",
+   "email": "fabien.brunel@cooperative-u.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.magasins-u.com/content/dam/ufrfront/edito/assets-u/pdf/communiqu%C3%A9s-de-presse/2026/20260210_Cooperative-U-lance-sa-premiere-filiere-viticole.pdf.coredownload.inline.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "L'histoire de Magasins U racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Monsieur Brunel,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public s'intéresse aux produits français.\n\nJe raconte l'histoire des grandes marques françaises : mon post sur l'histoire de Bic a dépassé 800 000 vues et m'a apporté 3 700 abonnés en un seul post.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une série sur l'histoire et le savoir-faire de Magasins U, ou un format lié à votre actualité, en publications et stories sur nos trois réseaux.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Brunel",
+   "repondre_a": "fabien.brunel@cooperative-u.fr",
+   "prevu_le": "2026-12-24T10:52+01:00",
+   "jeton": "b3e5f71a9e37"
+  },
+  {
+   "id": "2026-12-24-11-447",
+   "organisation": "Musée national de la Marine",
+   "type": "grand site (musée national)",
+   "site": "https://www.musee-marine.fr",
+   "idee": "",
+   "famille": "territoire",
+   "email": "al.reynders@musee-marine.fr",
+   "population": null,
+   "commune": "Paris",
+   "contexte_adresse": "https://www.musee-marine.fr/fileadmin/user_upload/Paris/Exposition/2026/Wittou/2026-07_MnM_PARIS_CP_Wittou.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Musée national de la Marine : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Reynders,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour l'histoire de France et pour la mer.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une interview filmée d'un ou une responsable, un reportage sur place ou ma présence à un événement, avec des publications et des stories sur nos trois réseaux. Le format serait défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Reynders",
+   "repondre_a": "al.reynders@musee-marine.fr",
+   "prevu_le": "2026-12-24T11:13+01:00",
+   "jeton": "7b07b2544821"
+  },
+  {
+   "id": "2026-12-24-12-994",
+   "organisation": "Hello Lille (agence d'attractivité de la Métropole Européenne de Lille)",
+   "type": "office de tourisme / agence d'attractivité",
+   "site": "https://www.hellolille.eu",
+   "idee": "",
+   "famille": "territoire",
+   "email": "s.lenne@hellolille.eu",
+   "population": null,
+   "commune": "Lille",
+   "contexte_adresse": "https://hellolille.eu/app/uploads/lille-attractivite/2026/03/Lille-accueillera-le-siege-de-lAutorite-douaniere-de-lUnion-Europeenne.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Hello Lille : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime partir en week-end dans les grandes villes françaises et s'intéresse à leur histoire.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une interview filmée d'un ou une responsable, un reportage sur place ou ma présence à un événement, avec des publications et des stories sur nos trois réseaux. Le format serait défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "s.lenne@hellolille.eu",
+   "prevu_le": "2026-12-24T11:31+01:00",
+   "jeton": "fed453b8d8d9"
+  },
+  {
+   "id": "2026-12-24-13-558",
+   "organisation": "Comité Régional de Tourisme Provence-Alpes-Côte d'Azur",
+   "type": "office de tourisme (comité régional)",
+   "site": "https://provence-alpes-cotedazur.com",
+   "idee": "",
+   "famille": "territoire",
+   "email": "presse@provence-alpes-cotedazur.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://provence-alpes-cotedazur.com/app/uploads/crt-paca/2026/03/Dossier-de-presse-Outdoor-et-nature-Quoi-de-Neuf-en-Provence-Alpes-Cote-dAzur-en-2026.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Provence-Alpes-Côte d'Azur : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public voyage en France et cherche des destinations à découvrir, en ville comme en pleine nature.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une interview filmée d'un ou une responsable, un reportage sur place ou ma présence à un événement, avec des publications et des stories sur nos trois réseaux. Le format serait défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "presse@provence-alpes-cotedazur.com",
+   "prevu_le": "2026-12-24T11:39+01:00",
+   "jeton": "a3605b978945"
+  },
+  {
+   "id": "2026-12-24-14-853",
+   "organisation": "Ville d'Orléans",
+   "type": "ville",
+   "site": "https://www.orleans-metropole.fr",
+   "idee": "",
+   "famille": "territoire",
+   "email": "justine.plasse@orleans-metropole.fr",
+   "population": 116357,
+   "commune": "Orléans",
+   "contexte_adresse": "https://www.orleans.fr/fileadmin/orleans/MEDIA/presse/CP_-_Budgets_2026-2.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Ville d'Orléans : son histoire racontée à 300 000 passionnés – Le Média Français",
+   "corps": "Bonjour Madame Plasse,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour l'histoire de France, et Orléans l'intéresse directement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : une interview filmée d'un ou une responsable, un reportage sur place ou ma présence à un événement, avec des publications et des stories sur nos trois réseaux. Le format serait défini ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Plasse",
+   "repondre_a": "justine.plasse@orleans-metropole.fr",
+   "prevu_le": "2026-12-24T11:50+01:00",
+   "jeton": "6b49d08b2b0c"
+  },
+  {
+   "id": "2026-12-24-15-615",
+   "organisation": "Louvre Hotels Group",
+   "type": "groupe hôtelier (Campanile, Kyriad, Golden Tulip)",
+   "site": "https://www.louvrehotels.com",
+   "idee": "",
+   "famille": "tourisme",
+   "email": "lorene.julia.ext@change.bz",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://contents.louvrehotels.com/static/2026-06/CP_Nomination_CFO_Florian%20AUBIN_FR.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour Madame Julia,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public part souvent en week-end et voyage en France avec un budget maîtrisé.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir dans vos hôtels et réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Le format serait défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Madame Julia",
+   "repondre_a": "lorene.julia.ext@change.bz",
+   "prevu_le": "2026-12-24T13:50+01:00",
+   "jeton": "09c74faf257a"
+  },
+  {
+   "id": "2026-12-24-16-585",
+   "organisation": "B&B HOTELS",
+   "type": "groupe hôtelier",
+   "site": "https://www.hotel-bb.com",
+   "idee": "",
+   "famille": "tourisme",
+   "email": "socialmedia@hotelbb.com",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.hotel-bb.com/de/news-media",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public part souvent en week-end et voyage en France avec un budget maîtrisé.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir dans vos hôtels et réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Le format serait défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": null,
+   "repondre_a": "socialmedia@hotelbb.com",
+   "prevu_le": "2026-12-24T14:14+01:00",
+   "jeton": "c8c0c047ad76"
+  },
+  {
+   "id": "2026-12-24-17-928",
+   "organisation": "Les Eurockéennes de Belfort",
+   "type": "grand festival",
+   "site": "https://www.eurockeennes.fr",
+   "idee": "",
+   "famille": "tourisme",
+   "email": "charles@eurockeennes.fr",
+   "population": null,
+   "commune": null,
+   "contexte_adresse": "https://www.eurockeennes.fr/wp-content/uploads/2026/03/dossier-de-presse-2026.pdf",
+   "contexte": "",
+   "cree_le": "2026-12-23T21:51+01:00",
+   "statut": "planifié",
+   "ecrit_par": "claude",
+   "objet": "Proposition de partenariat – Le Média Français",
+   "corps": "Bonjour Monsieur Richard,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public va en festival chaque été et suit de près la musique.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir au festival et réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Le format serait défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
+   "nom_contact": "Monsieur Richard",
+   "repondre_a": "charles@eurockeennes.fr",
+   "prevu_le": "2026-12-24T14:25+01:00",
+   "jeton": "7dd5546bb8ed"
   }
  ],
  "mails_traites": [
@@ -8277,6 +8652,7 @@
   "2026-12-18",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ]
 }
