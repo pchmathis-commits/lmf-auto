@@ -3,14 +3,6 @@
  "telegram_chat": 5843826791,
  "telegram_offset": 576319863,
  "telegram_messages": {
-  "921": {
-   "contact": "2026-11-25-4-204",
-   "type": "apercu"
-  },
-  "922": {
-   "contact": "2026-11-25-5-106",
-   "type": "apercu"
-  },
   "951": {
    "contact": "2026-11-26-1-639",
    "type": "apercu"
@@ -1202,6 +1194,14 @@
   "2043": {
    "contact": "2026-12-23-10-819",
    "type": "apercu"
+  },
+  "2044": {
+   "contact": "m46260",
+   "type": "mail"
+  },
+  "2045": {
+   "contact": "m49143",
+   "type": "mail"
   }
  },
  "jours_generes": [
@@ -4741,7 +4741,7 @@
    "commune": "Rocamadour",
    "contexte_adresse": " Turin Photothèque (nouvel onglet) Montgolfiades de Rocamadour © Montgolfiades de Rocamadour | Cyril Novello Grands rendez-vous Votre interlocuteur Pour un accès privilégié à la Vallée de la Dordogne Thomas Sauzet 1 Modified (moyen) © Thomas Sauzet 1 Modified (moyen) Thomas Sauzet Attaché de Presse t.sauzet@vallee-dordogne.com – 07 56 25 00 35 Suivez-nous #valleedeladordogne Vallée de la Dordogne ",
    "cree_le": "2026-12-15T21:25+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Rocamadour : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Monsieur Sauzet,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes correspond aux visiteurs qui cherchent à découvrir le patrimoine et les activités de la Vallée de la Dordogne.\n\nJe souhaite venir découvrir Rocamadour pour présenter son histoire et son patrimoine à notre communauté, à travers des publications et des stories. Je m'intéresse particulièrement à la valorisation du patrimoine français et nous pourrions construire cette initiative ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder la gastronomie locale comme le Rocamadour AOP.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Monsieur Sauzet",
@@ -4749,7 +4749,9 @@
    "repondre_a": "t.sauzet@vallee-dordogne.com",
    "jeton": "f4093109c17a",
    "message_id": "<179741171983.2171.8319286622676715511@lemediafrancais.fr>",
-   "envoye_le": "2026-12-16T10:02+01:00"
+   "envoye_le": "2026-12-16T10:02+01:00",
+   "relance_id": "<179801656843.2384.3031671848716420567@lemediafrancais.fr>",
+   "relance_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-16-2-254",
@@ -4763,7 +4765,7 @@
    "commune": "Dinan",
    "contexte_adresse": "e) Fait à (Nécessaire) Envoyer Documents utiles Autorisation-de-tournage-demande 73,17 Ko , pdf Autorisation Droit à l’image 76,86 Ko , pdf Contact Responsable Service Vie Institutionnelle et Communication Isabelle BRÉHINIER 22100+Dinan\" target=\"_blank\">21 rue du Marchix 22100 Dinan 02 96 39 22 43 i.brehinier@dinan.fr Sur le même sujet Vie municipale Lire l'article L’histoire à chaque pas Lire l'",
    "cree_le": "2026-12-15T21:25+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Dinan : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour Madame Bréhinier,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes est particulièrement attentif aux idées de sorties culturelles et de séjours patrimoniaux.\n\nJe m'intéresse de près à la valorisation du patrimoine français. Je souhaiterais venir découvrir Dinan et présenter son histoire ainsi que son patrimoine à notre communauté, à travers des publications et des stories, selon un projet à construire ensemble. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Bréhinier",
@@ -4771,7 +4773,9 @@
    "repondre_a": "i.brehinier@dinan.fr",
    "jeton": "eeb9569e292a",
    "message_id": "<179741172865.2171.15370333739416426827@lemediafrancais.fr>",
-   "envoye_le": "2026-12-16T10:02+01:00"
+   "envoye_le": "2026-12-16T10:02+01:00",
+   "relance_id": "<179801657712.2384.16290814310966376230@lemediafrancais.fr>",
+   "relance_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-16-3-598",
@@ -4785,7 +4789,7 @@
    "commune": "Honfleur",
    "contexte_adresse": "",
    "cree_le": "2026-12-15T21:26+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Office de Tourisme d'Honfleur : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNotre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes actifs français correspond tout à fait aux visiteurs qui cherchent des idées de week-ends, de séjours nature ou de découvertes culturelles dans votre région.\n\nNous aimerions proposer un partenariat à l'Office de Tourisme d'Honfleur : venir sur place pour réaliser des publications et des stories dédiées sur nos trois réseaux, afin de faire découvrir votre destination et votre territoire à nos abonnés.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder le patrimoine ou le savoir-faire local.\n\nSeriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4793,7 +4797,9 @@
    "repondre_a": "j.demore@ot-honfleur.fr",
    "jeton": "61dcb6936812",
    "message_id": "<179741173708.2171.16449691997850740514@lemediafrancais.fr>",
-   "envoye_le": "2026-12-16T10:02+01:00"
+   "envoye_le": "2026-12-16T10:02+01:00",
+   "relance_id": "<179801658570.2384.10057805821745148950@lemediafrancais.fr>",
+   "relance_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-16-4-904",
@@ -4807,7 +4813,7 @@
    "commune": "Uzès",
    "contexte_adresse": "",
    "cree_le": "2026-12-15T21:27+01:00",
-   "statut": "envoyé",
+   "statut": "relancé",
    "objet": "Uzès : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes adultes correspond à des visiteurs potentiels pour votre destination.\n\nParticulièrement attaché au patrimoine français, je souhaiterais proposer une collaboration pour faire découvrir le Pays d'Uzès et le Pont du Gard à notre communauté. Nous pourrions construire ensemble un projet sur mesure pour présenter votre territoire, son histoire et son art de vivre.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4815,7 +4821,9 @@
    "repondre_a": "info@uzes-pontdugard.com",
    "jeton": "64ac85e05691",
    "message_id": "<179741174590.2171.9610926600908411396@lemediafrancais.fr>",
-   "envoye_le": "2026-12-16T10:02+01:00"
+   "envoye_le": "2026-12-16T10:02+01:00",
+   "relance_id": "<179801659420.2384.13684914160494774465@lemediafrancais.fr>",
+   "relance_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-16-5-238",
@@ -7100,9 +7108,8 @@
    "population": null,
    "commune": "Épernay",
    "contexte_adresse": "https://www.epernay-tourisme.com/assets/uploads/2026/05/communique-2026-en-francais.pdf",
-   "contexte": "",
    "cree_le": "2026-12-22T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, une cible jeune et active qui prépare ses escapades et ses séjours en France.\n\nNous pourrions organiser une visite de votre territoire afin de réaliser des publications et des stories dédiées sur nos trois réseaux, dans le cadre d'un partenariat rémunéré, construit selon vos objectifs. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire locale et le savoir-faire viticole d'Épernay.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -7110,7 +7117,9 @@
    "repondre_a": "laurence@ot-epernay.fr",
    "prevu_le": "2026-12-23T09:06+01:00",
    "jeton": "9b601edb150f",
-   "repare": true
+   "repare": true,
+   "message_id": "<179801653336.2384.14396715560689962317@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-23-4-396",
@@ -7123,9 +7132,8 @@
    "population": 7031,
    "commune": "Épône",
    "contexte_adresse": "https://epone.fr/print/pdf/node/6",
-   "contexte": "",
    "cree_le": "2026-12-22T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune et curieux correspond aux habitants et visiteurs que vous cherchez à toucher pour vos initiatives locales.\n\nJe vous propose un partenariat de marque rémunéré, construit selon vos objectifs. Nous pouvons réaliser des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien pour mesurer les résultats.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'histoire de votre commune.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -7133,7 +7141,9 @@
    "repondre_a": "communication@epone.fr",
    "prevu_le": "2026-12-23T09:32+01:00",
    "jeton": "85e7d5c47dcf",
-   "repare": true
+   "repare": true,
+   "message_id": "<179801654199.2384.14176559612243301658@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-23-5-372",
@@ -7146,9 +7156,8 @@
    "population": 8500,
    "commune": "Uzès",
    "contexte_adresse": "https://www.uzes.fr/demarches-administratives/diffusion-via-les-panneaux-lumineux/",
-   "contexte": "",
    "cree_le": "2026-12-22T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Nous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Cette communauté active voyage régulièrement et s'intéresse de près au patrimoine de nos communes. Nous pourrions concevoir des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien pour mesurer les retombées, dans le cadre d'un partenariat rémunéré construit selon vos objectifs. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi consacrer un sujet à l'histoire de votre cité ducale. Seriez-vous disponible pour un court appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -7156,7 +7165,9 @@
    "repondre_a": "communication@uzes.fr",
    "prevu_le": "2026-12-23T09:44+01:00",
    "jeton": "0805960314c9",
-   "repare": true
+   "repare": true,
+   "message_id": "<179801655091.2384.10126902426569689330@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-23-6-913",
@@ -7169,9 +7180,8 @@
    "population": 9388,
    "commune": "Belley",
    "contexte_adresse": "https://www.belley.fr/vie-municipale/services-municipaux/",
-   "contexte": "",
    "cree_le": "2026-12-22T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans, avec 75 % d'hommes. Ce public jeune est particulièrement réceptif à la découverte des communes et de leur patrimoine.\n\nNous vous proposons un partenariat de marque : des publications et des stories dédiées, relayées sur nos trois réseaux, avec un lien pour mesurer les résultats, sur un format défini ensemble, dans le cadre d'un partenariat rémunéré construit selon vos objectifs.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi réaliser un contenu sur l'histoire de votre commune.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -7179,7 +7189,9 @@
    "repondre_a": "com@belley.fr",
    "prevu_le": "2026-12-23T10:02+01:00",
    "jeton": "53a91ddf1bbe",
-   "repare": true
+   "repare": true,
+   "message_id": "<179801655973.2384.10497797073396780905@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T10:02+01:00"
   },
   {
    "id": "2026-12-23-7-824",
@@ -7768,7 +7780,9 @@
   "<c721f52a1f6a455fa9f6b76f4fe5d7d1@PASP264MB4978.FRAP264.PROD.OUTLOOK.COM>",
   "<022df9e1dc11492c8437c3daf2a0f3c4@datex534.dassault-avion.fr>",
   "<1810369883.19233.1797950613734@mib-daemon-engine-large-db7f7f65f-zsdlp>",
-  "<1865704170.63365.1797955349720@mib-daemon-engine-6d54866b74-xn6tc>"
+  "<1865704170.63365.1797955349720@mib-daemon-engine-6d54866b74-xn6tc>",
+  "<1140406494.689.1798016538535@mib-daemon-engine-f54bddb7-cf2b8>",
+  "<2001416854.271.1798016596747@mib-daemon-engine-cbd5dd4c5-s77lc>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
@@ -7804,7 +7818,9 @@
   "m51277": "<856044550.5898.1797877053124@mib-daemon-engine-large-7d9d64c4f-bszps>",
   "m44675": "<1433678578.232.1797937365315@mib-daemon-engine-65996bc664-j59bd>",
   "m76417": "<1810369883.19233.1797950613734@mib-daemon-engine-large-db7f7f65f-zsdlp>",
-  "m92197": "<1865704170.63365.1797955349720@mib-daemon-engine-6d54866b74-xn6tc>"
+  "m92197": "<1865704170.63365.1797955349720@mib-daemon-engine-6d54866b74-xn6tc>",
+  "m46260": "<1140406494.689.1798016538535@mib-daemon-engine-f54bddb7-cf2b8>",
+  "m49143": "<2001416854.271.1798016596747@mib-daemon-engine-cbd5dd4c5-s77lc>"
  },
  "brouillons": {
   "m46359": "Bonjour Maggie,\n\nJe vous remercie pour ces précisions.\n\nNotre activité repose sur l'animation de nos communautés existantes, notamment nos 210 000 abonnés sur Instagram. La création de comptes dédiés ne correspond donc pas à notre modèle d'intervention.\n\nSi vous faites évoluer votre programme vers des partenariats sponsorisés directs sur des médias établis, nous serons ravis d'en discuter.\n\nJe vous souhaite une excellente continuation.\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
