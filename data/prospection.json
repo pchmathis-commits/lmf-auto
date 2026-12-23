@@ -7446,16 +7446,17 @@
    "population": null,
    "commune": "Colmar",
    "contexte_adresse": "https://www.tourisme-colmar.com/staticfiles/tourisme_colmar_complet_FR.pdf",
-   "contexte": "",
    "cree_le": "2026-12-22T21:39+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de partenariat – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public se passionne pour le patrimoine français, et Colmar l'intéresse directement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir sur place et réaliser des publications et des stories dédiées à Colmar et sa région, relayés sur nos trois réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
    "repondre_a": "presse@tourisme-colmar.com",
    "prevu_le": "2026-12-23T13:59+01:00",
-   "jeton": "cb0b8eb3aa49"
+   "jeton": "cb0b8eb3aa49",
+   "message_id": "<179803093451.2187.11711660403699736868@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T14:02+01:00"
   },
   {
    "id": "2026-12-23-16-792",
