@@ -7750,16 +7750,17 @@
    "population": null,
    "commune": null,
    "contexte_adresse": "https://www.vulcania.com/wp-content/uploads/2026/07/CP-PROGRAMMATION-ESTIVALE-2026-V2.pdf",
-   "contexte": "",
    "cree_le": "2026-12-22T21:39+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de partenariat – Le Média Français",
    "corps": "Bonjour Madame Magnol,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nJe réunis 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce public aime les sciences, la nature et les sorties qui font apprendre.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : venir au parc et réaliser des publications et des stories dédiées, relayées sur nos trois réseaux. Le format serait défini ensemble.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": "Madame Magnol",
    "repondre_a": "presse@vulcania.com",
    "prevu_le": "2026-12-23T17:07+01:00",
-   "jeton": "9a08cadf0ff0"
+   "jeton": "9a08cadf0ff0",
+   "message_id": "<179804534029.2361.2981813302122974958@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T18:02+01:00"
   }
  ],
  "mails_traites": [
