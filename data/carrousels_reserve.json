@@ -428,64 +428,61 @@
   },
   {
    "fiche": {
-    "sujet": "La Marseillaise est née à Strasbourg",
-    "famille": "L'État français comme tu ne le connais pas",
-    "sources": "Assemblée nationale (La Marseillaise) ; elysee.fr (symboles de la République)"
+    "sujet": "La lapalissade vient du maréchal de La Palice, mort à Pavie en 1525",
+    "famille": "La langue française",
+    "sources": "Wikipédia (Jacques II de Chabannes de La Palice ; Lapalissade) ; expressio.fr (Une vérité de La Palice)"
    },
    "c": {
-    "nom_sujet": "La Marseillaise née à Strasbourg",
+    "nom_sujet": "Lapalissade et maréchal de La Palice",
     "couverture": {
-     "texte": "La Marseillaise a été écrite à Strasbourg",
+     "texte": "Ce maréchal héroïque a donné son nom à une évidence",
      "rouges": [
-      "Strasbourg"
+      "une évidence"
      ],
-     "image": "Rouget de Lisle chantant la Marseillaise"
+     "image": "Jacques II de Chabannes de La Palice"
     },
     "slides": [
      {
-      "texte": "Dans la nuit du 25 au 26 avril 1792, Rouget de Lisle compose un chant de guerre à Strasbourg.",
+      "texte": "Jacques de Chabannes, seigneur de La Palice, est maréchal de France sous François Ier.",
       "rouges": [
-       "Rouget de Lisle",
-       "1792"
+       "maréchal de France"
       ],
-      "image": "Rouget de Lisle"
+      "image": "Famille de Chabannes"
      },
      {
-      "texte": "Son vrai titre : « Chant de guerre pour l'armée du Rhin ».",
+      "texte": "Le 24 février 1525, il meurt à la bataille de Pavie, en Italie.",
       "rouges": [
-       "Chant de guerre pour l'armée du Rhin"
+       "bataille de Pavie"
       ],
-      "image": "Strasbourg"
+      "image": "Bataille de Pavie (1525)"
      },
      {
-      "texte": "En juillet 1792, des volontaires venus de Marseille le chantent en arrivant à Paris.",
+      "texte": "Son épitaphe salue sa valeur : « S'il n'était pas mort, il ferait encore envie. »",
       "rouges": [
-       "Marseille"
+       "il ferait encore envie"
       ],
-      "image": "Fédérés marseillais"
+      "image": "Château de La Palice"
      },
      {
-      "texte": "Les Parisiens l'appellent alors « la Marseillaise ».",
+      "texte": "Mais le « s » long ressemble à un « f ». On lit : « il serait encore en vie ».",
       "rouges": [
-       "la Marseillaise"
+       "il serait encore en vie"
       ],
-      "image": "La Marseillaise"
+      "image": "Lapalisse"
      },
      {
-      "texte": "Elle devient chant national le 14 juillet 1795, puis est interdite sous l'Empire et la Restauration.",
+      "texte": "Au XVIIIe siècle, Bernard de La Monnoye publie plus de 50 couplets bâtis sur des évidences.",
       "rouges": [
-       "14 juillet 1795",
-       "interdite"
+       "plus de 50 couplets"
       ],
-      "image": "Napoléon Ier"
+      "image": "Bernard de La Monnoye"
      },
      {
-      "texte": "Elle redevient l'hymne national en 1879. La Constitution de 1958 la grave dans son article 2.",
+      "texte": "Depuis, une « lapalissade » désigne une vérité si évidente qu'elle en devient ridicule.",
       "rouges": [
-       "1879",
-       "article 2"
+       "lapalissade"
       ],
-      "image": "Constitution de 1958"
+      "image": "Lapalissade"
      }
     ],
     "question_finale": {
@@ -494,67 +491,68 @@
       "savais"
      ]
     },
-    "legende": "Écrite à Strasbourg en avril 1792 par Rouget de Lisle sous le nom de « Chant de guerre pour l'armée du Rhin », elle prend le nom de Marseillaise grâce aux volontaires marseillais qui la chantent en arrivant à Paris. Hymne national depuis 1879, elle figure dans l'article 2 de la Constitution.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#LaMarseillaise #Strasbourg #RévolutionFrançaise #HistoireDeFrance #LeMediaFrancais"
+    "legende": "Jacques de Chabannes, seigneur de La Palice, maréchal de France, meurt à la bataille de Pavie le 24 février 1525. Son épitaphe dit qu'« il ferait encore envie »… mais à cause du « s » long, on lit « il serait encore en vie ». Au XVIIIe siècle, Bernard de La Monnoye en tire plus de 50 couplets d'évidences : la lapalissade est née.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LangueFrançaise #HistoireDeFrance #LaPalice #Expression #LeMediaFrancais"
    }
   },
   {
    "fiche": {
-    "sujet": "La statue de la Liberté a été construite à Paris",
-    "famille": "L'influence cachée de la France à l'étranger",
-    "sources": "National Park Service (nps.gov, Statue of Liberty) ; Wikipédia (Statue de la Liberté)"
+    "sujet": "Le mot poubelle vient du préfet Eugène Poubelle (arrêté du 24 novembre 1883)",
+    "famille": "La langue française",
+    "sources": "Wikipédia (Eugène Poubelle ; Poubelle) ; herodote.net (24 novembre 1883, apparition des poubelles)"
    },
    "c": {
-    "nom_sujet": "Statue de la Liberté construite à Paris",
+    "nom_sujet": "Le préfet Poubelle",
     "couverture": {
-     "texte": "La statue de la Liberté a été construite en plein Paris",
+     "texte": "Ce préfet a donné son nom à un objet quotidien",
      "rouges": [
-      "en plein Paris"
+      "son nom"
      ],
-     "image": "Statue de la Liberté construction Paris"
+     "image": "Poubelle"
     },
     "slides": [
      {
-      "texte": "Elle est l'œuvre du sculpteur français Auguste Bartholdi.",
+      "texte": "Le 24 novembre 1883, Eugène Poubelle, préfet de la Seine, signe un arrêté.",
       "rouges": [
-       "Auguste Bartholdi"
+       "24 novembre 1883",
+       "Eugène Poubelle"
       ],
-      "image": "Auguste Bartholdi"
+      "image": "Eugène Poubelle"
      },
      {
-      "texte": "Sa structure intérieure en fer a été conçue par Gustave Eiffel.",
+      "texte": "Les Parisiens doivent désormais déposer leurs ordures dans des récipients fermés.",
       "rouges": [
-       "Gustave Eiffel"
+       "récipients fermés"
       ],
-      "image": "Gustave Eiffel"
+      "image": "Gestion des déchets en France"
      },
      {
-      "texte": "Elle est assemblée dans un atelier du 17e arrondissement de Paris, où elle domine les toits.",
+      "texte": "Il impose même un tri des déchets en trois récipients différents.",
       "rouges": [
-       "17e arrondissement"
+       "trois récipients"
       ],
-      "image": "Statue de la Liberté Paris 1884"
+      "image": "Collecte sélective"
      },
      {
-      "texte": "En 1885, elle est démontée et traverse l'Atlantique en pièces détachées, dans 214 caisses.",
+      "texte": "Le tri, mal appliqué, disparaît dès l'arrêté suivant, le 7 mars 1884.",
       "rouges": [
-       "214 caisses"
+       "7 mars 1884"
       ],
-      "image": "Frégate Isère"
+      "image": "Histoire de la gestion des déchets"
      },
      {
-      "texte": "Elle est inaugurée à New York le 28 octobre 1886.",
+      "texte": "La presse se moque. Un journaliste du Figaro parle des « boîtes Poubelle ».",
       "rouges": [
-       "28 octobre 1886"
+       "boîtes Poubelle"
       ],
-      "image": "Statue de la Liberté inauguration 1886"
+      "image": "Le Figaro"
      },
      {
-      "texte": "Un cadeau du peuple français, financé par une souscription publique.",
+      "texte": "Le surnom reste. Le nom du préfet devient un mot de la langue française.",
       "rouges": [
-       "souscription publique"
+       "un mot de la langue française"
       ],
-      "image": "Statue de la Liberté"
+      "image": "Antonomase"
      }
     ],
     "question_finale": {
@@ -563,8 +561,147 @@
       "savais"
      ]
     },
-    "legende": "Conçue par Auguste Bartholdi, avec une structure intérieure signée Gustave Eiffel, la statue de la Liberté a d'abord été assemblée à Paris. Démontée en 1885, elle traverse l'Atlantique dans 214 caisses avant d'être inaugurée à New York le 28 octobre 1886.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#StatueDeLaLiberté #Bartholdi #Eiffel #NewYork #LeMediaFrancais"
+    "legende": "Le 24 novembre 1883, le préfet de la Seine Eugène Poubelle oblige les Parisiens à mettre leurs ordures dans des récipients fermés, et prévoit même un tri en trois récipients. La presse se moque des « boîtes Poubelle »… et le surnom devient un mot de la langue française.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LangueFrançaise #HistoireDeFrance #Paris #Poubelle #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Les chevrons Citroën viennent d'engrenages découverts en Pologne en 1900",
+    "famille": "L'histoire d'une grande marque française",
+    "sources": "mondial.paris (origine des chevrons Citroën) ; largus.fr (100 ans de l'illumination Citroën de la tour Eiffel) ; Wikipédia (André Citroën)"
+   },
+   "c": {
+    "nom_sujet": "Les chevrons de Citroën",
+    "couverture": {
+     "texte": "Le logo de cette marque cache un secret industriel",
+     "rouges": [
+      "secret industriel"
+     ],
+     "image": "Citroën"
+    },
+    "slides": [
+     {
+      "texte": "En 1900, André Citroën rend visite à sa famille en Pologne.",
+      "rouges": [
+       "André Citroën"
+      ],
+      "image": "André Citroën"
+     },
+     {
+      "texte": "Il y découvre des engrenages à denture en double chevron et en achète le brevet.",
+      "rouges": [
+       "double chevron"
+      ],
+      "image": "Engrenage"
+     },
+     {
+      "texte": "En 1901, il cofonde une entreprise qui fabrique ces engrenages en France.",
+      "rouges": [
+       "1901"
+      ],
+      "image": "Javel - André Citroën (métro de Paris)"
+     },
+     {
+      "texte": "En 1919, il lance sa marque automobile et garde les deux chevrons comme logo.",
+      "rouges": [
+       "1919",
+       "deux chevrons"
+      ],
+      "image": "Citroën Type A"
+     },
+     {
+      "texte": "Le 4 juillet 1925, son nom s'allume sur la tour Eiffel, en lettres de 30 mètres.",
+      "rouges": [
+       "30 mètres"
+      ],
+      "image": "Tour Eiffel"
+     },
+     {
+      "texte": "Plus de 200 000 ampoules brillent pour Citroën jusqu'en 1934.",
+      "rouges": [
+       "200 000 ampoules"
+      ],
+      "image": "Fernand Jacopozzi"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1900, en Pologne, André Citroën découvre des engrenages à double chevron et en achète le brevet. En 1919, quand il lance sa marque automobile, il garde les deux chevrons comme logo. Et le 4 juillet 1925, son nom s'allume sur la tour Eiffel en lettres de 30 mètres, avec plus de 200 000 ampoules.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#Citroën #HistoireDeFrance #Automobile #MadeInFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le lac sous l'Opéra Garnier qui a inspiré le Fantôme de l'Opéra",
+    "famille": "La France dans la culture pop",
+    "sources": "Wikipédia (Palais Garnier) ; france.fr (L'Opéra Garnier en 7 anecdotes)"
+   },
+   "c": {
+    "nom_sujet": "Le lac sous l'Opéra Garnier",
+    "couverture": {
+     "texte": "Sous l'Opéra de Paris se cache un lac",
+     "rouges": [
+      "un lac"
+     ],
+     "image": "Opéra Garnier"
+    },
+    "slides": [
+     {
+      "texte": "En 1862, le chantier de l'Opéra de Charles Garnier tombe sur une nappe d'eau.",
+      "rouges": [
+       "nappe d'eau"
+      ],
+      "image": "Charles Garnier (architecte)"
+     },
+     {
+      "texte": "Huit pompes à vapeur tournent jour et nuit, sans parvenir à assécher le terrain.",
+      "rouges": [
+       "Huit pompes à vapeur"
+      ],
+      "image": "Machine à vapeur"
+     },
+     {
+      "texte": "Garnier construit alors une immense cuve en béton sous le bâtiment.",
+      "rouges": [
+       "cuve en béton"
+      ],
+      "image": "Nappe phréatique"
+     },
+     {
+      "texte": "Elle sert aussi de réserve d'eau contre l'incendie : les pompiers de Paris s'y entraînent.",
+      "rouges": [
+       "réserve d'eau"
+      ],
+      "image": "Brigade de sapeurs-pompiers de Paris"
+     },
+     {
+      "texte": "Le 20 mai 1896, un contrepoids du grand lustre traverse le plafond et tue une femme.",
+      "rouges": [
+       "20 mai 1896"
+      ],
+      "image": "Le Fantôme de l'Opéra"
+     },
+     {
+      "texte": "Gaston Leroux s'en inspire : en 1910, son Fantôme de l'Opéra vit au bord du lac.",
+      "rouges": [
+       "Fantôme de l'Opéra"
+      ],
+      "image": "Gaston Leroux"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1862, le chantier de l'Opéra de Charles Garnier tombe sur une nappe d'eau que huit pompes à vapeur ne parviennent pas à assécher. Garnier construit une cuve en béton sous le bâtiment : elle sert encore de réserve d'eau contre l'incendie. Avec la chute d'un contrepoids du lustre en 1896, ce « lac » inspire Gaston Leroux et son Fantôme de l'Opéra.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#OpéraGarnier #HistoireDeFrance #Paris #FantômeDeLOpéra #LeMediaFrancais"
    }
   }
  ]
