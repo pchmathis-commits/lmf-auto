@@ -3,10 +3,6 @@
  "telegram_chat": 5843826791,
  "telegram_offset": 576319863,
  "telegram_messages": {
-  "954": {
-   "contact": "2026-11-26-4-724",
-   "type": "apercu"
-  },
   "955": {
    "contact": "2026-11-26-5-502",
    "type": "apercu"
@@ -1201,6 +1197,10 @@
   },
   "2048": {
    "contact": "2026-12-16-5-238",
+   "type": "reponse"
+  },
+  "2052": {
+   "contact": "2026-12-16-9-253",
    "type": "reponse"
   }
  },
@@ -4944,7 +4944,7 @@
    "commune": "Locronan",
    "contexte_adresse": "’Office de Tourisme de Locronan est actuellement fermé mais sera ouvert du 12 au 31 décembre du mardi au samedi de 10h à 13 et de 14h à 18h (fermeture à 17h les 24 et 31 décembre ; fermé les 25 décembre et 01 janvier). Vous pouvez également nous joindre par téléphone au 02 98 91 70 14 ou par mail à infos@locronan-tourisme.bzh À bientôt Bienvenue à Locronan, Petite Cité de Caractère. Classé au titr",
    "cree_le": "2026-12-15T21:38+01:00",
-   "statut": "relancé",
+   "statut": "répondu",
    "objet": "Locronan : son histoire racontée à 300 000 passionnés – Le Média Français",
    "corps": "Bonjour,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous réunissons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public jeune est particulièrement réceptif à la découverte du patrimoine et de l'architecture.\n\nJe vous propose de venir filmer Locronan pour présenter son histoire et ses paysages à notre communauté à travers des publications et des stories. C'est une offre que nous pouvons construire ensemble.\n\nLors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nEn parallèle, nous pourrions aussi aborder l'artisanat local.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
    "nom_contact": null,
@@ -4954,7 +4954,18 @@
    "message_id": "<179741891622.2159.18246669433463734065@lemediafrancais.fr>",
    "envoye_le": "2026-12-16T12:01+01:00",
    "relance_id": "<179802375185.2893.4422492909361264394@lemediafrancais.fr>",
-   "relance_le": "2026-12-23T12:02+01:00"
+   "relance_le": "2026-12-23T12:02+01:00",
+   "reponse_id": "<007901dd92d0$5cfd4d20$16f7e760$@locronan-tourisme.bzh>",
+   "objet_reponse": "RE: Locronan : son histoire racontée à 300 000 passionnés - Le Média Français",
+   "derniere_reponse": "Bonjour Monsieur Pouchol,\n\nVotre demande a été transmise à notre hierarchie. Nous reviendrons vers vous\nsi une collaboration peut être envisagée. \n\n \n\nBien cordialement\n\n \n\n \n\n <https://www.facebook.com/officetourismelocronan>\n<https://www.instagram.com/locronantourisme/>\n<https://www.linkedin.com/in/office-de-tourisme-quimper-cornouaille-a8478924\n8/> \n\n« Toutes les données personnelles collectées par LOffice de Tourisme\nQuimper Cornouaille, telles que votre nom, prénom, adresse postale, seront\ntraitées selon la loi du respect de la vie privée en vigueur au 25/05/2018.\n»\n\nPensez à l'environnement, n'imprimez ce courriel que si vous en avez\nvraiment besoin !\n\nEt si, de la politesse à la protection de lenvironnement, il ny avait\nquun pas ?\nOn estime quun courriel très simple (un « merci » ou « bonne soirée »),\ngénère en moyenne 4 g de CO2.\n\nCest pourquoi je ne répondrai pas « Merci » à votre message, mais la\nplanète et moi-même vous remercions par avance !\n\n \n\n \n\n \n\n-----Message d'origine-----",
+   "echanges": [
+    {
+     "le": "2026-12-23T13:02+01:00",
+     "sens": "reçu",
+     "id": "<007901dd92d0$5cfd4d20$16f7e760$@locronan-tourisme.bzh>"
+    }
+   ],
+   "brouillon": "Bonjour,\n\nJe vous remercie pour votre retour et pour la transmission de ma proposition à votre hiérarchie.\n\nJe vous joins notre media kit afin de vous apporter tous les détails sur notre audience, nos formats et nos chiffres clés.\n\nRestant à votre entière disposition pour échanger dès que vous aurez un retour,\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais"
   },
   {
    "id": "2026-12-16-10-226",
@@ -7836,7 +7847,9 @@
   "<2001416854.271.1798016596747@mib-daemon-engine-cbd5dd4c5-s77lc>",
   "<PATP264MB7498987CF9700C14BBE4E6ADC127A@PATP264MB7498.FRAP264.PROD.OUTLOOK.COM>",
   "<PA0P264MB718556A9C4FF1DF3376F02719C27A@PA0P264MB7185.FRAP264.PROD.OUTLOOK.COM>",
-  "<1798020173.8032.blah>"
+  "<1798020173.8032.blah>",
+  "<5da634d1fcee4de58e2e41afecce3d8b@ags-exchmb02.ags-cloud.fr>",
+  "<007901dd92d0$5cfd4d20$16f7e760$@locronan-tourisme.bzh>"
  ],
  "mails_divers": {
   "m15706": "<1594682239.39019.1794394932484@mib-daemon-engine-large-6868f88bbb-8hfqn>",
