@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "creneaux": [
   {
-   "heure": "11:30",
-   "type": "actu"
+   "heure": "09:00",
+   "type": "carrousel"
   }
  ]
 }
