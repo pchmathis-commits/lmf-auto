@@ -7052,9 +7052,8 @@
    "population": null,
    "commune": "Menton",
    "contexte_adresse": "https://www.menton-riviera-merveilles.fr/espace-presse/",
-   "contexte": "",
    "cree_le": "2026-12-22T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Monsieur Martin,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité. Notre communauté rassemble 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads. Plus de 70 % de notre audience a entre 18 et 34 ans. Ce public de jeunes actifs français correspond directement aux visiteurs que vous cherchez à faire venir sur votre territoire.\n\nJe vous propose un partenariat rémunéré, construit selon vos objectifs : nous venons sur place découvrir votre destination et réalisons des publications ainsi que des stories dédiées sur nos réseaux. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement. En parallèle, nous pourrions aussi aborder l'histoire locale de votre territoire.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -7062,7 +7061,9 @@
    "repondre_a": "j.martin@menton-riviera-merveilles.fr",
    "prevu_le": "2026-12-23T08:36+01:00",
    "jeton": "0350bbfb4643",
-   "repare": true
+   "repare": true,
+   "message_id": "<179801292520.2179.16275336385779105584@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T09:02+01:00"
   },
   {
    "id": "2026-12-23-2-665",
@@ -7075,9 +7076,8 @@
    "population": null,
    "commune": "Dunkerque",
    "contexte_adresse": "https://www.dunkerque-tourisme.fr/app/uploads/dunkerque/2026/02/DP_Dunkerque_Paysage_VF_2026.pdf",
-   "contexte": "",
    "cree_le": "2026-12-22T21:38+01:00",
-   "statut": "planifié",
+   "statut": "envoyé",
    "ecrit_par": "claude",
    "objet": "Proposition de collaboration – Le Média Français",
    "corps": "Bonjour Madame Douhi,\n\nJe m'appelle Mathis Pouchol et j'ai fondé Le Média Français, un média sur la France, son histoire et son actualité.\n\nNous rassemblons 210 000 abonnés sur Instagram, 54 000 sur TikTok et 38 000 sur Threads, et plus de 70 % de notre audience a entre 18 et 34 ans. Ce profil correspond aux jeunes adultes et aux actifs qui recherchent des idées de séjours sur le littoral.\n\nJe vous propose d'organiser une visite sur place pour réaliser des publications et des stories dédiées sur nos trois réseaux, dans le cadre d'un partenariat rémunéré, construit selon vos objectifs. Lors de notre dernière campagne, avec la Région Normandie, nous avons atteint 3,2 % d'engagement.\n\nSeriez-vous disponible pour un appel la semaine prochaine ?\n\nBien cordialement,\n\nMathis Pouchol\nFondateur – Le Média Français\nlemediafrancais.fr · instagram.com/lemediafrancais",
@@ -7085,7 +7085,9 @@
    "repondre_a": "emilie.douhi@dunkerque-tourisme.fr",
    "prevu_le": "2026-12-23T08:59+01:00",
    "jeton": "de8a45eae0f7",
-   "repare": true
+   "repare": true,
+   "message_id": "<179801293315.2179.17878976541754682623@lemediafrancais.fr>",
+   "envoye_le": "2026-12-23T09:02+01:00"
   },
   {
    "id": "2026-12-23-3-777",
