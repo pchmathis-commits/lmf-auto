@@ -25,6 +25,7 @@ Script (28 à 35 s, 70 à 88 mots ; mesuré : la première vidéo, 37 s, n'étai
 - Un seul chiffre fort par plan, 5 au maximum dans la vidéo. Parler à « tu » dès qu'on peut.
 - Une chute (retournement ou preuve réelle : « son échelle existe toujours, au musée Carnavalet »), puis si possible une question courte qui donne envie de commenter. Le montage ajoute « Une histoire par jour, abonne-toi » sur les 2,6 dernières secondes : laisser le haut du dernier plan dégagé.
 - Le même personnage rouge du début à la fin : c'est lui qu'on suit.
+- **Jamais les anciens concepts de la chaîne** (3e guerre mondiale, Battle Royal, « devine l'empire », cartes de pays drôles, 2022-2024) : Mathis ne veut pas y revenir, même si leurs vues sont les plus hautes du relevé « nous ». Comparer seulement les vidéos 3D entre elles. Objectif : 50 000 abonnés fin juin 2027.
 Titre : 60 caractères maximum, une question ou un secret, le nom du lieu dedans.
 
 ## Fabrication (workflow « Vidéo 3D (YouTube) », après-midi, gratuit)
