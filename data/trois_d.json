@@ -12,6 +12,11 @@
    "id": "redoutable",
    "titre": "On a ouvert un sous-marin nucléaire",
    "statut": "pret"
+  },
+  {
+   "id": "cordouan",
+   "titre": "On a ouvert un phare… avec une chapelle dedans",
+   "statut": "pret"
   }
  ]
 }
