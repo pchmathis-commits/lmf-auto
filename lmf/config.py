@@ -108,6 +108,7 @@ PARIS_COLLAB_JOURS = [2]          # mercredi : le post Paris est publié en coll
 
 # --- Prospection (mails de partenariat) -----------------------------------
 PROSPECTION_ACTIVE = True
+JOURS_SANS_PROSPECTION = ["2026-12-24", "2026-12-25"]   # aucun envoi, relance ni préparation ces jours-là (Noël, demandé par Mathis le 23/12)
 MAILS_PAR_JOUR = 30                       # 20 partenariats média + 10 offre « com IA » Pendragon (19/12)
 HEURES_ENVOI = ["08:35", "08:50", "09:05", "09:20", "09:35", "09:50", "10:05", "10:20", "10:35", "10:50", "11:05", "11:20", "11:35", "11:50", "13:50", "14:05", "14:20", "14:35", "14:50", "15:05", "15:20", "15:35", "15:50", "16:05", "16:20", "16:35", "16:50", "17:05", "17:20", "17:35"]  # partent au passage suivant de l'horloge
 RELANCE_APRES_JOURS = 7                   # une seule relance si pas de réponse
