@@ -229,7 +229,7 @@ def monter(ident, dossier, sortie=None):
             if t < T["plans"][0]["t1"] and ep.get("accroche"):
                 for i, (l, r) in enumerate(ep["accroche"]):
                     bandeau(d, 300 + 132 * i, [(l, r)], 92)
-                d.text((W / 2, 300 + 132 * len(ep["accroche"]) - 22), "RECONSTITUTION 3D", font=police(28, 800), fill=BLANC, anchor="mm")
+                d.text((W / 2, 300 + 132 * len(ep["accroche"]) - 22), "ANIMATION 3D", font=police(28, 800), fill=BLANC, anchor="mm")
             for a, z, mots in subs:
                 if a <= t < z:
                     bandeau(d, 1390, mots, 78 if t - a > .07 else 70)
