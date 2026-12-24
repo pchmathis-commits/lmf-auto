@@ -5,21 +5,18 @@ import random
 from ..base import entre, lisse, part, pi
 
 EPISODE = {
-    "titre": "On a ouvert un phare… avec une chapelle dedans",
-    "accroche": [("ON A OUVERT", 0), ("CE PHARE", 1)],
+    "titre": "Phare de Cordouan : le secret caché à l'intérieur",
+    "accroche": [("LE SECRET", 1), ("DE CORDOUAN", 0)],
     "phrases": [
-        {"voix": "On a ouvert un phare en pleine mer… et dedans, il y a une chapelle.", "plan": 0, "rouge": ["ouvert", "phare", "chapelle"]},
-        {"voix": "C'est Cordouan, à 7 kilomètres au large de Royan : 67 mètres de haut.", "plan": 1, "rouge": ["cordouan", "7", "67"]},
-        {"voix": "Au premier étage, l'appartement du roi. Sauf qu'aucun roi n'y est jamais venu.", "plan": 2, "rouge": ["roi", "aucun", "jamais"]},
-        {"voix": "Juste au-dessus, la chapelle… où l'on dit encore la messe.", "plan": 3, "rouge": ["chapelle", "messe"]},
-        {"voix": "En 1611, le phare s'arrêtait là : 37 mètres.", "plan": 4, "rouge": ["1611", "37"]},
-        {"voix": "En 1788, on démolit son sommet… et on le fait grimper.", "plan": 4, "rouge": ["1788", "démolit", "grimper"]},
-        {"voix": "Un contrepoids faisait clignoter la lumière. Un gardien le remontait toutes les trois heures.", "plan": 5,
-         "rouge": ["contrepoids", "trois", "heures"]},
-        {"voix": "Aujourd'hui, c'est le dernier phare habité de France. Et on y débarque à marée basse… à pied, sur le sable.", "plan": 6,
-         "rouge": ["dernier", "habité", "pied", "sable"]},
+        {"voix": "En pleine mer, le phare de Cordouan cache un secret… une chapelle !", "plan": 0, "rouge": ["cordouan", "secret", "chapelle"]},
+        {"voix": "Tu débarques à 7 kilomètres des côtes. Et là, 301 marches.", "plan": 1, "rouge": ["7", "301"]},
+        {"voix": "Premier étage : l'appartement du roi. Aucun roi n'y a jamais dormi.", "plan": 2, "rouge": ["roi", "aucun", "jamais"]},
+        {"voix": "Deuxième étage : la chapelle. Ce serait la seule au monde dans un phare.", "plan": 3, "rouge": ["chapelle", "seule", "monde"]},
+        {"voix": "En 1788, on trouve la tour trop basse… alors on enlève le sommet, et on la rallonge.", "plan": 4, "rouge": ["1788", "basse", "rallonge"]},
+        {"voix": "La nuit, un gardien remontait ce poids toutes les trois heures.", "plan": 5, "rouge": ["poids", "trois", "heures"]},
+        {"voix": "Et aujourd'hui encore, des gardiens y vivent toute l'année. Toi, tu pourrais ?", "plan": 6, "rouge": ["gardiens", "année"]},
     ],
-    "description": "Le phare de Cordouan ouvert en deux en 3D : 67,50 m de haut, 301 marches, un appartement du roi, une chapelle et, au-dessus, "
+    "description": "Le phare de Cordouan en animation 3D : 67,50 m de haut, 301 marches, un appartement du roi, une chapelle et, au-dessus, "
                    "la partie ajoutée par Joseph Teulère entre 1788 et 1790. On y va en bateau depuis Royan ou Le Verdon-sur-Mer, puis on finit "
                    "à pied sur le sable, à marée basse. L'épaisseur des murs, le mobilier, le sommet de 1611 et le banc de sable sont schématiques.",
     "hashtags": ["#Cordouan", "#Phare", "#Royan", "#PatrimoineMondial", "#3D"],
