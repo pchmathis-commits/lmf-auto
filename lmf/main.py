@@ -578,7 +578,8 @@ def commande_preparer():
     except Exception:
         pass
     nb_prospects = 0
-    if demain.weekday() < 5 and C.PROSPECTION_ACTIVE and e["active"] and demain.isoformat() not in e["jours_generes"]:
+    if demain.weekday() < 5 and C.PROSPECTION_ACTIVE and e["active"] and demain.isoformat() not in e["jours_generes"] \
+            and not P.jour_off(demain):
         try:
             C.CLE_2_EN_PREMIER = True
             avant = len(e["contacts"])

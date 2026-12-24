@@ -93,6 +93,12 @@ def sauver(e):
         json.dump(e, f, ensure_ascii=False, indent=1)
 
 
+def jour_off(jour=None):
+    """Jour férié choisi par Mathis : ni envoi, ni relance, ni préparation de mails."""
+    jour = jour or maintenant().date()
+    return jour.isoformat() in getattr(C, "JOURS_SANS_PROSPECTION", [])
+
+
 def maintenant():
     return dt.datetime.now(PARIS)
 
@@ -1254,6 +1260,8 @@ def annulations_du_mail(e):
 
 
 def envoyer_les_mails_dus(e):
+    if jour_off():
+        return
     for c in e["contacts"]:
         if c["statut"] == "planifié" and lire_date(c["prevu_le"]) <= maintenant():
             try:
@@ -1274,7 +1282,7 @@ def envoyer_les_mails_dus(e):
 
 def relancer(e):
     m = maintenant()
-    if m.weekday() >= 5 or not (9 <= m.hour < 17):
+    if m.weekday() >= 5 or not (9 <= m.hour < 17) or jour_off():
         return
     for c in e["contacts"]:
         if c["statut"] != "envoyé" or not c.get("envoye_le"):
@@ -1356,7 +1364,7 @@ def tick():
         prets = sum(1 for c in e["contacts"] if str(c.get("id", "")).startswith(aujourd))
         a_faire = (aujourd not in e["jours_generes"]
                    or (prets < C.MAILS_PAR_JOUR and aujourd not in e.get("jours_completes", [])))
-        if C.PROSPECTION_ACTIVE and e["active"] and m.weekday() < 5 and 8 <= m.hour < 14 and a_faire:
+        if C.PROSPECTION_ACTIVE and e["active"] and m.weekday() < 5 and 8 <= m.hour < 14 and a_faire and not jour_off():
             try:
                 generer_du_jour(e)
             except Exception as ex:
