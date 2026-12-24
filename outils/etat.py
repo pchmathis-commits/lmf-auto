@@ -1,11 +1,14 @@
-"""État des robots pour le widget iPhone de Mathis : écrit etat.json (aucun nom, aucune adresse, aucun secret)."""
+"""Chiffres et sorties du jour pour le widget iPhone de Mathis : écrit etat.json (aucun nom de prospect, aucune adresse, aucun secret)."""
 import datetime as dt
 import json
 import os
 import sys
 import urllib.request
+from zoneinfo import ZoneInfo
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, RACINE)
+ADRESSE = "https://raw.githubusercontent.com/pchmathis-commits/lmf-auto/etat/etat.json"
 API = "https://api.github.com/repos/pchmathis-commits/lmf-auto/actions/workflows/"
 # id, fichier, retard toléré en heures depuis le dernier passage réussi
 ROBOTS = [("posts", "publier.yml", 2), ("programme", "preparer.yml", 27), ("finance", "finance.yml", 38),
@@ -32,32 +35,139 @@ def donnees(nom):
         return {}
 
 
+def _json(url, **kw):
+    """Lecture simple. Ne jamais afficher l'erreur : l'adresse contient un jeton et le journal est public."""
+    import requests
+    r = requests.get(url, timeout=60, **kw)
+    d = r.json()
+    if r.status_code != 200 or "error" in d:
+        raise RuntimeError(f"réponse {r.status_code}")
+    return d
+
+
+def titre_court(texte):
+    t = " ".join((texte or "").split("\n")[0].replace("#Shorts", "").split())
+    return t if len(t) <= 90 else t[:90].rsplit(" ", 1)[0] + "…"
+
+
+def instagram():
+    from lmf import config as C, instagram as IG
+    jeton = IG._jeton()
+    base = f"{IG.BASE}/{C.IG_USER_ID}"
+    abonnes = _json(base, params={"fields": "followers_count", "access_token": jeton})["followers_count"]
+    media = _json(base + "/media", params={"fields": "id,caption,media_type,timestamp,like_count,permalink",
+                                           "limit": 12, "access_token": jeton})["data"]
+    posts = []
+    for m in media:
+        vues = None
+        if len(posts) < 6:
+            try:
+                x = _json(f"{IG.BASE}/{m['id']}/insights", params={"metric": "views", "access_token": jeton})["data"][0]
+                vues = x["values"][0]["value"] if x.get("values") else x.get("total_value", {}).get("value")
+            except Exception:
+                pass
+        posts.append({"titre": titre_court(m.get("caption")), "vues": vues, "likes": m.get("like_count"),
+                      "genre": "Carrousel" if m.get("media_type") == "CAROUSEL_ALBUM" else "Actu",
+                      "quand": int(date(m["timestamp"].replace("+0000", "+00:00")).timestamp() * 1000), "lien": m.get("permalink")})
+    semaines = []
+    fin = int(dt.datetime.now(dt.timezone.utc).timestamp())
+    for k in (0, 1):
+        try:
+            x = _json(base + "/insights", params={"metric": "views", "period": "day", "metric_type": "total_value",
+                                                  "since": fin - (k + 1) * 7 * 86400, "until": fin - k * 7 * 86400,
+                                                  "access_token": jeton})["data"][0]
+            semaines.append(x["total_value"]["value"])
+        except Exception:
+            semaines.append(None)
+    return {"abonnes": abonnes, "vues7": semaines[0], "vues7_avant": semaines[1], "posts": posts}
+
+
+def youtube():
+    from lmf import youtube as Y
+    jeton = Y._jeton()
+    h = {"Authorization": "Bearer " + jeton}
+    c = _json(Y.API + "/channels", params={"part": "statistics,contentDetails", "mine": "true"}, headers=h)["items"][0]
+    ids = [i["contentDetails"]["videoId"] for i in _json(Y.API + "/playlistItems", headers=h, params={
+        "part": "contentDetails", "playlistId": c["contentDetails"]["relatedPlaylists"]["uploads"], "maxResults": 8})["items"]]
+    vs = _json(Y.API + "/videos", headers=h, params={"part": "snippet,statistics,status", "id": ",".join(ids)})["items"]
+    return {"abonnes": int(c["statistics"].get("subscriberCount", 0)), "videos": [
+        {"titre": titre_court(v["snippet"]["title"]), "vues": int(v["statistics"].get("viewCount", 0)),
+         "quand": int(date(v["snippet"]["publishedAt"]).timestamp() * 1000), "lien": "https://youtube.com/shorts/" + v["id"]}
+        for v in vs if v["status"]["privacyStatus"] == "public"][:5]}
+
+
+def journee(posts, passages, m):
+    """Ce qui sort aujourd'hui (heure de Paris). etat : ok = sorti, pret = prévu, rate = à refaire, pause."""
+    from lmf import config as C
+    jour, t0 = m.date().isoformat(), m.replace(hour=0, minute=0, second=0, microsecond=0)
+    mn = lambda h: int(h[:2]) * 60 + int(h[3:])
+    reste = sorted((p for p in posts if p["quand"] >= t0.timestamp() * 1000), key=lambda p: p["quand"])
+    r = donnees("rates_du_jour.json")
+    rates = {c["heure"] for c in r.get("creneaux", [])} if r.get("date") == jour else set()
+    noms = {"carrousel": "Carrousel", "actu": "Actu", "actu_carrousel": "Actu", "reel": "Reel"}
+    creneaux = [{"h": h, "cat": "insta", "nom": noms.get(t, t), "etat": "pret", "detail": ""} for h, t in C.PLANNING]
+    for p in reste:
+        fait = (p["quand"] / 1000 - t0.timestamp()) / 60
+        libres = [c for c in creneaux if c["etat"] == "pret" and mn(c["h"]) <= fait + 10]
+        if libres:
+            libres[-1].update(etat="ok", detail=p["titre"])
+    for c in creneaux:
+        if c["etat"] == "pret" and (c["h"] in rates or m.hour * 60 + m.minute > mn(c["h"]) + 75):
+            c["etat"] = "rate"
+
+    def robot(ident, h, cat, nom, delai):
+        ok, rate = passages[ident]
+        tard = m.hour * 60 + m.minute > mn(h) + delai
+        return {"h": h, "cat": cat, "nom": nom, "detail": "", "etat": "ok" if ok else "rate" if rate or tard else "pret"}
+    creneaux.append(robot("paris", "12:30", "paris", "Média Paris", 90))
+    creneaux.append(robot("finance", "08:47", "finance", "Vidéo finance", 660))
+    sortie = [x for x in donnees("trois_d.json").get("episodes", []) if x.get("publie_le") == jour]
+    creneaux.append({"h": "18:00", "cat": "youtube", "nom": "Vidéo 3D", "detail": sortie[0]["titre"] if sortie else "",
+                     "etat": ("ok" if m.hour >= 18 else "pret") if sortie else "rate" if m.hour >= 12 else "pret"})
+    contacts = donnees("prospection.json").get("contacts", [])
+    partis = sum((c.get("envoye_le") or "")[:10] == jour for c in contacts)
+    prevus = sum(c.get("statut") == "planifié" and (c.get("prevu_le") or "")[:10] == jour for c in contacts)
+    pause = m.weekday() >= 5 or jour in getattr(C, "JOURS_SANS_PROSPECTION", [])
+    creneaux.append({"h": "", "cat": "mails", "nom": "Mails", "fait": partis, "total": partis + prevus,
+                     "detail": "En pause" if pause else f"{partis} sur {partis + prevus}",
+                     "etat": "pause" if pause else "ok" if partis and not prevus else "pret"})
+    return creneaux
+
+
 def etat():
     m = dt.datetime.now(dt.timezone.utc)
-    jours = [(m.date() - dt.timedelta(days=i)).isoformat() for i in range(6, -1, -1)]
-    pannes, robots = dict.fromkeys(jours, 0), []
+    paris = m.astimezone(ZoneInfo("Europe/Paris"))
+    jour = paris.date().isoformat()
+    try:
+        avant = _json(ADRESSE + f"?t={int(m.timestamp())}")
+    except Exception:
+        avant = {}
+    ms = int(m.timestamp() * 1000)
+    e = {"at": ms, "jour": jour, "ig": avant.get("ig"), "yt": avant.get("yt"), "ig_at": avant.get("ig_at"), "yt_at": avant.get("yt_at")}
+    for cle, lire_stats in (("ig", instagram), ("yt", youtube)):
+        try:
+            e[cle], e[cle + "_at"] = lire_stats(), ms
+        except Exception as ex:   # on garde les derniers chiffres connus ; type seulement, jamais le message
+            print(f"{cle} : chiffres non relus ({type(ex).__name__})")
+    histo = {x["jour"]: x for x in avant.get("histo", [])}
+    histo.setdefault("2026-12-19", {"jour": "2026-12-19", "ig": 210965, "yt": None})
+    histo[jour] = {"jour": jour, "ig": (e["ig"] or {}).get("abonnes"), "yt": (e["yt"] or {}).get("abonnes")}
+    e["histo"] = [histo[k] for k in sorted(histo)][-31:]
+    passages, pannes = {}, []
     for ident, fichier, tolere in ROBOTS:
         finis = [r for r in lire(fichier + "/runs?per_page=15")["workflow_runs"]
                  if r["status"] == "completed" and r["conclusion"] not in ("cancelled", "skipped")]
-        rates = lire(f"{fichier}/runs?status=failure&per_page=50&created=%3E%3D{jours[0]}")["workflow_runs"]
-        for r in rates:
-            if r["created_at"][:10] in pannes:
-                pannes[r["created_at"][:10]] += 1
-        dernier = finis[0] if finis else None
+        ajd = [r["conclusion"] for r in finis if date(r["created_at"]).astimezone(paris.tzinfo).date() == paris.date()]
+        passages[ident] = ("success" in ajd, bool(ajd) and "success" not in ajd)
         reussi = next((r for r in finis if r["conclusion"] == "success"), None)
-        if dernier and dernier["conclusion"] != "success":
-            verdict = "rate"
-        elif not reussi or m - date(reussi["created_at"]) > dt.timedelta(hours=tolere):
-            verdict = "retard"
-        else:
-            verdict = "ok"
-        robots.append({"id": ident, "etat": verdict,
-                       "quand": int(date(dernier["created_at"]).timestamp() * 1000) if dernier else None})
-    lundi = (m.date() - dt.timedelta(days=m.weekday())).isoformat()
-    mails = sum((c.get("envoye_le") or "")[:10] >= lundi for c in donnees("prospection.json").get("contacts", []))
-    stock = sum(x.get("statut") == "pret" for x in donnees("trois_d.json").get("episodes", []))
-    return {"at": int(m.timestamp() * 1000), "robots": robots, "mails_semaine": mails, "stock_3d": stock,
-            "pannes": [{"jour": j, "n": pannes[j]} for j in jours]}
+        if (finis and finis[0]["conclusion"] != "success") or not reussi or m - date(reussi["created_at"]) > dt.timedelta(hours=tolere):
+            pannes.append(ident)
+    e["sorties"] = journee((e["ig"] or {}).get("posts", []), passages, paris)
+    e["pannes"] = pannes
+    contacts = donnees("prospection.json").get("contacts", [])
+    e["reponses"] = sum(c.get("statut") in ("répondu", "en discussion") for c in contacts)
+    e["stock_3d"] = sum(x.get("statut") == "pret" for x in donnees("trois_d.json").get("episodes", []))
+    return e
 
 
 if __name__ == "__main__":

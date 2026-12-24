@@ -1,4 +1,4 @@
-name: État des robots (widget)
+name: Chiffres du widget
 
 # Se relance après chaque publication (toutes les 15 min environ). Écrit seulement sur la branche « etat ».
 on:
@@ -23,7 +23,14 @@ jobs:
       - uses: actions/checkout@v4
       - env:
           GH_TOKEN: ${{ github.token }}
+          SHEET_URL: ${{ secrets.SHEET_URL }}
+          SHEET_SECRET: ${{ secrets.SHEET_SECRET }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
+          pip install -q requests
           mkdir /tmp/etat && python3 outils/etat.py /tmp/etat/etat.json
           cd /tmp/etat && git init -q -b etat && git add . && git -c user.name=lmf-bot -c user.email=bot@users.noreply.github.com commit -qm "État des robots"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" etat
