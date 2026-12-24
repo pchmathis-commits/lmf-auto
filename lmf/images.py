@@ -25,6 +25,37 @@ def _licence_ok(lic):
     return any(k in lic for k in ("public domain", "pd", "cc0", "cc by"))
 
 
+ATTENTES = (3, 8, 20, 40)   # secondes entre deux essais quand Wikimedia est saturé
+_echecs = 0
+
+
+def _get_patient(url, params=None, timeout=60, api=False):
+    """GET qui attend et réessaie si Wikimedia est saturé (429, 5xx, ou « search is too busy » renvoyé en 200).
+    Avant le 24/12, cette réponse passait pour « aucune photo » et faisait rater des carrousels."""
+    global _echecs
+    attentes = ATTENTES if _echecs < 4 else ATTENTES[:1]   # panne durable : on n'attend plus à chaque photo
+    for pause in (*attentes, None):
+        code = ""
+        try:
+            r = requests.get(url, params=params, headers=UA, timeout=timeout)
+            if r.status_code == 429 or r.status_code >= 500:
+                code = str(r.status_code)
+            elif api:
+                code = (r.json().get("error") or {}).get("code", "")
+                if not any(m in code for m in ("busy", "ratelimited", "maxlag", "timeout", "internal_api_error")):
+                    code = ""
+            if not code:
+                _echecs = 0
+                return r
+        except (requests.exceptions.ConnectionError, requests.exceptions.Timeout, ValueError) as ex:
+            code = type(ex).__name__
+        if pause:
+            time.sleep(pause)
+    _echecs += 1
+    print(f"limite : Wikimedia ne répond pas ({code})")
+    raise RuntimeError(f"Wikimedia saturé ({code})")
+
+
 def _nettoyer(html):
     return re.sub(r"<[^>]+>", "", html or "").strip()
 
@@ -36,7 +67,7 @@ def wikimedia(requete, nombre=6):
         "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 2160,
     }
     try:
-        r = requests.get(COMMONS, params=params, headers=UA, timeout=60)
+        r = _get_patient(COMMONS, params, api=True)
         pages = r.json().get("query", {}).get("pages", {})
     except Exception:
         return []
@@ -101,7 +132,7 @@ def candidats(requete):
 
 
 def telecharger(url):
-    r = requests.get(url, headers=UA, timeout=120)
+    r = _get_patient(url, timeout=120)
     r.raise_for_status()
     return Image.open(io.BytesIO(r.content)).convert("RGB")
 
