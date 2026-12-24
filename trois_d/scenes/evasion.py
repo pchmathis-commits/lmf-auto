@@ -240,7 +240,7 @@ def etat(B, plan, u):
         B.camera((TX + entre(8, 3, k), y + entre(-9, 8.5, k), entre(-1.6, -.4, k)), (TX + .6 - 6 * k, y - 1.5 * k, entre(-5.6, -5.2, k)), entre(38, 32, k), flou=.5)
         if u < .45:
             e.append(("EAU GLACÉE", (TX - 6 * k, y, -3.9), "h"))
-        elif u > .68:
+        elif u > .80:
             e.append(("ENCORE UN MUR", (TX - 7, -42, -1.6), "h"))
     elif plan == 7:                     # le mur cède pierre par pierre
         B.soleil_vers((48, 0, 150), 1.6)

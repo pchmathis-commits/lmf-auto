@@ -229,7 +229,10 @@ def monter(ident, dossier, sortie=None):
             if t < T["plans"][0]["t1"] and ep.get("accroche"):
                 for i, (l, r) in enumerate(ep["accroche"]):
                     bandeau(d, 300 + 132 * i, [(l, r)], 92)
-                d.text((W / 2, 300 + 132 * len(ep["accroche"]) - 22), "ANIMATION 3D", font=police(28, 800), fill=BLANC, anchor="mm")
+                y3, f3 = 300 + 132 * len(ep["accroche"]) - 14, police(36, 800)      # fond marine : lisible sur toutes les images
+                l3 = f3.getlength("ANIMATION 3D") / 2 + 20
+                d.rectangle((W / 2 - l3, y3 - 29, W / 2 + l3, y3 + 29), fill=MARINE)
+                d.text((W / 2, y3), "ANIMATION 3D", font=f3, fill=BLANC, anchor="mm")
             for a, z, mots in subs:
                 if a <= t < z:
                     bandeau(d, 1390, mots, 78 if t - a > .07 else 70)
