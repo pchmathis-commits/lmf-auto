@@ -20,7 +20,8 @@ HUMAIN = "Q5"
 
 
 def _get(url, **params):
-    r = requests.get(url, params={**params, "format": "json"}, headers=UA, timeout=40)
+    from .images import _get_patient
+    r = _get_patient(url, {**params, "format": "json"}, timeout=40, api=True)
     r.raise_for_status()
     return r.json()
 
@@ -61,7 +62,8 @@ def _entite_exacte(titre):
 
 
 def _claims(qid):
-    d = requests.get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json", headers=UA, timeout=40).json()
+    from .images import _get_patient as _patient
+    d = _patient(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json", timeout=40).json()
     return d["entities"][qid].get("claims", {})
 
 
