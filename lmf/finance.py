@@ -15,6 +15,7 @@ import os
 import re
 import subprocess
 import tempfile
+import time
 import wave
 
 import numpy as np
@@ -357,6 +358,18 @@ def bruitages(evenements, duree, sr=44100):
 
 
 # --------------------------------------------------------------------------- envoi
+def _poster(url, **k):
+    """Envoi Telegram : une coupure réseau ne fait plus perdre la vidéo (24/12), on réessaie."""
+    for essai in range(5):
+        try:
+            return requests.post(url, **k)
+        except requests.ConnectionError:
+            if essai == 4:
+                raise RuntimeError("Telegram injoignable après 5 essais") from None
+            print("Coupure réseau vers Telegram, nouvel essai…")
+            time.sleep(10 * (essai + 1))
+
+
 def envoyer_telegram(video, script, sujet, restant, limite):
     jeton = C.TELEGRAM_TOKEN
     try:
@@ -370,16 +383,17 @@ def envoyer_telegram(video, script, sujet, restant, limite):
     base = f"https://api.telegram.org/bot{jeton}"
     titre = f"🎬 Vidéo finance prête : {script.get('titre', sujet['sujet'])}"
     with open(video, "rb") as f:
-        r = requests.post(base + "/sendVideo", data={"chat_id": chat, "caption": titre[:1000], "supports_streaming": True},
-                          files={"video": ("finance.mp4", f, "video/mp4")}, timeout=300)
+        contenu = f.read()
+    r = _poster(base + "/sendVideo", data={"chat_id": chat, "caption": titre[:1000], "supports_streaming": True},
+                files={"video": ("finance.mp4", contenu, "video/mp4")}, timeout=300)
     if not r.ok:
         print("sendVideo :", r.text[:300])
     legende = script.get("legende", "").strip() + "\n\n" + " ".join(script.get("hashtags", [])[:5])
-    requests.post(base + "/sendMessage", json={"chat_id": chat, "text": "📋 Légende à coller :\n\n" + legende}, timeout=30)
-    requests.post(base + "/sendMessage", json={"chat_id": chat, "text": "📌 Commentaire à épingler :\n\n"
+    _poster(base + "/sendMessage", json={"chat_id": chat, "text": "📋 Légende à coller :\n\n" + legende}, timeout=30)
+    _poster(base + "/sendMessage", json={"chat_id": chat, "text": "📌 Commentaire à épingler :\n\n"
                                                 + script.get("commentaire", "").strip()}, timeout=30)
     sources = "\n".join(script.get("sources", [])[:4])
-    requests.post(base + "/sendMessage", json={"chat_id": chat, "disable_web_page_preview": True,
+    _poster(base + "/sendMessage", json={"chat_id": chat, "disable_web_page_preview": True,
                                                 "text": f"ℹ️ Ajoute la musique dans TikTok puis poste.\nCrédits ElevenLabs restants : "
                                                         f"{restant:,} / {limite:,}".replace(",", " ")
                                                         + (f"\nSources :\n{sources}" if sources else "")}, timeout=30)
