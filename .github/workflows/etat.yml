@@ -44,3 +44,12 @@ jobs:
           [ "$H" -ge 0905 ] && [ "$H" -lt 0920 ] || exit 0
           python3 -c "import json,sys;d=json.load(open('data/rates_du_jour.json'));sys.exit(0 if d.get('date')=='$J' and d.get('creneaux') else 1)" || exit 0
           gh workflow run rattrapage.yml
+      - name: Lancer la vidéo 3D du jour (publique dès qu'elle est prête, vers 16 h)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(TZ=Europe/Paris date +%H%M)
+          [ "$H" -ge 1505 ] && [ "$H" -lt 1520 ] || exit 0
+          gh workflow run trois_d.yml -f publier=oui

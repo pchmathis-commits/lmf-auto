@@ -151,8 +151,8 @@ def journee(posts, passages, m):
     creneaux.append(robot("paris", "12:30", "paris", "Média Paris", 90))
     creneaux.append(robot("finance", "08:47", "finance", "Vidéo finance", 660))
     sortie = [x for x in donnees("trois_d.json").get("episodes", []) if x.get("publie_le") == jour]
-    creneaux.append({"h": "18:00", "cat": "youtube", "nom": "Vidéo 3D", "detail": sortie[0]["titre"] if sortie else "",
-                     "etat": ("ok" if m.hour >= 18 else "pret") if sortie else "rate" if m.hour >= 12 else "pret"})
+    creneaux.append({"h": "16:15", "cat": "youtube", "nom": "Vidéo 3D", "detail": sortie[0]["titre"] if sortie else "",
+                     "etat": "ok" if sortie else "rate" if m.hour >= 21 else "pret"})
     contacts = donnees("prospection.json").get("contacts", [])
     partis = sum((c.get("envoye_le") or "")[:10] == jour for c in contacts)
     prevus = sum(c.get("statut") == "planifié" and (c.get("prevu_le") or "")[:10] == jour for c in contacts)

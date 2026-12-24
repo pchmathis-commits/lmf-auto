@@ -2,7 +2,7 @@ name: Vidéo 3D (YouTube)
 
 on:
   schedule:
-    - cron: '23 1 * * *'   # la nuit, pour ne pas occuper les machines aux heures de publication ; mise en ligne à 18 h
+    - cron: '43 14 * * *'   # secours : le vrai départ est donné vers 15 h 05 par « Chiffres du widget ». Publique dès qu'elle est prête (~1 h)
   workflow_dispatch:
     inputs:
       episode:
@@ -13,6 +13,9 @@ on:
         default: "non"
       reprendre:
         description: "numéro d'un calcul déjà fait : publie sa vidéo sans rien recalculer"
+        default: ""
+      remonter:
+        description: "numéro d'un calcul déjà fait (moins de 3 jours) : refait seulement le montage"
         default: ""
 
 concurrency:
@@ -32,8 +35,10 @@ jobs:
     timeout-minutes: 10
     outputs:
       episode: ${{ steps.id.outputs.episode }}
+      deja: ${{ steps.id.outputs.deja }}
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install -q requests pillow numpy num2words imageio-ffmpeg
@@ -41,9 +46,10 @@ jobs:
         run: |
           E="${{ inputs.episode }}"
           [ -n "$E" ] || E=$(python -m trois_d.produire choisir)
+          if [ "$E" = "deja" ]; then echo "deja=oui" >> "$GITHUB_OUTPUT"; echo "Vidéo du jour déjà en ligne."; E=""; fi
           echo "episode=$E" >> "$GITHUB_OUTPUT"
           [ -n "$E" ] || echo "Stock vide : rien à produire."
-      - if: steps.id.outputs.episode != '' && inputs.reprendre == ''
+      - if: steps.id.outputs.episode != '' && inputs.reprendre == '' && inputs.remonter == ''
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
@@ -51,13 +57,13 @@ jobs:
           git config user.name "lmf-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/trois_d_voix
           git diff --cached --quiet || { git commit -q -m "Voix 3D mise de côté"; for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done; }
-      - if: steps.id.outputs.episode != '' && inputs.reprendre == ''
+      - if: steps.id.outputs.episode != '' && inputs.reprendre == '' && inputs.remonter == ''
         uses: actions/upload-artifact@v4
         with: {name: travail, path: travail, retention-days: 7}
 
   images:
     needs: voix
-    if: needs.voix.outputs.episode != '' && inputs.reprendre == ''
+    if: needs.voix.outputs.episode != '' && inputs.reprendre == '' && inputs.remonter == ''
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -80,7 +86,7 @@ jobs:
 
   montage:
     needs: [voix, images]
-    if: always() && needs.voix.outputs.episode != '' && (needs.images.result == 'success' || inputs.reprendre != '')
+    if: always() && needs.voix.outputs.episode != '' && (needs.images.result == 'success' || inputs.reprendre != '' || inputs.remonter != '')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -95,9 +101,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install -q requests pillow numpy num2words imageio-ffmpeg
-      - if: inputs.reprendre == ''
+      - if: inputs.reprendre == '' && inputs.remonter == ''
         uses: actions/download-artifact@v4
         with: {path: travail}
+      - if: inputs.remonter != ''
+        uses: actions/download-artifact@v4
+        with: {path: travail, run-id: "${{ inputs.remonter }}", github-token: "${{ github.token }}"}
       - if: inputs.reprendre == ''
         run: cp travail/travail/* travail/ && python -m trois_d.produire monter "$EP" travail
       - if: inputs.reprendre != ''
@@ -126,7 +135,7 @@ jobs:
 
   alerte:
     needs: [voix, images, montage]
-    if: failure() || (needs.voix.result == 'success' && needs.voix.outputs.episode == '')
+    if: failure() || (needs.voix.result == 'success' && needs.voix.outputs.episode == '' && needs.voix.outputs.deja != 'oui')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
