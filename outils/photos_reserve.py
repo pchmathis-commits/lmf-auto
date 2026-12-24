@@ -12,6 +12,16 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from lmf import images, sheet, wiki  # noqa: E402
 
 sortie = sys.argv[1]
+if os.environ.get("DIAG"):   # Wikimedia nous limite-t-il ? (codes HTTP seulement)
+    import requests
+    for w in (1280, 1600, 1920, 2160):
+        r = requests.get(images.COMMONS, headers=images.UA, timeout=60, params={
+            "action": "query", "format": "json", "generator": "search", "gsrsearch": "Verdun 1916 filetype:bitmap",
+            "gsrnamespace": 6, "gsrlimit": 8, "prop": "imageinfo", "iiprop": "url|size", "iiurlwidth": w})
+        urls = [p["imageinfo"][0].get("thumburl") for p in r.json()["query"]["pages"].values()]
+        rep = [requests.get(u, headers=images.UA, timeout=60) for u in urls]
+        print("DIAG", w, r.status_code, [x.status_code for x in rep], [x.headers.get("retry-after") for x in rep])
+    sys.exit()
 os.makedirs(sortie, exist_ok=True)
 with open("data/carrousels_reserve.json", encoding="utf-8") as f:
     reserve = json.load(f)["carrousels"]
