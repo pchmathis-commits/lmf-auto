@@ -1,0 +1,26 @@
+name: Photos de la réserve
+
+# Prépare les planches de photos des carrousels de réserve, sur la branche « apercu-reserve ». Lancé par Claude.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          SHEET_URL: ${{ secrets.SHEET_URL }}
+          SHEET_SECRET: ${{ secrets.SHEET_SECRET }}
+        run: |
+          pip install -q -r requirements.txt
+          python outils/photos_reserve.py /tmp/pl
+          cd /tmp/pl && git init -q -b apercu-reserve && git add . && git -c user.name=lmf-bot -c user.email=bot@users.noreply.github.com commit -qm "Planches"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" apercu-reserve

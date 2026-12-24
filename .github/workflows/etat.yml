@@ -13,7 +13,7 @@ concurrency:
 
 permissions:
   contents: write
-  actions: read
+  actions: write
 
 jobs:
   etat:
@@ -34,3 +34,13 @@ jobs:
           mkdir /tmp/etat && python3 outils/etat.py /tmp/etat/etat.json
           cd /tmp/etat && git init -q -b etat && git add . && git -c user.name=lmf-bot -c user.email=bot@users.noreply.github.com commit -qm "État des robots"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" etat
+      - name: Lancer à l'heure le rattrapage du matin (GitHub retarde souvent sa propre horloge)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(TZ=Europe/Paris date +%H%M); J=$(TZ=Europe/Paris date +%F)
+          [ "$H" -ge 0905 ] && [ "$H" -lt 0920 ] || exit 0
+          python3 -c "import json,sys;d=json.load(open('data/rates_du_jour.json'));sys.exit(0 if d.get('date')=='$J' and d.get('creneaux') else 1)" || exit 0
+          gh workflow run rattrapage.yml
