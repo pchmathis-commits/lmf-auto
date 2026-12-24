@@ -139,8 +139,10 @@ def journee(posts, passages, m):
         if libres:
             libres[-1].update(etat="ok", detail=p["titre"])
     for c in creneaux:
-        if c["etat"] == "pret" and (c["h"] in rates or m.hour * 60 + m.minute > mn(c["h"]) + 75):
-            c["etat"] = "rate"
+        if c["etat"] == "pret" and m.hour * 60 + m.minute > mn(c["h"]) + 75:
+            c["etat"] = "rate"      # l'heure est vraiment passée
+        elif c["etat"] == "pret" and c["h"] in rates:
+            c["refaire"] = True     # pas encore prêt, mais il reste du temps
 
     def robot(ident, h, cat, nom, delai):
         ok, rate = passages[ident]

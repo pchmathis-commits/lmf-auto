@@ -476,7 +476,9 @@ RESERVE = os.path.join(RACINE, "data", "carrousels_reserve.json")
 
 def commande_carrousel_reserve():
     """Secours : un carrousel écrit à l'avance par Claude (data/carrousels_reserve.json), utilisé quand la
-    génération échoue (quota Gemini vide). Zéro appel Gemini. Chaque carrousel ne sert qu'une fois."""
+    génération échoue (quota Gemini vide). Zéro appel Gemini. Chaque carrousel ne sert qu'une fois.
+    « photos » : photos déjà choisies et vues par Claude (une par slide). Un carrousel qui échoue n'est PAS marqué
+    « Utilisé » : on passe tout de suite au suivant, il resservira une fois ses photos corrigées."""
     from . import sheet
     with open(RESERVE, encoding="utf-8") as f:
         reserve = json.load(f)["carrousels"]
@@ -485,11 +487,18 @@ def commande_carrousel_reserve():
         fiche = dict(r["fiche"], ecrit_par_claude=True)
         if fiche["sujet"].strip().lower() in titres:
             continue
+        try:
+            post = creer_carrousel(fiche, c=r["c"], photos_avant=r.get("photos"))
+        except Exception as ex:
+            print(f"Réserve, carrousel passé (photos à revoir) : {fiche['sujet']} ({type(ex).__name__})")
+            if os.path.exists(OUT):
+                os.remove(OUT)
+            continue
         fiche["statut"] = "Utilisé"
-        ligne = sheet.ajouter_sujet({k: v for k, v in fiche.items() if k != "ecrit_par_claude"})
-        sheet.ajouter_post(creer_carrousel(fiche, ligne, c=r["c"]))
+        post["ligne_sujet"] = sheet.ajouter_sujet({k: v for k, v in fiche.items() if k != "ecrit_par_claude"})
+        sheet.ajouter_post(post)
         return
-    raise RuntimeError("réserve de carrousels épuisée : Claude doit la remplir samedi")
+    raise RuntimeError("réserve de carrousels épuisée : Claude doit la remplir")
 
 
 def apercu_telegram(e, post):
@@ -591,7 +600,7 @@ def commande_preparer():
     P.dire(e, f"📋 Demain ({demain.strftime('%d/%m')}) :\n" + "\n".join(bilan)
               + "\n\n" + P.texte_preparation(e, demain)
               + "\n\nSans action de ta part, tout part aux heures prévues."
-              + ("\nLes posts ratés seront recréés automatiquement demain vers 9 h 15 (rattrapage)."
+              + ("\nUn post raté est retenté demain matin si son heure n'est pas passée. Sinon on l'oublie."
                  if rates else ""))
     P.sauver(e)
 
@@ -605,8 +614,8 @@ def _ecrire_rates(etat):
 
 
 def commande_rattrapage():
-    """Vers 9 h 15 (quota Gemini rechargé) : recrée les créneaux ratés la veille au soir.
-    Un créneau déjà passé est décalé à dans 30 min, puis espacé de 40 min."""
+    """Vers 9 h 15 (quota Gemini rechargé) : recrée les créneaux ratés la veille au soir, À LEUR HEURE PRÉVUE.
+    Un créneau dont l'heure est passée est oublié : jamais décalé, pour ne pas gêner les posts du jour (Mathis, 24/12)."""
     from . import prospection as P
     try:
         with open(RATES, encoding="utf-8") as f:
@@ -619,13 +628,13 @@ def commande_rattrapage():
         print("Rien à rattraper aujourd'hui.")
         return
     e = P.charger()
-    bilan, restants, decale = [], [], 0
+    bilan, restants = [], []
     for c in etat["creneaux"]:
         hh, mm = map(int, c["heure"].split(":"))
         prevu = dt.datetime.combine(aujourd, dt.time(hh, mm), PARIS)
         if prevu < _maintenant() + dt.timedelta(minutes=25):
-            prevu = _maintenant() + dt.timedelta(minutes=30 + 40 * decale)
-            decale += 1
+            print(f"{c['heure']} · {c['type']} : heure passée, post oublié")
+            continue
         types = ["reel"] if c["type"] == "reel" else [c["type"], "reserve"]
         post = None
         for t in types:
@@ -638,13 +647,14 @@ def commande_rattrapage():
                 break
         if post:
             apercu_telegram(e, post)
-            bilan.append(f"✅ {c['heure']} → {prevu.strftime('%H:%M')} · {post['type']}")
+            bilan.append(f"✅ {c['heure']} · {post['type']}")
         else:
             restants.append(c)
             bilan.append(f"❌ {c['heure']} · {c['type']} : toujours impossible")
     CONTEXTE.update(quand=None, prevu=None, silencieux=False)
     _ecrire_rates({"date": aujourd.isoformat(), "creneaux": restants})
-    P.dire(e, "🔁 Rattrapage des posts ratés hier soir :\n" + "\n".join(bilan))
+    if bilan:
+        P.dire(e, "🔁 Posts ratés hier soir, refaits à leur heure :\n" + "\n".join(bilan))
     P.sauver(e)
 
 
