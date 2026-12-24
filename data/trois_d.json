@@ -1,27 +1,32 @@
 {
- "_note": "Vidéos 3D quotidiennes (YouTube Shorts). statut : pret → publie. Une scène = trois_d/scenes/<id>.py. Voir trois_d/LISEZMOI.md.",
+ "_note": "Vidéos 3D (YouTube Shorts), deux par jour. statut : pret → publie. concept : dedans, secret, etsi ou exploit (rotation). Une scène = trois_d/scenes/<id>.py. Voir trois_d/LISEZMOI.md.",
  "episodes": [
   {
    "id": "bastille",
    "titre": "On a ouvert la Bastille",
    "statut": "publie",
    "publie_le": "2026-12-24",
-   "lien": "https://youtube.com/shorts/MDEBFedX05M"
+   "lien": "https://youtube.com/shorts/MDEBFedX05M",
+   "concept": "avant",
+   "rang": 0
   },
   {
    "id": "evasion",
    "titre": "Tu es enfermé à la Bastille : comment tu sors ?",
-   "statut": "pret"
+   "statut": "pret",
+   "concept": "dedans"
   },
   {
    "id": "redoutable",
    "titre": "70 jours enfermé dans ce sous-marin : tu tiendrais ?",
-   "statut": "pret"
+   "statut": "pret",
+   "concept": "dedans"
   },
   {
    "id": "cordouan",
    "titre": "Phare de Cordouan : le secret caché à l'intérieur",
-   "statut": "pret"
+   "statut": "pret",
+   "concept": "secret"
   }
  ]
 }

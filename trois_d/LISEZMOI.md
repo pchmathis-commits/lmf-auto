@@ -1,6 +1,6 @@
 # Vidéos 3D quotidiennes — « La France en maquette »
 
-Short YouTube de 28 à 35 s, un par jour, sur la chaîne du Média Français. Concept : montrer ce que personne ne peut voir
+Short YouTube de 28 à 35 s, deux par jour (deux concepts différents), sur la chaîne du Média Français. Concept : montrer ce que personne ne peut voir
 (monument disparu, machine ouverte en deux, chose à taille réelle). Signature : maquette de musée de nuit, **tout ce qui est tranché est rouge**,
 personnages = pions d'échecs (rouge, noir, ivoire, laiton) à l'échelle 1,70 m.
 
@@ -12,25 +12,35 @@ Constat : « monument reconstruit en 3D » et « vue en coupe » plafonnent à q
 penser que c'est réel. La mention « ANIMATION 3D » s'affiche toute seule. Interdit aussi : « ce lieu », « cet homme » sans le nommer (le sujet est nommé dès l'accroche),
 le suspense en plusieurs épisodes, un fait non sourcé, une exagération.
 
-Quatre formats, à alterner (jamais deux fois le même d'affilée) :
-1. **Tu es dedans** : « Tu es enfermé à la Bastille : comment tu sors ? » (modèle : `evasion.py`, `redoutable.py`).
-2. **Le secret de…** : une pièce, un mécanisme, un passage caché dans un lieu connu (modèle : `cordouan.py`).
-3. **Et si…** : une hypothèse calculée et honnête (la tour Eiffel posée au fond de la fosse…, la France à sa vraie taille ailleurs dans le monde :
-   la géographie est ce qui a fait les records de la chaîne, 1 à 2 millions de vues).
-4. **Comment ils ont fait ?** : un exploit qui paraît impossible, étape par étape (dresser l'obélisque de la Concorde, déplacer un bâtiment…).
+## Les quatre concepts (deux par jour, le cycle dure deux jours)
+Jour A : `dedans` vers 12 h 15, `secret` vers 18 h 15. Jour B : `etsi`, puis `exploit`. Puis on recommence. Le robot suit cette rotation tout seul avec le champ `concept`.
+1. **`dedans` — Tu es dedans.** Le spectateur est coincé, il doit s'en sortir. « Tu es enfermé à la Bastille : comment tu sors ? » (`evasion.py`, `redoutable.py`). Le pion rouge, c'est lui.
+2. **`secret` — Le secret de…** Un lieu que tout le monde connaît cache une chose que presque personne ne connaît (`cordouan.py`). On la promet à la première seconde, on descend ou on monte vers elle, on la montre.
+3. **`etsi` — Et si…** Deux choses connues mises ensemble à la vraie échelle, calcul exact, résultat inattendu. « Et si le porte-avions Charles-de-Gaulle se garait sur les Champs-Élysées ? » C'est la comparaison de tailles, le ressort qui a fait 1 million de vues, sans revenir aux cartes.
+4. **`exploit` — L'exploit impossible.** Un Français ou une équipe réussit ce que tout le monde croyait impossible, étape par étape, chaque étape plus dure (dresser l'obélisque de la Concorde…). Héroïsme et armée historique sont aussi ce qui marche le mieux sur notre Instagram.
 
-Script (28 à 35 s, 70 à 88 mots ; mesuré : la première vidéo, 37 s, n'était regardée qu'à 46,6 %, viser 70 %) :
-- Phrase 1 (moins de 3 s) : la situation ou la question, avec le nom du sujet. Image 1 : déjà en mouvement, un personnage dans le pétrin, pas un bâtiment vu de loin.
-- Un nouveau plan toutes les 2,5 à 4 s (8 à 11 plans) ; chaque plan pose un obstacle ou révèle quelque chose. « Mais », « alors », « sauf que », jamais une liste de dimensions.
-- Un seul chiffre fort par plan, 5 au maximum dans la vidéo. Parler à « tu » dès qu'on peut.
-- Une chute (retournement ou preuve réelle : « son échelle existe toujours, au musée Carnavalet »), puis si possible une question courte qui donne envie de commenter. Le montage ajoute « Une histoire par jour, abonne-toi » sur les 2,6 dernières secondes : laisser le haut du dernier plan dégagé.
-- Le même personnage rouge du début à la fin : c'est lui qu'on suit.
-- **Jamais les anciens concepts de la chaîne** (3e guerre mondiale, Battle Royal, « devine l'empire », cartes de pays drôles, 2022-2024) : Mathis ne veut pas y revenir, même si leurs vues sont les plus hautes du relevé « nous ». Comparer seulement les vidéos 3D entre elles. Objectif : 50 000 abonnés fin juin 2027.
-Titre : 60 caractères maximum, une question ou un secret, le nom du lieu dedans.
+**Jamais les anciens concepts de la chaîne** (3e guerre mondiale, Battle Royal, « devine l'empire », cartes de pays drôles, 2022-2024) : Mathis ne veut pas y revenir. Comparer seulement les vidéos 3D entre elles.
 
-## Fabrication (workflow « Vidéo 3D (YouTube) », après-midi, gratuit)
-voix ElevenLabs (~600 crédits) → 30 morceaux calculés en parallèle (Blender/Cycles) → montage → YouTube public tout de suite (jamais programmé) + Telegram ; départ vers 15 h 05, en ligne vers 16 h.
-Prend le 1er épisode `pret` de `data/trois_d.json`. Une voix payée est gardée dans `data/trois_d_voix/` et jamais repayée.
+## Écrire un Short qui fait s'abonner (objectif : le plus d'abonnés possible, rêve de Mathis : 100 000)
+YouTube montre chaque Short à un petit groupe, regarde s'il reste ou s'il balaye, puis élargit ou arrête. Publier plus ne donne aucun bonus : chaque vidéo doit être bonne.
+1. **Titre et première image d'abord, script ensuite** (méthode MrBeast). Si l'idée ne tient pas en une phrase qui donne envie, on change d'idée. L'image 1 montre déjà la promesse du titre : en mouvement, personnage dans le pétrin, jamais un bâtiment vu de loin.
+2. **Phrase 1, moins de 3 s** : la situation ou la question, avec le nom du sujet.
+3. **Ça monte.** Chaque plan est plus dur, plus haut ou plus surprenant que le précédent. « Mais », « alors », « sauf que », jamais une liste de dimensions. Nouveau plan toutes les 2,5 à 4 s.
+4. **Un retournement au milieu** (vers 15 s) qui relance l'attention : l'obstacle qu'on n'attendait pas.
+5. **Aucune seconde morte.** Une phrase qui peut sauter sans rien perdre saute. Un seul chiffre fort par plan, 5 au maximum.
+6. **La promesse est tenue**, avec une preuve réelle quand elle existe (« son échelle existe toujours, au musée Carnavalet »).
+7. **La fin reboucle** : la dernière phrase ramène à la première image ou pose une question courte et facile à trancher (« Toi, tu serais resté ? »). Pas de blanc, pas d'au revoir.
+8. **Pas de gros appel à s'abonner.** Ce qui fait s'abonner : un univers qu'on reconnaît (maquette de nuit, coupes rouges, le pion rouge, même voix), et l'envie de la suivante. Le montage affiche seulement une petite signature « 2 histoires de France par jour » pendant les 2,2 dernières secondes : laisser le haut du dernier plan dégagé (y < 340).
+9. **Améliorer une seule chose par vidéo**, notée dans le champ `test` de `data/trois_d.json` (ex. « question posée dès la première seconde »), pour savoir ce qui a marché.
+Longueur : 28 à 35 s, 70 à 88 mots (la première vidéo, 37 s, n'était regardée qu'à 46,6 % ; viser 70 %). Titre : 60 caractères maximum, une question ou un secret, le nom du lieu dedans.
+
+**Économie** : un décor sert à deux ou trois vidéos de concepts différents (la Bastille : `bastille.py` puis `evasion.py`). Réutiliser avant de construire.
+
+**Résultats par concept** : branche `etat`, `etat.json`, `yt.suivi_3d` (vues, j'aime, commentaires de chaque vidéo 3D).
+
+## Fabrication (workflow « Vidéo 3D (YouTube) », deux fois par jour, gratuit)
+voix ElevenLabs (~600 crédits) → 30 morceaux calculés en parallèle (Blender/Cycles) → montage → YouTube public tout de suite (jamais programmé) + Telegram ; départs vers 11 h 05 et 17 h 05, en ligne vers 12 h 15 et 18 h 15.
+Prend dans `data/trois_d.json` le premier épisode `pret` du concept suivant dans la rotation ; jamais plus d'une vidéo avant 16 h 30 ni plus de deux par jour. Une voix payée est gardée dans `data/trois_d_voix/` et jamais repayée.
 
 ## Ajouter un épisode
 1. `trois_d/scenes/<id>.py` : `EPISODE`, `construire(B)`, `etat(B, plan, u)` (modèle : `evasion.py` ; outils : `base.py`).
@@ -42,6 +52,6 @@ Prend le 1er épisode `pret` de `data/trois_d.json`. Une voix payée est gardée
 3. Contrôle sur images fixes, à regarder une par une :
    `python -m trois_d.produire voix <id> /tmp/t --essai` puis
    `python -m trois_d.rendre <id> /tmp/t/timing.json /tmp/t/images --images 20,120,… --pct 40` (Python 3.13 avec `bpy==5.3.1`).
-4. Ajouter `{"id", "titre", "statut": "pret"}` à la fin de `data/trois_d.json`, `python3 outils/verifier.py`, pousser.
+4. Ajouter `{"id", "titre", "statut": "pret", "concept", "test"}` à la fin de `data/trois_d.json`, `python3 outils/verifier.py`, pousser.
 5. Essai complet sans publier : lancer le workflow avec `episode=<id>`, `publier=non` ; aperçu dans la branche `apercu-3d` (planche.jpg, apercu.mp4).
    Publier cette vidéo sans recalcul : `publier=oui`, `reprendre=<numéro du calcul>`.

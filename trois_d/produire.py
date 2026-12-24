@@ -68,12 +68,27 @@ def _aujourdhui():
     return dt.datetime.now(ZoneInfo("Europe/Paris")).date().isoformat()
 
 
-def choisir():
-    """Prochain épisode prêt. « deja » si la vidéo du jour est déjà sortie : jamais deux vidéos automatiques le même jour."""
-    e = etat()["episodes"]
-    if any(x.get("publie_le") == _aujourdhui() for x in e):
+CONCEPTS = ["dedans", "secret", "etsi", "exploit"]     # deux par jour, dans cet ordre : le cycle fait deux jours
+
+
+def choisir(episodes=None, heure=None):
+    """Prochain épisode prêt, en suivant la rotation des concepts. « deja » si le quota est atteint :
+    une vidéo avant 16 h 30 (heure de Paris), deux dans la journée."""
+    e = etat()["episodes"] if episodes is None else episodes
+    paris = dt.datetime.now(ZoneInfo("Europe/Paris"))
+    minutes = paris.hour * 60 + paris.minute if heure is None else heure
+    faites = [x for x in e if x["statut"] == "publie"]
+    ajd = [x.get("concept") for x in faites if x.get("publie_le") == _aujourdhui()]
+    if len(ajd) >= (1 if minutes < 16 * 60 + 30 else 2):
         return "deja"
-    return next((x["id"] for x in e if x["statut"] == "pret"), "")
+    dernier = max(faites, key=lambda x: (x.get("publie_le", ""), x.get("rang", 0)), default={}).get("concept")
+    i = CONCEPTS.index(dernier) + 1 if dernier in CONCEPTS else 0
+    for c in CONCEPTS[i:] + CONCEPTS[:i]:
+        if c not in ajd:                        # jamais deux fois le même concept le même jour
+            for x in e:
+                if x["statut"] == "pret" and x.get("concept") == c:
+                    return x["id"]
+    return ""
 
 
 # --------------------------------------------------------------------------- voix et minutage
@@ -125,7 +140,7 @@ def voix(ident, dossier, essai=False):
             brute = F.vers_wav(mp3, wav, tempo)
     R.caler(sc, texte, debuts, fins, tempo)
     phrases = sc["scenes"][0]["phrases"]
-    duree = round(brute + 1.0, 2)
+    duree = round(brute + .45, 2)       # pas de blanc à la fin : la vidéo reboucle sur la première image
     mots, plans = [], []
     for ph in phrases:
         src = ph["src"]
@@ -241,9 +256,11 @@ def monter(ident, dossier, sortie=None):
                 l3 = f3.getlength("ANIMATION 3D") / 2 + 20
                 d.rectangle((W / 2 - l3, y3 - 29, W / 2 + l3, y3 + 29), fill=MARINE)
                 d.text((W / 2, y3), "ANIMATION 3D", font=f3, fill=BLANC, anchor="mm")
-            if t > T["duree"] - 2.6:            # dernière image : l'abonnement
-                bandeau(d, 300, [("UNE HISTOIRE PAR JOUR", 0)], 64)
-                bandeau(d, 404, [("ABONNE-TOI", 1)], 84)
+            if t > T["duree"] - 2.2:            # signature discrète, comme une fin d'épisode : pas de gros « abonne-toi »
+                fs, ts = police(38, 800), "2 HISTOIRES DE FRANCE PAR JOUR"
+                ls = fs.getlength(ts) / 2 + 22
+                d.rectangle((W / 2 - ls, 270, W / 2 + ls, 334), fill=MARINE)
+                d.text((W / 2, 302), ts, font=fs, fill=BLANC, anchor="mm")
             for a, z, mots in subs:
                 if a <= t < z:
                     bandeau(d, 1390, mots, 78 if t - a > .07 else 70)
@@ -269,7 +286,7 @@ def monter(ident, dossier, sortie=None):
     sortie = sortie or os.path.join(RACINE, "trois_d.mp4")
     fin = T["duree"]
     subprocess.run([ff, "-y", "-loglevel", "error", "-i", muet, "-i", son, "-stream_loop", "-1", "-i", mus, "-filter_complex",
-                    f"[2:a]aresample=44100,loudnorm=I=-33,atrim=0:{fin},afade=t=out:st={fin - 1.2}:d=1.2[m];[1:a]aresample=44100[v];"
+                    f"[2:a]aresample=44100,loudnorm=I=-33,atrim=0:{fin},afade=t=out:st={fin - .3}:d=.3[m];[1:a]aresample=44100[v];"
                     "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", str(fin),
                     "-movflags", "+faststart", sortie], check=True)
@@ -313,7 +330,7 @@ def publier(ident, video=None, en_ligne=True):
         e = etat()
         for x in e["episodes"]:
             if x["id"] == ident:
-                x.update(statut="publie", publie_le=_aujourdhui(), lien=lien)
+                x.update(statut="publie", publie_le=_aujourdhui(), lien=lien, rang=sum(y["statut"] == "publie" for y in e["episodes"]))
         sauver(e)
         reste = sum(x["statut"] == "pret" for x in e["episodes"])
         leg = f"🏰 Vidéo 3D en ligne sur YouTube : {ep['titre']}\n{lien}\n\nStock : {reste} épisode(s) d'avance."

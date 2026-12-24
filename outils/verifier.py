@@ -76,8 +76,10 @@ try:
         ep = produire.episode(x["id"])
         manque = [k for k in ("titre", "phrases", "description", "hashtags", "sources") if not ep.get(k)]
         nb = sum(len(p["voix"].split()) for p in ep["phrases"])
-        if manque or not 75 <= nb <= 125:
-            erreurs.append(f"trois_d/{x['id']} : manque {manque}, {nb} mots (75 à 125 attendus)")
+        if x["statut"] == "pret" and x.get("concept") not in produire.CONCEPTS:
+            erreurs.append(f"trois_d/{x['id']} : concept « {x.get('concept')} » inconnu ({', '.join(produire.CONCEPTS)})")
+        if manque or not 60 <= nb <= 125:
+            erreurs.append(f"trois_d/{x['id']} : manque {manque}, {nb} mots (60 à 125 attendus)")
 except Exception as ex:
     erreurs.append(f"vidéos 3D : {type(ex).__name__}: {ex}")
 
