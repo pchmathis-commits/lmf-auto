@@ -1,9 +1,4 @@
 {
  "date": "2026-12-24",
- "creneaux": [
-  {
-   "heure": "09:00",
-   "type": "carrousel"
-  }
- ]
+ "creneaux": []
 }
