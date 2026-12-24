@@ -3,6 +3,10 @@ name: Photos de la réserve
 # Prépare les planches de photos des carrousels de réserve, sur la branche « apercu-reserve ». Lancé par Claude.
 on:
   workflow_dispatch:
+    inputs:
+      diag:
+        description: Tester seulement les limites de Wikimedia
+        default: ''
 
 permissions:
   contents: write
@@ -17,10 +21,12 @@ jobs:
         with:
           python-version: "3.12"
       - env:
+          DIAG: ${{ inputs.diag }}
           SHEET_URL: ${{ secrets.SHEET_URL }}
           SHEET_SECRET: ${{ secrets.SHEET_SECRET }}
         run: |
           pip install -q -r requirements.txt
           python outils/photos_reserve.py /tmp/pl
+          [ -n "$DIAG" ] && exit 0
           cd /tmp/pl && git init -q -b apercu-reserve && git add . && git -c user.name=lmf-bot -c user.email=bot@users.noreply.github.com commit -qm "Planches"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" apercu-reserve
