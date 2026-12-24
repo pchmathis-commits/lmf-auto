@@ -1,0 +1,27 @@
+name: Veille Shorts YouTube
+
+# Relevé des Shorts qui marchent, sur la branche « veille-shorts ». Lancé par Claude.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q requests
+          mkdir /tmp/v && python outils/veille_shorts.py /tmp/v/shorts.json
+          cd /tmp/v && git init -q -b veille-shorts && git add . && git -c user.name=lmf-bot -c user.email=bot@users.noreply.github.com commit -qm "Veille Shorts"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" veille-shorts
