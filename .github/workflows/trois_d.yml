@@ -2,7 +2,9 @@ name: Vidéo 3D (YouTube)
 
 on:
   schedule:
-    - cron: '43 14 * * *'   # secours : le vrai départ est donné vers 15 h 05 par « Chiffres du widget ». Publique dès qu'elle est prête (~1 h)
+    # secours : les vrais départs sont donnés vers 11 h 05 et 17 h 05 par « Chiffres du widget ». Publique dès qu'elle est prête (~1 h)
+    - cron: '43 10 * * *'
+    - cron: '43 16 * * *'
   workflow_dispatch:
     inputs:
       episode:
@@ -46,7 +48,7 @@ jobs:
         run: |
           E="${{ inputs.episode }}"
           [ -n "$E" ] || E=$(python -m trois_d.produire choisir)
-          if [ "$E" = "deja" ]; then echo "deja=oui" >> "$GITHUB_OUTPUT"; echo "Vidéo du jour déjà en ligne."; E=""; fi
+          if [ "$E" = "deja" ]; then echo "deja=oui" >> "$GITHUB_OUTPUT"; echo "Rien à faire maintenant : la vidéo de ce créneau est déjà en ligne."; E=""; fi
           echo "episode=$E" >> "$GITHUB_OUTPUT"
           [ -n "$E" ] || echo "Stock vide : rien à produire."
       - if: steps.id.outputs.episode != '' && inputs.reprendre == '' && inputs.remonter == ''

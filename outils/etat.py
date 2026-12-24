@@ -117,7 +117,15 @@ def youtube():
     vs = _json(Y.API + "/videos", headers=h, params={"part": "snippet,statistics,status", "id": ",".join(ids)})["items"]
     vs = [v for v in vs if v["status"]["privacyStatus"] == "public"][:5]
     image = vignette([f"https://i.ytimg.com/vi/{vs[0]['id']}/{n}.jpg" for n in ("oardefault", "maxresdefault", "hqdefault")], f"yt{vs[0]['id']}.jpg") if vs else None
-    return {"abonnes": int(c["statistics"].get("subscriberCount", 0)), "videos": [
+    trois = {x["lien"].rsplit("/", 1)[-1]: x for x in donnees("trois_d.json").get("episodes", []) if x.get("lien")}
+    suivi = []      # vues par concept des vidéos 3D : sert à garder les formats qui gagnent
+    cles = list(trois)[-100:]
+    for i in range(0, len(cles), 50):
+        for v in _json(Y.API + "/videos", headers=h, params={"part": "snippet,statistics", "id": ",".join(cles[i:i + 50])})["items"]:
+            s, x = v["statistics"], trois[v["id"]]
+            suivi.append({"id": x["id"], "concept": x.get("concept"), "publie": v["snippet"]["publishedAt"], "vues": int(s.get("viewCount", 0)),
+                          "likes": int(s.get("likeCount", 0)), "commentaires": int(s.get("commentCount", 0))})
+    return {"abonnes": int(c["statistics"].get("subscriberCount", 0)), "suivi_3d": suivi, "videos": [
         {"titre": titre_court(v["snippet"]["title"]), "vues": int(v["statistics"].get("viewCount", 0)),
          "quand": int(date(v["snippet"]["publishedAt"]).timestamp() * 1000), "lien": "https://youtube.com/shorts/" + v["id"], "image": image if v is vs[0] else None}
         for v in vs]}
@@ -151,8 +159,11 @@ def journee(posts, passages, m):
     creneaux.append(robot("paris", "12:30", "paris", "Média Paris", 90))
     creneaux.append(robot("finance", "08:47", "finance", "Vidéo finance", 660))
     sortie = [x for x in donnees("trois_d.json").get("episodes", []) if x.get("publie_le") == jour]
-    creneaux.append({"h": "16:15", "cat": "youtube", "nom": "Vidéo 3D", "detail": sortie[0]["titre"] if sortie else "",
-                     "etat": "ok" if sortie else "rate" if m.hour >= 21 else "pret"})
+    sortie.sort(key=lambda x: x.get("rang", 0))
+    for k, (h, limite) in enumerate((("12:15", 16), ("18:15", 22))):
+        ok = len(sortie) > k
+        creneaux.append({"h": h, "cat": "youtube", "nom": "Vidéo 3D", "detail": sortie[k]["titre"] if ok else "",
+                         "etat": "ok" if ok else "rate" if m.hour >= limite else "pret"})
     contacts = donnees("prospection.json").get("contacts", [])
     partis = sum((c.get("envoye_le") or "")[:10] == jour for c in contacts)
     prevus = sum(c.get("statut") == "planifié" and (c.get("prevu_le") or "")[:10] == jour for c in contacts)
