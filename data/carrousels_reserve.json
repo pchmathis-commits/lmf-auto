@@ -3,6 +3,718 @@
  "carrousels": [
   {
    "fiche": {
+    "sujet": "Le lac sous l'Opéra Garnier qui a inspiré le Fantôme de l'Opéra",
+    "famille": "La France dans la culture pop",
+    "sources": "Wikipédia (Palais Garnier) ; france.fr (L'Opéra Garnier en 7 anecdotes)"
+   },
+   "c": {
+    "nom_sujet": "Le lac sous l'Opéra Garnier",
+    "couverture": {
+     "texte": "Sous l'Opéra de Paris se cache un lac",
+     "rouges": [
+      "un lac"
+     ],
+     "image": "Opéra Garnier"
+    },
+    "slides": [
+     {
+      "texte": "En 1862, le chantier de l'Opéra de Charles Garnier tombe sur une nappe d'eau.",
+      "rouges": [
+       "nappe d'eau"
+      ],
+      "image": "Charles Garnier (architecte)"
+     },
+     {
+      "texte": "Huit pompes à vapeur tournent jour et nuit, sans parvenir à assécher le terrain.",
+      "rouges": [
+       "Huit pompes à vapeur"
+      ],
+      "image": "Machine à vapeur"
+     },
+     {
+      "texte": "Garnier construit alors une immense cuve en béton sous le bâtiment.",
+      "rouges": [
+       "cuve en béton"
+      ],
+      "image": "Nappe phréatique"
+     },
+     {
+      "texte": "Elle sert aussi de réserve d'eau contre l'incendie : les pompiers de Paris s'y entraînent.",
+      "rouges": [
+       "réserve d'eau"
+      ],
+      "image": "Brigade de sapeurs-pompiers de Paris"
+     },
+     {
+      "texte": "Le 20 mai 1896, un contrepoids du grand lustre traverse le plafond et tue une femme.",
+      "rouges": [
+       "20 mai 1896"
+      ],
+      "image": "Le Fantôme de l'Opéra"
+     },
+     {
+      "texte": "Gaston Leroux s'en inspire : en 1910, son Fantôme de l'Opéra vit au bord du lac.",
+      "rouges": [
+       "Fantôme de l'Opéra"
+      ],
+      "image": "Gaston Leroux"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1862, le chantier de l'Opéra de Charles Garnier tombe sur une nappe d'eau que huit pompes à vapeur ne parviennent pas à assécher. Garnier construit une cuve en béton sous le bâtiment : elle sert encore de réserve d'eau contre l'incendie. Avec la chute d'un contrepoids du lustre en 1896, ce « lac » inspire Gaston Leroux et son Fantôme de l'Opéra.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#OpéraGarnier #HistoireDeFrance #Paris #FantômeDeLOpéra #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Opéra Garnier",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Paris_Opera_full_frontal_architecture%2C_May_2009.jpg/1920px-Paris_Opera_full_frontal_architecture%2C_May_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Peter Rivera / CC BY 2.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Charles Garnier (architecte)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Charles_Garnier_by_Nadar_-_Leniaud_2003_p142.jpg/1920px-Charles_Garnier_by_Nadar_-_Leniaud_2003_p142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Nadar / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Machine à vapeur",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Water_Museum_-_Station_de_pompage_%C3%A0_vapeur_Barbadinhos_%28Salle_des_machines_%C3%A0_vapeur%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Pedro Ribeiro Simões / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Nappe phréatique",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Paris_Oper_um_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Brigade de sapeurs-pompiers de Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/14-6-22%2C_sidecar_des_pompiers_%28caserne_Carpeaux%2C_Paris%2C_18e%29_-_btv1b530807311.jpg/3840px-14-6-22%2C_sidecar_des_pompiers_%28caserne_Carpeaux%2C_Paris%2C_18e%29_-_btv1b530807311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Agence Rol / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Le Fantôme de l'Opéra",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/2017-07-29_France%2C_Paris_DSC_2843_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Laurens R. Krol / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Gaston Leroux",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Gaston_Leroux.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Cliché Studio A. Well / Public domain (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le mot poubelle vient du préfet Eugène Poubelle (arrêté du 24 novembre 1883)",
+    "famille": "La langue française",
+    "sources": "Wikipédia (Eugène Poubelle ; Poubelle) ; herodote.net (24 novembre 1883, apparition des poubelles)"
+   },
+   "c": {
+    "nom_sujet": "Le préfet Poubelle",
+    "couverture": {
+     "texte": "Ce préfet a donné son nom à un objet quotidien",
+     "rouges": [
+      "son nom"
+     ],
+     "image": "Poubelle"
+    },
+    "slides": [
+     {
+      "texte": "Le 24 novembre 1883, Eugène Poubelle, préfet de la Seine, signe un arrêté.",
+      "rouges": [
+       "24 novembre 1883",
+       "Eugène Poubelle"
+      ],
+      "image": "Eugène Poubelle"
+     },
+     {
+      "texte": "Les Parisiens doivent désormais déposer leurs ordures dans des récipients fermés.",
+      "rouges": [
+       "récipients fermés"
+      ],
+      "image": "Gestion des déchets en France"
+     },
+     {
+      "texte": "Il impose même un tri des déchets en trois récipients différents.",
+      "rouges": [
+       "trois récipients"
+      ],
+      "image": "Collecte sélective"
+     },
+     {
+      "texte": "Le tri, mal appliqué, disparaît dès l'arrêté suivant, le 7 mars 1884.",
+      "rouges": [
+       "7 mars 1884"
+      ],
+      "image": "Histoire de la gestion des déchets"
+     },
+     {
+      "texte": "La presse se moque. Un journaliste du Figaro parle des « boîtes Poubelle ».",
+      "rouges": [
+       "boîtes Poubelle"
+      ],
+      "image": "Le Figaro"
+     },
+     {
+      "texte": "Le surnom reste. Le nom du préfet devient un mot de la langue française.",
+      "rouges": [
+       "un mot de la langue française"
+      ],
+      "image": "Antonomase"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Le 24 novembre 1883, le préfet de la Seine Eugène Poubelle oblige les Parisiens à mettre leurs ordures dans des récipients fermés, et prévoit même un tri en trois récipients. La presse se moque des « boîtes Poubelle »… et le surnom devient un mot de la langue française.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LangueFrançaise #HistoireDeFrance #Paris #Poubelle #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Poubelle",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2015_Madeira_Samsung_%2848%29.jpg/1920px-2015_Madeira_Samsung_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Mattes / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Eugène Poubelle",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Eug%C3%A8ne_Poubelle_-_Atelier_Nadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Nadar / CC0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Gestion des déchets en France",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/E.-R._Poubelle%2C_Pr%C3%A9fet_de_la_Seine%2C_G.24563%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Inconnu, graveur / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Collecte sélective",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/NEA_recycling_bins%2C_Orchard_Road.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Terence Ong / CC BY 2.5 / Wikimedia Commons"
+    },
+    {
+     "requete": "Histoire de la gestion des déchets",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/EDP001590_-_Carro_de_recolha_do_lixo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Henri L'Evêque / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Le Figaro",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mary_Cassatt_Reading_Le_Figaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Mary Cassatt (1844-1926) / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Antonomase",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Rue_Eug%C3%A8ne-Poubelle%2C_Paris_16.jpg/1920px-Rue_Eug%C3%A8ne-Poubelle%2C_Paris_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "TCY / CC BY 3.0 (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Verdun, 300 jours de bataille en 1916",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "Mémorial de Verdun (memorial-verdun.fr) ; Wikipédia (Bataille de Verdun)"
+   },
+   "c": {
+    "nom_sujet": "Bataille de Verdun",
+    "couverture": {
+     "texte": "Verdun : 300 jours sans reculer",
+     "rouges": [
+      "300 jours"
+     ],
+     "image": "Bataille de Verdun"
+    },
+    "slides": [
+     {
+      "texte": "Le 21 février 1916, l'armée allemande lance une offensive massive sur Verdun.",
+      "rouges": [
+       "21 février 1916"
+      ],
+      "image": "Bataille de Verdun"
+     },
+     {
+      "texte": "La bataille dure jusqu'en décembre 1916 : environ 300 jours.",
+      "rouges": [
+       "300 jours"
+      ],
+      "image": "Fort de Douaumont"
+     },
+     {
+      "texte": "Pour ravitailler le front, une seule route relie Bar-le-Duc à Verdun : la Voie sacrée.",
+      "rouges": [
+       "Voie sacrée"
+      ],
+      "image": "Voie sacrée"
+     },
+     {
+      "texte": "Les camions y roulent jour et nuit, sans arrêt.",
+      "rouges": [
+       "jour et nuit"
+      ],
+      "image": "Voie sacrée"
+     },
+     {
+      "texte": "Au printemps, Pétain lance aux soldats : « Courage ! On les aura ! »",
+      "rouges": [
+       "On les aura"
+      ],
+      "image": "Philippe Pétain 1916"
+     },
+     {
+      "texte": "Environ 300 000 soldats français et allemands y meurent. Les Allemands ne passent pas.",
+      "rouges": [
+       "300 000",
+       "ne passent pas"
+      ],
+      "image": "Ossuaire de Douaumont"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Du 21 février à décembre 1916, Français et Allemands s'affrontent à Verdun pendant environ 300 jours. Ravitaillés par la Voie sacrée, les soldats français tiennent. Environ 300 000 hommes y sont morts, des deux côtés.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#Verdun #PremièreGuerreMondiale #Poilus #HistoireDeFrance #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Bataille de Verdun",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bataille_de_Verdun_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Collection DocAnciens/docpix.fr / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Bataille de Verdun",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Verdun_and_Vincinity_-_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Fort de Douaumont",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Fort_de_Douaumont_-_Vue_g%C3%A9n%C3%A9rale.JPG/1920px-Fort_de_Douaumont_-_Vue_g%C3%A9n%C3%A9rale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "historicair 11:41, 15 October 2006 (UTC) / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Voie sacrée",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Inauguration_de_la_Voie_sacr%C3%A9e%2C_edit.jpg/3840px-Inauguration_de_la_Voie_sacr%C3%A9e%2C_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Agence Rol / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Voie sacrée",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/At_the_Battle_of_Verdun_-_French_reserves_and_ammunition_are_brought_in_by_motorcades.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "French illustration / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Philippe Pétain 1916",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/General_Petain%2C_PA07141.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Pétain, Philippe (1856-1951) (depicted) / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Ossuaire de Douaumont",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Ossuaire_de_Douaumont_-_Flickr_-_Rutger_van_der_Maar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Rutger van der Maar / CC BY 2.0 (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le Charles de Gaulle, seul porte-avions nucléaire hors des États-Unis",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "Marine nationale (defense.gouv.fr) ; Wikipédia (Charles de Gaulle (porte-avions))"
+   },
+   "c": {
+    "nom_sujet": "Porte-avions Charles de Gaulle",
+    "couverture": {
+     "texte": "La France a le seul porte-avions nucléaire du monde qui ne soit pas américain",
+     "rouges": [
+      "seul porte-avions nucléaire"
+     ],
+     "image": "Charles de Gaulle porte-avions"
+    },
+    "slides": [
+     {
+      "texte": "Le Charles de Gaulle est mis en service en 2001.",
+      "rouges": [
+       "2001"
+      ],
+      "image": "Charles de Gaulle porte-avions"
+     },
+     {
+      "texte": "Il mesure 261 mètres de long et avance grâce à deux réacteurs nucléaires.",
+      "rouges": [
+       "261 mètres",
+       "deux réacteurs nucléaires"
+      ],
+      "image": "Charles de Gaulle porte-avions"
+     },
+     {
+      "texte": "Hors des États-Unis, aucun autre pays n'a de porte-avions à propulsion nucléaire.",
+      "rouges": [
+       "aucun autre pays"
+      ],
+      "image": "Porte-avions"
+     },
+     {
+      "texte": "Des Rafale Marine décollent de son pont, propulsés par des catapultes.",
+      "rouges": [
+       "Rafale Marine"
+      ],
+      "image": "Rafale Marine"
+     },
+     {
+      "texte": "Son port d'attache est Toulon.",
+      "rouges": [
+       "Toulon"
+      ],
+      "image": "Rade de Toulon"
+     },
+     {
+      "texte": "Son successeur, aussi à propulsion nucléaire, est attendu vers 2038.",
+      "rouges": [
+       "2038"
+      ],
+      "image": "Marine nationale"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Mis en service en 2001, le Charles de Gaulle est le seul porte-avions à propulsion nucléaire en service hors des États-Unis. 261 mètres, deux réacteurs, des Rafale Marine catapultés depuis son pont, et Toulon pour port d'attache.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#CharlesDeGaulle #PorteAvions #MarineNationale #Rafale #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Charles de Gaulle porte-avions",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/French_aircraft_carrier_Charles_de_Gaulle_%28R91%29_underway_on_24_April_2019_%28190424-M-BP588-1005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "U.S. Marine Corps photo by Maj. Joshua Smith / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Charles de Gaulle porte-avions",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Charles_de_Gaulle_%28R-91%29_Ankunft_in_Cuxhaven_am_09.04.2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Stuetze9 11:32, 11. Apr. 2010 (CEST) / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Charles de Gaulle porte-avions",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Porte-avions_Charles_de_Gaulle_%EF%BC%88R91%EF%BC%89%EF%BC%86JS_Setogiri%EF%BC%88DD-156%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "https://www.mod.go.jp/msdf/ 海上自衛隊 / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Porte-avions",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/USS_John_C._Stennis_%28CVN-74%29_and_HMS_Illustrious_%28R_06%29_in_the_Persian_Gulf_on_April_9%2C_1998.jpg/1920px-USS_John_C._Stennis_%28CVN-74%29_and_HMS_Illustrious_%28R_06%29_in_the_Persian_Gulf_on_April_9%2C_1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Airman Robert Baker, U.S. Navy / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Rafale Marine",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dassault_Rafale_Marine_%2835121073660%29.jpg/3840px-Dassault_Rafale_Marine_%2835121073660%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Rade de Toulon",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/PorteAvionCDG052024.jpg/3840px-PorteAvionCDG052024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Matgrt / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Marine nationale",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Charles_De_Gaulle%2C_Cavour%2C_and_Harry_S._Truman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "U.S. Navy / Public domain (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Les chevrons Citroën viennent d'engrenages découverts en Pologne en 1900",
+    "famille": "L'histoire d'une grande marque française",
+    "sources": "mondial.paris (origine des chevrons Citroën) ; largus.fr (100 ans de l'illumination Citroën de la tour Eiffel) ; Wikipédia (André Citroën)"
+   },
+   "c": {
+    "nom_sujet": "Les chevrons de Citroën",
+    "couverture": {
+     "texte": "Le logo de cette marque cache un secret industriel",
+     "rouges": [
+      "secret industriel"
+     ],
+     "image": "Citroën"
+    },
+    "slides": [
+     {
+      "texte": "En 1900, André Citroën rend visite à sa famille en Pologne.",
+      "rouges": [
+       "André Citroën"
+      ],
+      "image": "André Citroën"
+     },
+     {
+      "texte": "Il y découvre des engrenages à denture en double chevron et en achète le brevet.",
+      "rouges": [
+       "double chevron"
+      ],
+      "image": "Engrenage"
+     },
+     {
+      "texte": "En 1901, il cofonde une entreprise qui fabrique ces engrenages en France.",
+      "rouges": [
+       "1901"
+      ],
+      "image": "Javel - André Citroën (métro de Paris)"
+     },
+     {
+      "texte": "En 1919, il lance sa marque automobile et garde les deux chevrons comme logo.",
+      "rouges": [
+       "1919",
+       "deux chevrons"
+      ],
+      "image": "Citroën Type A"
+     },
+     {
+      "texte": "Le 4 juillet 1925, son nom s'allume sur la tour Eiffel, en lettres de 30 mètres.",
+      "rouges": [
+       "30 mètres"
+      ],
+      "image": "Tour Eiffel"
+     },
+     {
+      "texte": "Plus de 200 000 ampoules brillent pour Citroën jusqu'en 1934.",
+      "rouges": [
+       "200 000 ampoules"
+      ],
+      "image": "Fernand Jacopozzi"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1900, en Pologne, André Citroën découvre des engrenages à double chevron et en achète le brevet. En 1919, quand il lance sa marque automobile, il garde les deux chevrons comme logo. Et le 4 juillet 1925, son nom s'allume sur la tour Eiffel en lettres de 30 mètres, avec plus de 200 000 ampoules.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#Citroën #HistoireDeFrance #Automobile #MadeInFrance #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Citroën",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Citro%C3%ABn_Agence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Tim Green / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "André Citroën",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Andr%C3%A9_Citro%C3%ABn_1932.jpg/1920px-Andr%C3%A9_Citro%C3%ABn_1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Agence de presse Mondial Photo-Presse / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Engrenage",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Diff%C3%A9rentes_engrenages_de_grande_taille.jpg/3840px-Diff%C3%A9rentes_engrenages_de_grande_taille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Parchaco / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Javel - André Citroën (métro de Paris)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Abandoned_concrete_factory_mechanism.jpg/3840px-Abandoned_concrete_factory_mechanism.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Diacritica / CC BY 3.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Citroën Type A",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Citro%C3%ABn_dealership%2C_Chingford%2C_Waltham_Forest%2C_London_1.jpg/1920px-Citro%C3%ABn_dealership%2C_Chingford%2C_Waltham_Forest%2C_London_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Acabashi / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Tour Eiffel",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1920px-Tour_Eiffel_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Benh LIEU SONG / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Fernand Jacopozzi",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Fernand_Jacopozzi_%C3%A0_son_bureau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / CC BY-SA 4.0 / Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "La lapalissade vient du maréchal de La Palice, mort à Pavie en 1525",
+    "famille": "La langue française",
+    "sources": "Wikipédia (Jacques II de Chabannes de La Palice ; Lapalissade) ; expressio.fr (Une vérité de La Palice)"
+   },
+   "c": {
+    "nom_sujet": "Lapalissade et maréchal de La Palice",
+    "couverture": {
+     "texte": "Ce maréchal héroïque a donné son nom à une évidence",
+     "rouges": [
+      "une évidence"
+     ],
+     "image": "Jacques II de Chabannes de La Palice"
+    },
+    "slides": [
+     {
+      "texte": "Jacques de Chabannes, seigneur de La Palice, est maréchal de France sous François Ier.",
+      "rouges": [
+       "maréchal de France"
+      ],
+      "image": "Famille de Chabannes"
+     },
+     {
+      "texte": "Le 24 février 1525, il meurt à la bataille de Pavie, en Italie.",
+      "rouges": [
+       "bataille de Pavie"
+      ],
+      "image": "Bataille de Pavie (1525)"
+     },
+     {
+      "texte": "Son épitaphe salue sa valeur : « S'il n'était pas mort, il ferait encore envie. »",
+      "rouges": [
+       "il ferait encore envie"
+      ],
+      "image": "Château de La Palice"
+     },
+     {
+      "texte": "Mais le « s » long ressemble à un « f ». On lit : « il serait encore en vie ».",
+      "rouges": [
+       "il serait encore en vie"
+      ],
+      "image": "Lapalisse"
+     },
+     {
+      "texte": "Au XVIIIe siècle, Bernard de La Monnoye publie plus de 50 couplets bâtis sur des évidences.",
+      "rouges": [
+       "plus de 50 couplets"
+      ],
+      "image": "Bernard de La Monnoye"
+     },
+     {
+      "texte": "Depuis, une « lapalissade » désigne une vérité si évidente qu'elle en devient ridicule.",
+      "rouges": [
+       "lapalissade"
+      ],
+      "image": "Lapalissade"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Jacques de Chabannes, seigneur de La Palice, maréchal de France, meurt à la bataille de Pavie le 24 février 1525. Son épitaphe dit qu'« il ferait encore envie »… mais à cause du « s » long, on lit « il serait encore en vie ». Au XVIIIe siècle, Bernard de La Monnoye en tire plus de 50 couplets d'évidences : la lapalissade est née.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LangueFrançaise #HistoireDeFrance #LaPalice #Expression #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Jacques II de Chabannes de La Palice",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ch%C3%A2teau_de_Beauregard_-_Galerie_des_Illustres_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "TimeTravelRome / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Famille de Chabannes",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Jacques_de_Chabannes_seigneur_de_la_Palice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "André Thévet / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Bataille de Pavie (1525)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Battle_of_Pavia_-_Unknown_Artist_-_Google_Cultural_Institute.jpg/1920px-Battle_of_Pavia_-_Unknown_Artist_-_Google_Cultural_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Unknown Flemish artist / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Château de La Palice",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ch%C3%A2teau_Lapalisse.jpg/1920px-Ch%C3%A2teau_Lapalisse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Aroche / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Lapalisse",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/BOYER_505_-_Jacques_de_Chabanes_sorti_d%27une_illustre_et_ancienne_Maison_d%27Auvergne_fut_recompens%C3%A9_pour_ses_beaux_explois_par_Charles_7_du_nom_....tif/lossy-page1-1920px-BOYER_505_-_Jacques_de_Chabanes_sorti_d%27une_illustre_et_ancienne_Maison_d%27Auvergne_fut_recompens%C3%A9_pour_ses_beaux_explois_par_Charles_7_du_nom_....tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Wikimedia Commons / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Bernard de La Monnoye",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Bernard_de_La_Monnoye_-_Versailles_MV_2957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unidentified painter / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Lapalissade",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/MONSEIGNEVR._DE._LAPALICE_-_dessin_-_Jacques_de_Chabannes_II._du_nom_Seig.r_de_la_Palice_Mar%C3%A9chal_de_france_tu%C3%A9_a_la_-_Bataille_de_Pavie_l%27an_1525._-_anonyme_-_btv1b532621338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Wikimedia Commons / Public domain (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le Chant des partisans, écrit à Londres en 1943",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "Wikipédia (Le Chant des partisans) ; Ordre de la Libération (ordredelaliberation.fr)"
+   },
+   "c": {
+    "nom_sujet": "Chant des partisans",
+    "couverture": {
+     "texte": "L'hymne de la Résistance a été écrit à Londres",
+     "rouges": [
+      "Londres"
+     ],
+     "image": "Le Chant des partisans"
+    },
+    "slides": [
+     {
+      "texte": "En 1941, Anna Marly, réfugiée à Londres, compose une mélodie.",
+      "rouges": [
+       "Anna Marly",
+       "1941"
+      ],
+      "image": "Anna Marly"
+     },
+     {
+      "texte": "En 1943, Joseph Kessel et son neveu Maurice Druon écrivent les paroles françaises.",
+      "rouges": [
+       "Joseph Kessel",
+       "Maurice Druon"
+      ],
+      "image": "Joseph Kessel"
+     },
+     {
+      "texte": "« Ami, entends-tu le vol noir des corbeaux sur nos plaines ? »",
+      "rouges": [
+       "vol noir des corbeaux"
+      ],
+      "image": "Résistance française"
+     },
+     {
+      "texte": "Sa mélodie sifflée sert d'indicatif à une émission de la France libre sur la BBC.",
+      "rouges": [
+       "sifflée",
+       "BBC"
+      ],
+      "image": "BBC Radio Londres"
+     },
+     {
+      "texte": "Les paroles circulent aussi en France, parachutées et recopiées en secret.",
+      "rouges": [
+       "en secret"
+      ],
+      "image": "Résistance française"
+     },
+     {
+      "texte": "Il devient l'hymne de la Résistance.",
+      "rouges": [
+       "hymne de la Résistance"
+      ],
+      "image": "Ordre de la Libération"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "La mélodie est d'Anna Marly, composée à Londres en 1941. Les paroles françaises sont écrites en 1943 par Joseph Kessel et Maurice Druon. Sifflé sur les ondes de la BBC, le Chant des partisans est devenu l'hymne de la Résistance.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#ChantDesPartisans #Résistance #HistoireDeFrance #FranceLibre #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
     "sujet": "GIGN, l'assaut de Marignane le 26 décembre 1994",
     "famille": "Héroïsme et unités d'élite",
     "sources": "Wikipédia (Vol 8969 Air France) ; gendarmerie.interieur.gouv.fr (histoire du GIGN)"
@@ -212,496 +924,6 @@
     },
     "legende": "Depuis la première patrouille du Redoutable en janvier 1972, la Marine nationale garde au moins un sous-marin nucléaire lanceur d'engins en mer, sans interruption. Ils sont quatre aujourd'hui, basés à l'île Longue, près de Brest : la base de la dissuasion française.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#Dissuasion #MarineNationale #SousMarin #Défense #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le Charles de Gaulle, seul porte-avions nucléaire hors des États-Unis",
-    "famille": "Armée, défense et souveraineté",
-    "sources": "Marine nationale (defense.gouv.fr) ; Wikipédia (Charles de Gaulle (porte-avions))"
-   },
-   "c": {
-    "nom_sujet": "Porte-avions Charles de Gaulle",
-    "couverture": {
-     "texte": "La France a le seul porte-avions nucléaire du monde qui ne soit pas américain",
-     "rouges": [
-      "seul porte-avions nucléaire"
-     ],
-     "image": "Charles de Gaulle porte-avions"
-    },
-    "slides": [
-     {
-      "texte": "Le Charles de Gaulle est mis en service en 2001.",
-      "rouges": [
-       "2001"
-      ],
-      "image": "Charles de Gaulle porte-avions"
-     },
-     {
-      "texte": "Il mesure 261 mètres de long et avance grâce à deux réacteurs nucléaires.",
-      "rouges": [
-       "261 mètres",
-       "deux réacteurs nucléaires"
-      ],
-      "image": "Charles de Gaulle porte-avions"
-     },
-     {
-      "texte": "Hors des États-Unis, aucun autre pays n'a de porte-avions à propulsion nucléaire.",
-      "rouges": [
-       "aucun autre pays"
-      ],
-      "image": "Porte-avions"
-     },
-     {
-      "texte": "Des Rafale Marine décollent de son pont, propulsés par des catapultes.",
-      "rouges": [
-       "Rafale Marine"
-      ],
-      "image": "Rafale Marine"
-     },
-     {
-      "texte": "Son port d'attache est Toulon.",
-      "rouges": [
-       "Toulon"
-      ],
-      "image": "Rade de Toulon"
-     },
-     {
-      "texte": "Son successeur, aussi à propulsion nucléaire, est attendu vers 2038.",
-      "rouges": [
-       "2038"
-      ],
-      "image": "Marine nationale"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Mis en service en 2001, le Charles de Gaulle est le seul porte-avions à propulsion nucléaire en service hors des États-Unis. 261 mètres, deux réacteurs, des Rafale Marine catapultés depuis son pont, et Toulon pour port d'attache.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#CharlesDeGaulle #PorteAvions #MarineNationale #Rafale #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le Chant des partisans, écrit à Londres en 1943",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "Wikipédia (Le Chant des partisans) ; Ordre de la Libération (ordredelaliberation.fr)"
-   },
-   "c": {
-    "nom_sujet": "Chant des partisans",
-    "couverture": {
-     "texte": "L'hymne de la Résistance a été écrit à Londres",
-     "rouges": [
-      "Londres"
-     ],
-     "image": "Le Chant des partisans"
-    },
-    "slides": [
-     {
-      "texte": "En 1941, Anna Marly, réfugiée à Londres, compose une mélodie.",
-      "rouges": [
-       "Anna Marly",
-       "1941"
-      ],
-      "image": "Anna Marly"
-     },
-     {
-      "texte": "En 1943, Joseph Kessel et son neveu Maurice Druon écrivent les paroles françaises.",
-      "rouges": [
-       "Joseph Kessel",
-       "Maurice Druon"
-      ],
-      "image": "Joseph Kessel"
-     },
-     {
-      "texte": "« Ami, entends-tu le vol noir des corbeaux sur nos plaines ? »",
-      "rouges": [
-       "vol noir des corbeaux"
-      ],
-      "image": "Résistance française"
-     },
-     {
-      "texte": "Sa mélodie sifflée sert d'indicatif à une émission de la France libre sur la BBC.",
-      "rouges": [
-       "sifflée",
-       "BBC"
-      ],
-      "image": "BBC Radio Londres"
-     },
-     {
-      "texte": "Les paroles circulent aussi en France, parachutées et recopiées en secret.",
-      "rouges": [
-       "en secret"
-      ],
-      "image": "Résistance française"
-     },
-     {
-      "texte": "Il devient l'hymne de la Résistance.",
-      "rouges": [
-       "hymne de la Résistance"
-      ],
-      "image": "Ordre de la Libération"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "La mélodie est d'Anna Marly, composée à Londres en 1941. Les paroles françaises sont écrites en 1943 par Joseph Kessel et Maurice Druon. Sifflé sur les ondes de la BBC, le Chant des partisans est devenu l'hymne de la Résistance.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#ChantDesPartisans #Résistance #HistoireDeFrance #FranceLibre #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Verdun, 300 jours de bataille en 1916",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "Mémorial de Verdun (memorial-verdun.fr) ; Wikipédia (Bataille de Verdun)"
-   },
-   "c": {
-    "nom_sujet": "Bataille de Verdun",
-    "couverture": {
-     "texte": "Verdun : 300 jours sans reculer",
-     "rouges": [
-      "300 jours"
-     ],
-     "image": "Bataille de Verdun"
-    },
-    "slides": [
-     {
-      "texte": "Le 21 février 1916, l'armée allemande lance une offensive massive sur Verdun.",
-      "rouges": [
-       "21 février 1916"
-      ],
-      "image": "Bataille de Verdun"
-     },
-     {
-      "texte": "La bataille dure jusqu'en décembre 1916 : environ 300 jours.",
-      "rouges": [
-       "300 jours"
-      ],
-      "image": "Fort de Douaumont"
-     },
-     {
-      "texte": "Pour ravitailler le front, une seule route relie Bar-le-Duc à Verdun : la Voie sacrée.",
-      "rouges": [
-       "Voie sacrée"
-      ],
-      "image": "Voie sacrée"
-     },
-     {
-      "texte": "Les camions y roulent jour et nuit, sans arrêt.",
-      "rouges": [
-       "jour et nuit"
-      ],
-      "image": "Voie sacrée"
-     },
-     {
-      "texte": "Au printemps, Pétain lance aux soldats : « Courage ! On les aura ! »",
-      "rouges": [
-       "On les aura"
-      ],
-      "image": "Philippe Pétain 1916"
-     },
-     {
-      "texte": "Environ 300 000 soldats français et allemands y meurent. Les Allemands ne passent pas.",
-      "rouges": [
-       "300 000",
-       "ne passent pas"
-      ],
-      "image": "Ossuaire de Douaumont"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Du 21 février à décembre 1916, Français et Allemands s'affrontent à Verdun pendant environ 300 jours. Ravitaillés par la Voie sacrée, les soldats français tiennent. Environ 300 000 hommes y sont morts, des deux côtés.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#Verdun #PremièreGuerreMondiale #Poilus #HistoireDeFrance #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "La lapalissade vient du maréchal de La Palice, mort à Pavie en 1525",
-    "famille": "La langue française",
-    "sources": "Wikipédia (Jacques II de Chabannes de La Palice ; Lapalissade) ; expressio.fr (Une vérité de La Palice)"
-   },
-   "c": {
-    "nom_sujet": "Lapalissade et maréchal de La Palice",
-    "couverture": {
-     "texte": "Ce maréchal héroïque a donné son nom à une évidence",
-     "rouges": [
-      "une évidence"
-     ],
-     "image": "Jacques II de Chabannes de La Palice"
-    },
-    "slides": [
-     {
-      "texte": "Jacques de Chabannes, seigneur de La Palice, est maréchal de France sous François Ier.",
-      "rouges": [
-       "maréchal de France"
-      ],
-      "image": "Famille de Chabannes"
-     },
-     {
-      "texte": "Le 24 février 1525, il meurt à la bataille de Pavie, en Italie.",
-      "rouges": [
-       "bataille de Pavie"
-      ],
-      "image": "Bataille de Pavie (1525)"
-     },
-     {
-      "texte": "Son épitaphe salue sa valeur : « S'il n'était pas mort, il ferait encore envie. »",
-      "rouges": [
-       "il ferait encore envie"
-      ],
-      "image": "Château de La Palice"
-     },
-     {
-      "texte": "Mais le « s » long ressemble à un « f ». On lit : « il serait encore en vie ».",
-      "rouges": [
-       "il serait encore en vie"
-      ],
-      "image": "Lapalisse"
-     },
-     {
-      "texte": "Au XVIIIe siècle, Bernard de La Monnoye publie plus de 50 couplets bâtis sur des évidences.",
-      "rouges": [
-       "plus de 50 couplets"
-      ],
-      "image": "Bernard de La Monnoye"
-     },
-     {
-      "texte": "Depuis, une « lapalissade » désigne une vérité si évidente qu'elle en devient ridicule.",
-      "rouges": [
-       "lapalissade"
-      ],
-      "image": "Lapalissade"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Jacques de Chabannes, seigneur de La Palice, maréchal de France, meurt à la bataille de Pavie le 24 février 1525. Son épitaphe dit qu'« il ferait encore envie »… mais à cause du « s » long, on lit « il serait encore en vie ». Au XVIIIe siècle, Bernard de La Monnoye en tire plus de 50 couplets d'évidences : la lapalissade est née.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#LangueFrançaise #HistoireDeFrance #LaPalice #Expression #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le mot poubelle vient du préfet Eugène Poubelle (arrêté du 24 novembre 1883)",
-    "famille": "La langue française",
-    "sources": "Wikipédia (Eugène Poubelle ; Poubelle) ; herodote.net (24 novembre 1883, apparition des poubelles)"
-   },
-   "c": {
-    "nom_sujet": "Le préfet Poubelle",
-    "couverture": {
-     "texte": "Ce préfet a donné son nom à un objet quotidien",
-     "rouges": [
-      "son nom"
-     ],
-     "image": "Poubelle"
-    },
-    "slides": [
-     {
-      "texte": "Le 24 novembre 1883, Eugène Poubelle, préfet de la Seine, signe un arrêté.",
-      "rouges": [
-       "24 novembre 1883",
-       "Eugène Poubelle"
-      ],
-      "image": "Eugène Poubelle"
-     },
-     {
-      "texte": "Les Parisiens doivent désormais déposer leurs ordures dans des récipients fermés.",
-      "rouges": [
-       "récipients fermés"
-      ],
-      "image": "Gestion des déchets en France"
-     },
-     {
-      "texte": "Il impose même un tri des déchets en trois récipients différents.",
-      "rouges": [
-       "trois récipients"
-      ],
-      "image": "Collecte sélective"
-     },
-     {
-      "texte": "Le tri, mal appliqué, disparaît dès l'arrêté suivant, le 7 mars 1884.",
-      "rouges": [
-       "7 mars 1884"
-      ],
-      "image": "Histoire de la gestion des déchets"
-     },
-     {
-      "texte": "La presse se moque. Un journaliste du Figaro parle des « boîtes Poubelle ».",
-      "rouges": [
-       "boîtes Poubelle"
-      ],
-      "image": "Le Figaro"
-     },
-     {
-      "texte": "Le surnom reste. Le nom du préfet devient un mot de la langue française.",
-      "rouges": [
-       "un mot de la langue française"
-      ],
-      "image": "Antonomase"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Le 24 novembre 1883, le préfet de la Seine Eugène Poubelle oblige les Parisiens à mettre leurs ordures dans des récipients fermés, et prévoit même un tri en trois récipients. La presse se moque des « boîtes Poubelle »… et le surnom devient un mot de la langue française.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#LangueFrançaise #HistoireDeFrance #Paris #Poubelle #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Les chevrons Citroën viennent d'engrenages découverts en Pologne en 1900",
-    "famille": "L'histoire d'une grande marque française",
-    "sources": "mondial.paris (origine des chevrons Citroën) ; largus.fr (100 ans de l'illumination Citroën de la tour Eiffel) ; Wikipédia (André Citroën)"
-   },
-   "c": {
-    "nom_sujet": "Les chevrons de Citroën",
-    "couverture": {
-     "texte": "Le logo de cette marque cache un secret industriel",
-     "rouges": [
-      "secret industriel"
-     ],
-     "image": "Citroën"
-    },
-    "slides": [
-     {
-      "texte": "En 1900, André Citroën rend visite à sa famille en Pologne.",
-      "rouges": [
-       "André Citroën"
-      ],
-      "image": "André Citroën"
-     },
-     {
-      "texte": "Il y découvre des engrenages à denture en double chevron et en achète le brevet.",
-      "rouges": [
-       "double chevron"
-      ],
-      "image": "Engrenage"
-     },
-     {
-      "texte": "En 1901, il cofonde une entreprise qui fabrique ces engrenages en France.",
-      "rouges": [
-       "1901"
-      ],
-      "image": "Javel - André Citroën (métro de Paris)"
-     },
-     {
-      "texte": "En 1919, il lance sa marque automobile et garde les deux chevrons comme logo.",
-      "rouges": [
-       "1919",
-       "deux chevrons"
-      ],
-      "image": "Citroën Type A"
-     },
-     {
-      "texte": "Le 4 juillet 1925, son nom s'allume sur la tour Eiffel, en lettres de 30 mètres.",
-      "rouges": [
-       "30 mètres"
-      ],
-      "image": "Tour Eiffel"
-     },
-     {
-      "texte": "Plus de 200 000 ampoules brillent pour Citroën jusqu'en 1934.",
-      "rouges": [
-       "200 000 ampoules"
-      ],
-      "image": "Fernand Jacopozzi"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "En 1900, en Pologne, André Citroën découvre des engrenages à double chevron et en achète le brevet. En 1919, quand il lance sa marque automobile, il garde les deux chevrons comme logo. Et le 4 juillet 1925, son nom s'allume sur la tour Eiffel en lettres de 30 mètres, avec plus de 200 000 ampoules.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#Citroën #HistoireDeFrance #Automobile #MadeInFrance #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Le lac sous l'Opéra Garnier qui a inspiré le Fantôme de l'Opéra",
-    "famille": "La France dans la culture pop",
-    "sources": "Wikipédia (Palais Garnier) ; france.fr (L'Opéra Garnier en 7 anecdotes)"
-   },
-   "c": {
-    "nom_sujet": "Le lac sous l'Opéra Garnier",
-    "couverture": {
-     "texte": "Sous l'Opéra de Paris se cache un lac",
-     "rouges": [
-      "un lac"
-     ],
-     "image": "Opéra Garnier"
-    },
-    "slides": [
-     {
-      "texte": "En 1862, le chantier de l'Opéra de Charles Garnier tombe sur une nappe d'eau.",
-      "rouges": [
-       "nappe d'eau"
-      ],
-      "image": "Charles Garnier (architecte)"
-     },
-     {
-      "texte": "Huit pompes à vapeur tournent jour et nuit, sans parvenir à assécher le terrain.",
-      "rouges": [
-       "Huit pompes à vapeur"
-      ],
-      "image": "Machine à vapeur"
-     },
-     {
-      "texte": "Garnier construit alors une immense cuve en béton sous le bâtiment.",
-      "rouges": [
-       "cuve en béton"
-      ],
-      "image": "Nappe phréatique"
-     },
-     {
-      "texte": "Elle sert aussi de réserve d'eau contre l'incendie : les pompiers de Paris s'y entraînent.",
-      "rouges": [
-       "réserve d'eau"
-      ],
-      "image": "Brigade de sapeurs-pompiers de Paris"
-     },
-     {
-      "texte": "Le 20 mai 1896, un contrepoids du grand lustre traverse le plafond et tue une femme.",
-      "rouges": [
-       "20 mai 1896"
-      ],
-      "image": "Le Fantôme de l'Opéra"
-     },
-     {
-      "texte": "Gaston Leroux s'en inspire : en 1910, son Fantôme de l'Opéra vit au bord du lac.",
-      "rouges": [
-       "Fantôme de l'Opéra"
-      ],
-      "image": "Gaston Leroux"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "En 1862, le chantier de l'Opéra de Charles Garnier tombe sur une nappe d'eau que huit pompes à vapeur ne parviennent pas à assécher. Garnier construit une cuve en béton sous le bâtiment : elle sert encore de réserve d'eau contre l'incendie. Avec la chute d'un contrepoids du lustre en 1896, ce « lac » inspire Gaston Leroux et son Fantôme de l'Opéra.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#OpéraGarnier #HistoireDeFrance #Paris #FantômeDeLOpéra #LeMediaFrancais"
    }
   }
  ]
