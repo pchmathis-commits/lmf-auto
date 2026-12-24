@@ -62,7 +62,11 @@ def vignette(urls, nom):
             r = requests.get(u, timeout=60)
             if r.status_code != 200:
                 continue
-            im = ImageOps.fit(Image.open(io.BytesIO(r.content)).convert("RGB"), (400, 500), Image.LANCZOS)
+            im = Image.open(io.BytesIO(r.content)).convert("RGB")
+            if im.width > im.height and nom.startswith("yt"):   # Short sur fond flou : garder la bande verticale du milieu
+                w = im.height * 9 // 16
+                im = im.crop(((im.width - w) // 2, 0, (im.width + w) // 2, im.height))
+            im = ImageOps.fit(im, (400, 500), Image.LANCZOS, centering=(.5, .3))
             im.save(os.path.join(SORTIE, nom), quality=80)
             return nom
         except Exception as ex:
