@@ -388,12 +388,21 @@ def envoyer_telegram(video, script, sujet, restant, limite):
                 files={"video": ("finance.mp4", contenu, "video/mp4")}, timeout=300)
     if not r.ok:
         print("sendVideo :", r.text[:300])
+
+    def message(**k):
+        # La vidéo est déjà partie : un texte qui ne passe pas ne doit plus faire échouer le run
+        # (sinon la série n'avance pas et la même vidéo est refaite au run suivant — 23 et 24/12).
+        try:
+            _poster(base + "/sendMessage", **k)
+        except (RuntimeError, requests.RequestException) as err:
+            print("Message Telegram non envoyé (vidéo déjà envoyée) :", err)
+
     legende = script.get("legende", "").strip() + "\n\n" + " ".join(script.get("hashtags", [])[:5])
-    _poster(base + "/sendMessage", json={"chat_id": chat, "text": "📋 Légende à coller :\n\n" + legende}, timeout=30)
-    _poster(base + "/sendMessage", json={"chat_id": chat, "text": "📌 Commentaire à épingler :\n\n"
+    message(json={"chat_id": chat, "text": "📋 Légende à coller :\n\n" + legende}, timeout=30)
+    message(json={"chat_id": chat, "text": "📌 Commentaire à épingler :\n\n"
                                                 + script.get("commentaire", "").strip()}, timeout=30)
     sources = "\n".join(script.get("sources", [])[:4])
-    _poster(base + "/sendMessage", json={"chat_id": chat, "disable_web_page_preview": True,
+    message(json={"chat_id": chat, "disable_web_page_preview": True,
                                                 "text": f"ℹ️ Ajoute la musique dans TikTok puis poste.\nCrédits ElevenLabs restants : "
                                                         f"{restant:,} / {limite:,}".replace(",", " ")
                                                         + (f"\nSources :\n{sources}" if sources else "")}, timeout=30)
