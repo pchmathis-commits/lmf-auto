@@ -712,94 +712,42 @@
     "legende": "La mélodie est d'Anna Marly, composée à Londres en 1941. Les paroles françaises sont écrites en 1943 par Joseph Kessel et Maurice Druon. Sifflé sur les ondes de la BBC, le Chant des partisans est devenu l'hymne de la Résistance.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#ChantDesPartisans #Résistance #HistoireDeFrance #FranceLibre #LeMediaFrancais"
    },
-   "recherche": [
-    "BBC Broadcasting House 1940s",
-    "BBC microphone 1940s",
-    "Free French London 1943",
-    "Résistance française maquis 1944",
-    "maquisards 1944"
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "GIGN : l'assaut de l'Airbus à Marignane, 26 décembre 1994",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "Wikipédia (Vol 8969 Air France) ; gendarmerie.interieur.gouv.fr (histoire du GIGN)"
-   },
-   "c": {
-    "nom_sujet": "Assaut du GIGN à Marignane",
-    "couverture": {
-     "texte": "En 1994, le GIGN prend d'assaut un Airbus détourné à Marseille",
-     "rouges": [
-      "GIGN",
-      "Airbus détourné"
-     ],
-     "image": "Vol 8969 Air France"
+   "photos": [
+    {
+     "requete": "Le Chant des partisans",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Partition_Le_chant_de_la_Lib%C3%A9ration%2C_2004.400%281%29.jpg/1920px-Partition_Le_chant_de_la_Lib%C3%A9ration%2C_2004.400%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Unknown authorUnknown author / CC0 / Wikimedia Commons"
     },
-    "slides": [
-     {
-      "texte": "Le 24 décembre 1994, quatre terroristes du GIA détournent le vol Air France 8969 à Alger.",
-      "rouges": [
-       "24 décembre 1994",
-       "vol Air France 8969"
-      ],
-      "image": "Aéroport d'Alger"
-     },
-     {
-      "texte": "Avant que l'avion ne décolle, ils tuent trois otages.",
-      "rouges": [
-       "trois otages"
-      ],
-      "image": "Airbus A300 Air France"
-     },
-     {
-      "texte": "Le 26 décembre, l'Airbus se pose à Marseille-Marignane.",
-      "rouges": [
-       "Marseille-Marignane"
-      ],
-      "image": "Aéroport de Marseille Provence"
-     },
-     {
-      "texte": "En fin d'après-midi, les gendarmes du GIGN donnent l'assaut, sous les yeux des télévisions.",
-      "rouges": [
-       "donnent l'assaut"
-      ],
-      "image": "GIGN"
-     },
-     {
-      "texte": "Les quatre terroristes sont abattus. Les otages encore à bord ressortent vivants.",
-      "rouges": [
-       "ressortent vivants"
-      ],
-      "image": "GIGN"
-     },
-     {
-      "texte": "Plusieurs gendarmes sont blessés, aucun n'est tué. L'opération entre dans l'histoire des forces spéciales.",
-      "rouges": [
-       "aucun n'est tué"
-      ],
-      "image": "Gendarmerie nationale"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
+    {
+     "requete": "Anna Marly",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lyon_7e_-_Rue_Anna_Marly%2C_plaque.jpg/1920px-Lyon_7e_-_Rue_Anna_Marly%2C_plaque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Romainbehar / CC0 (Wikimedia Commons)"
     },
-    "legende": "Le 24 décembre 1994, quatre terroristes du GIA détournent le vol Air France 8969 à Alger et tuent trois otages. Deux jours plus tard, à Marseille-Marignane, le GIGN donne l'assaut : les quatre preneurs d'otages sont abattus, les otages encore à bord ressortent vivants et aucun gendarme n'est tué.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#GIGN #HistoireDeFrance #Gendarmerie #ForcesSpéciales #LeMediaFrancais"
-   },
-   "recherche": [
-    "Airbus A300 Air France 1994",
-    "A300B2 Air France",
-    "Aéroport Houari Boumediene Alger",
-    "Marseille Provence airport",
-    "Marignane airport aircraft",
-    "GIGN gendarmerie",
-    "GIGN hélicoptère",
-    "Gendarmerie nationale véhicule",
-    "gendarmes France défilé 14 juillet"
+    {
+     "requete": "Joseph Kessel",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Joseph_Kessel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Hans Pinn / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Résistance française",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Maquisards_dans_la_montagne_de_Lure_en_1944.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "French partisan unknown 1944 / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "BBC Radio Londres",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/M%C3%A9daille_de_la_R%C3%A9sistance_fran%C3%A7aise_de_Gustave_Pommier%2C_2020.16.18.jpg/3840px-M%C3%A9daille_de_la_R%C3%A9sistance_fran%C3%A7aise_de_Gustave_Pommier%2C_2020.16.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Unknown authorUnknown author / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Résistance française",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Carte_postale_du_Chant_des_Partisans%2C_1990.628%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Ordre de la Libération",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ordre_de_la_Lib%C3%A9ration_roll_MDLA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "BrokenSphere / CC BY 3.0 (Wikimedia Commons)"
+    }
    ]
   },
   {
@@ -872,14 +820,42 @@
     "legende": "Tout part d'un incendie, le 1er juillet 1810, au bal de l'ambassade d'Autriche donné pour le mariage de Napoléon et Marie-Louise. En 1811, Napoléon crée un bataillon militaire de sapeurs-pompiers. Aujourd'hui encore, la Brigade de sapeurs-pompiers de Paris est une unité de l'armée de Terre.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#PompiersDeParis #BSPP #Napoléon #HistoireDeFrance #LeMediaFrancais"
    },
-   "recherche": [
-    "sapeurs-pompiers de Paris défilé 14 juillet",
-    "BSPP pompiers Paris",
-    "pompiers de Paris camion",
-    "sapeurs-pompiers Paris intervention incendie",
-    "Bal ambassade Autriche 1810 incendie Schwarzenberg",
-    "mariage Napoléon Marie-Louise 1810",
-    "sapeurs-pompiers Paris 19e siècle gravure"
+   "photos": [
+    {
+     "requete": "Brigade de sapeurs-pompiers de Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Fire_brigades_Bastille_Day_2013_Paris_t112051.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t112051.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Incendie de l'ambassade d'Autriche 1810",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2863%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Andrieu, Bertrand ou Jean-Bertrand (Bordeaux, 04–11–1761 - P / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Napoléon Ier",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1920px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Jacques-Louis David / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Napoléon Ier",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Marc_fournisseur_des_pompiers_et_de_la_Garde_nationale._affiche%2C_Ohier_graveur.jpg/3840px-Marc_fournisseur_des_pompiers_et_de_la_Garde_nationale._affiche%2C_Ohier_graveur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Royal (18..-18.. ; dessinateur). Illustrateur / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Brigade de sapeurs-pompiers de Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Fire_brigades_Bastille_Day_2013_Paris_t112034.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t112034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Caserne de pompiers Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_30.jpg/1920px-Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Brigade de sapeurs-pompiers de Paris",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/FRPPBSPP_2025-186-69-Lecuyer_Yohan%C2%A9BSPP-%C2%A9BSPP-BCOM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "James Adams Lcr / CC BY 4.0 (Wikimedia Commons)"
+    }
    ]
   }
  ]
