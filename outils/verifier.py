@@ -36,7 +36,8 @@ for nom, fonctions in ATTENDU.items():
         erreurs.append(f"lmf/{nom}.py ne contient pas {', '.join(manquantes)} : mauvais fichier envoyé ?")
 
 # 2) Tous les fichiers Python se compilent
-for chemin in glob.glob(os.path.join(RACINE, "lmf", "*.py")) + glob.glob(os.path.join(RACINE, "outils", "*.py")):
+for chemin in glob.glob(os.path.join(RACINE, "lmf", "*.py")) + glob.glob(os.path.join(RACINE, "outils", "*.py")) \
+        + glob.glob(os.path.join(RACINE, "trois_d", "**", "*.py"), recursive=True):
     try:
         compile(open(chemin, encoding="utf-8").read(), chemin, "exec")
     except SyntaxError as ex:
@@ -67,6 +68,18 @@ for chemin in glob.glob(os.path.join(RACINE, "data", "**", "*.json"), recursive=
         json.load(open(chemin, encoding="utf-8"))
     except Exception as ex:
         erreurs.append(f"{os.path.relpath(chemin, RACINE)} illisible : {ex}")
+
+# 6) Vidéos 3D : chaque épisode en stock a sa scène complète
+try:
+    from trois_d import produire
+    for x in produire.etat()["episodes"]:
+        ep = produire.episode(x["id"])
+        manque = [k for k in ("titre", "phrases", "description", "hashtags", "sources") if not ep.get(k)]
+        nb = sum(len(p["voix"].split()) for p in ep["phrases"])
+        if manque or not 75 <= nb <= 125:
+            erreurs.append(f"trois_d/{x['id']} : manque {manque}, {nb} mots (75 à 125 attendus)")
+except Exception as ex:
+    erreurs.append(f"vidéos 3D : {type(ex).__name__}: {ex}")
 
 if erreurs:
     print("❌ PROBLÈMES :\n- " + "\n- ".join(erreurs))

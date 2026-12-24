@@ -1,6 +1,6 @@
 """Vidéos TikTok automatiques du compte finance « La Finance Expliquée » (@finance.expliquee).
 
-Commande : python -m lmf.main finance <creneau>   (serie = 12 h, hors_serie = 18 h, finance de marché liée à l'actu)
+Commande : python -m lmf.main finance <creneau>   (une vidéo par jour : hors_serie en semaine = finance de marché liée à l'actu, serie le week-end)
 1. script (Gemini) : scènes → phrases {voix (nombres en lettres), ecran (chiffres)} + visuel qui se construit ;
    ~185 mots pour tomber entre 1 min 01 et 1 min 05 sans remplissage ;
 2. voix ElevenLabs « Nicolas » (réglages par défaut de l'interface, vitesse calibrée) ; jamais payée deux fois ;
@@ -252,7 +252,7 @@ def assez_de_credits(nb_car, creneau):
     marge = int(limite * MARGE) + 1100
     jours = max(1, math.ceil(((reset or 0) - dt.datetime.now().timestamp()) / 86400)) if reset else 30
     # le hors-série saute d'abord quand il faut économiser : on garde de quoi faire la série jusqu'au renouvellement
-    reserve_serie = 0 if creneau == "serie" else jours * 1100
+    reserve_serie = 0 if creneau == "serie" else math.ceil(jours * 2 / 7) * 1100   # série : week-end seulement
     return restant - nb_car >= marge + reserve_serie, restant, limite
 
 
