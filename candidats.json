@@ -1,0 +1,723 @@
+[
+ {
+  "n": 6,
+  "sujet": "Le Chant des partisans, écrit à Londres en 1943",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "BBC Broadcasting House 1940s",
+    "candidats": []
+   },
+   {
+    "requete": "BBC microphone 1940s",
+    "candidats": []
+   },
+   {
+    "requete": "Free French London 1943",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nicolas_de_Largilli%C3%A8re%2C_French%2C_1656%E2%80%931746_-_Portrait_of_a_Woman_-_3-1943_-_Saint_Louis_Art_Museum.jpg/3840px-Nicolas_de_Largilli%C3%A8re%2C_French%2C_1656%E2%80%931746_-_Portrait_of_a_Woman_-_3-1943_-_Saint_Louis_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Nicolas de Largillière / Public domain (Wikimedia Commons)",
+      "titre": "Nicolas de Largillière, French, 1656–1746 - Portrait of a Woman - 3-1943 - Saint Louis Art Museum.jpg",
+      "taille": [
+       3840,
+       4908
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/L.S.T%27s_lined_up_and_waiting_for_tanks_to_come_aboard._Two_days_before_invasion_of_Sicily._La_Pecherie%2C_French_Naval..._-_NARA_-_540074.tif/lossy-page1-1920px-L.S.T%27s_lined_up_and_waiting_for_tanks_to_come_aboard._Two_days_before_invasion_of_Sicily._La_Pecherie%2C_French_Naval..._-_NARA_-_540074.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown authorUnknown author or not provided / Public domain (Wikimedia Commons)",
+      "titre": "L.S.T's lined up and waiting for tanks to come aboard. Two days before invasion of Sicily. La Pecherie, French Naval... - NARA - 540074.tif",
+      "taille": [
+       1920,
+       1486
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/London%2C_England_%284131045487%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Mic from Reading - Berkshire, United Kingdom / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "London, England (4131045487).jpg",
+      "taille": [
+       2279,
+       1753
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%C3%89douard_Manet_-_Jeanne_%28Spring%29.jpg/3840px-%C3%89douard_Manet_-_Jeanne_%28Spring%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Édouard Manet / Public domain (Wikimedia Commons)",
+      "titre": "Édouard Manet - Jeanne (Spring).jpg",
+      "taille": [
+       3840,
+       5552
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rembrandt_-_The_Abduction_of_Europa_-_Google_Art_Project.jpg/3840px-Rembrandt_-_The_Abduction_of_Europa_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Rembrandt / Public domain (Wikimedia Commons)",
+      "titre": "Rembrandt - The Abduction of Europa - Google Art Project.jpg",
+      "taille": [
+       3840,
+       3015
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Study_of_Dancer_1943.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Edgar Degas / Public domain (Wikimedia Commons)",
+      "titre": "Study of Dancer 1943.jpg",
+      "taille": [
+       2000,
+       2828
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Résistance française maquis 1944",
+    "candidats": []
+   },
+   {
+    "requete": "maquisards 1944",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Maquisards_dans_la_montagne_de_Lure_en_1944.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "French partisan unknown 1944 / Public domain (Wikimedia Commons)",
+      "titre": "Maquisards dans la montagne de Lure en 1944.jpg",
+      "taille": [
+       1500,
+       987
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Tombe_de_11_maquisards_inconnus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Fg63 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Tombe de 11 maquisards inconnus.jpg",
+      "taille": [
+       2268,
+       4032
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Arrestation_par_la_Milice_des_maquisards_d%27Izon_la_Bruisse_le_22_f%C3%A9vrier_1944.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Milicien unknown 22 fev. 1944 / Public domain (Wikimedia Commons)",
+      "titre": "Arrestation par la Milice des maquisards d'Izon la Bruisse le 22 février 1944.jpg",
+      "taille": [
+       1500,
+       1127
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Tract_collaborationniste_anticommuniste_et_x%C3%A9nophobe%2C_contre_les_maquisards%2C_2016.17.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Inconnu / CC0 (Wikimedia Commons)",
+      "titre": "Tract collaborationniste anticommuniste et xénophobe, contre les maquisards, 2016.17.1.jpg",
+      "taille": [
+       3430,
+       5002
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Lib%C3%A9ration_de_Paris_-_28-29_ao%C3%BBt_1944_-_Cadavres_des_fusill%C3%A9s_devant_une_caserne%2C_enceinte_du_ch%C3%A2teau_de_Vincennes_94%2C_V%2C_PH20317.jpg/3840px-Lib%C3%A9ration_de_Paris_-_28-29_ao%C3%BBt_1944_-_Cadavres_des_fusill%C3%A9s_devant_une_caserne%2C_enceinte_du_ch%C3%A2teau_de_Vincennes_94%2C_V%2C_PH20317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Préfecture de Police (Paris), diffuseur / CC0 (Wikimedia Commons)",
+      "titre": "Libération de Paris - 28-29 août 1944 - Cadavres des fusillés devant une caserne, enceinte du château de Vincennes 94, V, PH20317.jpg",
+      "taille": [
+       3840,
+       2873
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "sujet": "GIGN : l'assaut de l'Airbus à Marignane, 26 décembre 1994",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "Airbus A300 Air France 1994",
+    "candidats": []
+   },
+   {
+    "requete": "A300B2 Air France",
+    "candidats": []
+   },
+   {
+    "requete": "Aéroport Houari Boumediene Alger",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Aeroport_Houari_Boumediene_IMG_1362.JPG/1920px-Aeroport_Houari_Boumediene_IMG_1362.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Poudou99 / CC BY 3.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1440
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Aeroport_Houari_Boumediene_IMG_1362.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Poudou99 / CC BY 3.0 (Wikimedia Commons)",
+      "titre": "Aeroport Houari Boumediene IMG 1362.JPG",
+      "taille": [
+       3648,
+       2736
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aeroport_Houari_Boumediene_IMG_1368.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Poudou99 / CC BY 3.0 (Wikimedia Commons)",
+      "titre": "Aeroport Houari Boumediene IMG 1368.JPG",
+      "taille": [
+       3648,
+       2736
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Aeroport_Houari_Boumediene_IMG_1354.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Poudou99 / CC BY 3.0 (Wikimedia Commons)",
+      "titre": "Aeroport Houari Boumediene IMG 1354.JPG",
+      "taille": [
+       3648,
+       2736
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Aeroport_Houari_Boumediene_IMG_1358.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Poudou99 / CC BY 3.0 (Wikimedia Commons)",
+      "titre": "Aeroport Houari Boumediene IMG 1358.JPG",
+      "taille": [
+       3648,
+       2736
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Aeroport_Houari_Boumediene_IMG_1363.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Poudou99 / CC BY 3.0 (Wikimedia Commons)",
+      "titre": "Aeroport Houari Boumediene IMG 1363.JPG",
+      "taille": [
+       3648,
+       2736
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Aeroport_Houari_Boumediene_IMG_1366.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Poudou99 / CC BY 3.0 (Wikimedia Commons)",
+      "titre": "Aeroport Houari Boumediene IMG 1366.JPG",
+      "taille": [
+       3648,
+       2736
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Aeroport_Houari_Boumediene_IMG_1377.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Poudou99 / CC BY 3.0 (Wikimedia Commons)",
+      "titre": "Aeroport Houari Boumediene IMG 1377.JPG",
+      "taille": [
+       3648,
+       2736
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Marseille Provence airport",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Banques_d%E2%80%99enregistrements_2024_du_Terminal_1_de_l%E2%80%99A%C3%A9roport_Marseille_Provence.jpg/3840px-Banques_d%E2%80%99enregistrements_2024_du_Terminal_1_de_l%E2%80%99A%C3%A9roport_Marseille_Provence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ndorfsman / CC0 (Wikimedia Commons)",
+      "titre": "Banques d’enregistrements 2024 du Terminal 1 de l’Aéroport Marseille Provence.jpg",
+      "taille": [
+       3840,
+       2160
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/A%C3%A9roport_de_Marseille%2CFrance.jpg/1920px-A%C3%A9roport_de_Marseille%2CFrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Souira 23 / CC0 (Wikimedia Commons)",
+      "titre": "Aéroport de Marseille,France.jpg",
+      "taille": [
+       1920,
+       2560
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Marignane airport aircraft",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Eurocopter_EC.665_Tigre_of_5_RHC_No._2009_BHB_Marignane.jpg/3840px-Eurocopter_EC.665_Tigre_of_5_RHC_No._2009_BHB_Marignane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jerry Gunner from Lincoln, UK / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Eurocopter EC.665 Tigre of 5 RHC No. 2009 BHB Marignane.jpg",
+      "taille": [
+       3840,
+       2570
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Eurocopter_EC.665_Tigr%C3%A9_of_5_RHC_No._2009_BHB_Marignane_prior_to_delivery_%283180390280%29.jpg/3840px-Eurocopter_EC.665_Tigr%C3%A9_of_5_RHC_No._2009_BHB_Marignane_prior_to_delivery_%283180390280%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jerry Gunner from Lincoln, UK / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Eurocopter EC.665 Tigré of 5 RHC No. 2009 BHB Marignane prior to delivery (3180390280).jpg",
+      "taille": [
+       3840,
+       2570
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/An_unpainted_EC_225_of_725_at_Eurocopters_Marseille_Marignane_Facility_May_2007.jpg/3840px-An_unpainted_EC_225_of_725_at_Eurocopters_Marseille_Marignane_Facility_May_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Jerry Gunner / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "An unpainted EC 225 of 725 at Eurocopters Marseille Marignane Facility May 2007.jpg",
+      "taille": [
+       3840,
+       2570
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "GIGN gendarmerie",
+    "candidats": []
+   },
+   {
+    "requete": "GIGN hélicoptère",
+    "candidats": []
+   },
+   {
+    "requete": "Gendarmerie nationale véhicule",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/V%C3%A9hicule_Gendarmerie_nationale_%28Alg%C3%A9rie%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Bernard Gagnon / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Véhicule Gendarmerie nationale (Algérie) 01.jpg",
+      "taille": [
+       2497,
+       1665
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/V%C3%A9hicule_Gendarmerie_nationale_%28Alg%C3%A9rie%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Bernard Gagnon / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Véhicule Gendarmerie nationale (Algérie) 02.jpg",
+      "taille": [
+       2972,
+       1981
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Gendarmerie_nationale_-_v%C3%A9hicule_banalis%C3%A9_Citro%C3%ABn.jpg/3840px-Gendarmerie_nationale_-_v%C3%A9hicule_banalis%C3%A9_Citro%C3%ABn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Kyah117 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Gendarmerie nationale - véhicule banalisé Citroën.jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/V%C3%A9hicules_Gendarmerie_nationale_%28Alg%C3%A9rie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Bernard Gagnon / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Véhicules Gendarmerie nationale (Algérie).jpg",
+      "taille": [
+       2417,
+       1611
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "gendarmes France défilé 14 juillet",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Paris%2C_d%C3%A9fil%C3%A9_du_14_juillet_1930_place_de_la_Concorde_-_btv1b532321211.jpg/3840px-Paris%2C_d%C3%A9fil%C3%A9_du_14_juillet_1930_place_de_la_Concorde_-_btv1b532321211.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Agence Rol. Agence photographique (commanditaire) / Public domain (Wikimedia Commons)",
+      "titre": "Paris, défilé du 14 juillet 1930 place de la Concorde - btv1b532321211.jpg",
+      "taille": [
+       3840,
+       5324
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Revue_du_14_juillet_-_vue_du_d%C3%A9fil%C3%A9_du_haut_du_Grand_Palais_-_btv1b9049100j.jpg/3840px-Revue_du_14_juillet_-_vue_du_d%C3%A9fil%C3%A9_du_haut_du_Grand_Palais_-_btv1b9049100j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Agence de presse Meurisse. Agence photographique (commandita / Public domain (Wikimedia Commons)",
+      "titre": "Revue du 14 juillet - vue du défilé du haut du Grand Palais - btv1b9049100j.jpg",
+      "taille": [
+       3840,
+       2896
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Cavalier_Garde_R%C3%A9publicaine_trois-quart_dos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Jebulon / CC0 (Wikimedia Commons)",
+      "titre": "Cavalier Garde Républicaine trois-quart dos.jpg",
+      "taille": [
+       2006,
+       3014
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Motorbikes_gendarmes_Bastille_Day_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Motorbikes gendarmes Bastille Day 2007.jpg",
+      "taille": [
+       3575,
+       2383
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/French_Republican_Guard_Bastille_Day_2007_n4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "French Republican Guard Bastille Day 2007 n4.jpg",
+      "taille": [
+       1600,
+       2390
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/French_Republican_Guard_Bastille_Day_2007_n1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "French Republican Guard Bastille Day 2007 n1.jpg",
+      "taille": [
+       2000,
+       2666
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/French_Republican_Guard_Bastille_Day_2007_n3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "French Republican Guard Bastille Day 2007 n3.jpg",
+      "taille": [
+       2592,
+       3456
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ecole_de_gendarmerie_de_Chaumont_Bastille_Day_2013_Paris_t110102.jpg/3840px-Ecole_de_gendarmerie_de_Chaumont_Bastille_Day_2013_Paris_t110102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Ecole de gendarmerie de Chaumont Bastille Day 2013 Paris t110102.jpg",
+      "taille": [
+       3840,
+       2564
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "sujet": "Les pompiers de Paris, des soldats depuis 1811",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "sapeurs-pompiers de Paris défilé 14 juillet",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Revue_du_14_juillet_-_d%C3%A9fil%C3%A9_et_costumes_1830_-_btv1b90490629.jpg/3840px-Revue_du_14_juillet_-_d%C3%A9fil%C3%A9_et_costumes_1830_-_btv1b90490629.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Agence de presse Meurisse. Agence photographique (commandita / Public domain (Wikimedia Commons)",
+      "titre": "Revue du 14 juillet - défilé et costumes 1830 - btv1b90490629.jpg",
+      "taille": [
+       3840,
+       2896
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Fire_brigades_Bastille_Day_2013_Paris_t112051.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t112051.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Fire brigades Bastille Day 2013 Paris t112051.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Fire_brigades_Bastille_Day_2013_Paris_t114650.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t114650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Fire brigades Bastille Day 2013 Paris t114650.jpg",
+      "taille": [
+       3840,
+       2564
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Fire_brigades_Bastille_Day_2013_Paris_t112047.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t112047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Fire brigades Bastille Day 2013 Paris t112047.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fire_brigades_Bastille_Day_2013_Paris_t112057.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t112057.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Fire brigades Bastille Day 2013 Paris t112057.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Fire_brigades_Bastille_Day_2013_Paris_t112014.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t112014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Fire brigades Bastille Day 2013 Paris t112014.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Fire_brigades_Bastille_Day_2013_Paris_t111956.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t111956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Fire brigades Bastille Day 2013 Paris t111956.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Fire_brigades_Bastille_Day_2013_Paris_t112034.jpg/3840px-Fire_brigades_Bastille_Day_2013_Paris_t112034.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Fire brigades Bastille Day 2013 Paris t112034.jpg",
+      "taille": [
+       3840,
+       3071
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "BSPP pompiers Paris",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/BSPP_flag_Bastille_Day_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "BSPP flag Bastille Day 2008.jpg",
+      "taille": [
+       3500,
+       2333
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/FRPPBSPP_2025-186-69-Lecuyer_Yohan%C2%A9BSPP-%C2%A9BSPP-BCOM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "James Adams Lcr / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "FRPPBSPP 2025-186-69-Lecuyer Yohan©BSPP-©BSPP-BCOM.jpg",
+      "taille": [
+       3250,
+       2167
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_30.jpg/1920px-Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Caserne Port-Royal, portes ouvertes 2026, BSPP 30.jpg",
+      "taille": [
+       1920,
+       2880
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/FRPPBSPP_2025-164-020-Lecuyer_Yohan%C2%A9BSPP-%C2%A9BSPP-BCOM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "James Adams Lcr / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "FRPPBSPP 2025-164-020-Lecuyer Yohan©BSPP-©BSPP-BCOM.jpg",
+      "taille": [
+       2438,
+       3250
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Caserne Port-Royal, portes ouvertes 2026, BSPP 26.jpg",
+      "taille": [
+       3648,
+       5472
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Caserne Port-Royal, portes ouvertes 2026, BSPP 06.jpg",
+      "taille": [
+       3585,
+       5378
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Caserne Port-Royal, portes ouvertes 2026, BSPP 21.jpg",
+      "taille": [
+       3447,
+       5172
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_15.jpg/3840px-Caserne_Port-Royal%2C_portes_ouvertes_2026%2C_BSPP_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Caserne Port-Royal, portes ouvertes 2026, BSPP 15.jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "pompiers de Paris camion",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Les_manifestations_du_06_f%C3%A9vrier_1934_%C3%A0_Paris%2C_un_camion_de_pompiers_stationn%C3%A9_aux_abords_du_palais_de_l%27Elys%C3%A9e.jpg/3840px-Les_manifestations_du_06_f%C3%A9vrier_1934_%C3%A0_Paris%2C_un_camion_de_pompiers_stationn%C3%A9_aux_abords_du_palais_de_l%27Elys%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Agence de presse Meurisse / Public domain (Wikimedia Commons)",
+      "titre": "Les manifestations du 06 février 1934 à Paris, un camion de pompiers stationné aux abords du palais de l'Elysée.jpg",
+      "taille": [
+       3840,
+       2840
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Camion_de_D%C3%A9sincarc%C3%A9ration_%28CD%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "U.Carbonnier / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Camion de Désincarcération (CD).jpg",
+      "taille": [
+       3250,
+       2168
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Les_manifestations_du_06_f%C3%A9vrier_1934_%C3%A0_Paris%2C_un_camion_de_pompier_stationn%C3%A9_aux_abords_du_palais_de_l%27Elys%C3%A9e.jpg/3840px-Les_manifestations_du_06_f%C3%A9vrier_1934_%C3%A0_Paris%2C_un_camion_de_pompier_stationn%C3%A9_aux_abords_du_palais_de_l%27Elys%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Agence de presse Meurisse / Public domain (Wikimedia Commons)",
+      "titre": "Les manifestations du 06 février 1934 à Paris, un camion de pompier stationné aux abords du palais de l'Elysée.jpg",
+      "taille": [
+       3840,
+       2879
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sapeurs-pompiers_%28camion_de_pompiers_avec_la_grande_%C3%A9chelle%29_-_btv1b69223588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Agence Rol / Public domain (Wikimedia Commons)",
+      "titre": "Sapeurs-pompiers (camion de pompiers avec la grande échelle) - btv1b69223588.jpg",
+      "taille": [
+       2730,
+       2000
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "sapeurs-pompiers Paris intervention incendie",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Les_sapeurs-pompiers%2C_PPM876.jpg/3840px-Les_sapeurs-pompiers%2C_PPM876.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Roty, Louis Oscar (Paris, 11–06–1846 - Paris, 23–03–1911), g / CC0 (Wikimedia Commons)",
+      "titre": "Les sapeurs-pompiers, PPM876.jpg",
+      "taille": [
+       3840,
+       3894
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Les_sapeurs-pompiers%2C_PPM876%282%29.jpg/3840px-Les_sapeurs-pompiers%2C_PPM876%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Roty, Louis Oscar (Paris, 11–06–1846 - Paris, 23–03–1911), g / CC0 (Wikimedia Commons)",
+      "titre": "Les sapeurs-pompiers, PPM876(2).jpg",
+      "taille": [
+       3840,
+       3930
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Bal ambassade Autriche 1810 incendie Schwarzenberg",
+    "candidats": []
+   },
+   {
+    "requete": "mariage Napoléon Marie-Louise 1810",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mariage_de_Napol%C3%A9on_avec_Marie-Louise%2C_1er_avril_1810%2C_ND2866.jpg/3840px-Mariage_de_Napol%C3%A9on_avec_Marie-Louise%2C_1er_avril_1810%2C_ND2866.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Andrieu, Bertrand ou Jean-Bertrand (Bordeaux, 04–11–1761 - P / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon avec Marie-Louise, 1er avril 1810, ND2866.jpg",
+      "taille": [
+       3840,
+       3840
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mariage_de_Napol%C3%A9on_avec_Marie-Louise%2C_1er_avril_1810%2C_ND2866%282%29.jpg/3840px-Mariage_de_Napol%C3%A9on_avec_Marie-Louise%2C_1er_avril_1810%2C_ND2866%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Andrieu, Bertrand ou Jean-Bertrand (Bordeaux, 04–11–1761 - P / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon avec Marie-Louise, 1er avril 1810, ND2866(2).jpg",
+      "taille": [
+       3840,
+       3840
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mariage_de_Napol%C3%A9on_et_de_Marie-Louise%2C_1er_avril_1810%2C_ND2865.jpg/3840px-Mariage_de_Napol%C3%A9on_et_de_Marie-Louise%2C_1er_avril_1810%2C_ND2865.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Andrieu, Bertrand ou Jean-Bertrand (Bordeaux, 04–11–1761 - P / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon et de Marie-Louise, 1er avril 1810, ND2865.jpg",
+      "taille": [
+       3840,
+       3840
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2874.jpg/3840px-Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Manfredini, Luigi (Bologne, 06–12–1771 - Milan, 13–01–1840), / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon avec Marie-Louise d'Autriche, 1er avril 1810, ND2874.jpg",
+      "taille": [
+       3840,
+       2871
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Mariage_de_Napol%C3%A9on_et_de_Marie-Louise%2C_1er_avril_1810%2C_ND2867.jpg/3840px-Mariage_de_Napol%C3%A9on_et_de_Marie-Louise%2C_1er_avril_1810%2C_ND2867.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Unknown authorUnknown author / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon et de Marie-Louise, 1er avril 1810, ND2867.jpg",
+      "taille": [
+       3840,
+       3840
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2863%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Andrieu, Bertrand ou Jean-Bertrand (Bordeaux, 04–11–1761 - P / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon avec Marie-Louise d'Autriche, 1er avril 1810, ND2863(2).jpg",
+      "taille": [
+       3000,
+       2243
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2864%282%29.jpg/3840px-Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2864%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Andrieu, Bertrand ou Jean-Bertrand (Bordeaux, 04–11–1761 - P / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon avec Marie-Louise d'Autriche, 1er avril 1810, ND2864(2).jpg",
+      "taille": [
+       3840,
+       2871
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2868%282%29.jpg/3840px-Mariage_de_Napol%C3%A9on_avec_Marie-Louise_d%27Autriche%2C_1er_avril_1810%2C_ND2868%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Gayrard, Raymond (Rodez, 25–10–1777 - Paris, 04–05–1858), gr / CC0 (Wikimedia Commons)",
+      "titre": "Mariage de Napoléon avec Marie-Louise d'Autriche, 1er avril 1810, ND2868(2).jpg",
+      "taille": [
+       3840,
+       2872
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "sapeurs-pompiers Paris 19e siècle gravure",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Marc_fournisseur_des_pompiers_et_de_la_Garde_nationale._affiche%2C_Ohier_graveur.jpg/3840px-Marc_fournisseur_des_pompiers_et_de_la_Garde_nationale._affiche%2C_Ohier_graveur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Royal (18..-18.. ; dessinateur). Illustrateur / Public domain (Wikimedia Commons)",
+      "titre": "Marc fournisseur des pompiers et de la Garde nationale. affiche, Ohier graveur.jpg",
+      "taille": [
+       3840,
+       5156
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
