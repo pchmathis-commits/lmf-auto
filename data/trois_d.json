@@ -1,7 +1,17 @@
 {
  "_note": "Vidéos 3D quotidiennes (YouTube Shorts). statut : pret → publie. Une scène = trois_d/scenes/<id>.py. Voir trois_d/LISEZMOI.md.",
  "episodes": [
-  {"id": "bastille", "titre": "On a ouvert la Bastille", "statut": "pret"},
-  {"id": "redoutable", "titre": "On a ouvert un sous-marin nucléaire", "statut": "pret"}
+  {
+   "id": "bastille",
+   "titre": "On a ouvert la Bastille",
+   "statut": "publie",
+   "publie_le": "2026-12-24",
+   "lien": "https://youtube.com/shorts/MDEBFedX05M"
+  },
+  {
+   "id": "redoutable",
+   "titre": "On a ouvert un sous-marin nucléaire",
+   "statut": "pret"
+  }
  ]
 }
