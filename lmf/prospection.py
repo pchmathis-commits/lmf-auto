@@ -1237,11 +1237,40 @@ def generer_du_jour(e, jour=None, apercus=True):
     if jour.isoformat() not in e["jours_generes"]:
         e["jours_generes"].append(jour.isoformat())
     e.setdefault("jours_completes", []).append(jour.isoformat())
-    if apercus and deja + len(retenus) < C.MAILS_PAR_JOUR:
+    cause = None
+    if deja + len(retenus) < C.MAILS_PAR_JOUR:
         cause = ("la file préparée par Claude est épuisée" if essais == 99
                  else "pas assez d'adresses fiables trouvées")
-        dire(e, f"ℹ️ {jour.strftime('%d/%m')} : {deja + len(retenus)} mail(s) prêt(s) sur {C.MAILS_PAR_JOUR} : {cause}.")
+        if apercus:
+            dire(e, f"ℹ️ {jour.strftime('%d/%m')} : {deja + len(retenus)} mail(s) prêt(s) sur {C.MAILS_PAR_JOUR} : {cause}.")
+    e["derniere_preparation"] = {"jour": jour.isoformat(), "cause": cause}
     return retenus
+
+
+CATEGORIES = [("📣 Prospection Le Média Français", lambda f: f not in ("com", "equity")),
+              ("🤖 Com IA Pendragon", lambda f: f == "com"),
+              ("🤝 Media for equity", lambda f: f == "equity")]
+
+
+def texte_preparation(e, jour):
+    """Résumé des mails prévus pour `jour`, par catégorie (pour le message d'audit du soir)."""
+    if jour_off(jour):
+        return "📤 Prospection : en pause ce jour-là."
+    prevus = [c for c in e["contacts"] if c.get("statut") == "planifié" and c.get("prevu_le")
+              and lire_date(c["prevu_le"]).date() == jour]
+    if not prevus:
+        return "📤 Prospection : aucun mail prévu."
+    prevus.sort(key=lambda c: c["prevu_le"])
+    debut, fin = lire_date(prevus[0]["prevu_le"]).strftime("%H:%M"), lire_date(prevus[-1]["prevu_le"]).strftime("%H:%M")
+    lignes = [f"📤 Prospection : {len(prevus)} mail(s) prévus sur {C.MAILS_PAR_JOUR}, de {debut} à {fin}."]
+    prep = e.get("derniere_preparation") or {}
+    if prep.get("jour") == jour.isoformat():
+        lignes.append("⚠️ Préparation incomplète : " + prep["cause"] + "." if prep.get("cause") else "✅ Préparation sans problème.")
+    for titre, test in CATEGORIES:
+        noms = [c["organisation"] for c in prevus if test(c.get("famille"))]
+        if noms:
+            lignes.append(f"\n{titre} ({len(noms)}) :\n" + "\n".join("• " + n for n in noms))
+    return "\n".join(lignes)
 
 
 def annulations_du_mail(e):
@@ -1366,7 +1395,9 @@ def tick():
                    or (prets < C.MAILS_PAR_JOUR and aujourd not in e.get("jours_completes", [])))
         if C.PROSPECTION_ACTIVE and e["active"] and m.weekday() < 5 and 8 <= m.hour < 14 and a_faire and not jour_off():
             try:
-                generer_du_jour(e)
+                if generer_du_jour(e, apercus=False):
+                    dire(e, "Mails du jour préparés ce matin (la préparation d'hier soir avait raté).\n"
+                         + texte_preparation(e, m.date()))
             except Exception as ex:
                 e["jours_generes"].append(aujourd)
                 e.setdefault("jours_completes", []).append(aujourd)
