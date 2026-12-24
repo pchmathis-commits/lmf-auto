@@ -1,4 +1,4 @@
-"""Vidéos « La France en maquette » (Shorts YouTube, 30-40 s) : une par jour.
+"""Vidéos « La France en maquette » (Shorts YouTube, 28-37 s) : une par jour.
 
   python -m trois_d.produire choisir              → id du prochain épisode prêt (data/trois_d.json), vide si le stock est à sec
   python -m trois_d.produire voix <id> <dossier>  → voix ElevenLabs + timing.json   (--essai : sans voix, minutage estimé)
@@ -27,7 +27,7 @@ ETAT = os.path.join(RACINE, "data", "trois_d.json")
 VOIX_GARDEES = os.path.join(RACINE, "data", "trois_d_voix")
 FPS, W, H = 24, 1080, 1920
 MARINE, ROUGE, BLANC = (13, 27, 62), (200, 16, 30), (255, 255, 255)
-DUREE_MIN, DUREE_MAX = 30.0, 40.0
+DUREE_MIN, DUREE_MAX = 27.0, 37.0      # plus court = regardé plus loin (24/12 : 46,6 % vus sur 37 s)
 
 
 def police(t, g=900):
@@ -64,8 +64,16 @@ def sauver(e):
         f.write("\n")
 
 
+def _aujourdhui():
+    return dt.datetime.now(ZoneInfo("Europe/Paris")).date().isoformat()
+
+
 def choisir():
-    return next((x["id"] for x in etat()["episodes"] if x["statut"] == "pret"), "")
+    """Prochain épisode prêt. « deja » si la vidéo du jour est déjà sortie : jamais deux vidéos automatiques le même jour."""
+    e = etat()["episodes"]
+    if any(x.get("publie_le") == _aujourdhui() for x in e):
+        return "deja"
+    return next((x["id"] for x in e if x["statut"] == "pret"), "")
 
 
 # --------------------------------------------------------------------------- voix et minutage
@@ -224,7 +232,7 @@ def monter(ident, dossier, sortie=None):
                 if texte not in vus:
                     vus.add(texte)
                     sons.append((t, "pop"))
-                if 0 < px < W and 0 < py < H:
+                if 40 < px < W - 40 and 0 < py < H:
                     etiquette(d, texte, px, py, cote, age[texte])
             if t < T["plans"][0]["t1"] and ep.get("accroche"):
                 for i, (l, r) in enumerate(ep["accroche"]):
@@ -233,6 +241,9 @@ def monter(ident, dossier, sortie=None):
                 l3 = f3.getlength("ANIMATION 3D") / 2 + 20
                 d.rectangle((W / 2 - l3, y3 - 29, W / 2 + l3, y3 + 29), fill=MARINE)
                 d.text((W / 2, y3), "ANIMATION 3D", font=f3, fill=BLANC, anchor="mm")
+            if t > T["duree"] - 2.6:            # dernière image : l'abonnement
+                bandeau(d, 300, [("UNE HISTOIRE PAR JOUR", 0)], 64)
+                bandeau(d, 404, [("ABONNE-TOI", 1)], 84)
             for a, z, mots in subs:
                 if a <= t < z:
                     bandeau(d, 1390, mots, 78 if t - a > .07 else 70)
@@ -287,29 +298,25 @@ def _telegram(methode, fichier=None, **data):
 def publier(ident, video=None, en_ligne=True):
     video = video or os.path.join(RACINE, "trois_d.mp4")
     ep = episode(ident)
-    desc = (ep["description"] + "\n\n" + " ".join(ep["hashtags"]) + "\n\nReconstitution 3D réalisée avec Blender. Sources :\n"
+    desc = (ep["description"] + "\n\n" + " ".join(ep["hashtags"]) + "\n\nAnimation 3D réalisée avec Blender. Sources :\n"
             + "\n".join(ep["sources"]))
-    lien, quand = None, "déjà en ligne"
+    lien = None
     if en_ligne:
         from lmf import youtube as Y
         titre = Y.titre_short(ep["titre"])
         jeton = Y._jeton()
         lien = Y.deja_publie(titre, jeton, Y.chaine(jeton)["uploads"])
         if not lien:
-            # calculée la nuit → programmée pour 18 h ; si GitHub a pris du retard, en ligne tout de suite
-            paris = dt.datetime.now(ZoneInfo("Europe/Paris"))
-            cible = paris.replace(hour=18, minute=0, second=0, microsecond=0)
-            prog = cible.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if paris < cible - dt.timedelta(minutes=20) else None
-            vid = Y.envoyer(video, titre, desc, [h.lstrip("#") for h in ep["hashtags"]], statut="public", publier_le=prog)
+            # jamais programmée : une vidéo prête est publique tout de suite (Mathis, 24/12)
+            vid = Y.envoyer(video, titre, desc, [h.lstrip("#") for h in ep["hashtags"]], statut="public")
             lien = f"https://youtube.com/shorts/{vid}"
-            quand = "programmée à 18 h" if prog else "publiée"
         e = etat()
         for x in e["episodes"]:
             if x["id"] == ident:
-                x.update(statut="publie", publie_le=dt.date.today().isoformat(), lien=lien)
+                x.update(statut="publie", publie_le=_aujourdhui(), lien=lien)
         sauver(e)
         reste = sum(x["statut"] == "pret" for x in e["episodes"])
-        leg = f"🏰 Vidéo 3D {quand} sur YouTube : {ep['titre']}\n{lien}\n\nStock : {reste} épisode(s) d'avance."
+        leg = f"🏰 Vidéo 3D en ligne sur YouTube : {ep['titre']}\n{lien}\n\nStock : {reste} épisode(s) d'avance."
     else:
         leg = f"🏰 Essai vidéo 3D (non publiée) : {ep['titre']}"
     _telegram("sendVideo", video, caption=leg, supports_streaming="true")
