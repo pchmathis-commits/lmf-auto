@@ -46,6 +46,8 @@ def propositions(req):
 
 tout = []
 for n, r in enumerate(reserve):
+    if r.get("photos"):   # photos déjà choisies
+        continue
     reqs = r.get("recherche") or [r["c"]["couverture"]["image"]] + [s["image"] for s in r["c"]["slides"]]
     with cf.ThreadPoolExecutor(2) as ex:
         lignes = list(ex.map(propositions, reqs))

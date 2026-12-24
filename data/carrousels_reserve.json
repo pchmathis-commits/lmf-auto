@@ -711,11 +711,18 @@
     },
     "legende": "La mélodie est d'Anna Marly, composée à Londres en 1941. Les paroles françaises sont écrites en 1943 par Joseph Kessel et Maurice Druon. Sifflé sur les ondes de la BBC, le Chant des partisans est devenu l'hymne de la Résistance.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#ChantDesPartisans #Résistance #HistoireDeFrance #FranceLibre #LeMediaFrancais"
-   }
+   },
+   "recherche": [
+    "BBC Broadcasting House 1940s",
+    "BBC microphone 1940s",
+    "Free French London 1943",
+    "Résistance française maquis 1944",
+    "maquisards 1944"
+   ]
   },
   {
    "fiche": {
-    "sujet": "GIGN, l'assaut de Marignane le 26 décembre 1994",
+    "sujet": "GIGN : l'assaut de l'Airbus à Marignane, 26 décembre 1994",
     "famille": "Héroïsme et unités d'élite",
     "sources": "Wikipédia (Vol 8969 Air France) ; gendarmerie.interieur.gouv.fr (histoire du GIGN)"
    },
@@ -782,11 +789,22 @@
     },
     "legende": "Le 24 décembre 1994, quatre terroristes du GIA détournent le vol Air France 8969 à Alger et tuent trois otages. Deux jours plus tard, à Marseille-Marignane, le GIGN donne l'assaut : les quatre preneurs d'otages sont abattus, les otages encore à bord ressortent vivants et aucun gendarme n'est tué.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#GIGN #HistoireDeFrance #Gendarmerie #ForcesSpéciales #LeMediaFrancais"
-   }
+   },
+   "recherche": [
+    "Airbus A300 Air France 1994",
+    "A300B2 Air France",
+    "Aéroport Houari Boumediene Alger",
+    "Marseille Provence airport",
+    "Marignane airport aircraft",
+    "GIGN gendarmerie",
+    "GIGN hélicoptère",
+    "Gendarmerie nationale véhicule",
+    "gendarmes France défilé 14 juillet"
+   ]
   },
   {
    "fiche": {
-    "sujet": "Les pompiers de Paris sont des militaires depuis 1811",
+    "sujet": "Les pompiers de Paris, des soldats depuis 1811",
     "famille": "Armée, défense et souveraineté",
     "sources": "pompiersparis.fr (histoire de la BSPP) ; Wikipédia (Brigade de sapeurs-pompiers de Paris)"
    },
@@ -853,78 +871,16 @@
     },
     "legende": "Tout part d'un incendie, le 1er juillet 1810, au bal de l'ambassade d'Autriche donné pour le mariage de Napoléon et Marie-Louise. En 1811, Napoléon crée un bataillon militaire de sapeurs-pompiers. Aujourd'hui encore, la Brigade de sapeurs-pompiers de Paris est une unité de l'armée de Terre.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#PompiersDeParis #BSPP #Napoléon #HistoireDeFrance #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
-    "sujet": "Depuis 1972, un sous-marin nucléaire français est toujours en mer",
-    "famille": "Armée, défense et souveraineté",
-    "sources": "Marine nationale (defense.gouv.fr, Force océanique stratégique) ; Wikipédia (Le Redoutable, classe Triomphant)"
    },
-   "c": {
-    "nom_sujet": "Permanence des SNLE",
-    "couverture": {
-     "texte": "Depuis 1972, un sous-marin nucléaire français est toujours caché en mer",
-     "rouges": [
-      "1972",
-      "toujours caché en mer"
-     ],
-     "image": "Le Triomphant sous-marin"
-    },
-    "slides": [
-     {
-      "texte": "En janvier 1972, Le Redoutable part pour la première patrouille de la dissuasion française.",
-      "rouges": [
-       "Le Redoutable",
-       "1972"
-      ],
-      "image": "Le Redoutable sous-marin"
-     },
-     {
-      "texte": "Depuis, au moins un sous-marin lanceur d'engins est en plongée, sans interruption.",
-      "rouges": [
-       "sans interruption"
-      ],
-      "image": "Sous-marin nucléaire lanceur d'engins"
-     },
-     {
-      "texte": "Sa position exacte est l'un des secrets les mieux gardés de France.",
-      "rouges": [
-       "secrets les mieux gardés"
-      ],
-      "image": "Océan Atlantique"
-     },
-     {
-      "texte": "Aujourd'hui, la France en compte quatre : Le Triomphant, Le Téméraire, Le Vigilant et Le Terrible.",
-      "rouges": [
-       "quatre"
-      ],
-      "image": "Classe Triomphant"
-     },
-     {
-      "texte": "Ils partent de l'île Longue, dans la rade de Brest.",
-      "rouges": [
-       "île Longue"
-      ],
-      "image": "Île Longue"
-     },
-     {
-      "texte": "C'est la garantie qu'une riposte nucléaire reste possible, quoi qu'il arrive.",
-      "rouges": [
-       "riposte nucléaire"
-      ],
-      "image": "Force océanique stratégique"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Depuis la première patrouille du Redoutable en janvier 1972, la Marine nationale garde au moins un sous-marin nucléaire lanceur d'engins en mer, sans interruption. Ils sont quatre aujourd'hui, basés à l'île Longue, près de Brest : la base de la dissuasion française.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#Dissuasion #MarineNationale #SousMarin #Défense #LeMediaFrancais"
-   }
+   "recherche": [
+    "sapeurs-pompiers de Paris défilé 14 juillet",
+    "BSPP pompiers Paris",
+    "pompiers de Paris camion",
+    "sapeurs-pompiers Paris intervention incendie",
+    "Bal ambassade Autriche 1810 incendie Schwarzenberg",
+    "mariage Napoléon Marie-Louise 1810",
+    "sapeurs-pompiers Paris 19e siècle gravure"
+   ]
   }
  ]
 }
