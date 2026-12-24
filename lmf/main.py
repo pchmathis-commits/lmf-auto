@@ -583,13 +583,13 @@ def commande_preparer():
         try:
             C.CLE_2_EN_PREMIER = True
             avant = len(e["contacts"])
-            P.generer_du_jour(e, jour=demain)
+            P.generer_du_jour(e, jour=demain, apercus=False)   # plus d'aperçu mail par mail sur Telegram (Mathis, 23/12)
             nb_prospects = len(e["contacts"]) - avant
         except Exception as ex:
             traceback.print_exc()
             P.dire(e, f"⚠️ Prospects de demain ratés : {ex}")
     P.dire(e, f"📋 Demain ({demain.strftime('%d/%m')}) :\n" + "\n".join(bilan)
-              + (f"\n📤 {nb_prospects} prospects" if nb_prospects else "")
+              + "\n\n" + P.texte_preparation(e, demain)
               + "\n\nSans action de ta part, tout part aux heures prévues."
               + ("\nLes posts ratés seront recréés automatiquement demain vers 9 h 15 (rattrapage)."
                  if rates else ""))
