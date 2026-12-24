@@ -5,19 +5,19 @@ import random
 from ..base import entre, lisse, part, pi
 
 EPISODE = {
-    "titre": "On a ouvert un sous-marin nucléaire",
-    "accroche": [("ON A OUVERT", 0), ("UN SOUS-MARIN", 1), ("NUCLÉAIRE", 0)],
+    "titre": "70 jours enfermé dans ce sous-marin : tu tiendrais ?",
+    "accroche": [("70 JOURS", 1), ("ENFERMÉ ICI", 0)],
     "phrases": [
-        {"voix": "On a ouvert un sous-marin nucléaire… de 128 mètres de long.", "plan": 0, "rouge": ["ouvert", "128", "nucléaire"]},
-        {"voix": "C'est Le Redoutable, lancé à Cherbourg en 1967, devant le général de Gaulle.", "plan": 1, "rouge": ["redoutable", "1967", "gaulle"]},
-        {"voix": "Derrière sa coque, un vrai village : 135 hommes.", "plan": 2, "rouge": ["village", "135"]},
-        {"voix": "À l'avant, les torpilles. Puis les couchettes, le poste central…", "plan": 3, "rouge": ["torpilles", "couchettes", "central"]},
-        {"voix": "et 16 missiles nucléaires, debout côte à côte.", "plan": 3, "rouge": ["16", "missiles"]},
-        {"voix": "L'équipage dormait à 12 par chambre.", "plan": 4, "rouge": ["12"]},
-        {"voix": "Et il restait enfermé 70 jours d'affilée, sans voir la lumière du jour.", "plan": 5, "rouge": ["70", "jours", "enfermé"]},
-        {"voix": "Aujourd'hui, Le Redoutable est à sec, à Cherbourg… et tu peux monter à bord.", "plan": 6, "rouge": ["cherbourg", "bord"]},
+        {"voix": "Tu vas passer 70 jours enfermé ici. Tu tiendrais ?", "plan": 0, "rouge": ["70", "jours", "enfermé"]},
+        {"voix": "C'est Le Redoutable, le premier sous-marin nucléaire français.", "plan": 1, "rouge": ["redoutable", "nucléaire"]},
+        {"voix": "À bord, 135 hommes… et pas un rayon de soleil.", "plan": 2, "rouge": ["135", "soleil"]},
+        {"voix": "Ta chambre ? Tu la partages à 12.", "plan": 4, "rouge": ["12"]},
+        {"voix": "Tes voisins : des torpilles, le poste central… et 16 missiles nucléaires.", "plan": 3, "rouge": ["torpilles", "16", "missiles"]},
+        {"voix": "Pour toute nouvelle de ta famille : 20 mots, tous les dix jours.", "plan": 5, "rouge": ["20", "mots"]},
+        {"voix": "Et seules les bonnes nouvelles ont le droit de passer.", "plan": 5, "rouge": ["bonnes"]},
+        {"voix": "Aujourd'hui, il est à sec, à Cherbourg, et tu peux monter à bord. Alors… tu aurais tenu ?", "plan": 6, "rouge": ["cherbourg", "tenu"]},
     ],
-    "description": "Le Redoutable, premier sous-marin nucléaire lanceur d'engins français, ouvert en deux en 3D : 128 m de long, "
+    "description": "Le Redoutable, premier sous-marin nucléaire lanceur d'engins français, en animation 3D : 128 m de long, "
                    "10,60 m de large, 16 missiles, 135 hommes, 70 jours de patrouille. Il se visite à la Cité de la Mer, à Cherbourg. "
                    "L'aménagement intérieur est schématique.",
     "hashtags": ["#SousMarin", "#LeRedoutable", "#MarineNationale", "#Cherbourg", "#3D"],
@@ -181,10 +181,10 @@ def etat(B, plan, u):
     lum = 1.0
     B.soleil_vers((58, 0, -30), 3.2)
     e = []
-    if plan == 0:                      # vue de l'étrave, la coque s'ouvre de l'avant vers l'arrière
-        _porte(B, lambda i: part(u, .22 + .06 * (7 - i), .46 + .06 * (7 - i)))
-        lum = part(u, .2, .7)
-        B.camera(entre((108, -40, 9), (74, -50, 15), lisse(u)), entre((44, 0, 0), (24, 0, -1), lisse(u)), entre(50, 40, u))
+    if plan == 0:                      # collé à la couchette, puis on recule : tu es au fond d'un sous-marin
+        k = part(u, .22, 1)
+        B.soleil_vers((58, 0, -30), entre(.5, 2.6, k))
+        B.camera(entre((33.4, -9.5, 1.5), (44, -78, 17), k), entre((32.3, 1, 1.0), (12, 0, 0), k), entre(36, 42, k), flou=.6)
     elif plan == 1:                    # lancement, 1967
         lum = 0
         B.camera(entre((112, -74, 34), (70, -98, 26), lisse(u)), (4, 0, 2), entre(56, 50, u))
@@ -213,8 +213,10 @@ def etat(B, plan, u):
     elif plan == 5:                    # soixante-dix jours : la lumière du dehors disparaît
         B.soleil_vers((58, 0, -30), entre(1.6, .05, part(u, 0, .7)))
         B.camera((entre(18, 10, u), entre(-20, -34, lisse(u)), 2.5), (entre(15, 9, u), 0, entre(1, 0, u)), 36, flou=.7)
-        if u > .3:
-            e.append(("70 JOURS", (13, .9, 1.8), "h"))
+        if .12 < u < .56:
+            e.append(("20 MOTS", (13, .9, 1.8), "h"))
+        elif u > .60:
+            e.append(("BONNES NOUVELLES SEULEMENT", (13, .9, 1.8), "h"))
     else:                              # aujourd'hui, à sec
         B.camera(entre((40, -82, 8), (92, -78, 34), lisse(u)), entre((4, 0, -1), (0, 0, 0), u), entre(38, 44, u))
         if u > .4:
