@@ -1,0 +1,6 @@
+{
+ "_note": "Vidéos 3D quotidiennes (YouTube Shorts). statut : pret → publie. Une scène = trois_d/scenes/<id>.py. Voir trois_d/LISEZMOI.md.",
+ "episodes": [
+  {"id": "bastille", "titre": "On a ouvert la Bastille", "statut": "pret"}
+ ]
+}

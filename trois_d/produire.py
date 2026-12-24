@@ -1,0 +1,327 @@
+"""Vidéos « La France en maquette » (Shorts YouTube, 30-40 s) : une par jour.
+
+  python -m trois_d.produire choisir              → id du prochain épisode prêt (data/trois_d.json), vide si le stock est à sec
+  python -m trois_d.produire voix <id> <dossier>  → voix ElevenLabs + timing.json   (--essai : sans voix, minutage estimé)
+  python -m trois_d.produire monter <id> <dossier> → sous-titres, étiquettes, sons → trois_d.mp4
+  python -m trois_d.produire publier <id>          → YouTube Shorts (public) + Telegram, épisode marqué « publie »
+"""
+import datetime as dt
+import glob
+import importlib.util
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import types
+import wave
+from zoneinfo import ZoneInfo
+
+import numpy as np
+import requests
+from PIL import Image, ImageDraw, ImageFont
+
+RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ETAT = os.path.join(RACINE, "data", "trois_d.json")
+VOIX_GARDEES = os.path.join(RACINE, "data", "trois_d_voix")
+FPS, W, H = 24, 1080, 1920
+MARINE, ROUGE, BLANC = (13, 27, 62), (200, 16, 30), (255, 255, 255)
+DUREE_MIN, DUREE_MAX = 30.0, 40.0
+
+
+def police(t, g=900):
+    return ImageFont.truetype(os.path.join(RACINE, "assets", "fonts", f"Inter-{g}.ttf"), t)
+
+
+def episode(ident):
+    """Lit EPISODE sans Blender (bpy et la base sont remplacés par des leurres)."""
+    faux = types.ModuleType("trois_d.base")
+    faux.__getattr__ = lambda nom: 3.141592653589793 if nom == "pi" else (lambda *a, **k: None)
+    ancien = sys.modules.get("trois_d.base")
+    sys.modules["trois_d.base"] = faux
+    try:
+        spec = importlib.util.spec_from_file_location(f"trois_d.scenes._{ident}", os.path.join(RACINE, "trois_d", "scenes", ident + ".py"))
+        m = importlib.util.module_from_spec(spec)
+        m.__package__ = "trois_d.scenes"
+        spec.loader.exec_module(m)
+        return m.EPISODE
+    finally:
+        if ancien:
+            sys.modules["trois_d.base"] = ancien
+        else:
+            sys.modules.pop("trois_d.base", None)
+
+
+def etat():
+    with open(ETAT, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def sauver(e):
+    with open(ETAT, "w", encoding="utf-8") as f:
+        json.dump(e, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+def choisir():
+    return next((x["id"] for x in etat()["episodes"] if x["statut"] == "pret"), "")
+
+
+# --------------------------------------------------------------------------- voix et minutage
+def _script(ep):
+    from lmf import finance as F
+    sc = {"scenes": [{"phrases": [{"voix": F.texte_pour_voix(F.en_lettres(p["voix"])), "ecran": p["voix"], "src": p}
+                                  for p in ep["phrases"]]}]}
+    return sc, F.texte_voix(sc)
+
+
+def voix(ident, dossier, essai=False):
+    from lmf import finance as F
+    from lmf import finance_rendu as R
+    ep = episode(ident)
+    os.makedirs(dossier, exist_ok=True)
+    sc, texte = _script(ep)
+    wav = os.path.join(dossier, "voix.wav")
+    if essai:
+        t, debuts = 0.0, []
+        for c in texte:
+            debuts.append(t)
+            t += .24 if c in ".…:" else .12 if c == "," else .058
+        fins = [d + .05 for d in debuts]
+        with wave.open(wav, "wb") as w:
+            w.setnchannels(1), w.setsampwidth(2), w.setframerate(44100)
+            w.writeframes(b"\0\0" * int((t + .3) * 44100))
+        brute, tempo = t, 1.0
+    else:
+        garde = os.path.join(VOIX_GARDEES, ident)
+        if os.path.exists(garde + ".json") and json.load(open(garde + ".json", encoding="utf-8"))["texte"] == texte:
+            g = json.load(open(garde + ".json", encoding="utf-8"))     # une voix payée n'est jamais repayée
+            mp3, debuts, fins = garde + ".mp3", g["debuts"], g["fins"]
+            print("Voix déjà enregistrée : réutilisée, 0 crédit.")
+        else:
+            restant, limite, _ = F.credits()
+            if restant - len(texte) < limite * F.MARGE:
+                raise SystemExit(f"Crédits ElevenLabs trop bas ({restant}/{limite}) : vidéo 3D reportée.")
+            mp3, debuts, fins = F.generer_voix(texte, dossier)
+            os.makedirs(VOIX_GARDEES, exist_ok=True)
+            shutil.copy(mp3, garde + ".mp3")
+            json.dump({"texte": texte, "debuts": debuts, "fins": fins}, open(garde + ".json", "w", encoding="utf-8"), ensure_ascii=False)
+        brute = F.vers_wav(mp3, wav)
+        tempo = 1.0
+        if brute + 1 > DUREE_MAX:
+            tempo = min(1.12, (brute + 1) / (DUREE_MAX - .3))
+        elif brute + 1 < DUREE_MIN:
+            tempo = max(.92, (brute + 1) / (DUREE_MIN + .3))
+        if tempo != 1.0:
+            brute = F.vers_wav(mp3, wav, tempo)
+    R.caler(sc, texte, debuts, fins, tempo)
+    phrases = sc["scenes"][0]["phrases"]
+    duree = round(brute + 1.0, 2)
+    mots, plans = [], []
+    for ph in phrases:
+        src = ph["src"]
+        rouges = {re.sub(r"\W", "", r.lower()) for r in src.get("rouge", [])}
+        for m, _, t in ph["_ecran"]:
+            mots.append({"m": m, "t": round(t, 3), "r": re.sub(r"\W", "", m.lower()) in rouges
+                         or re.sub(r"\W", "", re.split("['’]", m.lower())[-1]) in rouges})
+        mots[-1]["fin"] = True
+        if not plans or plans[-1]["plan"] != src["plan"]:
+            plans.append({"plan": src["plan"], "t0": max(0, round(ph["t0"] - .18, 3))})
+    plans[0]["t0"] = 0
+    for a, b in zip(plans, plans[1:] + [{"t0": duree + 1}]):
+        a["t1"] = b["t0"]
+    plans[-1]["t1"] = duree
+    json.dump({"duree": duree, "fps": FPS, "plans": plans, "mots": mots},
+              open(os.path.join(dossier, "timing.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{ident} : {duree} s, {len(mots)} mots, tempo {tempo:.3f}")
+    return duree
+
+
+# --------------------------------------------------------------------------- habillage
+def groupes(mots, duree):
+    """Sous-titres : 1 à 3 mots à la fois, jamais à cheval sur deux phrases."""
+    g, cour = [], []
+    for m in mots:
+        if cour and len(" ".join(x["m"] for x in cour)) + 1 + len(m["m"]) > 17:
+            g.append(cour)
+            cour = []
+        cour.append(m)
+        if m.get("fin") or m["m"][-1] in ",….:;!?":
+            g.append(cour)
+            cour = []
+    if cour:
+        g.append(cour)
+    return [(x[0]["t"], (g[i + 1][0]["t"] if i + 1 < len(g) else duree), [(re.sub(r"[.,…:;]+$", "", w["m"]).upper(), w["r"]) for w in x])
+            for i, x in enumerate(g)]
+
+
+def bandeau(d, y, mots, s, fond=BLANC):
+    while True:
+        f = police(s)
+        esp = f.getlength(" ")
+        lo = sum(f.getlength(m) for m, _ in mots) + esp * (len(mots) - 1)
+        if lo <= 900 or s < 40:
+            break
+        s -= 4
+    x = (W - lo) / 2
+    d.rectangle((x - 26, y - s * .68, x + lo + 26, y + s * .68), fill=fond)
+    for m, r in mots:
+        d.text((x, y), m, font=f, fill=ROUGE if r else MARINE, anchor="lm")
+        x += f.getlength(m) + esp
+
+
+def etiquette(d, texte, px, py, cote, age):
+    f = police(36, 800)
+    lo, k = f.getlength(texte) + 36, min(1, age / 5)
+    hb = 62
+    if cote in "gd":
+        x = px + 110 if cote == "d" else px - 110 - lo
+        x, y = max(40, min(W - 40 - lo, x)), max(330, min(1230, py - 70))
+        ancre = (x if x > px else x + lo, y)
+    else:
+        x, y = max(40, min(W - 40 - lo, px - lo / 2)), py - 120 if cote == "h" else py + 120
+        ancre = (px, y)
+    d.line((px, py, px + (ancre[0] - px) * k, py + (ancre[1] - py) * k), fill=BLANC, width=5)
+    d.ellipse((px - 11, py - 11, px + 11, py + 11), fill=BLANC, outline=ROUGE, width=5)
+    if k >= 1:
+        d.rectangle((x, y - hb / 2, x + lo, y + hb / 2), fill=MARINE)
+        d.text((x + 18, y), texte, font=f, fill=BLANC, anchor="lm")
+
+
+def monter(ident, dossier, sortie=None):
+    from lmf import finance as F
+    ff = F.ffmpeg()
+    ep = episode(ident)
+    T = json.load(open(os.path.join(dossier, "timing.json"), encoding="utf-8"))
+    total = round(T["duree"] * T["fps"])
+    morceaux = sorted(glob.glob(os.path.join(dossier, "**", "morceau_*.mp4"), recursive=True), key=os.path.basename)
+    etiq = {}
+    for f in glob.glob(os.path.join(dossier, "**", "etiquettes_*.json"), recursive=True):
+        etiq.update(json.load(open(f, encoding="utf-8")))
+    if len(etiq) != total:
+        raise SystemExit(f"Images manquantes : {len(etiq)} sur {total}")
+    subs = groupes(T["mots"], T["duree"])
+    logo = Image.open(os.path.join(RACINE, "assets", "logo_pin.png")).convert("RGBA")
+    logo = logo.resize((92, round(92 * logo.height / logo.width)))
+    muet = os.path.join(dossier, "muet.mp4")
+    enc = subprocess.Popen([ff, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                            "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", muet], stdin=subprocess.PIPE)
+    f, age, sons, vus = 0, {}, [], set()
+    for mo in morceaux:
+        dec = subprocess.Popen([ff, "-loglevel", "error", "-i", mo, "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                               stdout=subprocess.PIPE)
+        while True:
+            b = dec.stdout.read(W * H * 3)
+            if len(b) < W * H * 3:
+                break
+            t = f / FPS
+            im = Image.frombytes("RGB", (W, H), b)
+            d = ImageDraw.Draw(im)
+            ici = etiq[str(f)]
+            age = {x[0]: age.get(x[0], 0) + 1 for x in ici}
+            for texte, px, py, cote in ici:
+                if texte not in vus:
+                    vus.add(texte)
+                    sons.append((t, "pop"))
+                if 0 < px < W and 0 < py < H:
+                    etiquette(d, texte, px, py, cote, age[texte])
+            if t < T["plans"][0]["t1"] and ep.get("accroche"):
+                for i, (l, r) in enumerate(ep["accroche"]):
+                    bandeau(d, 300 + 132 * i, [(l, r)], 92)
+                d.text((W / 2, 300 + 132 * len(ep["accroche"]) - 22), "RECONSTITUTION 3D", font=police(28, 800), fill=BLANC, anchor="mm")
+            for a, z, mots in subs:
+                if a <= t < z:
+                    bandeau(d, 1390, mots, 78 if t - a > .07 else 70)
+            im.paste(logo, (54, 150), logo)
+            enc.stdin.write(im.tobytes())
+            f += 1
+        dec.wait()
+    enc.stdin.close()
+    if enc.wait() or f != total:
+        raise SystemExit(f"Montage raté : {f} images sur {total}")
+    sons += [(max(0, p["t0"] - .12), "whoosh") for p in T["plans"][1:]] + [(.05, "thud")]
+    n = int(T["duree"] * 44100)
+    with wave.open(os.path.join(dossier, "voix.wav")) as w:
+        v = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    mix = np.zeros(n, dtype=np.float32)
+    mix[:min(n, len(v))] = v[:n]
+    mix += F.bruitages(sons, T["duree"])[:n] * .55
+    son = os.path.join(dossier, "mix.wav")
+    with wave.open(son, "wb") as w:
+        w.setnchannels(1), w.setsampwidth(2), w.setframerate(44100)
+        w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
+    mus = os.path.join(RACINE, "assets", "musique", ep.get("musique", "medieval-calm.mp3"))
+    sortie = sortie or os.path.join(RACINE, "trois_d.mp4")
+    fin = T["duree"]
+    subprocess.run([ff, "-y", "-loglevel", "error", "-i", muet, "-i", son, "-stream_loop", "-1", "-i", mus, "-filter_complex",
+                    f"[2:a]aresample=44100,loudnorm=I=-33,atrim=0:{fin},afade=t=out:st={fin - 1.2}:d=1.2[m];[1:a]aresample=44100[v];"
+                    "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", str(fin),
+                    "-movflags", "+faststart", sortie], check=True)
+    print(f"Montée : {sortie} ({os.path.getsize(sortie) // 1024} Ko, {fin} s)")
+    return sortie
+
+
+# --------------------------------------------------------------------------- publication
+def _telegram(methode, fichier=None, **data):
+    jeton = os.environ.get("TELEGRAM_TOKEN", "")
+    try:
+        chat = json.load(open(os.path.join(RACINE, "data", "prospection.json"), encoding="utf-8")).get("telegram_chat")
+    except (OSError, ValueError):
+        chat = None
+    if not jeton or not chat:
+        return
+    try:
+        kw = {"files": {"video": ("maquette.mp4", open(fichier, "rb"), "video/mp4")}} if fichier else {}
+        r = requests.post(f"https://api.telegram.org/bot{jeton}/{methode}", data={"chat_id": chat, **data}, timeout=300, **kw)
+        if not r.ok:
+            print("Telegram :", r.text[:200])
+    except requests.RequestException as ex:
+        print("Telegram :", type(ex).__name__)
+
+
+def publier(ident, video=None, en_ligne=True):
+    video = video or os.path.join(RACINE, "trois_d.mp4")
+    ep = episode(ident)
+    desc = (ep["description"] + "\n\n" + " ".join(ep["hashtags"]) + "\n\nReconstitution 3D réalisée avec Blender. Sources :\n"
+            + "\n".join(ep["sources"]))
+    lien, quand = None, "déjà en ligne"
+    if en_ligne:
+        from lmf import youtube as Y
+        titre = Y.titre_short(ep["titre"])
+        jeton = Y._jeton()
+        lien = Y.deja_publie(titre, jeton, Y.chaine(jeton)["uploads"])
+        if not lien:
+            # calculée la nuit → programmée pour 18 h ; si GitHub a pris du retard, en ligne tout de suite
+            paris = dt.datetime.now(ZoneInfo("Europe/Paris"))
+            cible = paris.replace(hour=18, minute=0, second=0, microsecond=0)
+            prog = cible.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if paris < cible - dt.timedelta(minutes=20) else None
+            vid = Y.envoyer(video, titre, desc, [h.lstrip("#") for h in ep["hashtags"]], statut="public", publier_le=prog)
+            lien = f"https://youtube.com/shorts/{vid}"
+            quand = "programmée à 18 h" if prog else "publiée"
+        e = etat()
+        for x in e["episodes"]:
+            if x["id"] == ident:
+                x.update(statut="publie", publie_le=dt.date.today().isoformat(), lien=lien)
+        sauver(e)
+        reste = sum(x["statut"] == "pret" for x in e["episodes"])
+        leg = f"🏰 Vidéo 3D {quand} sur YouTube : {ep['titre']}\n{lien}\n\nStock : {reste} épisode(s) d'avance."
+    else:
+        leg = f"🏰 Essai vidéo 3D (non publiée) : {ep['titre']}"
+    _telegram("sendVideo", video, caption=leg, supports_streaming="true")
+    if en_ligne:
+        _telegram("sendMessage", text="📋 Légende si tu la postes aussi sur TikTok ou Instagram :\n\n" + ep["description"] + "\n\n" + " ".join(ep["hashtags"]))
+    print("OK", lien or "(non publiée)")
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[0] == "choisir":
+        print(choisir())
+    elif a[0] == "voix":
+        voix(a[1], a[2], "--essai" in a)
+    elif a[0] == "monter":
+        monter(a[1], a[2])
+    elif a[0] == "publier":
+        publier(a[1], en_ligne="--essai" not in a)
