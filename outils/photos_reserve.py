@@ -18,9 +18,10 @@ if os.environ.get("DIAG"):   # Wikimedia nous limite-t-il ? (codes HTTP seulemen
         r = requests.get(images.COMMONS, headers=images.UA, timeout=60, params={
             "action": "query", "format": "json", "generator": "search", "gsrsearch": "Verdun 1916 filetype:bitmap",
             "gsrnamespace": 6, "gsrlimit": 8, "prop": "imageinfo", "iiprop": "url|size", "iiurlwidth": w})
-        urls = [p["imageinfo"][0].get("thumburl") for p in r.json()["query"]["pages"].values()]
-        rep = [requests.get(u, headers=images.UA, timeout=60) for u in urls]
-        print("DIAG", w, r.status_code, [x.status_code for x in rep], [x.headers.get("retry-after") for x in rep])
+        print("DIAG", w, r.status_code, r.headers.get("retry-after"), r.text[:160].replace("\n", " "))
+        pages = r.json().get("query", {}).get("pages", {}).values() if r.ok else []
+        rep = [requests.get(p["imageinfo"][0]["thumburl"], headers=images.UA, timeout=60) for p in pages]
+        print("DIAG", w, [x.status_code for x in rep], [x.headers.get("retry-after") for x in rep])
     sys.exit()
 os.makedirs(sortie, exist_ok=True)
 with open("data/carrousels_reserve.json", encoding="utf-8") as f:
