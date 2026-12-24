@@ -1,0 +1,29 @@
+name: État des robots (widget)
+
+# Se relance après chaque publication (toutes les 15 min environ). Écrit seulement sur la branche « etat ».
+on:
+  workflow_run:
+    workflows: ["Publication"]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: etat
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  etat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir /tmp/etat && python3 outils/etat.py /tmp/etat/etat.json
+          cd /tmp/etat && git init -q -b etat && git add . && git -c user.name=lmf-bot -c user.email=bot@users.noreply.github.com commit -qm "État des robots"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" etat
