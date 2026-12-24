@@ -30,7 +30,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          pip install -q requests
+          pip install -q requests pillow
           mkdir /tmp/etat && python3 outils/etat.py /tmp/etat/etat.json
           cd /tmp/etat && git init -q -b etat && git add . && git -c user.name=lmf-bot -c user.email=bot@users.noreply.github.com commit -qm "État des robots"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" etat

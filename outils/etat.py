@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RACINE)
+SORTIE = os.path.dirname(os.path.abspath(sys.argv[1])) if len(sys.argv) > 1 else "."
 ADRESSE = "https://raw.githubusercontent.com/pchmathis-commits/lmf-auto/etat/etat.json"
 API = "https://api.github.com/repos/pchmathis-commits/lmf-auto/actions/workflows/"
 # id, fichier, retard toléré en heures depuis le dernier passage réussi
@@ -50,12 +51,31 @@ def titre_court(texte):
     return t if len(t) <= 90 else t[:90].rsplit(" ", 1)[0] + "…"
 
 
+def vignette(urls, nom):
+    """Couverture en petit (4:5) à côté de etat.json, pour le widget. Renvoie le nom du fichier ou None."""
+    import io
+
+    import requests
+    from PIL import Image, ImageOps
+    for u in urls:
+        try:
+            r = requests.get(u, timeout=60)
+            if r.status_code != 200:
+                continue
+            im = ImageOps.fit(Image.open(io.BytesIO(r.content)).convert("RGB"), (400, 500), Image.LANCZOS)
+            im.save(os.path.join(SORTIE, nom), quality=80)
+            return nom
+        except Exception as ex:
+            print(f"vignette {nom} : {type(ex).__name__}")
+    return None
+
+
 def instagram():
     from lmf import config as C, instagram as IG
     jeton = IG._jeton()
     base = f"{IG.BASE}/{C.IG_USER_ID}"
     abonnes = _json(base, params={"fields": "followers_count", "access_token": jeton})["followers_count"]
-    media = _json(base + "/media", params={"fields": "id,caption,media_type,timestamp,like_count,permalink",
+    media = _json(base + "/media", params={"fields": "id,caption,media_type,media_url,thumbnail_url,timestamp,like_count,permalink",
                                            "limit": 12, "access_token": jeton})["data"]
     posts = []
     for m in media:
@@ -67,6 +87,7 @@ def instagram():
             except Exception:
                 pass
         posts.append({"titre": titre_court(m.get("caption")), "vues": vues, "likes": m.get("like_count"),
+                      "image": vignette([u for u in (m.get("thumbnail_url"), m.get("media_url")) if u], f"ig{m['id']}.jpg") if len(posts) < 3 else None,
                       "genre": "Carrousel" if m.get("media_type") == "CAROUSEL_ALBUM" else "Actu",
                       "quand": int(date(m["timestamp"].replace("+0000", "+00:00")).timestamp() * 1000), "lien": m.get("permalink")})
     semaines = []
@@ -90,10 +111,12 @@ def youtube():
     ids = [i["contentDetails"]["videoId"] for i in _json(Y.API + "/playlistItems", headers=h, params={
         "part": "contentDetails", "playlistId": c["contentDetails"]["relatedPlaylists"]["uploads"], "maxResults": 8})["items"]]
     vs = _json(Y.API + "/videos", headers=h, params={"part": "snippet,statistics,status", "id": ",".join(ids)})["items"]
+    vs = [v for v in vs if v["status"]["privacyStatus"] == "public"][:5]
+    image = vignette([f"https://i.ytimg.com/vi/{vs[0]['id']}/{n}.jpg" for n in ("oardefault", "maxresdefault", "hqdefault")], f"yt{vs[0]['id']}.jpg") if vs else None
     return {"abonnes": int(c["statistics"].get("subscriberCount", 0)), "videos": [
         {"titre": titre_court(v["snippet"]["title"]), "vues": int(v["statistics"].get("viewCount", 0)),
-         "quand": int(date(v["snippet"]["publishedAt"]).timestamp() * 1000), "lien": "https://youtube.com/shorts/" + v["id"]}
-        for v in vs if v["status"]["privacyStatus"] == "public"][:5]}
+         "quand": int(date(v["snippet"]["publishedAt"]).timestamp() * 1000), "lien": "https://youtube.com/shorts/" + v["id"], "image": image if v is vs[0] else None}
+        for v in vs]}
 
 
 def journee(posts, passages, m):
@@ -149,6 +172,9 @@ def etat():
             e[cle], e[cle + "_at"] = lire_stats(), ms
         except Exception as ex:   # on garde les derniers chiffres connus ; type seulement, jamais le message
             print(f"{cle} : chiffres non relus ({type(ex).__name__})")
+            for x in ((avant.get(cle) or {}).get("posts") or (avant.get(cle) or {}).get("videos") or []):
+                if x.get("image"):
+                    vignette([ADRESSE.replace("etat.json", x["image"])], x["image"])
     histo = {x["jour"]: x for x in avant.get("histo", [])}
     histo.setdefault("2026-12-19", {"jour": "2026-12-19", "ig": 210965, "yt": None})
     histo[jour] = {"jour": jour, "ig": (e["ig"] or {}).get("abonnes"), "yt": (e["yt"] or {}).get("abonnes")}
