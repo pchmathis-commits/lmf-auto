@@ -286,12 +286,34 @@ def monter(ident, dossier, sortie=None):
     sortie = sortie or os.path.join(RACINE, "trois_d.mp4")
     fin = T["duree"]
     subprocess.run([ff, "-y", "-loglevel", "error", "-i", muet, "-i", son, "-stream_loop", "-1", "-i", mus, "-filter_complex",
-                    f"[2:a]aresample=44100,loudnorm=I=-33,atrim=0:{fin},afade=t=out:st={fin - .3}:d=.3[m];[1:a]aresample=44100[v];"
+                    f"[2:a]aresample=44100,loudnorm=I=-33,atrim=0:{fin},afade=t=out:st={fin - .3}:d=0.3[m];[1:a]aresample=44100[v];"
                     "[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-t", str(fin),
                     "-movflags", "+faststart", sortie], check=True)
     print(f"Montée : {sortie} ({os.path.getsize(sortie) // 1024} Ko, {fin} s)")
     return sortie
+
+
+def essai_montage():
+    """Vrai montage de 3 s avec des images unies : une erreur de montage se voit avant de calculer une heure d'images (25/12)."""
+    import tempfile
+    from lmf import finance as F
+    ident = next((x["id"] for x in etat()["episodes"] if x["statut"] == "pret"), etat()["episodes"][0]["id"])
+    with tempfile.TemporaryDirectory() as d:
+        duree = 3.37
+        n = round(duree * FPS)
+        subprocess.run([F.ffmpeg(), "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"color=gray:s=270x480:r={FPS}", "-frames:v", str(n),
+                        "-pix_fmt", "yuv420p", os.path.join(d, "morceau_01.mp4")], check=True)
+        json.dump({str(i): [["ESSAI", 500, 900, "d"]] for i in range(n)}, open(os.path.join(d, "etiquettes_01.json"), "w"))
+        json.dump({"duree": duree, "fps": FPS, "plans": [{"plan": 0, "t0": 0, "t1": 1.5}, {"plan": 1, "t0": 1.5, "t1": duree}],
+                   "mots": [{"m": "Essai", "t": .1, "r": False}, {"m": "montage", "t": 1.6, "r": True, "fin": True}]},
+                  open(os.path.join(d, "timing.json"), "w"))
+        with wave.open(os.path.join(d, "voix.wav"), "wb") as w:
+            w.setnchannels(1), w.setsampwidth(2), w.setframerate(44100)
+            w.writeframes((np.sin(np.arange(int(2.9 * 44100)) / 20) * 9000).astype(np.int16).tobytes())
+        sortie = monter(ident, d, os.path.join(d, "essai.mp4"))
+        if os.path.getsize(sortie) < 5000:
+            raise SystemExit("Montage d'essai vide")
 
 
 # --------------------------------------------------------------------------- publication
@@ -346,6 +368,8 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "choisir":
         print(choisir())
+    elif a[0] == "essai-montage":
+        essai_montage()
     elif a[0] == "voix":
         voix(a[1], a[2], "--essai" in a)
     elif a[0] == "monter":
