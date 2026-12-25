@@ -28,8 +28,11 @@
   {
    "id": "cordouan",
    "titre": "Phare de Cordouan : le secret caché à l'intérieur",
-   "statut": "pret",
-   "concept": "secret"
+   "statut": "publie",
+   "concept": "secret",
+   "publie_le": "2026-12-25",
+   "lien": "https://youtube.com/shorts/zU7LgJIjoZM",
+   "rang": 2
   },
   {
    "id": "champs",
