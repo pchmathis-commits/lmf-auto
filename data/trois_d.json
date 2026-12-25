@@ -27,6 +27,13 @@
    "titre": "Phare de Cordouan : le secret caché à l'intérieur",
    "statut": "pret",
    "concept": "secret"
+  },
+  {
+   "id": "champs",
+   "titre": "Et si un porte-avions se garait sur les Champs-Élysées ?",
+   "statut": "pret",
+   "concept": "etsi",
+   "test": "question finale à trancher en commentaire, sur une image qui reboucle exactement avec la première"
   }
  ]
 }
