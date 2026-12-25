@@ -34,6 +34,13 @@
    "statut": "pret",
    "concept": "etsi",
    "test": "question finale à trancher en commentaire, sur une image qui reboucle exactement avec la première"
+  },
+  {
+   "id": "obelisque",
+   "titre": "Il se place sous 230 tonnes : l'obélisque de la Concorde",
+   "statut": "pret",
+   "concept": "exploit",
+   "test": "danger de mort visible dès la première image, puis rappelé à 20 secondes (« et Lebas ? »)"
   }
  ]
 }
