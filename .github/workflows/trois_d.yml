@@ -51,6 +51,9 @@ jobs:
           if [ "$E" = "deja" ]; then echo "deja=oui" >> "$GITHUB_OUTPUT"; echo "Rien à faire maintenant : la vidéo de ce créneau est déjà en ligne."; E=""; fi
           echo "episode=$E" >> "$GITHUB_OUTPUT"
           [ -n "$E" ] || echo "Stock vide : rien à produire."
+      - name: Montage d'essai de 3 s (une panne se voit ici, pas après une heure de calcul)
+        if: steps.id.outputs.episode != ''
+        run: python -m trois_d.produire essai-montage
       - if: steps.id.outputs.episode != '' && inputs.reprendre == '' && inputs.remonter == ''
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
