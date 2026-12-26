@@ -36,6 +36,13 @@ Longueur : 28 à 35 s, 70 à 88 mots (la première vidéo, 37 s, n'était regard
 
 **Économie** : un décor sert à deux ou trois vidéos de concepts différents (la Bastille : `bastille.py` puis `evasion.py`). Réutiliser avant de construire. Tour Eiffel complète et démontable : `decor_eiffel.py` ; Paris vu d'en haut : `_ville` dans `appartement.py`.
 
+**Repéré le 26/12 chez une chaîne française d'histoire en 3D** (« Avant nous », captures envoyées par Mathis ; 17 vidéos visibles, médiane environ 3 000 vues, 5 vidéos entre 37 000 et 128 000). S'inspirer des ressorts, jamais copier un sujet, un texte, un plan ou leur habillage (crème, doré, titres à empattements) :
+- Paris du quotidien, méconnaissable : un pont couvert de 68 maisons (54 k), un palais disparu (74 k), une station de métro en 1910 (37 k). À tester dans `secret` : un endroit où l'on passe tous les jours, et ce qu'il y avait à sa place. La phrase 1 donne le détail concret et surprenant, pas la date.
+- Un choix à faire dès la première image (« gauche ou droite ? », 77 k). À tester dans `dedans` et `exploit` : deux options, on ne donne la bonne réponse qu'à la fin.
+- Un sujet lié à l'actualité du moment (vitraux de Notre-Dame, 128 k). À tester quand une date ou un événement s'y prête, sans politique.
+- Image : ciel et lumière travaillés (crépuscule, brume, fenêtres allumées), matières visibles. Viser cette richesse en gardant nos signatures : pions, coupes rouges, bleu nuit.
+Ce ne sont que des pistes : la même chaîne a aussi des vidéos sur Paris à 1 000 vues.
+
 **Résultats par concept** : branche `etat`, `etat.json`, `yt.suivi_3d` (vues, j'aime, commentaires de chaque vidéo 3D).
 
 ## Fabrication (workflow « Vidéo 3D (YouTube) », deux fois par jour, gratuit)
