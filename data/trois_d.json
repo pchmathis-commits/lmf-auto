@@ -54,6 +54,13 @@
    "statut": "pret",
    "concept": "secret",
    "test": "le secret est montré dès les 3 premières secondes, puis relancé par un second (« il n'y a pas de chambre »)"
+  },
+  {
+   "id": "fosse",
+   "titre": "Et si on plongeait la tour Eiffel dans l'océan ?",
+   "statut": "pret",
+   "concept": "etsi",
+   "test": "un compteur (3e, 12e, 26e, 33e tour) qui donne envie de voir la fin"
   }
  ]
 }
