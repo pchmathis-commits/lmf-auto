@@ -53,3 +53,16 @@ jobs:
           H=$(TZ=Europe/Paris date +%H%M)
           { [ "$H" -ge 1105 ] && [ "$H" -lt 1120 ]; } || { [ "$H" -ge 1705 ] && [ "$H" -lt 1720 ]; } || exit 0
           gh workflow run trois_d.yml -f publier=oui
+
+      - name: Relancer une vidéo 3D en échec (seulement les morceaux ratés, 2 fois maximum, le jour même)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/trois_d.yml/runs?per_page=1" \
+            --jq '.workflow_runs[0] | "\(.id) \(.status) \(.conclusion) \(.run_attempt) \(.created_at[:10])"' > /tmp/v3d
+          read -r ID STATUT FIN ESSAI JOUR < /tmp/v3d
+          if [ "$STATUT" = completed ] && [ "$FIN" = failure ] && [ "$ESSAI" -lt 3 ] && [ "$JOUR" = "$(date -u +%F)" ]; then
+            gh run rerun "$ID" --failed && echo "Vidéo 3D relancée (essai $((ESSAI + 1)))"
+          fi
