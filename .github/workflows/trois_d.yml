@@ -140,7 +140,7 @@ jobs:
 
   alerte:
     needs: [voix, images, montage]
-    # alerte seulement si les deux relances automatiques (faites par « Chiffres du widget ») n'ont pas suffi
+    # alerte seulement si les deux relances automatiques (outils/surveiller_3d.py) n'ont pas suffi
     if: (failure() && github.run_attempt >= 3) || (needs.voix.result == 'success' && needs.voix.outputs.episode == '' && needs.voix.outputs.deja != 'oui')
     runs-on: ubuntu-latest
     steps:
