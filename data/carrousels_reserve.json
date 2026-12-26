@@ -430,113 +430,6 @@
   },
   {
    "fiche": {
-    "sujet": "Les chevrons Citroën viennent d'engrenages découverts en Pologne en 1900",
-    "famille": "L'histoire d'une grande marque française",
-    "sources": "mondial.paris (origine des chevrons Citroën) ; largus.fr (100 ans de l'illumination Citroën de la tour Eiffel) ; Wikipédia (André Citroën)"
-   },
-   "c": {
-    "nom_sujet": "Les chevrons de Citroën",
-    "couverture": {
-     "texte": "Le logo de cette marque cache un secret industriel",
-     "rouges": [
-      "secret industriel"
-     ],
-     "image": "Citroën"
-    },
-    "slides": [
-     {
-      "texte": "En 1900, André Citroën rend visite à sa famille en Pologne.",
-      "rouges": [
-       "André Citroën"
-      ],
-      "image": "André Citroën"
-     },
-     {
-      "texte": "Il y découvre des engrenages à denture en double chevron et en achète le brevet.",
-      "rouges": [
-       "double chevron"
-      ],
-      "image": "Engrenage"
-     },
-     {
-      "texte": "En 1901, il cofonde une entreprise qui fabrique ces engrenages en France.",
-      "rouges": [
-       "1901"
-      ],
-      "image": "Javel - André Citroën (métro de Paris)"
-     },
-     {
-      "texte": "En 1919, il lance sa marque automobile et garde les deux chevrons comme logo.",
-      "rouges": [
-       "1919",
-       "deux chevrons"
-      ],
-      "image": "Citroën Type A"
-     },
-     {
-      "texte": "Le 4 juillet 1925, son nom s'allume sur la tour Eiffel, en lettres de 30 mètres.",
-      "rouges": [
-       "30 mètres"
-      ],
-      "image": "Tour Eiffel"
-     },
-     {
-      "texte": "Plus de 200 000 ampoules brillent pour Citroën jusqu'en 1934.",
-      "rouges": [
-       "200 000 ampoules"
-      ],
-      "image": "Fernand Jacopozzi"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "En 1900, en Pologne, André Citroën découvre des engrenages à double chevron et en achète le brevet. En 1919, quand il lance sa marque automobile, il garde les deux chevrons comme logo. Et le 4 juillet 1925, son nom s'allume sur la tour Eiffel en lettres de 30 mètres, avec plus de 200 000 ampoules.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#Citroën #HistoireDeFrance #Automobile #MadeInFrance #LeMediaFrancais"
-   },
-   "photos": [
-    {
-     "requete": "Citroën",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Citro%C3%ABn_Agence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Tim Green / CC BY 2.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "André Citroën",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Andr%C3%A9_Citro%C3%ABn_1932.jpg/1920px-Andr%C3%A9_Citro%C3%ABn_1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Agence de presse Mondial Photo-Presse / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Engrenage",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Diff%C3%A9rentes_engrenages_de_grande_taille.jpg/3840px-Diff%C3%A9rentes_engrenages_de_grande_taille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Parchaco / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Javel - André Citroën (métro de Paris)",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Abandoned_concrete_factory_mechanism.jpg/3840px-Abandoned_concrete_factory_mechanism.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Diacritica / CC BY 3.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Citroën Type A",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Citro%C3%ABn_dealership%2C_Chingford%2C_Waltham_Forest%2C_London_1.jpg/1920px-Citro%C3%ABn_dealership%2C_Chingford%2C_Waltham_Forest%2C_London_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Acabashi / CC BY-SA 4.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Tour Eiffel",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/1920px-Tour_Eiffel_Wikimedia_Commons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Benh LIEU SONG / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Fernand Jacopozzi",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Fernand_Jacopozzi_%C3%A0_son_bureau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Unknown authorUnknown author / CC BY-SA 4.0 / Wikimedia Commons"
-    }
-   ]
-  },
-  {
-   "fiche": {
     "sujet": "La lapalissade vient du maréchal de La Palice, mort à Pavie en 1525",
     "famille": "La langue française",
     "sources": "Wikipédia (Jacques II de Chabannes de La Palice ; Lapalissade) ; expressio.fr (Une vérité de La Palice)"
@@ -857,6 +750,358 @@
      "credit": "James Adams Lcr / CC BY 4.0 (Wikimedia Commons)"
     }
    ]
+  },
+  {
+   "fiche": {
+    "sujet": "Sur l'île de Sainte-Hélène, 14 hectares appartiennent à la France depuis 1858",
+    "famille": "L'influence cachée de la France à l'étranger",
+    "sources": "Wikipédia (Domaines français de Sainte-Hélène) ; napoleon.org (achat de la maison de Longwood et du domaine de la Tombe)"
+   },
+   "c": {
+    "nom_sujet": "Sainte-Hélène française",
+    "couverture": {
+     "texte": "Au milieu de l'Atlantique, ce bout de terre est français",
+     "rouges": [
+      "français"
+     ],
+     "image": "Longwood House"
+    },
+    "slides": [
+     {
+      "texte": "En 1815, les Britanniques exilent Napoléon sur Sainte-Hélène, en plein Atlantique Sud.",
+      "rouges": [
+       "Sainte-Hélène"
+      ],
+      "image": "Napoléon Ier"
+     },
+     {
+      "texte": "Il y meurt le 5 mai 1821, dans la maison de Longwood.",
+      "rouges": [
+       "5 mai 1821"
+      ],
+      "image": "Sainte-Hélène (île)"
+     },
+     {
+      "texte": "Son corps est rapatrié en 1840 et repose aux Invalides.",
+      "rouges": [
+       "1840",
+       "Invalides"
+      ],
+      "image": "Retour des cendres"
+     },
+     {
+      "texte": "Mais Napoléon III négocie dès 1854 le rachat de Longwood et de la vallée du Tombeau.",
+      "rouges": [
+       "Napoléon III"
+      ],
+      "image": "Napoléon III"
+     },
+     {
+      "texte": "En 1858, ces terres deviennent propriété de la France.",
+      "rouges": [
+       "1858"
+      ],
+      "image": "Domaines français de Sainte-Hélène"
+     },
+     {
+      "texte": "Aujourd'hui, 14 hectares de l'île appartiennent toujours au ministère des Affaires étrangères.",
+      "rouges": [
+       "14 hectares"
+      ],
+      "image": "Ministère de l'Europe et des Affaires étrangères"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Napoléon est mort à Longwood le 5 mai 1821. Racheté sous Napoléon III et devenu français en 1858, le domaine appartient toujours à la France, avec la vallée du Tombeau et le pavillon des Briars, donné en 1959 : 14 hectares en tout.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#Napoléon #SainteHélène #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "La Souterraine : 2 436 tonnes d'or de la France gardées à 27 mètres sous Paris",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "banque-france.fr (Les réserves d'or de la Banque de France : 2 436,8 t, 4e rang, la Souterraine à 27 m) ; Wikipédia (Banque de France)"
+   },
+   "c": {
+    "nom_sujet": "L'or sous Paris",
+    "couverture": {
+     "texte": "Sous Paris dort un trésor de 2 436 tonnes",
+     "rouges": [
+      "2 436 tonnes"
+     ],
+     "image": "Banque de France"
+    },
+    "slides": [
+     {
+      "texte": "En 1800, Bonaparte crée la Banque de France.",
+      "rouges": [
+       "1800",
+       "Bonaparte"
+      ],
+      "image": "Napoléon Ier"
+     },
+     {
+      "texte": "Sous son siège parisien, à 27 mètres sous terre, se cache une salle forte.",
+      "rouges": [
+       "27 mètres"
+      ],
+      "image": "Galerie dorée"
+     },
+     {
+      "texte": "Son nom : « la Souterraine ».",
+      "rouges": [
+       "la Souterraine"
+      ],
+      "image": "Coffre-fort"
+     },
+     {
+      "texte": "Elle abrite l'essentiel des 2 436,8 tonnes d'or de la France, un chiffre stable depuis 2009.",
+      "rouges": [
+       "2 436,8 tonnes"
+      ],
+      "image": "Lingot"
+     },
+     {
+      "texte": "C'est le 4e stock d'or du monde, derrière les États-Unis, l'Allemagne et l'Italie.",
+      "rouges": [
+       "4e stock d'or"
+      ],
+      "image": "Or"
+     },
+     {
+      "texte": "Si l'on compte le FMI, la France recule à la 5e place.",
+      "rouges": [
+       "5e place"
+      ],
+      "image": "Fonds monétaire international"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "À 27 mètres sous Paris, la salle forte de la Banque de France, « la Souterraine », garde l'or de la France : 2 436,8 tonnes, le 4e stock du monde.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#BanqueDeFrance #Or #Paris #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le président de la République est chanoine d'honneur de Saint-Jean-de-Latran, à Rome",
+    "famille": "L'État français comme tu ne le connais pas",
+    "sources": "elysee.fr (Les titres honorifiques du président de la République) ; Wikipédia (Basilique Saint-Jean-de-Latran)"
+   },
+   "c": {
+    "nom_sujet": "Président chanoine de Latran",
+    "couverture": {
+     "texte": "Le président français porte un titre religieux à Rome",
+     "rouges": [
+      "titre religieux"
+     ],
+     "image": "Basilique Saint-Jean-de-Latran"
+    },
+    "slides": [
+     {
+      "texte": "Chaque président français est chanoine d'honneur de Saint-Jean-de-Latran, la cathédrale du pape.",
+      "rouges": [
+       "chanoine d'honneur"
+      ],
+      "image": "Saint-Siège"
+     },
+     {
+      "texte": "Tout commence en 1604 avec Henri IV, tout juste réconcilié avec l'Église.",
+      "rouges": [
+       "1604",
+       "Henri IV"
+      ],
+      "image": "Henri IV (roi de France)"
+     },
+     {
+      "texte": "Il offre protection et revenus au chapitre de la basilique, qui lui donne ce titre.",
+      "rouges": [
+       "protection et revenus"
+      ],
+      "image": "Chanoine"
+     },
+     {
+      "texte": "Oublié, le titre est relancé en 1957 par René Coty.",
+      "rouges": [
+       "1957",
+       "René Coty"
+      ],
+      "image": "René Coty"
+     },
+     {
+      "texte": "De Gaulle, Giscard, Chirac et Sarkozy sont allés en prendre possession à Rome.",
+      "rouges": [
+       "prendre possession"
+      ],
+      "image": "Charles de Gaulle"
+     },
+     {
+      "texte": "Emmanuel Macron l'a fait le 26 juin 2018.",
+      "rouges": [
+       "26 juin 2018"
+      ],
+      "image": "Emmanuel Macron"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Depuis un accord passé par Henri IV en 1604, le chef de l'État français est chanoine d'honneur de Saint-Jean-de-Latran, la cathédrale de Rome. Un titre relancé en 1957 par René Coty.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#Président #Rome #Latran #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Les Misérables, le triomphe de Londres et Broadway, est une comédie musicale née à Paris en 1980",
+    "famille": "La France dans la culture pop",
+    "sources": "theconversation.com (Les Misérables at 30 : Palais des sports 1980, Barbican 8 octobre 1985, 70 millions de spectateurs, 40 pays) ; sydneyoperahouse.com (Boublil et Schönberg, critiques catastrophiques à Londres)"
+   },
+   "c": {
+    "nom_sujet": "Les Misérables nés à Paris",
+    "couverture": {
+     "texte": "Ce triomphe de Londres et Broadway est né à Paris",
+     "rouges": [
+      "né à Paris"
+     ],
+     "image": "Les Misérables (comédie musicale)"
+    },
+    "slides": [
+     {
+      "texte": "Le roman de Victor Hugo devient une comédie musicale grâce à deux Français.",
+      "rouges": [
+       "deux Français"
+      ],
+      "image": "Victor Hugo"
+     },
+     {
+      "texte": "Alain Boublil écrit les paroles, Claude-Michel Schönberg compose la musique.",
+      "rouges": [
+       "Alain Boublil",
+       "Claude-Michel Schönberg"
+      ],
+      "image": "Alain Boublil"
+     },
+     {
+      "texte": "En 1980, le spectacle tient trois mois au Palais des sports de Paris.",
+      "rouges": [
+       "1980",
+       "trois mois"
+      ],
+      "image": "Palais des sports de Paris"
+     },
+     {
+      "texte": "Le producteur britannique Cameron Mackintosh l'adapte en anglais.",
+      "rouges": [
+       "Cameron Mackintosh"
+      ],
+      "image": "Cameron Mackintosh"
+     },
+     {
+      "texte": "Il ouvre à Londres le 8 octobre 1985. La critique est catastrophique.",
+      "rouges": [
+       "8 octobre 1985"
+      ],
+      "image": "Barbican Centre"
+     },
+     {
+      "texte": "Depuis, plus de 70 millions de spectateurs l'ont vu, dans plus de 40 pays.",
+      "rouges": [
+       "70 millions"
+      ],
+      "image": "Claude-Michel Schönberg"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Avant Londres et Broadway, Les Misérables a été créé en français, au Palais des sports de Paris en 1980, par Alain Boublil et Claude-Michel Schönberg. Plus de 70 millions de spectateurs l'ont vu depuis.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LesMisérables #VictorHugo #ComédieMusicale #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Louis Braille, aveugle à 5 ans, invente à 15 ans l'écriture des aveugles",
+    "famille": "Le héros français méconnu derrière un objet célèbre",
+    "sources": "nationalgeographic.com (Louis Braille : accident à 3 ans, Barbier, système à 15 ans, Panthéon 1952) ; museelouisbraille.com (biographie : Coupvray 1809, Institution royale 1819)"
+   },
+   "c": {
+    "nom_sujet": "Louis Braille",
+    "couverture": {
+     "texte": "Un garçon aveugle de 15 ans a changé le monde",
+     "rouges": [
+      "15 ans"
+     ],
+     "image": "Louis Braille"
+    },
+    "slides": [
+     {
+      "texte": "Né en 1809 à Coupvray, Louis Braille joue dans l'atelier de son père bourrelier.",
+      "rouges": [
+       "Coupvray"
+      ],
+      "image": "Coupvray"
+     },
+     {
+      "texte": "À 3 ans, un outil le blesse à l'œil. À 5 ans, il est aveugle.",
+      "rouges": [
+       "aveugle"
+      ],
+      "image": "Seine-et-Marne"
+     },
+     {
+      "texte": "À 10 ans, il entre à l'Institution royale des jeunes aveugles, à Paris.",
+      "rouges": [
+       "10 ans"
+      ],
+      "image": "Institut national des jeunes aveugles"
+     },
+     {
+      "texte": "Il y découvre l'écriture nocturne de Charles Barbier, un code de points pour l'armée.",
+      "rouges": [
+       "Charles Barbier"
+      ],
+      "image": "Charles Barbier de La Serre"
+     },
+     {
+      "texte": "À 15 ans, il la simplifie : 6 points sur deux colonnes.",
+      "rouges": [
+       "6 points"
+      ],
+      "image": "Braille"
+     },
+     {
+      "texte": "En 1952, cent ans après sa mort, il entre au Panthéon.",
+      "rouges": [
+       "1952",
+       "Panthéon"
+      ],
+      "image": "Panthéon (Paris)"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Aveugle à 5 ans après un accident dans l'atelier de son père, Louis Braille met au point à 15 ans une écriture de 6 points, utilisée aujourd'hui dans le monde entier. Il entre au Panthéon en 1952.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LouisBraille #Braille #Invention #HistoireDeFrance #LeMediaFrancais"
+   }
   }
  ]
 }

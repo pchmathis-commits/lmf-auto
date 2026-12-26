@@ -1,5 +1,5 @@
 {
-  "semaine": "2026-12-12 au 2026-12-27",
+  "semaine": "2026-12-12 au 2027-01-03",
   "note": "Rétabli le 12/12 : le fichier avait été remplacé par les poids de familles du Média Français.",
   "posts": [
     {
@@ -1032,6 +1032,457 @@
       },
       "legende": "Ouvert à la fin du XVIIIe siècle, le passage des Panoramas est l'un des plus anciens passages couverts de Paris 🏮\n\nEnvoie ce post à quelqu'un qui adore flâner dans les passages 👇",
       "hashtags": "#paris #histoiredeparis #passagedespanoramas #parisinsolite #patrimoine"
+    },
+    {
+      "date": "2026-12-28",
+      "couverture": {
+        "texte": "Cette place royale de Paris porte le nom d'un département",
+        "rouges": [
+          "place royale",
+          "département"
+        ],
+        "image": "Place des Vosges"
+      },
+      "slides": [
+        {
+          "texte": "Henri IV la fait construire de 1605 à 1612, sous le nom de place Royale.",
+          "rouges": [
+            "Henri IV",
+            "place Royale"
+          ],
+          "image": "Henri IV (roi de France)"
+        },
+        {
+          "texte": "En 1612, un immense carrousel y fête les fiançailles de Louis XIII et d'Anne d'Autriche.",
+          "rouges": [
+            "1612",
+            "carrousel"
+          ],
+          "image": "Louis XIII"
+        },
+        {
+          "texte": "Seule Anne d'Autriche y a brièvement logé, dans le pavillon de la Reine.",
+          "rouges": [
+            "pavillon de la Reine"
+          ],
+          "image": "Anne d'Autriche (1601-1666)"
+        },
+        {
+          "texte": "En 1800, elle devient place des Vosges : premier département à avoir payé ses contributions.",
+          "rouges": [
+            "1800",
+            "premier département"
+          ],
+          "image": "Vosges (département)"
+        },
+        {
+          "texte": "Elle change encore plusieurs fois de nom, avant de redevenir « Vosges » en 1870.",
+          "rouges": [
+            "1870"
+          ],
+          "image": "Napoléon III"
+        },
+        {
+          "texte": "Victor Hugo a vécu 16 ans au numéro 6 : c'est aujourd'hui un musée.",
+          "rouges": [
+            "Victor Hugo",
+            "16 ans"
+          ],
+          "image": "Maison de Victor Hugo"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu t'es déjà assis sous ses arcades ?",
+        "rouges": [
+          "arcades"
+        ]
+      },
+      "legende": "Inaugurée en 1612 sous le nom de place Royale, la place des Vosges forme un carré parfait de 140 mètres de côté au cœur du Marais 👑\n\nEnvoie ce post à quelqu'un qui adore le Marais 👇",
+      "hashtags": "#paris #histoiredeparis #placedesvosges #marais #patrimoine"
+    },
+    {
+      "date": "2026-12-29",
+      "couverture": {
+        "texte": "Personne ne voulait être enterré dans ce cimetière parisien",
+        "rouges": [
+          "Personne"
+        ],
+        "image": "Cimetière du Père-Lachaise"
+      },
+      "slides": [
+        {
+          "texte": "Il ouvre en 1804 à l'est de Paris, dessiné par l'architecte Brongniart.",
+          "rouges": [
+            "1804",
+            "Brongniart"
+          ],
+          "image": "Alexandre-Théodore Brongniart"
+        },
+        {
+          "texte": "Son nom vient du père La Chaise, confesseur de Louis XIV, qui vivait sur ce terrain.",
+          "rouges": [
+            "confesseur de Louis XIV"
+          ],
+          "image": "François d'Aix de La Chaise"
+        },
+        {
+          "texte": "Au début, les Parisiens le boudent : seulement 49 concessions perpétuelles en 1806.",
+          "rouges": [
+            "49 concessions"
+          ],
+          "image": "20e arrondissement de Paris"
+        },
+        {
+          "texte": "Pour le rendre prestigieux, on y transfère en 1817 les restes supposés de Molière et La Fontaine.",
+          "rouges": [
+            "1817",
+            "Molière"
+          ],
+          "image": "Molière"
+        },
+        {
+          "texte": "Le tombeau d'Héloïse et Abélard y est installé la même année.",
+          "rouges": [
+            "Héloïse et Abélard"
+          ],
+          "image": "Pierre Abélard"
+        },
+        {
+          "texte": "Aujourd'hui : 44 hectares et plus de 3,5 millions de visiteurs par an.",
+          "rouges": [
+            "3,5 millions"
+          ],
+          "image": "Mur des Fédérés"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu y es déjà allé ?",
+        "rouges": [
+          "allé"
+        ]
+      },
+      "legende": "Ouvert en 1804, le Père-Lachaise a d'abord été boudé par les Parisiens, avant de devenir le plus grand cimetière de Paris intra-muros 🕯️\n\nEnvoie ce post à quelqu'un qui adore les secrets de Paris 👇",
+      "hashtags": "#paris #histoiredeparis #perelachaise #parisinsolite #patrimoine"
+    },
+    {
+      "date": "2026-12-30",
+      "couverture": {
+        "texte": "Paris cache un amphithéâtre romain de 15 000 places",
+        "rouges": [
+          "amphithéâtre romain",
+          "15 000"
+        ],
+        "image": "Arènes de Lutèce"
+      },
+      "slides": [
+        {
+          "texte": "Il est construit au Ier siècle, dans la ville gallo-romaine de Lutèce.",
+          "rouges": [
+            "Ier siècle",
+            "Lutèce"
+          ],
+          "image": "Lutèce"
+        },
+        {
+          "texte": "Pillé en 275, il est ensuite enfoui et oublié pendant des siècles.",
+          "rouges": [
+            "oublié"
+          ],
+          "image": "Enceinte de Philippe Auguste"
+        },
+        {
+          "texte": "Il est redécouvert dans les années 1860, lors du percement de la rue Monge.",
+          "rouges": [
+            "rue Monge"
+          ],
+          "image": "Rue Monge"
+        },
+        {
+          "texte": "Une compagnie d'omnibus veut alors y construire un dépôt de tramways.",
+          "rouges": [
+            "dépôt de tramways"
+          ],
+          "image": "Compagnie générale des omnibus"
+        },
+        {
+          "texte": "Victor Hugo prend la tête d'un comité pour sauver les arènes.",
+          "rouges": [
+            "Victor Hugo"
+          ],
+          "image": "Victor Hugo"
+        },
+        {
+          "texte": "Restaurées, elles deviennent un square public en 1896.",
+          "rouges": [
+            "1896"
+          ],
+          "image": "Square des arènes de Lutèce et square Capitan"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu savais qu'elles existaient ?",
+        "rouges": [
+          "existaient"
+        ]
+      },
+      "legende": "Bâties au Ier siècle, les arènes de Lutèce pouvaient accueillir environ 15 000 spectateurs. On peut toujours s'y promener, rue Monge 🏛️\n\nEnvoie ce post à quelqu'un qui adore l'histoire romaine 👇",
+      "hashtags": "#paris #histoiredeparis #arenesdelutece #lutece #patrimoine"
+    },
+    {
+      "date": "2026-12-31",
+      "couverture": {
+        "texte": "Le premier pont en métal de Paris s'est effondré en 1979",
+        "rouges": [
+          "premier pont en métal",
+          "1979"
+        ],
+        "image": "Pont des Arts"
+      },
+      "slides": [
+        {
+          "texte": "Il est construit de 1802 à 1804, sous Napoléon Bonaparte.",
+          "rouges": [
+            "1802",
+            "Napoléon Bonaparte"
+          ],
+          "image": "Napoléon Ier"
+        },
+        {
+          "texte": "Son nom vient du Louvre, appelé alors « palais des Arts ».",
+          "rouges": [
+            "palais des Arts"
+          ],
+          "image": "Palais du Louvre"
+        },
+        {
+          "texte": "Il relie le Louvre à l'Institut de France.",
+          "rouges": [
+            "Institut de France"
+          ],
+          "image": "Institut de France"
+        },
+        {
+          "texte": "Au début, il fallait payer un sou pour le traverser.",
+          "rouges": [
+            "un sou"
+          ],
+          "image": "Seine"
+        },
+        {
+          "texte": "En 1979, une péniche le percute : 60 mètres s'effondrent.",
+          "rouges": [
+            "péniche",
+            "60 mètres"
+          ],
+          "image": "Péniche"
+        },
+        {
+          "texte": "Reconstruit par Louis Arretche, il rouvre en 1984 avec 7 arches au lieu de 9.",
+          "rouges": [
+            "1984",
+            "7 arches"
+          ],
+          "image": "Louis Arretche"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu y as déjà accroché un cadenas ?",
+        "rouges": [
+          "cadenas"
+        ]
+      },
+      "legende": "Premier pont métallique de Paris, le pont des Arts relie le Louvre à l'Institut de France depuis 1804. En 2015, plus d'un million de cadenas ont dû en être retirés 🔒\n\nEnvoie ce post à la personne avec qui tu le traverserais 👇",
+      "hashtags": "#paris #histoiredeparis #pontdesarts #seine #patrimoine"
+    },
+    {
+      "date": "2027-01-01",
+      "couverture": {
+        "texte": "Au cœur du Louvre, cette pyramide n'a que 37 ans",
+        "rouges": [
+          "37 ans"
+        ],
+        "image": "Pyramide du Louvre"
+      },
+      "slides": [
+        {
+          "texte": "En 1981, François Mitterrand lance le grand chantier du Grand Louvre.",
+          "rouges": [
+            "1981",
+            "Grand Louvre"
+          ],
+          "image": "François Mitterrand"
+        },
+        {
+          "texte": "En 1983, il choisit l'architecte sino-américain Ieoh Ming Pei.",
+          "rouges": [
+            "Ieoh Ming Pei"
+          ],
+          "image": "Ieoh Ming Pei"
+        },
+        {
+          "texte": "Sa pyramide de verre mesure 21 mètres de haut et 35 mètres de côté.",
+          "rouges": [
+            "21 mètres"
+          ],
+          "image": "Cour Napoléon"
+        },
+        {
+          "texte": "Elle est inaugurée le 29 mars 1989.",
+          "rouges": [
+            "29 mars 1989"
+          ],
+          "image": "Grand Louvre"
+        },
+        {
+          "texte": "Dessous, un grand hall souterrain dessert enfin toutes les ailes du musée.",
+          "rouges": [
+            "hall souterrain"
+          ],
+          "image": "Musée du Louvre"
+        },
+        {
+          "texte": "Une petite pyramide inversée l'accompagne, sous le Carrousel.",
+          "rouges": [
+            "pyramide inversée"
+          ],
+          "image": "Pyramide inversée du Louvre"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu l'aimes ou tu la détestes ?",
+        "rouges": [
+          "aimes",
+          "détestes"
+        ]
+      },
+      "legende": "Inaugurée le 29 mars 1989, la pyramide de Ieoh Ming Pei est devenue l'entrée principale du Louvre 💎\n\nEnvoie ce post à quelqu'un qui n'a jamais visité le Louvre 👇",
+      "hashtags": "#paris #histoiredeparis #louvre #pyramidedulouvre #patrimoine"
+    },
+    {
+      "date": "2027-01-02",
+      "couverture": {
+        "texte": "Chagall et Modigliani ont vécu dans cette ruche",
+        "rouges": [
+          "ruche"
+        ],
+        "image": "La Ruche (cité d'artistes)"
+      },
+      "slides": [
+        {
+          "texte": "En 1895, le sculpteur Alfred Boucher imagine un lieu pour les artistes sans le sou.",
+          "rouges": [
+            "Alfred Boucher",
+            "sans le sou"
+          ],
+          "image": "Alfred Boucher"
+        },
+        {
+          "texte": "Il récupère le pavillon des vins de l'Exposition universelle de 1900.",
+          "rouges": [
+            "pavillon des vins"
+          ],
+          "image": "Exposition universelle de 1900"
+        },
+        {
+          "texte": "Ce pavillon rond avait été conçu par Gustave Eiffel.",
+          "rouges": [
+            "Gustave Eiffel"
+          ],
+          "image": "Gustave Eiffel"
+        },
+        {
+          "texte": "Autour, les ateliers se serrent comme les alvéoles d'une ruche.",
+          "rouges": [
+            "ruche"
+          ],
+          "image": "Passage de Dantzig"
+        },
+        {
+          "texte": "Chagall, Soutine, Léger ou Modigliani y ont travaillé.",
+          "rouges": [
+            "Chagall",
+            "Soutine"
+          ],
+          "image": "Marc Chagall"
+        },
+        {
+          "texte": "Inscrite monument historique en 1972, elle accueille toujours des artistes.",
+          "rouges": [
+            "1972"
+          ],
+          "image": "Chaïm Soutine"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu connaissais ce lieu ?",
+        "rouges": [
+          "connaissais"
+        ]
+      },
+      "legende": "Cachée passage de Dantzig, dans le 15e, La Ruche accueille des artistes depuis plus d'un siècle, dans un pavillon signé Gustave Eiffel 🐝\n\nEnvoie ce post à un ami artiste 👇",
+      "hashtags": "#paris #histoiredeparis #laruche #paris15 #patrimoine"
+    },
+    {
+      "date": "2027-01-03",
+      "couverture": {
+        "texte": "En plein Paris, une vigne produit encore du vin",
+        "rouges": [
+          "vigne"
+        ],
+        "image": "Vigne de Montmartre"
+      },
+      "slides": [
+        {
+          "texte": "Au Moyen Âge, la butte appartient à l'abbaye de Saint-Denis et se couvre de vignes.",
+          "rouges": [
+            "abbaye de Saint-Denis"
+          ],
+          "image": "Abbaye de Saint-Denis"
+        },
+        {
+          "texte": "En 1933, une vigne est replantée pour sauver un terrain des promoteurs.",
+          "rouges": [
+            "1933"
+          ],
+          "image": "Montmartre (butte)"
+        },
+        {
+          "texte": "Elle s'étend sur 0,15 hectare, entre la rue des Saules et la rue Saint-Vincent.",
+          "rouges": [
+            "0,15 hectare"
+          ],
+          "image": "Rue des Saules"
+        },
+        {
+          "texte": "On y cultive une trentaine de cépages, dont le gamay et le pinot noir.",
+          "rouges": [
+            "trentaine de cépages"
+          ],
+          "image": "Gamay"
+        },
+        {
+          "texte": "Le raisin est pressé dans les caves de la mairie du 18e.",
+          "rouges": [
+            "mairie du 18e"
+          ],
+          "image": "18e arrondissement de Paris"
+        },
+        {
+          "texte": "Chaque octobre depuis 1934, la fête des vendanges célèbre la récolte.",
+          "rouges": [
+            "1934"
+          ],
+          "image": "Fête des vendanges de Montmartre"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu goûterais le vin de Montmartre ?",
+        "rouges": [
+          "vin de Montmartre"
+        ]
+      },
+      "legende": "Plantée en 1933, la vigne de Montmartre donne chaque année le Clos Montmartre, vendu au profit des œuvres sociales de la Butte 🍇\n\nEnvoie ce post à quelqu'un qui aime le vin 👇",
+      "hashtags": "#paris #histoiredeparis #montmartre #vigne #patrimoine"
     }
   ],
   "sources": [
@@ -1043,6 +1494,9 @@
     "Wikipédia FR : Rue du Chat-qui-Pêche ; autre source : sortiraparis.com (largeur 1,80 m, légende de Dom Perlet)",
     "Wikipédia FR : Castor et Pollux (éléphants), Café Voisin ; autre source : atlasobscura.com (menu de Noël 1870)",
     "Wikipédia FR : Bouquinistes de Paris ; autre source : culture.gouv.fr (fiche d'inventaire PCI), actualitte.com (21 février 2019)",
-    "Wikipédia FR : Passage des Panoramas ; autre source : visitparisregion.com, parisjetaime.com"
+    "Wikipédia FR : Passage des Panoramas ; autre source : visitparisregion.com, parisjetaime.com",
+    "Wikipédia : Place des Vosges, Maison de Victor Hugo ; Wikipédia : Cimetière du Père-Lachaise ; napoleon.org (Cimetière du Père-Lachaise : 1804, 49 concessions en 1806, transferts de 1817)",
+    "Wikipédia : Arènes de Lutèce ; Wikipédia : Pont des Arts ; louvre.fr (Une pyramide pour symbole : Pei 1983, 29 mars 1989, 21 m)",
+    "Wikipédia : La Ruche (cité d'artistes) ; pariszigzag.fr (La Ruche, 1895, pavillon des vins d'Eiffel, inscrite en 1972) ; Wikipédia : Vigne de Montmartre ; paris.fr (la vigne de Montmartre, 1933, fête des vendanges depuis 1934)"
   ]
 }
