@@ -2,12 +2,6 @@
  "file_serie": [
   {
    "serie": "RACHATS D'ENTREPRISE",
-   "sujet": "MBO",
-   "detail": "Management Buy Out : les managers rachètent la société qu'ils dirigent",
-   "gauche": "RACHATS D'ENTREPRISE"
-  },
-  {
-   "serie": "RACHATS D'ENTREPRISE",
    "sujet": "MBI",
    "detail": "Management Buy In : des managers extérieurs rachètent une entreprise",
    "gauche": "RACHATS D'ENTREPRISE"
@@ -20,7 +14,7 @@
   }
  ],
  "episode_MONTAGES FISCAUX": 6,
- "episode_RACHATS D'ENTREPRISE": 3,
+ "episode_RACHATS D'ENTREPRISE": 4,
  "publies": [
   "Holding",
   "SCI",
@@ -43,8 +37,9 @@
   "Le signal infaillible de récession",
   "Pourquoi tes obligations chutent",
   "La Faillite de Lehman Brothers et les C.D.S.",
-  "L'Or et les Taux d'Intérêt"
+  "L'Or et les Taux d'Intérêt",
+  "MBO : Rachète ta boîte"
  ],
  "derniers": [],
- "mots_par_s": 2.922
+ "mots_par_s": 3.034
 }
