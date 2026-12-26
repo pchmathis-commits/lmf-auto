@@ -1,6 +1,6 @@
 # Paliers — Le Média Français → Pendragon (v2, 18/12/2026 — accéléré : objectif juillet 2027)
 
-Cap : devenir le média de demain qui valorise la France. Émission retenue (19/12) : « Échec et Mat » — une vraie partie d'échecs contre l'invité, chaque pièce prise débloque une question ; lancée seulement quand le média est puissant et qu'il y a des locaux. Une institution (Pendragon, la Table ronde des marques françaises) et un visage (Mathis, animateur à la Flickerman / Fallon).
+Cap : devenir le média de demain qui valorise la France. Émission retenue (19/12) : « Échec et Mat » — une vraie partie d'échecs contre l'invité, chaque pièce prise débloque une question ; lancée seulement quand le média est puissant et qu'il y a des locaux. Une holding de marques françaises (Pendragon) et un visage (Mathis, animateur à la Flickerman / Fallon).
 Règle : on ne passe au palier suivant que quand le précédent est atteint. Un projet qui rate son seuil 8 semaines de suite est coupé ou revu.
 
 ## Fiabilité (tous paliers) — « parfaitement rodé »
@@ -39,7 +39,7 @@ Règle : on ne passe au palier suivant que quand le précédent est atteint. Un 
 | Projet | Lancement | Réussite |
 |---|---|---|
 | Partenariats | — | 5 000 €/mois |
-| Media for equity | — | 1re participation signée (1er siège de la Table ronde) |
+| Media for equity | — | 1re participation signée |
 → Palier atteint : 5 000 €/mois deux mois de suite.
 
 ## Palier 4 — « La maison » (juin – juillet 2027)
@@ -51,10 +51,10 @@ Règle : on ne passe au palier suivant que quand le précédent est atteint. Un 
 | 1er média coédité financé par une entreprise | signé |
 → Palier atteint : un groupe qui tourne en juillet 2027 (5 000 à 10 000 €/mois, 2 formats avec Mathis à l'écran, 1re participation).
 
-## Palier 5 — « La Table ronde » (2028)
+## Palier 5 — « La holding » (2028)
 | Projet | Réussite |
 |---|---|
-| Participations | 5 marques françaises à la Table ronde |
+| Participations | 5 marques françaises dans la holding |
 | Audience | 1 million d'abonnés cumulés |
 | Émission | studio ou lieu récurrent, invités de premier plan |
 | Croissance externe | 1 rachat ou lancement de média |
