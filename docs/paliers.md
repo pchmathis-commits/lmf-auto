@@ -20,10 +20,17 @@ Règle : on ne passe au palier suivant que quand le précédent est atteint. Un 
 | Media for equity (startups qui ont levé) | janvier, si ok | 1 accord de principe |
 → Palier atteint : 1er contrat signé + machine sans panne 4 semaines. Objectif : fin janvier.
 
+## Objectifs de Mathis au 1er mars 2027 (fixés le 26/12)
+| Objectif | Départ (26/12) | Cible |
+|---|---|---|
+| Ventes | 0 | 1 par mois |
+| YouTube | 19 851 | montée régulière, 30 000 (demande une vidéo qui explose) |
+| TikTok finance | 17 000, environ +200 par jour | 30 000 |
+
 ## Palier 2 — « Le visage » (février – mars 2027)
 | Projet | Lancement | Réussite |
 |---|---|---|
-| Visites d'entreprises (marque employeur) | prospection dès janvier, tournages à partir de mars | 2 visites tournées, 1 payée |
+| Visites filmées chez des marques, châteaux, usines (Mathis face caméra, payées par le partenaire) — priorité n° 1, validé par Mathis le 26/12 | vendues dès les relances du 4-8 janvier ; 1re visite tournée d'ici mars (un samedi ou un jour libre, le stage finit en mars) | 1re visite tournée avant le 31 mars, 2 en tout dont 1 payée |
 | Pilotes « Échec et Mat » (salle fond vert de l'ESSEC, accessible jusqu'en juillet) | février | 2 pilotes tournés, invités : fondateurs / startups ESSEC |
 | Compte perso Mathis Pouchol | — | 5 000 abonnés |
 → Palier atteint : 2 contrats par mois (~2 500 €/mois).
