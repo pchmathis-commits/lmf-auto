@@ -34,7 +34,7 @@ YouTube montre chaque Short à un petit groupe, regarde s'il reste ou s'il balay
 9. **Améliorer une seule chose par vidéo**, notée dans le champ `test` de `data/trois_d.json` (ex. « question posée dès la première seconde »), pour savoir ce qui a marché.
 Longueur : 28 à 35 s, 70 à 88 mots (la première vidéo, 37 s, n'était regardée qu'à 46,6 % ; viser 70 %). Titre : 60 caractères maximum, une question ou un secret, le nom du lieu dedans.
 
-**Économie** : un décor sert à deux ou trois vidéos de concepts différents (la Bastille : `bastille.py` puis `evasion.py`). Réutiliser avant de construire.
+**Économie** : un décor sert à deux ou trois vidéos de concepts différents (la Bastille : `bastille.py` puis `evasion.py`). Réutiliser avant de construire. Tour Eiffel complète et démontable : `decor_eiffel.py` ; Paris vu d'en haut : `_ville` dans `appartement.py`.
 
 **Résultats par concept** : branche `etat`, `etat.json`, `yt.suivi_3d` (vues, j'aime, commentaires de chaque vidéo 3D).
 

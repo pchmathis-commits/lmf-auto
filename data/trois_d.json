@@ -47,6 +47,13 @@
    "statut": "pret",
    "concept": "exploit",
    "test": "danger de mort visible dès la première image, puis rappelé à 20 secondes (« et Lebas ? »)"
+  },
+  {
+   "id": "appartement",
+   "titre": "Tour Eiffel : l'appartement secret, tout en haut",
+   "statut": "pret",
+   "concept": "secret",
+   "test": "le secret est montré dès les 3 premières secondes, puis relancé par un second (« il n'y a pas de chambre »)"
   }
  ]
 }
