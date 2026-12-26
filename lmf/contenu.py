@@ -177,15 +177,29 @@ def famille_du_jour(n):
 # ---------------------------------------------------------------------------
 # Carrousels
 # ---------------------------------------------------------------------------
+ANGLES = [      # accroche conseillée, à tour de rôle pour ne pas s'user (Mathis, 26/12)
+    "UN SECRET : ce que presque personne ne sait, gardé, caché ou interdit",
+    "UN DESTIN : quelqu'un que tout condamnait et qui a fait l'impossible",
+    "UNE FORTUNE OU UN HÉRITAGE : une somme, un legs, une condition étonnante",
+    "LIBRE : un chiffre, un duel ou un lien inattendu. N'écris pas le mot « secret »",
+]
+
+
+def angle_du_jour(n):
+    return ANGLES[n % len(ANGLES)]
+
+
 def rediger_carrousel(fiche):
     n = C.SLIDES_PAR_CARROUSEL - 2
+    angle = (f"ANGLE DE COUVERTURE CONSEILLÉ : {fiche['angle']}. Seulement si les faits le permettent vraiment ; "
+             "sinon prends l'angle le plus fort. Ne force jamais, n'invente rien.\n") if fiche.get("angle") else ""
     prompt = f"""{STYLE}
 
 Rédige un carrousel de {C.SLIDES_PAR_CARROUSEL} slides sur ce sujet.
 
 SUJET : {fiche.get('sujet')}
 COUVERTURE SUGGÉRÉE : {fiche.get('couverture', '')}
-FAITS VÉRIFIÉS (tu ne dois utiliser QUE ces faits, aucun autre chiffre, nom ou date) :
+{angle}FAITS VÉRIFIÉS (tu ne dois utiliser QUE ces faits, aucun autre chiffre, nom ou date) :
 {fiche.get('faits')}
 
 Règles :
@@ -501,7 +515,7 @@ def actualites(liens_deja_utilises):
         for item in racine.iter("item"):
             lien = item.findtext("link", "")
             titre = item.findtext("title", "")
-            if lien in vus:
+            if lien in vus or re.search(C.ACTU_INTERDITE, titre, re.I):
                 continue
             m = _mots(titre)
             if any(len(m & t) >= 3 or (m and len(m & t) / len(m) >= 0.4) for t in titres_vus):
@@ -535,9 +549,11 @@ UNE ACTU = UN ÉVÉNEMENT QUI VIENT DE SE PRODUIRE (ou qui est annoncé pour bie
 une découverte, un chiffre publié cette semaine. ÉCARTE TOUJOURS les articles intemporels déguisés en actu : « le
 saviez-vous », anecdote historique, guide, liste, visite, rappel d'un fait connu (ex. « la Samaritaine a été imaginée
 par Frantz Jourdain », « le château de Disneyland s'inspire du Mont-Saint-Michel », « le palais présidentiel est
-l'Élysée ») : ce ne sont pas des actus. Dans le doute, écarte. PRIORITÉ (ce qui fait nos meilleurs chiffres) : armée, défense, souveraineté, secrets
-d'État, sommes d'argent folles, records, rivalité France / monde, découverte spectaculaire, histoire insolite avec
-un vrai enjeu, sujet dont tout le monde parle aujourd'hui.
+l'Élysée ») : ce ne sont pas des actus. Dans le doute, écarte. PRIORITÉ : patrimoine (monument ou lieu connu, trésor, vente ou sauvetage
+étonnant), découverte spectaculaire, fierté française (exploit, record, savoir-faire, armée et défense, rivalité
+France / monde), histoire insolite avec un vrai enjeu.
+ÉCARTE TOUJOURS la finance et le réglementaire : banques, amendes et sanctions, dette, impôts, taxes, épargne, bilans et
+résultats d'entreprise, dotations et subventions (ACPR, dette publique, Trenitalia, Loto du patrimoine : 0 à 4 abonnés).
 TEST OBLIGATOIRE pour chaque actu : « Un Français qui n'habite PAS cette région s'en soucie-t-il ? » Oui seulement
 s'il y a un MONTANT d'argent marquant, un INSOLITE fort, un RECORD, l'ARMÉE / la défense, un CONFLIT ou une
 célébrité (ex. une église vendue 107 500 € sur Leboncoin : 60K vues ; DJ Snake à Chambord : 35K). Sinon, écarte-la,

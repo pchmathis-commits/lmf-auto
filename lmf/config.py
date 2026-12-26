@@ -23,8 +23,16 @@ PLANNING = [
     #                                  régionales en carrousel faisaient 7 à 23K vues
     # ("13:00", "reel"),      # EN PAUSE depuis le 05/12 (audit : ~120 vues par Reel, sous le seuil de 10K)
     ("18:30", "carrousel"),   # carrousel classique (tendance / armée-souveraineté), plus la série
-    ("20:30", "actu"),
+    ("20:30", "reserve"),     # carrousel écrit par Claude (26/12) : pas d'appel Gemini, dont le quota est déjà épuisé le soir
 ]
+JOURS_SANS_ACTU = [6]         # dimanche : carrousel à 11 h 30 aussi → 6 images d'actu sur 28 posts, environ 20 % (Mathis, 26/12)
+JOURS_MOYEN_AGE = [1, 4]      # mardi et vendredi soir : carrousel « Moyen Âge et mystères » de la réserve
+
+
+def planning(jour):
+    """Planning d'une date : l'actu devient un carrousel de la réserve les jours sans actu."""
+    return [(h, "reserve" if t == "actu" and jour.weekday() in JOURS_SANS_ACTU else t) for h, t in PLANNING]
+
 
 # --- Contenu ----------------------------------------------------------------
 SLIDES_PAR_CARROUSEL = 10        # couverture + 8 slides + slide finale (max API Instagram : 10)
@@ -52,7 +60,13 @@ REQUETES_ACTU = [
     "fort militaire France patrimoine",
     "armée française insolite",
     "record France",
+    "trésor découvert France",
+    "savoir-faire français monde",
 ]
+# Actus écartées d'office (26/12) : beaucoup de vues parfois, mais 0 à 4 abonnés (ACPR, dette, Trenitalia, Loto du patrimoine)
+ACTU_INTERDITE = (r"\b(ACPR|AMF|Insee|dette|d[ée]ficit|fiscal\w*|fiscalit[ée]|imp[ôo]ts?|taxes?|amendes?|bl[âa]me|sanctions?|"
+                  r"[ée]pargne|inflation|Bourse|CAC ?40|actionnaires?|chiffre d.affaires|r[ée]sultats? (?:net|financier|annuel)s?|"
+                  r"bilan financier|pertes? (?:nette|financi[èe]re)s?|banque postale|r[ée]glement\w*|loto du patrimoine|dotation)\b")
 
 # --- Direction artistique --------------------------------------------------
 LARGEUR, HAUTEUR = 1080, 1350

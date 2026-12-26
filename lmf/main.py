@@ -345,6 +345,7 @@ def _carrousel_banque(sheet):
     if sujet and sujet.get("sujet") and sujet.get("faits"):
         sujet["statut"] = "Utilisé"
         sujet["row"] = sheet.ajouter_sujet(sujet)
+        sujet["angle"] = contenu.angle_du_jour(len(titres))
         sheet.ajouter_post(creer_carrousel(sujet, sujet["row"]))
         return
     sujet = sheet.prendre_sujet()
@@ -483,6 +484,9 @@ def commande_carrousel_reserve():
     with open(RESERVE, encoding="utf-8") as f:
         reserve = json.load(f)["carrousels"]
     titres = {t.strip().lower() for t in sheet.titres_sujets()}
+    m = _quand()
+    medieval = m.weekday() in C.JOURS_MOYEN_AGE and m.hour >= 16      # ces soirs-là d'abord ; les autres fois en dernier
+    reserve.sort(key=lambda r: str(r["fiche"].get("famille", "")).startswith("Moyen Âge") != medieval)
     for r in reserve:
         fiche = dict(r["fiche"], ecrit_par_claude=True)
         if fiche["sujet"].strip().lower() in titres:
@@ -553,7 +557,7 @@ def commande_preparer():
     e = P.charger()
     bilan, rates, creneaux_rates = [], 0, []
     # Le Reel est préparé EN DERNIER : il consomme beaucoup de quota Gemini ; s'il en manque, seul lui saute.
-    for heure, type_ in sorted(C.PLANNING, key=lambda x: x[1] == "reel"):
+    for heure, type_ in sorted(C.planning(demain), key=lambda x: x[1] == "reel"):
         hh, mm = map(int, heure.split(":"))
         prevu = dt.datetime.combine(demain, dt.time(hh, mm), PARIS)
         try:
@@ -561,6 +565,7 @@ def commande_preparer():
             # un 2e essai en secours (pas pour le Reel : il essaie déjà jusqu'à 3 sujets lui-même)
             # si tout échoue (quota Gemini vide), un carrousel de la réserve écrite par Claude prend la place
             for essai in ([type_] if type_ == "reel" else [type_, type_, "reserve"] if type_ == "carrousel"
+                          else ["reserve", "carrousel", "carrousel"] if type_ == "reserve"
                           else [type_, "actu", "reserve"]):
                 try:
                     post = _creer(essai, prevu)
@@ -635,7 +640,7 @@ def commande_rattrapage():
         if prevu < _maintenant() + dt.timedelta(minutes=25):
             print(f"{c['heure']} · {c['type']} : heure passée, post oublié")
             continue
-        types = ["reel"] if c["type"] == "reel" else [c["type"], "reserve"]
+        types = {"reel": ["reel"], "reserve": ["reserve", "carrousel"]}.get(c["type"], [c["type"], "reserve"])
         post = None
         for t in types:
             try:

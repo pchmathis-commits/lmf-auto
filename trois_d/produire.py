@@ -334,6 +334,24 @@ def _telegram(methode, fichier=None, **data):
         print("Telegram :", type(ex).__name__)
 
 
+def _reel_instagram(ep, video, episodes):
+    """Une vidéo 3D par jour aussi en Reel Instagram (Mathis, 26/12). Un échec ici ne bloque jamais YouTube."""
+    if any(x.get("publie_le") == _aujourdhui() and x.get("reel") for x in episodes):
+        return None
+    try:
+        from lmf import instagram as IG, reels
+        legende = ep["description"] + "\n\n" + " ".join(ep["hashtags"])
+        deja = IG.deja_publie(legende)
+        if deja:
+            return deja
+        copie = os.path.join(os.path.dirname(os.path.abspath(video)), f"video3d-{ep['id']}.mp4")
+        shutil.copy(video, copie)
+        return IG.publier_reel(reels.heberger(copie), legende, essai=False)
+    except Exception as ex:
+        print(f"Reel Instagram impossible ({type(ex).__name__})")     # journal public : pas de détail
+        return None
+
+
 def publier(ident, video=None, en_ligne=True):
     video = video or os.path.join(RACINE, "trois_d.mp4")
     ep = episode(ident)
@@ -350,17 +368,20 @@ def publier(ident, video=None, en_ligne=True):
             vid = Y.envoyer(video, titre, desc, [h.lstrip("#") for h in ep["hashtags"]], statut="public")
             lien = f"https://youtube.com/shorts/{vid}"
         e = etat()
+        reel = _reel_instagram(dict(ep, id=ident), video, e["episodes"])
         for x in e["episodes"]:
+            if x["id"] == ident and reel:
+                x["reel"] = reel
             if x["id"] == ident:
                 x.update(statut="publie", publie_le=_aujourdhui(), lien=lien, rang=sum(y["statut"] == "publie" for y in e["episodes"]))
         sauver(e)
         reste = sum(x["statut"] == "pret" for x in e["episodes"])
-        leg = f"🏰 Vidéo 3D en ligne sur YouTube : {ep['titre']}\n{lien}\n\nStock : {reste} épisode(s) d'avance."
+        leg = f"🏰 Vidéo 3D en ligne sur YouTube : {ep['titre']}\n{lien}\n" + (f"Reel Instagram : {reel}\n" if reel else "") + f"\nStock : {reste} épisode(s) d'avance."
     else:
         leg = f"🏰 Essai vidéo 3D (non publiée) : {ep['titre']}"
     _telegram("sendVideo", video, caption=leg, supports_streaming="true")
     if en_ligne:
-        _telegram("sendMessage", text="📋 Légende si tu la postes aussi sur TikTok ou Instagram :\n\n" + ep["description"] + "\n\n" + " ".join(ep["hashtags"]))
+        _telegram("sendMessage", text="📋 Légende si tu la postes aussi sur TikTok :\n\n" + ep["description"] + "\n\n" + " ".join(ep["hashtags"]))
     print("OK", lien or "(non publiée)")
 
 

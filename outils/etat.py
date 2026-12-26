@@ -79,7 +79,7 @@ def instagram():
     jeton = IG._jeton()
     base = f"{IG.BASE}/{C.IG_USER_ID}"
     abonnes = _json(base, params={"fields": "followers_count", "access_token": jeton})["followers_count"]
-    media = _json(base + "/media", params={"fields": "id,caption,media_type,media_url,thumbnail_url,timestamp,like_count,permalink",
+    media = _json(base + "/media", params={"fields": "id,caption,media_type,media_product_type,media_url,thumbnail_url,timestamp,like_count,permalink",
                                            "limit": 12, "access_token": jeton})["data"]
     posts = []
     for m in media:
@@ -92,7 +92,7 @@ def instagram():
                 pass
         posts.append({"titre": titre_court(m.get("caption")), "vues": vues, "likes": m.get("like_count"),
                       "image": vignette([u for u in (m.get("thumbnail_url"), m.get("media_url")) if u], f"ig{m['id']}.jpg") if len(posts) < 3 else None,
-                      "genre": "Carrousel" if m.get("media_type") == "CAROUSEL_ALBUM" else "Actu",
+                      "genre": "Carrousel" if m.get("media_type") == "CAROUSEL_ALBUM" else "Reel" if m.get("media_product_type") == "REELS" else "Actu",
                       "quand": int(date(m["timestamp"].replace("+0000", "+00:00")).timestamp() * 1000), "lien": m.get("permalink")})
     semaines = []
     fin = int(dt.datetime.now(dt.timezone.utc).timestamp())
@@ -136,11 +136,11 @@ def journee(posts, passages, m):
     from lmf import config as C
     jour, t0 = m.date().isoformat(), m.replace(hour=0, minute=0, second=0, microsecond=0)
     mn = lambda h: int(h[:2]) * 60 + int(h[3:])
-    reste = sorted((p for p in posts if p["quand"] >= t0.timestamp() * 1000), key=lambda p: p["quand"])
+    reste = sorted((p for p in posts if p["quand"] >= t0.timestamp() * 1000 and p["genre"] != "Reel"), key=lambda p: p["quand"])
     r = donnees("rates_du_jour.json")
     rates = {c["heure"] for c in r.get("creneaux", [])} if r.get("date") == jour else set()
-    noms = {"carrousel": "Carrousel", "actu": "Actu", "actu_carrousel": "Actu", "reel": "Reel"}
-    creneaux = [{"h": h, "cat": "insta", "nom": noms.get(t, t), "etat": "pret", "detail": ""} for h, t in C.PLANNING]
+    noms = {"carrousel": "Carrousel", "actu": "Actu", "actu_carrousel": "Actu", "reel": "Reel", "reserve": "Carrousel"}
+    creneaux = [{"h": h, "cat": "insta", "nom": noms.get(t, t), "etat": "pret", "detail": ""} for h, t in C.planning(m.date())]
     for p in reste:
         fait = (p["quand"] / 1000 - t0.timestamp()) / 60
         libres = [c for c in creneaux if c["etat"] == "pret" and mn(c["h"]) <= fait + 10]
@@ -164,6 +164,9 @@ def journee(posts, passages, m):
         ok = len(sortie) > k
         creneaux.append({"h": h, "cat": "youtube", "nom": "Vidéo 3D", "detail": sortie[k]["titre"] if ok else "",
                          "etat": "ok" if ok else "rate" if m.hour >= limite else "pret"})
+    reel = next((x for x in sortie if x.get("reel")), None)
+    creneaux.append({"h": "12:20", "cat": "insta", "nom": "Reel 3D", "detail": reel["titre"] if reel else "",
+                     "etat": "ok" if reel else "rate" if m.hour >= 22 else "pret"})
     contacts = donnees("prospection.json").get("contacts", [])
     partis = sum((c.get("envoye_le") or "")[:10] == jour for c in contacts)
     prevus = sum(c.get("statut") == "planifié" and (c.get("prevu_le") or "")[:10] == jour for c in contacts)

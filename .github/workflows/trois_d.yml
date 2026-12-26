@@ -93,9 +93,13 @@ jobs:
     needs: [voix, images]
     if: always() && needs.voix.outputs.episode != '' && (needs.images.result == 'success' || inputs.reprendre != '' || inputs.remonter != '')
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      SHEET_URL: ${{ secrets.SHEET_URL }}
+      SHEET_SECRET: ${{ secrets.SHEET_SECRET }}
+      GH_TOKEN: ${{ github.token }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
