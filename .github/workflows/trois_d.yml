@@ -140,7 +140,8 @@ jobs:
 
   alerte:
     needs: [voix, images, montage]
-    if: failure() || (needs.voix.result == 'success' && needs.voix.outputs.episode == '' && needs.voix.outputs.deja != 'oui')
+    # alerte seulement si les deux relances automatiques (faites par « Chiffres du widget ») n'ont pas suffi
+    if: (failure() && github.run_attempt >= 3) || (needs.voix.result == 'success' && needs.voix.outputs.episode == '' && needs.voix.outputs.deja != 'oui')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
