@@ -3,7 +3,7 @@
 Commande : python -m lmf.main finance <creneau>   (une vidéo par jour : hors_serie en semaine = finance de marché liée à l'actu, serie le week-end)
 1. script (Gemini) : scènes → phrases {voix (nombres en lettres), ecran (chiffres)} + visuel qui se construit ;
    ~185 mots pour tomber entre 1 min 01 et 1 min 05 sans remplissage ;
-2. voix ElevenLabs « Nicolas » (réglages par défaut de l'interface, vitesse calibrée) ; jamais payée deux fois ;
+2. voix ElevenLabs « Nicolas » (réglage expressif choisi par Mathis, vitesse calibrée) ; jamais payée deux fois ;
 3. montage (lmf/finance_rendu.py) : sous-titres karaoké calés sur la voix, schémas, bruitages, SANS musique ;
 4. envoi sur Telegram : la vidéo, la légende à coller, le commentaire à épingler.
 """
@@ -31,8 +31,12 @@ DUREE_MIN, DUREE_MAX, DUREE_CIBLE = 61.3, 64.6, 62.8
 MOTS_MIN, MOTS_MAX = 176, 196
 MOTS_PAR_S = 2.99          # mesuré sur Nicolas (151 mots → 50,4 s) ; recalibré après chaque vidéo
 VOIX = os.environ.get("FINANCE_VOIX", "Nicolas")
-MODELE_TTS = os.environ.get("FINANCE_MODELE_TTS", "eleven_v3")      # v3 : intonation naturelle + français forcé
-MODELE_SECOURS = "eleven_multilingual_v2"                               # seulement si v3 refuse la requête
+MODELE_TTS = os.environ.get("FINANCE_MODELE_TTS", "eleven_multilingual_v2")   # « voix 4 » choisie par Mathis le 27/12
+MODELE_SECOURS = "eleven_multilingual_v2" if MODELE_TTS == "eleven_v3" else "eleven_v3"   # si le premier refuse la requête
+REGLAGES = {   # voix 4 : plus expressive (style 0,4, stabilité 0,35)
+    "eleven_multilingual_v2": {"stability": 0.35, "similarity_boost": 0.75, "style": 0.4, "use_speaker_boost": True},
+    "eleven_v3": {"stability": 0.5, "similarity_boost": 0.75},
+}
 MARGE = 0.10   # 10 % du quota mensuel jamais dépensés
 
 
@@ -275,14 +279,16 @@ def texte_pour_voix(texte):
 
 
 def generer_voix(texte, dossier, vitesse=1.0):
-    """Voix Nicolas en français FORCÉ (language_code=fr). multilingual_v2 ignore language_code et lit parfois
-    le français comme de l'anglais (« C… est », « S… effondre ») : on passe donc par eleven_v3 (plus expressif).
-    Un refus (4xx) ne coûte aucun crédit : on retombe alors sur l'ancien modèle."""
-    essais = [
-        {"model_id": MODELE_TTS, "language_code": "fr", "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}},
-        {"model_id": MODELE_SECOURS, "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0,
-                                                        "use_speaker_boost": True, "speed": round(vitesse, 3)}},
-    ]
+    """Voix Nicolas, réglage « 4 » choisi à l'oreille par Mathis (27/12) : multilingual_v2, plus de ton qu'eleven_v3.
+    Un refus (4xx) ne coûte aucun crédit : on retombe alors sur eleven_v3 en français forcé."""
+    essais = []
+    for modele in (MODELE_TTS, MODELE_SECOURS):
+        corps = {"model_id": modele, "voice_settings": dict(REGLAGES[modele])}
+        if modele == "eleven_v3":
+            corps["language_code"] = "fr"
+        else:
+            corps["voice_settings"]["speed"] = round(vitesse, 3)
+        essais.append(corps)
     derniere = ""
     for corps in essais:
         r = _eleven(f"/v1/text-to-speech/{voix_id()}/with-timestamps", methode="POST", timeout=240,

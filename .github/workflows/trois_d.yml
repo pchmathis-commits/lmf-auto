@@ -64,6 +64,7 @@ jobs:
       - if: steps.id.outputs.episode != '' && inputs.reprendre == '' && inputs.remonter == ''
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FINANCE_MODELE_TTS: eleven_v3   # les Shorts 3D gardent leur voix ; la voix 4 est pour la finance
         run: |
           python -m trois_d.produire voix "${{ steps.id.outputs.episode }}" travail
           git config user.name "lmf-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
