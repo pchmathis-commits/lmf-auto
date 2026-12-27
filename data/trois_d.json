@@ -61,9 +61,12 @@
   {
    "id": "appartement",
    "titre": "Tour Eiffel : l'appartement secret, tout en haut",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "secret",
-   "test": "le secret est montré dès les 3 premières secondes, puis relancé par un second (« il n'y a pas de chambre »)"
+   "test": "le secret est montré dès les 3 premières secondes, puis relancé par un second (« il n'y a pas de chambre »)",
+   "publie_le": "2026-12-27",
+   "lien": "https://youtube.com/shorts/pk6cKc2u5aI",
+   "rang": 6
   },
   {
    "id": "fosse",
