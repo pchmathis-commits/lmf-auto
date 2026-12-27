@@ -13,7 +13,6 @@ const COLONNES_POSTS = ['ID', 'Type', 'Titre', 'Statut', 'Créé le', 'Publicati
 const COLONNES_SUJETS = ['Statut', 'Famille', 'Sujet', 'Couverture', 'Faits', 'Sources', 'Utilisé le'];
 const ONGLET_USAGE = 'Usage';
 const COLONNES_USAGE = ['Date', 'Modèle', 'Statut'];
-const HEURE_RECAP = 21;  // récap quotidien envoyé vers 21 h
 
 function props_() { return PropertiesService.getScriptProperties(); }
 function onglet_(nom) { return SpreadsheetApp.getActive().getSheetByName(nom); }
@@ -43,7 +42,7 @@ function installer() {
   if (!props_().getProperty('QUOTA_FLASH_LITE')) props_().setProperty('QUOTA_FLASH_LITE', '');
   ScriptApp.getProjectTriggers().filter(t => t.getHandlerFunction() === 'recapQuotidien')
     .forEach(t => ScriptApp.deleteTrigger(t));
-  ScriptApp.newTrigger('recapQuotidien').timeBased().everyDays(1).atHour(HEURE_RECAP).create();
+  // Récap du soir par mail supprimé à la demande de Mathis (27/12) : le bilan est déjà sur Telegram.
   SpreadsheetApp.getUi().alert(
     'Installation terminée.\n\nTon mot de passe SHEET_SECRET (à copier dans GitHub) :\n\n' +
     props_().getProperty('SECRET'));

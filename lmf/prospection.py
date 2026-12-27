@@ -1341,6 +1341,11 @@ def relancer(e):
                      "Si ce n'est pas le bon moment, ou pas la bonne personne, dites-le-moi simplement : "
                      "je ne vous relancerai pas.\n\n"
                      f"Bonne journée,\n\n{C.SIGNATURE_COM}")
+        elif c.get("famille") == "equity":
+            corps = (f"{salut}\n\nJe reviens vers vous au sujet de mon message de la semaine dernière : une campagne sur "
+                     "Le Média Français, payée en parts de votre société plutôt qu'en cash.\n\n"
+                     "Est-ce que l'idée mérite un appel de 15 minutes ? Si ce n'est pas le bon moment, dites-le-moi simplement.\n\n"
+                     f"Bien cordialement,\n\n{C.SIGNATURE}")
         elif c.get("famille") == "agence":
             corps = (f"{salut}\n\nJe me permets de revenir vers vous au sujet de mon message de la semaine dernière : "
                      "je cherche une agence pour représenter Le Média Français (300 000 abonnés cumulés) "
