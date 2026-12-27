@@ -1024,7 +1024,8 @@ def _avec_signature(corps, famille=None):
 
 
 def _tronque(corps):
-    return "Bien cordialement" not in (corps or "")
+    """Mail coupé : ni l'une ni l'autre des formules de fin (les mails « com IA » finissent par « Bonne journée, »)."""
+    return not any(f in (corps or "") for f in ("Bien cordialement", "Bonne journée"))
 
 
 def brouillon_reponse(c, leur_message, consigne=""):
@@ -1316,6 +1317,8 @@ def relancer(e):
     for c in e["contacts"]:
         if c["statut"] != "envoyé" or not c.get("envoye_le"):
             continue
+        if c.get("famille") == "com" and c.get("repare"):
+            continue   # 21-23/12 : l'offre Pendragon a été remplacée par celle du média avant l'envoi, pas de relance
         if m - lire_date(c["envoye_le"]) < dt.timedelta(days=c.get("relance_jours") or C.RELANCE_APRES_JOURS):
             continue
         salut = f"Bonjour {c['nom_contact']}," if c.get("nom_contact") else "Bonjour,"
@@ -1355,8 +1358,8 @@ def reparer(e):
     for c in e["contacts"]:
         c["email"] = re.sub(r"^(u003[ce]|x3[ce])+", "", c.get("email", ""))
         c["repondre_a"] = re.sub(r"^(u003[ce]|x3[ce])+", "", c.get("repondre_a", c["email"]))
-        if not _tronque(c.get("corps")) or c.get("repare"):
-            continue
+        if c.get("ecrit_par") == "claude" or not _tronque(c.get("corps")) or c.get("repare"):
+            continue   # un mail écrit par Claude n'est jamais réécrit
         try:
             if c["statut"] == "planifié":
                 nouveau = rediger(c, c.get("contexte", ""))
