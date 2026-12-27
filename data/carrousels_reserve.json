@@ -819,7 +819,16 @@
     },
     "legende": "À 27 mètres sous Paris, la salle forte de la Banque de France, « la Souterraine », garde l'or de la France : 2 436,8 tonnes, le 4e stock du monde.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#BanqueDeFrance #Or #Paris #HistoireDeFrance #LeMediaFrancais"
-   }
+   },
+   "recherche": [
+    "Banque de France",
+    "Napoléon Ier",
+    "Galerie dorée",
+    "Banque de France salle des coffres",
+    "Lingot",
+    "Or",
+    "Fonds monétaire international"
+   ]
   },
   {
    "fiche": {
@@ -890,7 +899,16 @@
     },
     "legende": "Depuis un accord passé par Henri IV en 1604, le chef de l'État français est chanoine d'honneur de Saint-Jean-de-Latran, la cathédrale de Rome. Un titre relancé en 1957 par René Coty.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#Président #Rome #Latran #HistoireDeFrance #LeMediaFrancais"
-   }
+   },
+   "recherche": [
+    "Basilique Saint-Jean-de-Latran",
+    "Saint-Siège",
+    "Henri IV (roi de France)",
+    "Chanoine",
+    "René Coty portrait",
+    "Charles de Gaulle",
+    "Emmanuel Macron"
+   ]
   },
   {
    "fiche": {
@@ -961,7 +979,16 @@
     },
     "legende": "Avant Londres et Broadway, Les Misérables a été créé en français, au Palais des sports de Paris en 1980, par Alain Boublil et Claude-Michel Schönberg. Plus de 70 millions de spectateurs l'ont vu depuis.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#LesMisérables #VictorHugo #ComédieMusicale #HistoireDeFrance #LeMediaFrancais"
-   }
+   },
+   "recherche": [
+    "Les Misérables (comédie musicale)",
+    "Victor Hugo",
+    "Claude-Michel Schönberg Alain Boublil",
+    "Palais des sports de Paris",
+    "Cameron Mackintosh",
+    "Barbican Centre",
+    "Les Misérables Broadway theatre"
+   ]
   },
   {
    "fiche": {
@@ -1031,7 +1058,16 @@
     },
     "legende": "Aveugle à 5 ans après un accident dans l'atelier de son père, Louis Braille met au point à 15 ans une écriture de 6 points, utilisée aujourd'hui dans le monde entier. Il entre au Panthéon en 1952.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#LouisBraille #Braille #Invention #HistoireDeFrance #LeMediaFrancais"
-   }
+   },
+   "recherche": [
+    "Louis Braille portrait",
+    "Coupvray",
+    "Maison natale de Louis Braille",
+    "Institut national des jeunes aveugles",
+    "Charles Barbier écriture nocturne",
+    "Braille",
+    "Panthéon (Paris)"
+   ]
   },
   {
    "fiche": {
@@ -1085,7 +1121,7 @@
       "image": "Cathédrale Notre-Dame de Paris"
      },
      {
-      "texte": "Pourtant, Clément V meurt le 20 avril 1314, et Philippe le Bel le 29 novembre.",
+      "texte": "Clément V meurt le 20 avril 1314, Philippe le Bel le 29 novembre à Fontainebleau.",
       "rouges": [
        "20 avril 1314",
        "29 novembre"
@@ -1101,7 +1137,16 @@
     },
     "legende": "Arrêtés en une seule nuit en 1307, les Templiers sont jugés pendant sept ans. Jacques de Molay finit sur le bûcher en mars 1314, et le pape comme le roi meurent dans l'année. La malédiction, elle, n'apparaît dans aucun document de l'époque : c'est une légende, rendue célèbre par Les Rois maudits.\n\nTu y crois, toi, à la malédiction ? 👇",
     "hashtags": "#Templiers #JacquesDeMolay #PhilippeLeBel #MoyenAge #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Exécution de Jacques de Molay",
+    "Arrestation des Templiers 1307",
+    "Interrogatoire Jacques de Molay",
+    "Clément V",
+    "Jacques de Molay",
+    "Cathédrale Notre-Dame de Paris",
+    "Château de Fontainebleau"
+   ]
   },
   {
    "fiche": {
@@ -1170,7 +1215,16 @@
     },
     "legende": "Richard Cœur de Lion la croyait imprenable. Après six mois de siège, Château-Gaillard tombe en mars 1204, et toute la Normandie suit. Les latrines ? Une légende tenace : le chroniqueur de Philippe Auguste raconte une entrée par la chapelle.\n\nTu connaissais la version des latrines ? 👇",
     "hashtags": "#ChateauGaillard #PhilippeAuguste #RichardCoeurDeLion #MoyenAge #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Richard Cœur de Lion",
+    "Château-Gaillard",
+    "Philippe II Auguste",
+    "Château-Gaillard ruines Les Andelys",
+    "latrines médiévales château",
+    "Château-Gaillard chapelle",
+    "Duché de Normandie"
+   ]
   },
   {
    "fiche": {
@@ -1239,7 +1293,16 @@
     },
     "legende": "Le franc, notre monnaie pendant plus de six siècles, est né pour payer la rançon d'un roi prisonnier. La pièce de 1360 montre Jean II à cheval, l'épée haute. Et quand son fils s'évade, le roi retourne de lui-même en captivité.\n\nTu savais que le franc était né d'une rançon ? 👇",
     "hashtags": "#JeanLeBon #Franc #GuerreDeCentAns #MoyenAge #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Bataille de Poitiers (1356)",
+    "Jean II le Bon",
+    "Tour de Londres",
+    "Traité de Brétigny",
+    "Franc à cheval",
+    "Louis Ier d'Anjou",
+    "Edward III of England portrait"
+   ]
   },
   {
    "fiche": {
@@ -1308,7 +1371,44 @@
     },
     "legende": "Ce soir-là, le roi Charles VI ne doit la vie qu'à une adolescente de 14 ans et à sa robe. Ses quatre compagnons meurent dans les jours qui suivent. L'histoire est restée sous le nom de « bal des ardents ».\n\nTu connaissais cette fête qui a mal tourné ? 👇",
     "hashtags": "#BalDesArdents #CharlesVI #Paris #MoyenAge #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Charles VI (roi de France)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Charles_VI_de_France_-_Dialogues_de_Pierre_Salmon_-_Bib_de_Gen%C3%A8ve_MsFr165f4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Attributed to Mazarine Master / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Hôtel Saint-Pol",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Fran%C3%A7ais_2691%2C_folio_001r_%28h%C3%B4tel_Saint-Pol%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Attributed to Philippe de Mazerolles / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Homme sauvage",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Vischer_Wilder_Mann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Photo: Andreas Praefcke / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Louis Ier d'Orléans",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Attribu%C3%A9_%C3%A0_Colart_de_Laon_-_Louis_d%27Orl%C3%A9ans_%28detail_de_la_Pri%C3%A8re_dans_les_jardins_des_oliviers%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Possibly Colart de Laon / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Jeanne II d'Auvergne",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Jeanne_de_Boulogne%2C_Duchess_of_Berry%2C_drawing_of_sculpture%2C_Hans_Holbein_the_Younger.jpg/1920px-Jeanne_de_Boulogne%2C_Duchess_of_Berry%2C_drawing_of_sculpture%2C_Hans_Holbein_the_Younger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Hans Holbein the Younger / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Bal des ardents",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Le_Bal_des_Ardents.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Philippe de Mazerolles / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Couvent des Célestins de Paris",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/LeonVCouventDesCelestins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Louis Boudan / Public domain / Wikimedia Commons"
+    }
+   ]
   },
   {
    "fiche": {
@@ -1377,7 +1477,16 @@
     },
     "legende": "À court de munitions, les marsouins de Bazeilles finissent par se rendre, et l'officier bavarois protège leur sortie. Leur auberge est aujourd'hui un musée, et chaque année les troupes de marine fêtent Bazeilles.\n\nTu connaissais l'histoire de la dernière cartouche ? 👇",
     "hashtags": "#Bazeilles #TroupesDeMarine #Marsouins #1870 #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Guerre franco-allemande de 1870",
+    "Bazeilles",
+    "Bazeilles 1870",
+    "Maison de la Dernière Cartouche",
+    "Arsène Lambert",
+    "Infanterie de marine 1870",
+    "Les Dernières Cartouches"
+   ]
   },
   {
    "fiche": {
@@ -1447,7 +1556,44 @@
     },
     "legende": "Caillebotte avait tout prévu dès 28 ans : sa collection devait entrer au musée. Mais en 1894, la peinture impressionniste choque encore, et l'État négocie pendant des années avant d'accepter une partie seulement du cadeau.\n\nQu'aurais-tu fait à la place de l'État ? 👇",
     "hashtags": "#Caillebotte #Impressionnisme #MuseeDOrsay #Heritage #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Les Raboteurs de parquet",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/1920px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Gustave Caillebotte / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Gustave Caillebotte",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Martial_Caillebotte_-_Gustave_Caillebotte_et_Berg%C3%A8re_sur_la_place_du_Caroussel%2C_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Martial Caillebotte / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Impressionnisme",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg/1920px-Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Pierre-Auguste Renoir / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Auguste Renoir",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Renoir%2C_Pierre-Auguste%2C_by_Dornac%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Dornac / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Claude Monet",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1920px-Claude_Monet_1899_Nadar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Nadar / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Musée du Luxembourg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mus%C3%A9e_Luxembourg_Paris_1.jpg/3840px-Mus%C3%A9e_Luxembourg_Paris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Chabe01 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Musée d'Orsay",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/MuseeOrsay_20070324.jpg/3840px-MuseeOrsay_20070324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Benh / CC BY 2.5 (Wikimedia Commons)"
+    }
+   ]
   },
   {
    "fiche": {
@@ -1516,7 +1662,16 @@
     },
     "legende": "Pasteur n'était pas médecin : c'est le docteur Grancher qui fait les injections. Joseph Meister survit, et le vaccin contre la rage fait le tour du monde. Le nom de Pasteur, lui, est entré dans la langue avec la pasteurisation.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#LouisPasteur #JosephMeister #Rage #Vaccin #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Joseph Meister",
+    "Alsace",
+    "Rage (maladie)",
+    "Louis Pasteur",
+    "Jacques-Joseph Grancher",
+    "Institut Pasteur",
+    "Pasteurisation"
+   ]
   },
   {
    "fiche": {
@@ -1585,7 +1740,44 @@
     },
     "legende": "Avant le 75, chaque tir faisait reculer le canon, qu'il fallait repointer. Le frein mis au point à Puteaux change tout, et la France le garde jalousement. En 1914, des milliers de « 75 » sont en ligne.\n\nTu connaissais l'histoire du 75 ? 👇",
     "hashtags": "#Canon75 #Artillerie #Armee #1914 #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Atelier de construction de Puteaux",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Canon_75_culasse.jpg/3840px-Canon_75_culasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Jebulon / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Canon de 75 modèle 1897",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canon_de_75_front.jpg/1920px-Canon_de_75_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "PHGCOM / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Artillerie de campagne",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Joseph-Albert Deport",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg/1920px-Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Sandstein / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Émile Rimailho",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Le_Colonel_Rimailho_fait_visiter_l%27usine_de_Saint-Chamond_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Agence de presse Meurisse / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Artillerie",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Première bataille de la Marne",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg/1920px-Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "vasse nicolas,antoine from Tarbes, FRANCE / CC BY 2.0 / Wikimedia Commons"
+    }
+   ]
   }
  ]
 }
