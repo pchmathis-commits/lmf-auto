@@ -602,11 +602,11 @@ def commande_preparer():
         except Exception as ex:
             traceback.print_exc()
             P.dire(e, f"⚠️ Prospects de demain ratés : {ex}")
-    P.dire(e, f"📋 Demain ({demain.strftime('%d/%m')}) :\n" + "\n".join(bilan)
-              + "\n\n" + P.texte_preparation(e, demain)
-              + "\n\nSans action de ta part, tout part aux heures prévues."
-              + ("\nUn post raté est retenté demain matin si son heure n'est pas passée. Sinon on l'oublie."
-                 if rates else ""))
+    # message court (Mathis, 27/12) : les posts en une ligne, le détail seulement s'il y en a un de raté
+    prets = sum(b.startswith("✅") for b in bilan)
+    P.dire(e, f"📋 Demain ({demain.strftime('%d/%m')}) : {prets} post(s) prêt(s)"
+              + "".join("\n" + b for b in bilan if b.startswith("❌"))
+              + "\n\n" + P.texte_preparation(e, demain))
     P.sauver(e)
 
 

@@ -1259,30 +1259,28 @@ def generer_du_jour(e, jour=None, apercus=True):
     return retenus
 
 
-CATEGORIES = [("📣 Prospection Le Média Français", lambda f: f not in ("com", "equity")),
-              ("🤖 Com IA Pendragon", lambda f: f == "com"),
-              ("🤝 Media for equity", lambda f: f == "equity")]
+CATEGORIES = [("Media for equity", lambda f: f == "equity"),
+              ("Prospection Com IA", lambda f: f == "com"),
+              ("Prospection LMF", lambda f: f not in ("com", "equity"))]
 
 
 def texte_preparation(e, jour):
-    """Résumé des mails prévus pour `jour`, par catégorie (pour le message d'audit du soir)."""
-    if jour_off(jour):
-        return "📤 Prospection : en pause ce jour-là."
+    """Message court (Mathis, 27/12) : juste les noms de ceux à qui on écrit `jour`, par catégorie."""
+    if jour_off(jour) or jour.weekday() >= 5:
+        return "Prospection : pas d'envoi ce jour-là."
     prevus = [c for c in e["contacts"] if c.get("statut") == "planifié" and c.get("prevu_le")
               and lire_date(c["prevu_le"]).date() == jour]
     if not prevus:
-        return "📤 Prospection : aucun mail prévu."
+        prep = e.get("derniere_preparation") or {}
+        cause = prep.get("cause") if prep.get("jour") == jour.isoformat() else None
+        return "⚠️ Prospection : aucun mail prévu" + (f" ({cause})." if cause else ".")
     prevus.sort(key=lambda c: c["prevu_le"])
-    debut, fin = lire_date(prevus[0]["prevu_le"]).strftime("%H:%M"), lire_date(prevus[-1]["prevu_le"]).strftime("%H:%M")
-    lignes = [f"📤 Prospection : {len(prevus)} mail(s) prévus sur {C.MAILS_PAR_JOUR}, de {debut} à {fin}."]
-    prep = e.get("derniere_preparation") or {}
-    if prep.get("jour") == jour.isoformat():
-        lignes.append("⚠️ Préparation incomplète : " + prep["cause"] + "." if prep.get("cause") else "✅ Préparation sans problème.")
+    blocs = []
     for titre, test in CATEGORIES:
         noms = [c["organisation"] for c in prevus if test(c.get("famille"))]
         if noms:
-            lignes.append(f"\n{titre} ({len(noms)}) :\n" + "\n".join("• " + n for n in noms))
-    return "\n".join(lignes)
+            blocs.append(f"{titre} :\n" + "\n".join("- " + n for n in noms))
+    return "\n\n".join(blocs)
 
 
 def annulations_du_mail(e):

@@ -19,6 +19,7 @@ concurrency:
 
 jobs:
   longue:
+    if: false   # en pause à la demande de Mathis (27/12) : supprimer cette ligne pour relancer les vidéos longues
     runs-on: ubuntu-latest
     timeout-minutes: 150
     permissions:
