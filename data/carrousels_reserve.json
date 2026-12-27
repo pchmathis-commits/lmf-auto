@@ -753,76 +753,6 @@
   },
   {
    "fiche": {
-    "sujet": "Sur l'île de Sainte-Hélène, 14 hectares appartiennent à la France depuis 1858",
-    "famille": "L'influence cachée de la France à l'étranger",
-    "sources": "Wikipédia (Domaines français de Sainte-Hélène) ; napoleon.org (achat de la maison de Longwood et du domaine de la Tombe)"
-   },
-   "c": {
-    "nom_sujet": "Sainte-Hélène française",
-    "couverture": {
-     "texte": "Au milieu de l'Atlantique, ce bout de terre est français",
-     "rouges": [
-      "français"
-     ],
-     "image": "Longwood House"
-    },
-    "slides": [
-     {
-      "texte": "En 1815, les Britanniques exilent Napoléon sur Sainte-Hélène, en plein Atlantique Sud.",
-      "rouges": [
-       "Sainte-Hélène"
-      ],
-      "image": "Napoléon Ier"
-     },
-     {
-      "texte": "Il y meurt le 5 mai 1821, dans la maison de Longwood.",
-      "rouges": [
-       "5 mai 1821"
-      ],
-      "image": "Sainte-Hélène (île)"
-     },
-     {
-      "texte": "Son corps est rapatrié en 1840 et repose aux Invalides.",
-      "rouges": [
-       "1840",
-       "Invalides"
-      ],
-      "image": "Retour des cendres"
-     },
-     {
-      "texte": "Mais Napoléon III négocie dès 1854 le rachat de Longwood et de la vallée du Tombeau.",
-      "rouges": [
-       "Napoléon III"
-      ],
-      "image": "Napoléon III"
-     },
-     {
-      "texte": "En 1858, ces terres deviennent propriété de la France.",
-      "rouges": [
-       "1858"
-      ],
-      "image": "Domaines français de Sainte-Hélène"
-     },
-     {
-      "texte": "Aujourd'hui, 14 hectares de l'île appartiennent toujours au ministère des Affaires étrangères.",
-      "rouges": [
-       "14 hectares"
-      ],
-      "image": "Ministère de l'Europe et des Affaires étrangères"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Napoléon est mort à Longwood le 5 mai 1821. Racheté sous Napoléon III et devenu français en 1858, le domaine appartient toujours à la France, avec la vallée du Tombeau et le pavillon des Briars, donné en 1959 : 14 hectares en tout.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#Napoléon #SainteHélène #HistoireDeFrance #LeMediaFrancais"
-   }
-  },
-  {
-   "fiche": {
     "sujet": "La Souterraine : 2 436 tonnes d'or de la France gardées à 27 mètres sous Paris",
     "famille": "Argent, héritages et fortunes",
     "sources": "banque-france.fr (Les réserves d'or de la Banque de France : 2 436,8 t, 4e rang, la Souterraine à 27 m) ; Wikipédia (Banque de France)"
@@ -1101,6 +1031,560 @@
     },
     "legende": "Aveugle à 5 ans après un accident dans l'atelier de son père, Louis Braille met au point à 15 ans une écriture de 6 points, utilisée aujourd'hui dans le monde entier. Il entre au Panthéon en 1952.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#LouisBraille #Braille #Invention #HistoireDeFrance #LeMediaFrancais"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Jacques de Molay, dernier grand maître des Templiers, brûlé à Paris en 1314 et la légende de sa malédiction",
+    "famille": "Moyen Âge et mystères",
+    "sources": "fr.wikipedia.org/wiki/Jacques_de_Molay (arrestations : 138 frères à Paris ; bûcher en mars 1314 sur l'île aux Juifs ; la malédiction est une légende, formulée au XVIe siècle et popularisée par Les Rois maudits) ; letribunaldunet.fr (arrestation le vendredi 13 octobre 1307 ; mort de Clément V le 20 avril 1314 et de Philippe le Bel le 29 novembre 1314) ; jurist.org (13 octobre 1307)"
+   },
+   "c": {
+    "nom_sujet": "Jacques de Molay",
+    "couverture": {
+     "texte": "Sur le bûcher, il aurait maudit le roi de France",
+     "rouges": [
+      "maudit"
+     ],
+     "image": "Philippe IV le Bel"
+    },
+    "slides": [
+     {
+      "texte": "Le vendredi 13 octobre 1307, Philippe le Bel fait arrêter les Templiers du royaume.",
+      "rouges": [
+       "13 octobre 1307"
+      ],
+      "image": "Ordre du Temple"
+     },
+     {
+      "texte": "Accusés d'hérésie, beaucoup avouent sous la torture. À Paris, 138 frères sont interrogés.",
+      "rouges": [
+       "torture"
+      ],
+      "image": "Procès de l'ordre du Temple"
+     },
+     {
+      "texte": "En 1312, au concile de Vienne, le pape Clément V supprime l'ordre du Temple.",
+      "rouges": [
+       "supprime l'ordre"
+      ],
+      "image": "Clément V"
+     },
+     {
+      "texte": "En mars 1314, le grand maître Jacques de Molay est brûlé vif à Paris.",
+      "rouges": [
+       "Jacques de Molay"
+      ],
+      "image": "Jacques de Molay"
+     },
+     {
+      "texte": "Face à Notre-Dame, il aurait cité le pape et le roi devant Dieu : c'est une légende.",
+      "rouges": [
+       "légende"
+      ],
+      "image": "Cathédrale Notre-Dame de Paris"
+     },
+     {
+      "texte": "Pourtant, Clément V meurt le 20 avril 1314, et Philippe le Bel le 29 novembre.",
+      "rouges": [
+       "20 avril 1314",
+       "29 novembre"
+      ],
+      "image": "Château de Fontainebleau"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Arrêtés en une seule nuit en 1307, les Templiers sont jugés pendant sept ans. Jacques de Molay finit sur le bûcher en mars 1314, et le pape comme le roi meurent dans l'année. La malédiction, elle, n'apparaît dans aucun document de l'époque : c'est une légende, rendue célèbre par Les Rois maudits.\n\nTu y crois, toi, à la malédiction ? 👇",
+    "hashtags": "#Templiers #JacquesDeMolay #PhilippeLeBel #MoyenAge #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Château-Gaillard, la forteresse de Richard Cœur de Lion prise par Philippe Auguste le 6 mars 1204 : latrines (légende) ou fenêtre de la chapelle",
+    "famille": "Moyen Âge et mystères",
+    "sources": "culture.gouv.fr DRAC Normandie (Château-Gaillard bâti entre 1196 et 1198 par Richard Cœur de Lion, assiégé en 1203, pris en 1204) ; fr.wikipedia.org/wiki/Siège_de_Château-Gaillard (expulsion des non-combattants par Roger de Lacy, centaines de personnes bloquées entre les lignes ; entrée par une fenêtre basse de la chapelle selon Guillaume le Breton, les latrines sont une légende) ; theatrum-belli.com (prise le 6 mars 1204) ; herodote.net (Les affamés de Château-Gaillard ; chute de Rouen et fin de la Normandie ducale en 1204)"
+   },
+   "c": {
+    "nom_sujet": "Château-Gaillard",
+    "couverture": {
+     "texte": "Bâtie en 2 ans, cette forteresse imprenable a pourtant cédé",
+     "rouges": [
+      "2 ans"
+     ],
+     "image": "Richard Cœur de Lion"
+    },
+    "slides": [
+     {
+      "texte": "Entre 1196 et 1198, Richard Cœur de Lion bâtit Château-Gaillard au-dessus de la Seine.",
+      "rouges": [
+       "Château-Gaillard"
+      ],
+      "image": "Château-Gaillard"
+     },
+     {
+      "texte": "En 1203, le roi Philippe Auguste l'assiège pour arracher la Normandie à Jean sans Terre.",
+      "rouges": [
+       "Philippe Auguste"
+      ],
+      "image": "Philippe II Auguste"
+     },
+     {
+      "texte": "Pour tenir, Roger de Lacy chasse les bouches inutiles : des centaines meurent de faim.",
+      "rouges": [
+       "meurent de faim"
+      ],
+      "image": "Siège de Château-Gaillard"
+     },
+     {
+      "texte": "La légende raconte que les assaillants sont entrés par les latrines.",
+      "rouges": [
+       "latrines"
+      ],
+      "image": "Latrines"
+     },
+     {
+      "texte": "Le chroniqueur Guillaume le Breton parle plutôt d'une fenêtre basse de la chapelle.",
+      "rouges": [
+       "fenêtre basse"
+      ],
+      "image": "Guillaume le Breton"
+     },
+     {
+      "texte": "Le 6 mars 1204, la forteresse tombe. Quelques mois plus tard, Rouen capitule.",
+      "rouges": [
+       "6 mars 1204"
+      ],
+      "image": "Duché de Normandie"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Richard Cœur de Lion la croyait imprenable. Après six mois de siège, Château-Gaillard tombe en mars 1204, et toute la Normandie suit. Les latrines ? Une légende tenace : le chroniqueur de Philippe Auguste raconte une entrée par la chapelle.\n\nTu connaissais la version des latrines ? 👇",
+    "hashtags": "#ChateauGaillard #PhilippeAuguste #RichardCoeurDeLion #MoyenAge #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "La rançon de Jean II le Bon, capturé à Poitiers en 1356 : 3 millions d'écus d'or et la naissance du franc le 5 décembre 1360",
+    "famille": "Moyen Âge et mystères",
+    "sources": "fr.vikidia.org/wiki/Jean_II_le_Bon (capturé à Poitiers en 1356, rançon d'environ 3 millions d'écus d'or, traité de Brétigny 1360, évasion de Louis d'Anjou en 1363, mort à Londres le 8 avril 1364) ; connexionfrance.com (franc annoncé à Compiègne le 5 décembre 1360 pour payer la rançon, 3 millions d'écus) ; fr.wikipedia.org/wiki/Franc_à_cheval (3,88 g d'or fin, valeur d'une livre tournois) ; fr.wikipedia.org/wiki/Jean_II_le_Bon (environ 4 ans de captivité, tour de Londres en 1360)"
+   },
+   "c": {
+    "nom_sujet": "Jean II le Bon",
+    "couverture": {
+     "texte": "Ce roi de France valait 3 millions d'écus d'or",
+     "rouges": [
+      "3 millions"
+     ],
+     "image": "Bataille de Poitiers (1356)"
+    },
+    "slides": [
+     {
+      "texte": "En septembre 1356, à Poitiers, le roi Jean II le Bon est capturé par les Anglais.",
+      "rouges": [
+       "Jean II le Bon"
+      ],
+      "image": "Jean II le Bon"
+     },
+     {
+      "texte": "Emmené en Angleterre, il reste prisonnier pendant environ quatre ans.",
+      "rouges": [
+       "quatre ans"
+      ],
+      "image": "Tour de Londres"
+     },
+     {
+      "texte": "En 1360, le traité de Brétigny fixe sa rançon à 3 millions d'écus d'or.",
+      "rouges": [
+       "3 millions d'écus"
+      ],
+      "image": "Traité de Brétigny"
+     },
+     {
+      "texte": "Pour la payer, il crée le 5 décembre 1360 à Compiègne une pièce : le franc.",
+      "rouges": [
+       "le franc"
+      ],
+      "image": "Franc à cheval"
+     },
+     {
+      "texte": "Son fils Louis d'Anjou, laissé en otage, s'évade en 1363.",
+      "rouges": [
+       "s'évade"
+      ],
+      "image": "Louis Ier d'Anjou"
+     },
+     {
+      "texte": "Par honneur, Jean repart en Angleterre. Il meurt à Londres le 8 avril 1364.",
+      "rouges": [
+       "8 avril 1364"
+      ],
+      "image": "Édouard III"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Le franc, notre monnaie pendant plus de six siècles, est né pour payer la rançon d'un roi prisonnier. La pièce de 1360 montre Jean II à cheval, l'épée haute. Et quand son fils s'évade, le roi retourne de lui-même en captivité.\n\nTu savais que le franc était né d'une rançon ? 👇",
+    "hashtags": "#JeanLeBon #Franc #GuerreDeCentAns #MoyenAge #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le bal des ardents, 28 janvier 1393 : Charles VI déguisé en sauvage échappe aux flammes grâce à la duchesse de Berry",
+    "famille": "Moyen Âge et mystères",
+    "sources": "fr.wikipedia.org/wiki/Bal_des_ardents (hôtel Saint-Pol, six danseurs dont le roi, costumes de lin enduits de poix et d'étoupe, torche de Louis d'Orléans, Jeanne de Boulogne duchesse de Berry 14 ans, quatre morts, Nantouillet dans un cuvier, chapelle aux Célestins) ; worldhistory.org/trans/fr/2-2797/bal-des-ardents (28 janvier 1393, hôtel Saint-Pol, quatre morts)"
+   },
+   "c": {
+    "nom_sujet": "Bal des ardents",
+    "couverture": {
+     "texte": "Ce bal masqué a failli coûter la vie au roi",
+     "rouges": [
+      "bal masqué"
+     ],
+     "image": "Charles VI (roi de France)"
+    },
+    "slides": [
+     {
+      "texte": "Le 28 janvier 1393, Charles VI donne une fête à l'hôtel Saint-Pol, à Paris.",
+      "rouges": [
+       "28 janvier 1393"
+      ],
+      "image": "Hôtel Saint-Pol"
+     },
+     {
+      "texte": "Le roi et cinq seigneurs dansent déguisés en sauvages : lin, poix et étoupe.",
+      "rouges": [
+       "sauvages"
+      ],
+      "image": "Homme sauvage"
+     },
+     {
+      "texte": "Louis d'Orléans, le frère du roi, approche une torche. Les costumes s'embrasent.",
+      "rouges": [
+       "torche"
+      ],
+      "image": "Louis Ier d'Orléans"
+     },
+     {
+      "texte": "Jeanne de Boulogne, duchesse de Berry, 14 ans, étouffe les flammes du roi sous sa robe.",
+      "rouges": [
+       "Jeanne de Boulogne"
+      ],
+      "image": "Jeanne II d'Auvergne"
+     },
+     {
+      "texte": "Nantouillet survit en plongeant dans un cuvier. Quatre danseurs meurent brûlés.",
+      "rouges": [
+       "Quatre danseurs"
+      ],
+      "image": "Bal des ardents"
+     },
+     {
+      "texte": "En pénitence, Louis d'Orléans fait bâtir une chapelle aux Célestins de Paris.",
+      "rouges": [
+       "Célestins"
+      ],
+      "image": "Couvent des Célestins de Paris"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Ce soir-là, le roi Charles VI ne doit la vie qu'à une adolescente de 14 ans et à sa robe. Ses quatre compagnons meurent dans les jours qui suivent. L'histoire est restée sous le nom de « bal des ardents ».\n\nTu connaissais cette fête qui a mal tourné ? 👇",
+    "hashtags": "#BalDesArdents #CharlesVI #Paris #MoyenAge #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Bazeilles, 1er septembre 1870 : la maison de la dernière cartouche défendue par l'infanterie de marine du commandant Lambert",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "le-souvenir-francais.fr (historique de la Maison de la dernière cartouche : 1er septembre 1870, Division bleue, près de 120 soldats, commandant Arsène Lambert blessé au pied, plus de deux heures et demie de tirs jusqu'à épuisement des munitions, Bavarois, tableau d'Alphonse de Neuville au Salon de 1873, musée inauguré en 1901, fête des troupes de marine depuis 1951) ; info.gouv.fr (commémoration des combats de Bazeilles)"
+   },
+   "c": {
+    "nom_sujet": "Bazeilles",
+    "couverture": {
+     "texte": "Ces 120 marsouins ont tiré jusqu'à leur dernière cartouche",
+     "rouges": [
+      "120 marsouins"
+     ],
+     "image": "Guerre franco-allemande de 1870"
+    },
+    "slides": [
+     {
+      "texte": "1er septembre 1870, à Bazeilles, près de Sedan : l'armée française est encerclée.",
+      "rouges": [
+       "Bazeilles"
+      ],
+      "image": "Bazeilles"
+     },
+     {
+      "texte": "La « Division bleue », l'infanterie de marine, défend le village maison par maison.",
+      "rouges": [
+       "Division bleue"
+      ],
+      "image": "Bataille de Bazeilles"
+     },
+     {
+      "texte": "Dans une auberge, près de 120 soldats tiennent tête aux Bavarois.",
+      "rouges": [
+       "120 soldats"
+      ],
+      "image": "Maison de la Dernière Cartouche"
+     },
+     {
+      "texte": "Le commandant Arsène Lambert, blessé au pied, dirige la défense depuis l'étage.",
+      "rouges": [
+       "Arsène Lambert"
+      ],
+      "image": "Arsène Lambert"
+     },
+     {
+      "texte": "Ils tirent plus de deux heures et demie, jusqu'à épuisement des munitions.",
+      "rouges": [
+       "épuisement des munitions"
+      ],
+      "image": "Troupes de marine"
+     },
+     {
+      "texte": "En 1873, Alphonse de Neuville l'immortalise dans un tableau : Les Dernières Cartouches.",
+      "rouges": [
+       "Les Dernières Cartouches"
+      ],
+      "image": "Les Dernières Cartouches"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "À court de munitions, les marsouins de Bazeilles finissent par se rendre, et l'officier bavarois protège leur sortie. Leur auberge est aujourd'hui un musée, et chaque année les troupes de marine fêtent Bazeilles.\n\nTu connaissais l'histoire de la dernière cartouche ? 👇",
+    "hashtags": "#Bazeilles #TroupesDeMarine #Marsouins #1870 #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le legs Caillebotte : 67 tableaux impressionnistes offerts à l'État, qui n'en accepte que 40 (1894-1897)",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "universalis.fr (Gustave Caillebotte : premier testament le 3 novembre 1876 à 28 ans, mort en février 1894, Renoir exécuteur testamentaire, 67 tableaux offerts, 40 acceptés, salle ouverte au musée du Luxembourg le 9 février 1897, Manet, Monet, Renoir, Pissarro, Sisley, Cézanne, pastels de Degas)"
+   },
+   "c": {
+    "nom_sujet": "Gustave Caillebotte",
+    "couverture": {
+     "texte": "L'État n'a accepté que 40 des 67 tableaux offerts",
+     "rouges": [
+      "40",
+      "67"
+     ],
+     "image": "Les Raboteurs de parquet"
+    },
+    "slides": [
+     {
+      "texte": "Gustave Caillebotte, peintre et riche héritier, achète les toiles de ses amis impressionnistes.",
+      "rouges": [
+       "Gustave Caillebotte"
+      ],
+      "image": "Gustave Caillebotte"
+     },
+     {
+      "texte": "Le 3 novembre 1876, à 28 ans, il rédige son testament : sa collection ira à l'État.",
+      "rouges": [
+       "3 novembre 1876"
+      ],
+      "image": "Impressionnisme"
+     },
+     {
+      "texte": "Il meurt en février 1894. Son exécuteur testamentaire s'appelle Auguste Renoir.",
+      "rouges": [
+       "Auguste Renoir"
+      ],
+      "image": "Auguste Renoir"
+     },
+     {
+      "texte": "Monet, Degas, Cézanne, Pissarro, Sisley, Manet : 67 tableaux sont offerts.",
+      "rouges": [
+       "67 tableaux"
+      ],
+      "image": "Claude Monet"
+     },
+     {
+      "texte": "L'administration hésite, puis n'en accepte que 40, exposés au Luxembourg dès 1897.",
+      "rouges": [
+       "40"
+      ],
+      "image": "Musée du Luxembourg"
+     },
+     {
+      "texte": "Aujourd'hui, ces chefs-d'œuvre font la fierté du musée d'Orsay.",
+      "rouges": [
+       "musée d'Orsay"
+      ],
+      "image": "Musée d'Orsay"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Caillebotte avait tout prévu dès 28 ans : sa collection devait entrer au musée. Mais en 1894, la peinture impressionniste choque encore, et l'État négocie pendant des années avant d'accepter une partie seulement du cadeau.\n\nQu'aurais-tu fait à la place de l'État ? 👇",
+    "hashtags": "#Caillebotte #Impressionnisme #MuseeDOrsay #Heritage #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Joseph Meister, 9 ans, premier humain vacciné contre la rage par Louis Pasteur le 6 juillet 1885, et le mot pasteurisation",
+    "famille": "Le héros français méconnu derrière un objet célèbre",
+    "sources": "pasteur.fr (histoire de la première vaccination contre la rage : Joseph Meister, 9 ans, alsacien, mordu 14 fois en juillet 1885, Dr Grancher ; Institut Pasteur inauguré le 14 novembre 1888) ; allodocteurs.fr (examen par Pasteur le 6 juillet 1885, 13 injections en 10 jours, Meister engagé comme gardien de l'Institut) ; universalis.fr (pasteurisation, du nom de Louis Pasteur)"
+   },
+   "c": {
+    "nom_sujet": "Joseph Meister",
+    "couverture": {
+     "texte": "Mordu 14 fois, cet enfant de 9 ans était condamné",
+     "rouges": [
+      "14 fois"
+     ],
+     "image": "Joseph Meister"
+    },
+    "slides": [
+     {
+      "texte": "Juillet 1885, en Alsace : Joseph Meister, 9 ans, est mordu par un chien enragé.",
+      "rouges": [
+       "Joseph Meister"
+      ],
+      "image": "Alsace"
+     },
+     {
+      "texte": "À l'époque, la rage déclarée tue presque toujours. Sa mère l'emmène à Paris.",
+      "rouges": [
+       "rage"
+      ],
+      "image": "Rage (maladie)"
+     },
+     {
+      "texte": "Le 6 juillet 1885, le chimiste Louis Pasteur décide de tenter son vaccin.",
+      "rouges": [
+       "Louis Pasteur"
+      ],
+      "image": "Louis Pasteur"
+     },
+     {
+      "texte": "Le docteur Grancher lui fait 13 injections en 10 jours. L'enfant survit.",
+      "rouges": [
+       "13 injections"
+      ],
+      "image": "Jacques-Joseph Grancher"
+     },
+     {
+      "texte": "Devenu adulte, Joseph Meister sera gardien de l'Institut Pasteur, à Paris.",
+      "rouges": [
+       "gardien"
+      ],
+      "image": "Institut Pasteur"
+     },
+     {
+      "texte": "Et le nom de Pasteur est devenu un mot : la pasteurisation.",
+      "rouges": [
+       "pasteurisation"
+      ],
+      "image": "Pasteurisation"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Pasteur n'était pas médecin : c'est le docteur Grancher qui fait les injections. Joseph Meister survit, et le vaccin contre la rage fait le tour du monde. Le nom de Pasteur, lui, est entré dans la langue avec la pasteurisation.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LouisPasteur #JosephMeister #Rage #Vaccin #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le canon de 75 modèle 1897 et son frein oléopneumatique, développé et gardé dans le plus grand secret",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "musee-armee.fr (fiche objet : canon de 75 conçu par Deport, Sainte-Claire Deville et Rimailho, frein oléopneumatique, recul du tube de 1,20 m sans dépointage, 20 coups par minute en théorie, batailles de la Marne) ; warfarehistorynetwork.com (développement dans le plus grand secret, officiers d'artillerie interdits de voir le piston du frein au démontage)"
+   },
+   "c": {
+    "nom_sujet": "Canon de 75",
+    "couverture": {
+     "texte": "Ses propres artilleurs n'avaient pas le droit de voir ça",
+     "rouges": [
+      "pas le droit"
+     ],
+     "image": "Atelier de construction de Puteaux"
+    },
+    "slides": [
+     {
+      "texte": "En 1897, la France se dote d'une arme révolutionnaire : le canon de 75.",
+      "rouges": [
+       "canon de 75"
+      ],
+      "image": "Canon de 75 modèle 1897"
+     },
+     {
+      "texte": "Son atout : un frein oléopneumatique. Le tube recule de 1,20 m puis revient en place.",
+      "rouges": [
+       "frein oléopneumatique"
+      ],
+      "image": "Artillerie de campagne"
+     },
+     {
+      "texte": "Il est mis au point par Deport, Sainte-Claire Deville et Rimailho, dans le plus grand secret.",
+      "rouges": [
+       "Deport"
+      ],
+      "image": "Joseph-Albert Deport"
+     },
+     {
+      "texte": "Les officiers d'artillerie n'ont pas le droit de voir le piston du frein.",
+      "rouges": [
+       "piston"
+      ],
+      "image": "Émile Rimailho"
+     },
+     {
+      "texte": "Comme il ne bouge plus, il peut tirer jusqu'à 20 coups par minute.",
+      "rouges": [
+       "20 coups par minute"
+      ],
+      "image": "Artillerie"
+     },
+     {
+      "texte": "En 1914, il fait des ravages pendant la bataille de la Marne.",
+      "rouges": [
+       "bataille de la Marne"
+      ],
+      "image": "Première bataille de la Marne"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Avant le 75, chaque tir faisait reculer le canon, qu'il fallait repointer. Le frein mis au point à Puteaux change tout, et la France le garde jalousement. En 1914, des milliers de « 75 » sont en ligne.\n\nTu connaissais l'histoire du 75 ? 👇",
+    "hashtags": "#Canon75 #Artillerie #Armee #1914 #HistoireDeFrance"
    }
   }
  ]
