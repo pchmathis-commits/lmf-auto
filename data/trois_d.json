@@ -74,6 +74,13 @@
    "statut": "pret",
    "concept": "exploit",
    "test": "l'exploit commence là où l'histoire devrait finir : vers 15 s, l'avion vide devient le héros et sa trajectoire se dessine en rouge"
+  },
+  {
+   "id": "colombat",
+   "titre": "Enfermé au Mont-Saint-Michel : comment tu sors ?",
+   "statut": "pret",
+   "concept": "dedans",
+   "test": "même question que la Bastille sur un lieu plus connu : la première image part du prisonnier et recule jusqu'au Mont entier"
   }
  ]
 }
