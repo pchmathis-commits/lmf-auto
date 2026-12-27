@@ -2,19 +2,13 @@
  "file_serie": [
   {
    "serie": "RACHATS D'ENTREPRISE",
-   "sujet": "MBI",
-   "detail": "Management Buy In : des managers extérieurs rachètent une entreprise",
-   "gauche": "RACHATS D'ENTREPRISE"
-  },
-  {
-   "serie": "RACHATS D'ENTREPRISE",
    "sujet": "La revente",
    "detail": "la sortie : comment le dirigeant et le fonds revendent et ce qu'ils gagnent",
    "gauche": "RACHATS D'ENTREPRISE"
   }
  ],
  "episode_MONTAGES FISCAUX": 6,
- "episode_RACHATS D'ENTREPRISE": 4,
+ "episode_RACHATS D'ENTREPRISE": 5,
  "publies": [
   "Holding",
   "SCI",
@@ -38,8 +32,9 @@
   "Pourquoi tes obligations chutent",
   "La Faillite de Lehman Brothers et les C.D.S.",
   "L'Or et les Taux d'Intérêt",
-  "MBO : Rachète ta boîte"
+  "MBO : Rachète ta boîte",
+  "Racheter la boîte d'un autre"
  ],
  "derniers": [],
- "mots_par_s": 3.034
+ "mots_par_s": 3.026
 }
