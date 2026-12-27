@@ -1356,14 +1356,42 @@
     "legende": "Richard Cœur de Lion la croyait imprenable. Après six mois de siège, Château-Gaillard tombe en mars 1204, et toute la Normandie suit. Les latrines ? Une légende tenace : le chroniqueur de Philippe Auguste raconte une entrée par la chapelle.\n\nTu connaissais la version des latrines ? 👇",
     "hashtags": "#ChateauGaillard #PhilippeAuguste #RichardCoeurDeLion #MoyenAge #HistoireDeFrance"
    },
-   "recherche": [
-    "Richard Cœur de Lion",
-    "Château-Gaillard",
-    "Philippe II Auguste",
-    "Château-Gaillard Les Andelys",
-    "Latrines",
-    "Château Gaillard Andelys Seine",
-    "Rouen"
+   "photos": [
+    {
+     "requete": "Richard Cœur de Lion",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Richard_Coeur_de_Lion_par_Pierre_Victor_Verreydt%2C1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Pierre Victor Verreydt (1813-1848) / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Château-Gaillard",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chateau_Gaillard_at_sunset_-_10mm.jpg/3840px-Chateau_Gaillard_at_sunset_-_10mm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Casper Moller / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Philippe II Auguste",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Louis-F%C3%A9lix_Amiel-Philippe_II_dit_Philippe-Auguste_Roi_de_France_%281165-1223%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Louis-Félix Amiel / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Siège de Château-Gaillard",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Donjonvueg%C3%A9n%C3%A9rale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Urban / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Latrines",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Lockhart_State_Park_Latrine_Ruins_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Larry D. Moore / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Guillaume le Breton",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Eug%C3%A8ne_Clary_Seine_et_Ch%C3%A2teau_-Gaillard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Eugène Clary / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Duché de Normandie",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/June_2008_Rouen_6.jpg/1920px-June_2008_Rouen_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Syced / CC0 (Wikimedia Commons)"
+    }
    ]
   },
   {
