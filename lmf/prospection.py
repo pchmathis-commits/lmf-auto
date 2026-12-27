@@ -366,7 +366,7 @@ def envoyer_reponse(c, corps):
     if not objet.lower().startswith("re"):
         objet = "Re: " + objet
     kit = (not c.get("kit_envoye") and "parts de votre société" not in corps   # pas de media kit sur une proposition media for equity
-           and c.get("famille") != "com")                                     # ni sur l'offre « com IA »
+           and c.get("famille") not in ("com", "equity"))                                     # ni sur l'offre « com IA »
     mid = envoyer(c["repondre_a"], objet, corps, piece_jointe=kit, en_reponse_a=c.get("reponse_id"),
                   references=c.get("message_id"), expediteur=_expediteur(c))
     c["kit_envoye"] = bool(c.get("kit_envoye") or kit)
@@ -1031,6 +1031,12 @@ def _tronque(corps):
     return not any(f in (corps or "") for f in ("Bien cordialement", "Bonne journée"))
 
 
+EQUITY = """- ATTENTION, ce contact a reçu une proposition de MEDIA FOR EQUITY : une campagne sur nos comptes payée en parts de la société,
+  jamais en cash. Ne donne aucun tarif, aucun pourcentage, aucune valorisation, ne parle pas du media kit : propose un appel
+  de 15 minutes et dis que tout se définit ensemble ;
+"""
+
+
 def brouillon_reponse(c, leur_message, consigne=""):
     if c.get("famille") == "com":
         return gemini.json_(f"""Mathis Pouchol (fondateur du Média Français) a proposé à {c['organisation']} son offre « com IA » (Pendragon).
@@ -1083,7 +1089,7 @@ diffusion TikTok → bilan complet (vues, comptes touchés, engagement). Répons
   qu'en cash. Vous ne dépensez rien, et nous devenons un partenaire qui a intérêt à votre croissance. » Termine par
   « Est-ce que ça pourrait vous intéresser ? Si oui, je vous envoie une courte présentation. » Ne joins pas le media kit
   dans ce cas, et commence le résumé pour Mathis par « 💡 MEDIA FOR EQUITY proposé (refus budget). » ;
-- s'ils refusent pour une autre raison (pas intéressés, hors cible), remercie en deux lignes et laisse la porte ouverte ;
+{EQUITY if c.get("famille") == "equity" else ""}- s'ils refusent pour une autre raison (pas intéressés, hors cible), remercie en deux lignes et laisse la porte ouverte ;
 - 40 à 140 mots, termine par « Bien cordialement, » puis la signature :
 {C.SIGNATURE}
 {REGLES_STYLE}
@@ -1319,7 +1325,10 @@ def relancer(e):
     m = maintenant()
     if m.weekday() >= 5 or not (9 <= m.hour < 17) or jour_off():
         return
-    for c in e["contacts"]:
+    reste = C.RELANCES_PAR_JOUR - sum((c.get("relance_le") or "")[:10] == m.date().isoformat() for c in e["contacts"])
+    for c in sorted(e["contacts"], key=lambda x: x.get("envoye_le") or ""):
+        if reste <= 0:
+            break
         if c["statut"] != "envoyé" or not c.get("envoye_le"):
             continue
         if c.get("famille") == "com" and c.get("repare"):
@@ -1349,6 +1358,7 @@ def relancer(e):
                                       en_reponse_a=c["message_id"], references=c["message_id"],
                                       expediteur=_expediteur(c))
             c["statut"] = "relancé"
+            reste -= 1
             c["relance_le"] = iso(m)
         except Exception as ex:
             print(f"Relance ratée : {type(ex).__name__}")
