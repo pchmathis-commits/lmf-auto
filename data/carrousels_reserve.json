@@ -820,14 +820,42 @@
     "legende": "À 27 mètres sous Paris, la salle forte de la Banque de France, « la Souterraine », garde l'or de la France : 2 436,8 tonnes, le 4e stock du monde.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#BanqueDeFrance #Or #Paris #HistoireDeFrance #LeMediaFrancais"
    },
-   "recherche": [
-    "Banque de France",
-    "Napoléon Ier",
-    "Galerie dorée",
-    "Banque de France salle des coffres",
-    "Lingot",
-    "Or",
-    "Fonds monétaire international"
+   "photos": [
+    {
+     "requete": "Banque de France",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Paris_BdF.jpg/1920px-Paris_BdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Boubloub / CC0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Napoléon Ier",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Bonaparte_premier_Consul_G%C3%A9rard_Chantilly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "François Gérard / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Galerie dorée",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Galerie_Dor%C3%A9e_%40_H%C3%B4tel_de_Toulouse_%40_Banque_de_France_%40_Paris_%2829732680166%29.jpg/1920px-Galerie_Dor%C3%A9e_%40_H%C3%B4tel_de_Toulouse_%40_Banque_de_France_%40_Paris_%2829732680166%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Guilhem Vellut from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Coffre-fort",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FRA-78-Banque_de_France-100_Francs_%281927%29.jpg/3840px-FRA-78-Banque_de_France-100_Francs_%281927%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "National Museum of American History / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Lingot",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gold-crystals.jpg/1920px-Gold-crystals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Alchemist-hp (talk) www.pse-mendelejew.de / CC BY-SA 3.0 de / Wikimedia Commons"
+    },
+    {
+     "requete": "Or",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Lingot_CECA.jpg/3840px-Lingot_CECA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Procrastineur49 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Fonds monétaire international",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/IMF_building_HR.jpg/1920px-IMF_building_HR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "International Monetary Fund / Public domain / Wikimedia Commons"
+    }
    ]
   },
   {
@@ -900,14 +928,42 @@
     "legende": "Depuis un accord passé par Henri IV en 1604, le chef de l'État français est chanoine d'honneur de Saint-Jean-de-Latran, la cathédrale de Rome. Un titre relancé en 1957 par René Coty.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#Président #Rome #Latran #HistoireDeFrance #LeMediaFrancais"
    },
-   "recherche": [
-    "Basilique Saint-Jean-de-Latran",
-    "Saint-Siège",
-    "Henri IV (roi de France)",
-    "Chanoine",
-    "René Coty portrait",
-    "Charles de Gaulle",
-    "Emmanuel Macron"
+   "photos": [
+    {
+     "requete": "Basilique Saint-Jean-de-Latran",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/San_Giovanni_in_Laterano_2021.jpg/1920px-San_Giovanni_in_Laterano_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "NikonZ7II / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Saint-Siège",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Emblem_of_the_Holy_See_%28no_background%29.svg/1920px-Emblem_of_the_Holy_See_%28no_background%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "F l a n k e r / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Henri IV (roi de France)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Henry_IV_of_france_by_pourbous_younger.jpg/1920px-Henry_IV_of_france_by_pourbous_younger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Frans Pourbus the Younger / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Chanoine",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Aumusse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Mangouste35 / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "René Coty",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bezoek_Franse_president_en_mevrouw_Coty_aan_Amsterdam%2C_aankomst_Dam_en_inspectie%2C_Bestanddeelnr_906-6064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Joop van Bilsen for Anefo / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Charles de Gaulle",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/General_Charles_de_Gaulle_in_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "The National Archives UK / No restrictions / Wikimedia Commons"
+    },
+    {
+     "requete": "Emmanuel Macron",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Nebojša Tejić / Public domain / Wikimedia Commons"
+    }
    ]
   },
   {
@@ -980,14 +1036,42 @@
     "legende": "Avant Londres et Broadway, Les Misérables a été créé en français, au Palais des sports de Paris en 1980, par Alain Boublil et Claude-Michel Schönberg. Plus de 70 millions de spectateurs l'ont vu depuis.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#LesMisérables #VictorHugo #ComédieMusicale #HistoireDeFrance #LeMediaFrancais"
    },
-   "recherche": [
-    "Les Misérables (comédie musicale)",
-    "Victor Hugo",
-    "Claude-Michel Schönberg Alain Boublil",
-    "Palais des sports de Paris",
-    "Cameron Mackintosh",
-    "Barbican Centre",
-    "Les Misérables Broadway theatre"
+   "photos": [
+    {
+     "requete": "Les Misérables (comédie musicale)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Portrait_of_Victor_Hugo_by_August_Rodin_%28IMGP2684a%29_crphsc3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Alexey V. Kurochkin / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Victor Hugo",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Étienne Carjat / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Alain Boublil",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Claude-Michel_Sch%C3%B6nberg_on_Gadi_Elkon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Gadi Elkon / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Palais des sports de Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Palais_des_Sports_de_Paris.jpg/1920px-Palais_des_Sports_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Airair / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Cameron Mackintosh",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sir_Cameron_Mackintosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Eva Rinaldi / CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Barbican Centre",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Barbican_Centre_tower.jpg/1920px-Barbican_Centre_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "JRennocks / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Claude-Michel Schönberg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Queen%27s_Theatre_by_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Rifleman_82 / Public domain (Wikimedia Commons)"
+    }
    ]
   },
   {
@@ -1059,14 +1143,42 @@
     "legende": "Aveugle à 5 ans après un accident dans l'atelier de son père, Louis Braille met au point à 15 ans une écriture de 6 points, utilisée aujourd'hui dans le monde entier. Il entre au Panthéon en 1952.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#LouisBraille #Braille #Invention #HistoireDeFrance #LeMediaFrancais"
    },
-   "recherche": [
-    "Louis Braille portrait",
-    "Coupvray",
-    "Maison natale de Louis Braille",
-    "Institut national des jeunes aveugles",
-    "Charles Barbier écriture nocturne",
-    "Braille",
-    "Panthéon (Paris)"
+   "photos": [
+    {
+     "requete": "Louis Braille",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Engraving_of_Louis_Braille_by_Henri_Thiriat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Henri Thiriat / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Coupvray",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Coupvray_-_Mairie_%281%29.jpg/1920px-Coupvray_-_Mairie_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Romain D C / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Seine-et-Marne",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CasadeBraille_ferramentaspai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Tiberio Feliz Murias / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Institut national des jeunes aveugles",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Paris_institut_national_des_jeunes_aveugles.jpg/1920px-Paris_institut_national_des_jeunes_aveugles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Ralf.treinen / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Charles Barbier de La Serre",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/L%27artiste._Fronton_des_jeunes_aveugles%2C_1842._Fran%C3%A7ois_Jouffroy_auteur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "François Jouffroy / Louis-Marie Normand / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Braille",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Braille_bilingue_Fr_Nl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jiròni B. / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Panthéon (Paris)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Panth%C3%A9on%2C_Paris_25_March_2012.jpg/1920px-Panth%C3%A9on%2C_Paris_25_March_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Camille Gévaudan / CC BY-SA 3.0 / Wikimedia Commons"
+    }
    ]
   },
   {
@@ -1138,14 +1250,42 @@
     "legende": "Arrêtés en une seule nuit en 1307, les Templiers sont jugés pendant sept ans. Jacques de Molay finit sur le bûcher en mars 1314, et le pape comme le roi meurent dans l'année. La malédiction, elle, n'apparaît dans aucun document de l'époque : c'est une légende, rendue célèbre par Les Rois maudits.\n\nTu y crois, toi, à la malédiction ? 👇",
     "hashtags": "#Templiers #JacquesDeMolay #PhilippeLeBel #MoyenAge #HistoireDeFrance"
    },
-   "recherche": [
-    "Exécution de Jacques de Molay",
-    "Arrestation des Templiers 1307",
-    "Interrogatoire Jacques de Molay",
-    "Clément V",
-    "Jacques de Molay",
-    "Cathédrale Notre-Dame de Paris",
-    "Château de Fontainebleau"
+   "photos": [
+    {
+     "requete": "Philippe IV le Bel",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Filip4_templari_exekuce_Boccaccio15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Rohan Master / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Ordre du Temple",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Institution_de_l_Ordre_du_Temple_1128_par_Granet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "François Marius Granet / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Procès de l'ordre du Temple",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/InterrogationOfJacquesDeMolay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Clément V",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Clemente_V_cappellone_degli_Spagnoli.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Sailko / CC BY 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Jacques de Molay",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/JacquesdeMolay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Cathédrale Notre-Dame de Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/1920px-Notre-Dame_de_Paris_2013-07-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "P e z i / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Château de Fontainebleau",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Le_Grand_Escalier_%C3%A0_Fer_de_Cheval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "user:Carolus / CC BY 2.5 / Wikimedia Commons"
+    }
    ]
   },
   {
@@ -1220,10 +1360,10 @@
     "Richard Cœur de Lion",
     "Château-Gaillard",
     "Philippe II Auguste",
-    "Château-Gaillard ruines Les Andelys",
-    "latrines médiévales château",
-    "Château-Gaillard chapelle",
-    "Duché de Normandie"
+    "Château-Gaillard Les Andelys",
+    "Latrines",
+    "Château Gaillard Andelys Seine",
+    "Rouen"
    ]
   },
   {
@@ -1294,14 +1434,42 @@
     "legende": "Le franc, notre monnaie pendant plus de six siècles, est né pour payer la rançon d'un roi prisonnier. La pièce de 1360 montre Jean II à cheval, l'épée haute. Et quand son fils s'évade, le roi retourne de lui-même en captivité.\n\nTu savais que le franc était né d'une rançon ? 👇",
     "hashtags": "#JeanLeBon #Franc #GuerreDeCentAns #MoyenAge #HistoireDeFrance"
    },
-   "recherche": [
-    "Bataille de Poitiers (1356)",
-    "Jean II le Bon",
-    "Tour de Londres",
-    "Traité de Brétigny",
-    "Franc à cheval",
-    "Louis Ier d'Anjou",
-    "Edward III of England portrait"
+   "photos": [
+    {
+     "requete": "Bataille de Poitiers (1356)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Battle-poitiers%281356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Loyset Liédet / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Jean II le Bon",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Jean_II_Le_Bon_-_BnF_-_Mus%C3%A9e_du_Louvre_Peinures_RF_2490.jpg/3840px-Jean_II_Le_Bon_-_BnF_-_Mus%C3%A9e_du_Louvre_Peinures_RF_2490.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "anonymous / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Tour de Londres",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tower_of_London_viewed_from_the_River_Thames.jpg/1920px-Tower_of_London_viewed_from_the_River_Thames.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Bob Collowan / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Traité de Brétigny",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Map-_France_at_the_Treaty_of_Bretigny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "John Richard Green / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Franc à cheval",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Franc_a_cheval_de_Jean_le_Bon_5_decembre_1360_or_3730mg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "PHGCOM / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Louis Ier d'Anjou",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Louis-I-Anjou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "AnonymousUnknown author / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Édouard III",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/King_Edward_III_from_NPG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)"
+    }
    ]
   },
   {
@@ -1478,14 +1646,42 @@
     "legende": "À court de munitions, les marsouins de Bazeilles finissent par se rendre, et l'officier bavarois protège leur sortie. Leur auberge est aujourd'hui un musée, et chaque année les troupes de marine fêtent Bazeilles.\n\nTu connaissais l'histoire de la dernière cartouche ? 👇",
     "hashtags": "#Bazeilles #TroupesDeMarine #Marsouins #1870 #HistoireDeFrance"
    },
-   "recherche": [
-    "Guerre franco-allemande de 1870",
-    "Bazeilles",
-    "Bazeilles 1870",
-    "Maison de la Dernière Cartouche",
-    "Arsène Lambert",
-    "Infanterie de marine 1870",
-    "Les Dernières Cartouches"
+   "photos": [
+    {
+     "requete": "Guerre franco-allemande de 1870",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Battle-Mars-Le-Tour-large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Bazeilles",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Perspective_rue_Gambetta_995.JPG/1920px-Perspective_rue_Gambetta_995.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "G.Garitan / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Bataille de Bazeilles",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Fran%C3%A7ois_Lafon_-_Bazeilles_%281870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Original artwork by François Lafon (1846-1890)\nPhotogravure  / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Maison de la Dernière Cartouche",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Derni%C3%A8re_cartouche_996.JPG/1920px-Derni%C3%A8re_cartouche_996.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "G.Garitan / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Arsène Lambert",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Le_g%C3%A9n%C3%A9ral_Lambert_-L%27instantan%C3%A9%2C_suppl%C3%A9ment_de_La_revue_hebdomadaire_26_janvier_1901-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Henri MOREAU / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Troupes de marine",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Moncelle01091870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "AnonymousUnknown author / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Les Dernières Cartouches",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Alphonse-Marie-Adolphe_de_Neuville_-_Les_derni%C3%A8res_cartouches_%281873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Alphonse de Neuville / Public domain / Wikimedia Commons"
+    }
    ]
   },
   {
@@ -1663,14 +1859,42 @@
     "legende": "Pasteur n'était pas médecin : c'est le docteur Grancher qui fait les injections. Joseph Meister survit, et le vaccin contre la rage fait le tour du monde. Le nom de Pasteur, lui, est entré dans la langue avec la pasteurisation.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
     "hashtags": "#LouisPasteur #JosephMeister #Rage #Vaccin #HistoireDeFrance"
    },
-   "recherche": [
-    "Joseph Meister",
-    "Alsace",
-    "Rage (maladie)",
-    "Louis Pasteur",
-    "Jacques-Joseph Grancher",
-    "Institut Pasteur",
-    "Pasteurisation"
+   "photos": [
+    {
+     "requete": "Joseph Meister",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Poster_advertising_the_dangers_of_rabies_Wellcome_L0070332.jpg/3840px-Poster_advertising_the_dangers_of_rabies_Wellcome_L0070332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Wikimedia Commons / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Alsace",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Blick_ins_M%C3%BCnstertal_140707.JPG/1920px-Blick_ins_M%C3%BCnstertal_140707.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Neptuna / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Rage (maladie)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rabies_Virus_092824.jpg/3840px-Rabies_Virus_092824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "NIAID / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Louis Pasteur",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Albert Edelfelt / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Jacques-Joseph Grancher",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Jacques-Joseph_Grancher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Institut Pasteur",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Institut_Pasteur%2C_Paris_28_November_2016.jpg/1920px-Institut_Pasteur%2C_Paris_28_November_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Guilhem Vellut from Paris, France / CC BY 2.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Pasteurisation",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/60s_Pama_pasteurizer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Gebo Cermex / CC BY-SA 3.0 / Wikimedia Commons"
+    }
    ]
   },
   {
