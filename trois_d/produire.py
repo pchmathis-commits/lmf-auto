@@ -319,10 +319,8 @@ def essai_montage():
 # --------------------------------------------------------------------------- publication
 def _telegram(methode, fichier=None, **data):
     jeton = os.environ.get("TELEGRAM_TOKEN", "")
-    try:
-        chat = json.load(open(os.path.join(RACINE, "data", "prospection.json"), encoding="utf-8")).get("telegram_chat")
-    except (OSError, ValueError):
-        chat = None
+    from lmf import prive
+    chat = prive.telegram_chat()
     if not jeton or not chat:
         return
     try:

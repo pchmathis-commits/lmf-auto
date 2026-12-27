@@ -372,11 +372,8 @@ def _poster(url, **k):
 
 def envoyer_telegram(video, script, sujet, restant, limite):
     jeton = C.TELEGRAM_TOKEN
-    try:
-        with open(os.path.join(RACINE, "data", "prospection.json"), encoding="utf-8") as f:
-            chat = json.load(f).get("telegram_chat")
-    except (OSError, ValueError):
-        chat = None
+    from . import prive
+    chat = prive.telegram_chat()
     if not jeton or not chat:
         print("Telegram non configuré : vidéo gardée en artefact.")
         return

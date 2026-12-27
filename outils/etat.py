@@ -8,6 +8,8 @@ from zoneinfo import ZoneInfo
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RACINE)
+from lmf import prive  # noqa: E402
+
 SORTIE = os.path.dirname(os.path.abspath(sys.argv[1])) if len(sys.argv) > 1 else "."
 ADRESSE = "https://raw.githubusercontent.com/pchmathis-commits/lmf-auto/etat/etat.json"
 API = "https://api.github.com/repos/pchmathis-commits/lmf-auto/actions/workflows/"
@@ -167,7 +169,7 @@ def journee(posts, passages, m):
     reel = next((x for x in sortie if x.get("reel")), None)
     creneaux.append({"h": "12:20", "cat": "insta", "nom": "Reel 3D", "detail": reel["titre"] if reel else "",
                      "etat": "ok" if reel else "rate" if m.hour >= 22 else "pret"})
-    contacts = donnees("prospection.json").get("contacts", [])
+    contacts = prive.lire("prospection.json").get("contacts", [])
     partis = sum((c.get("envoye_le") or "")[:10] == jour for c in contacts)
     prevus = sum(c.get("statut") == "planifié" and (c.get("prevu_le") or "")[:10] == jour for c in contacts)
     pause = m.weekday() >= 5 or jour in getattr(C, "JOURS_SANS_PROSPECTION", [])
@@ -210,7 +212,7 @@ def etat():
             pannes.append(ident)
     e["sorties"] = journee((e["ig"] or {}).get("posts", []), passages, paris)
     e["pannes"] = pannes
-    contacts = donnees("prospection.json").get("contacts", [])
+    contacts = prive.lire("prospection.json").get("contacts", [])
     e["reponses"] = sum(c.get("statut") in ("répondu", "en discussion") for c in contacts)
     e["stock_3d"] = sum(x.get("statut") == "pret" for x in donnees("trois_d.json").get("episodes", []))
     return e

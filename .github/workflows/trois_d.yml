@@ -41,6 +41,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
+      - name: Données privées (dépôt lmf-prive)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: pchmathis-commits/lmf-prive
+          token: ${{ secrets.PROSPECTION_TOKEN }}
+          path: prive
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install -q requests pillow numpy num2words imageio-ffmpeg
@@ -107,6 +114,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
+      - name: Données privées (dépôt lmf-prive)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: pchmathis-commits/lmf-prive
+          token: ${{ secrets.PROSPECTION_TOKEN }}
+          path: prive
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install -q requests pillow numpy num2words imageio-ffmpeg
@@ -149,6 +163,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Données privées (dépôt lmf-prive)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: pchmathis-commits/lmf-prive
+          token: ${{ secrets.PROSPECTION_TOKEN }}
+          path: prive
       - continue-on-error: true
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}

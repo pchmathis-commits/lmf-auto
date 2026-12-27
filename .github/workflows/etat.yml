@@ -21,6 +21,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Données privées (dépôt lmf-prive)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: pchmathis-commits/lmf-prive
+          token: ${{ secrets.PROSPECTION_TOKEN }}
+          path: prive
       - env:
           GH_TOKEN: ${{ github.token }}
           SHEET_URL: ${{ secrets.SHEET_URL }}

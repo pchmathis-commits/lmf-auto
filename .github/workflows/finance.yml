@@ -29,6 +29,13 @@ jobs:
       FINANCE_CRENEAU: ${{ github.event.inputs.creneau || (github.event.schedule == '47 7 * * 1-5' && 'hors_serie' || 'serie') }}
     steps:
       - uses: actions/checkout@v4
+      - name: Données privées (dépôt lmf-prive)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: pchmathis-commits/lmf-prive
+          token: ${{ secrets.PROSPECTION_TOKEN }}
+          path: prive
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

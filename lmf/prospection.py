@@ -8,7 +8,7 @@
   réponds « ok » pour l'envoyer, ou écris ce qu'il faut changer (rien ne part sans « ok »).
 
 Lancé toutes les heures (8 h – 20 h) par l'horloge du Sheet : tâche « Prospection »
-L'état (contacts, envois, réponses) est gardé dans data/prospection.json.
+L'état (contacts, envois, réponses) est gardé dans le dépôt PRIVÉ lmf-prive (prive/prospection.json).
 """
 import datetime as dt
 import email
@@ -32,10 +32,11 @@ import requests
 
 from . import config as C
 from . import gemini
+from . import prive
 
 PARIS = ZoneInfo("Europe/Paris")
 RACINE = os.path.join(os.path.dirname(__file__), "..")
-FICHIER_ETAT = os.path.join(RACINE, "data", "prospection.json")
+FICHIER_ETAT = prive.chemin("prospection.json")
 NAVIGATEUR = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                             "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
               "Accept-Language": "fr-FR,fr;q=0.9"}
@@ -50,7 +51,7 @@ INTERDITES = ["rgpd", "dpo", "privacy", "donnees", "cnil", "recrut", "job", "emp
 # Boîtes lues par un accueil ou un service sans lien avec la com : en tout dernier recours seulement.
 FAIBLES = ["reception", "accueil", "boutique", "shop", "store", "booking", "resa", "sejour", "sejours", "groupe",
            "billetterie", "ticket", "visite", "visites", "hotel", "restaurant", "vente", "ventes", "sales", "order"]
-# Jamais : boîtes techniques (ex. boîte technique, qui a reçu un de nos mails).
+# Jamais : boîtes techniques.
 TECHNIQUES = ["bug", "dev", "tech", "it", "informatique", "helpdesk", "hotline", "admin", "web", "site", "test"]
 MOTS_PAGES = ["contact", "presse", "press", "media", "partenari", "partner", "mentions", "legal",
               "qui-sommes", "about", "a-propos", "apropos", "equipe", "communication"]
@@ -67,8 +68,8 @@ def charger():
     try:
         with open(FICHIER_ETAT, encoding="utf-8") as f:
             e = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        e = {}
+    except FileNotFoundError:   # dépôt privé inaccessible : surtout ne rien envoyer (sinon on réécrirait à tout le monde)
+        e = {"_absent": True}
     e.setdefault("active", True)
     e.setdefault("telegram_chat", None)
     e.setdefault("telegram_offset", 0)
@@ -83,6 +84,8 @@ def charger():
 
 
 def sauver(e):
+    if e.get("_absent"):
+        return
     e["mails_traites"] = e["mails_traites"][-500:]
     e["jours_generes"] = e["jours_generes"][-60:]
     if len(e["mails_divers"]) > 80:
@@ -135,7 +138,7 @@ def tg(methode, **params):
         r = requests.post(f"https://api.telegram.org/bot{C.TELEGRAM_TOKEN}/{methode}", json=params, timeout=40)
         return r.json()
     except Exception as ex:
-        print(f"Telegram : {ex}")
+        print(f"Telegram : {type(ex).__name__}")
         return None
 
 
@@ -143,7 +146,7 @@ def dire(e, texte, lien=None, boutons=None):
     """Envoie un message Telegram ; `lien` = (id_contact, type) pour savoir à quoi il répond ;
     `boutons` = [(libellé, données), …] affichés sous le message."""
     if not e.get("telegram_chat"):
-        print("(Telegram pas encore relié) " + texte[:200])
+        print("(Telegram pas encore relié)")
         return None
     extra = {"reply_markup": {"inline_keyboard": [[{"text": t, "callback_data": d} for t, d in boutons]]}} if boutons else {}
     rep = tg("sendMessage", chat_id=e["telegram_chat"], text=texte[:4000], disable_web_page_preview=True, **extra)
@@ -477,7 +480,7 @@ def lire_reponses(e):
             b = brouillon_reponse(c, texte)
         except Exception as ex:
             b = {"resume": "(résumé indisponible)", "brouillon": None}
-            print(ex)
+            print(type(ex).__name__)
         c["brouillon"] = b.get("brouillon")
         message = (f"📩 {c['organisation']} a répondu ({exp})\n\n🧭 {b.get('resume', '')}\n\n"
                    f"— Leur message —\n{texte[:1500]}\n\n")
@@ -616,9 +619,9 @@ def cibles_mif(e):
         return e["cibles_mif"]
     # Liste figée (relevée le 21/11 : depuis la fin du salon, le site du MIF n'affiche plus les sites web des
     # exposants, et il bloque souvent les serveurs de GitHub) : 260 exposants, du plus pertinent au moins pertinent.
-    fige = os.path.join(os.path.dirname(FICHIER_ETAT), "mif_exposants.json")
-    heritage = os.path.join(os.path.dirname(FICHIER_ETAT), "marques_heritage.json")
-    groupes = os.path.join(os.path.dirname(FICHIER_ETAT), "marques_mif_groupes.json")
+    fige = os.path.join(RACINE, "data", "mif_exposants.json")
+    heritage = os.path.join(RACINE, "data", "marques_heritage.json")
+    groupes = os.path.join(RACINE, "data", "marques_mif_groupes.json")
     if os.path.exists(fige):
         with open(fige, encoding="utf-8") as f:
             liste = json.load(f)
@@ -627,7 +630,7 @@ def cibles_mif(e):
             with open(heritage, encoding="utf-8") as f:
                 liste = json.load(f) + liste
         # Semaine du 08/12 : grands groupes français et marques qui fabriquent en France, en alternance, encore avant
-        grands = os.path.join(os.path.dirname(FICHIER_ETAT), "grands_groupes.json")
+        grands = os.path.join(RACINE, "data", "grands_groupes.json")
         a = json.load(open(grands, encoding="utf-8")) if os.path.exists(grands) else []
         b = json.load(open(groupes, encoding="utf-8")) if os.path.exists(groupes) else []
         melange = [x for paire in zip(a, b) for x in paire] + a[len(b):] + b[len(a):]
@@ -914,7 +917,7 @@ Réponds en JSON : {{"email": "... ou null", "nom": "nom de la personne si l'adr
                 and _mx_ok(domaine_mail(a))):
             return a, f"Contact : {r.get('nom') or ''} {a}", texte
     except Exception as ex:
-        print(f"Recherche d'adresse ratée pour {cible['organisation']} : {ex}")
+        print(f"Recherche d'adresse ratée : {type(ex).__name__}")
         if isinstance(ex, gemini.ErreurGemini):
             RECHERCHE["hs"] = True
     # contact@ / info@ acceptés en secours ; accueil@, boutique@, réservation@ : on passe à une autre cible
@@ -1098,7 +1101,7 @@ def envoyer_apercu(e, c):
          boutons=[("✏️ Modifier", f"pm:{c['id']}"), ("🗑 Supprimer", f"ps:{c['id']}")])
 
 
-FICHIER_CLAUDE = os.path.join(RACINE, "data", "prospects_claude.json")
+FICHIER_CLAUDE = prive.chemin("prospects_claude.json")
 
 
 def _file_claude():
@@ -1111,6 +1114,8 @@ def _file_claude():
 
 def generer_du_jour(e, jour=None, apercus=True):
     """Prépare les mails d'un jour (par défaut aujourd'hui ; la veille au soir avec jour=demain)."""
+    if e.get("_absent"):
+        return []
     jour = jour or maintenant().date()
     noms, domaines = deja_vus(e)
     retenus, essais = [], 0
@@ -1132,9 +1137,9 @@ def generer_du_jour(e, jour=None, apercus=True):
         retenus.append(c)
         if apercus:
             envoyer_apercu(e, c)
-        print(f"   ✓ {c['email']}")
+        print("   ✓ mail planifié")
 
-    # 1) Mails recherchés et rédigés par Claude (data/prospects_claude.json) : zéro appel Gemini.
+    # 1) Mails recherchés et rédigés par Claude (prive/prospects_claude.json) : zéro appel Gemini.
     #    Le robot ne modifie jamais ce fichier : il saute simplement les contacts déjà présents.
     for p in _file_claude():
         if len(retenus) >= objectif:
@@ -1150,11 +1155,11 @@ def generer_du_jour(e, jour=None, apercus=True):
         if not agence and (d in domaines or p["organisation"].lower() in noms):
             continue
         if not _mx_ok(adresse.split("@")[-1]):
-            print(f"   {adresse} : domaine sans serveur mail, ignoré")
+            print("   domaine sans serveur mail, ignoré")
             continue
         if not agence:
             domaines.add(d)
-        print(f"→ {p['organisation']} (Claude) : {adresse}")
+        print("→ cible suivante (file de Claude)")
         c = {"id": f"{jour.isoformat()}-{deja + len(retenus) + 1}-{random.randint(100, 999)}",
              "organisation": p["organisation"], "type": p.get("type", ""), "site": site,
              "idee": "", "famille": p.get("famille", "tourisme"), "email": adresse,
@@ -1209,7 +1214,7 @@ def generer_du_jour(e, jour=None, apercus=True):
             fam = cible.get("famille", "tourisme")
             if fam not in ("mif", "heritage", "groupe") and sum(1 for x in retenus if x.get("famille") == fam) >= quotas.get(fam, 0):
                 continue  # quota du jour atteint pour cette famille (60 % tourisme, 40 % industrie)
-            print(f"→ {cible['organisation']} ({cible['site']}) : {adresse or 'pas d adresse'}")
+            print("→ cible suivante")
             if not adresse:
                 print("   pas d'adresse fiable, cible suivante")
                 continue
@@ -1234,7 +1239,7 @@ def generer_du_jour(e, jour=None, apercus=True):
             retenus.append(c)
             if apercus:
                 envoyer_apercu(e, c)
-            print(f"   ✓ {adresse}")
+            print("   ✓ mail planifié")
     if jour.isoformat() not in e["jours_generes"]:
         e["jours_generes"].append(jour.isoformat())
     e.setdefault("jours_completes", []).append(jour.isoformat())
@@ -1286,7 +1291,7 @@ def annulations_du_mail(e):
         c = contact(e, a.get("pid"))
         if c and c.get("jeton") == a.get("t") and c["statut"] == "planifié":
             c["statut"] = "annulé"
-            print(f"Annulé depuis le mail : {c['organisation']}")
+            print("Un prospect annulé depuis le mail")
 
 
 def envoyer_les_mails_dus(e):
@@ -1302,7 +1307,7 @@ def envoyer_les_mails_dus(e):
                 c["statut"] = "envoyé"
                 c["envoye_le"] = iso(maintenant())
                 c.pop("contexte", None)
-                print(f"Envoyé : {c['organisation']}")
+                print("Mail envoyé")
             except Exception as ex:
                 c["statut"] = "erreur"
                 c["erreur"] = str(ex)[:300]
@@ -1346,7 +1351,7 @@ def relancer(e):
             c["statut"] = "relancé"
             c["relance_le"] = iso(m)
         except Exception as ex:
-            print(f"Relance ratée {c['organisation']} : {ex}")
+            print(f"Relance ratée : {type(ex).__name__}")
         time.sleep(5)
 
 
@@ -1378,7 +1383,7 @@ def reparer(e):
                 dire(e, f"🔁 Version complète renvoyée à {c['organisation']} (le 1er mail était coupé).")
                 time.sleep(5)
         except Exception as ex:
-            print(f"Réparation ratée pour {c['organisation']} : {ex}")
+            print(f"Réparation ratée : {type(ex).__name__}")
 
 
 def tick():
@@ -1388,6 +1393,8 @@ def tick():
         return
     C.CLE_2_EN_PREMIER = True  # la prospection consomme d'abord la 2e clé Gemini
     e = charger()
+    if e.get("_absent"):
+        raise SystemExit("Données privées introuvables (dépôt lmf-prive ou PROSPECTION_TOKEN) : aucun mail envoyé.")
     try:
         lire_telegram(e)
         reparer(e)

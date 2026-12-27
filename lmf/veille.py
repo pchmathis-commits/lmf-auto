@@ -14,6 +14,7 @@ import time
 import requests
 
 from . import config as C
+from . import prive
 from . import prospection as P
 
 RACINE = os.path.join(os.path.dirname(__file__), "..")
@@ -219,7 +220,7 @@ def rapport():
     e = P.charger()
     debut = P.maintenant() - dt.timedelta(days=7)
     recents = [c for c in e["contacts"] if P.lire_date(c["cree_le"]) >= debut]
-    donnees["prospection"] = [{k: c.get(k) for k in ("organisation", "type", "email", "statut", "objet")} for c in recents]
+    md_public = list(md)   # le dépôt est public : la prospection et l'audit ne vont que dans lmf-prive
     md.append(f"\n## Prospection (7 jours)\n\n{len(recents)} contacts · "
               f"{sum(c['statut'] in ('répondu', 'en discussion') for c in recents)} réponses\n")
     md.append(_md_tableau(recents, [("Organisation", "organisation"), ("Type", "type"), ("Statut", "statut")]))
@@ -227,19 +228,23 @@ def rapport():
     with open(os.path.join(DOSSIER, f"{jour}.json"), "w", encoding="utf-8") as f:
         json.dump(donnees, f, ensure_ascii=False, indent=1)
     with open(os.path.join(DOSSIER, f"{jour}.md"), "w", encoding="utf-8") as f:
-        f.write("\n".join(md) + "\n")
+        f.write("\n".join(md_public) + "\n")
+    complet = "\n".join(md) + "\n"
     audit = audit_auto("\n".join(md), jour)
     if audit:
-        with open(os.path.join(DOSSIER, f"{jour}.md"), "a", encoding="utf-8") as f:
-            f.write("\n## Audit automatique\n\n" + audit + "\n")
+        complet += "\n## Audit automatique\n\n" + audit + "\n"
         for i in range(0, len(audit), 3800):
             P.dire(e, ("🧠 Audit de la semaine\n\n" if i == 0 else "") + audit[i:i + 3800])
         P.dire(e, "👉 Envoie à Claude les numéros des propositions qui t'intéressent "
                   "(ex. « on applique 1, 3 et 5 ») et il fait les modifs.")
     else:
-        P.dire(e, f"📊 Rapport hebdo prêt (data/veille/{jour}.md).\nQuand tu veux, écris à Claude : « on lance l'analyse ».")
+        P.dire(e, f"📊 Rapport hebdo prêt (lmf-prive, veille/{jour}.md).\nQuand tu veux, écris à Claude : « on lance l'analyse ».")
     P.sauver(e)
-    print("\n".join(md))
+    if os.path.isdir(prive.DOSSIER):
+        os.makedirs(prive.chemin("veille"), exist_ok=True)
+        with open(prive.chemin("veille", f"{jour}.md"), "w", encoding="utf-8") as f:
+            f.write(complet)
+    print("\n".join(md_public))
 
 
 if __name__ == "__main__":

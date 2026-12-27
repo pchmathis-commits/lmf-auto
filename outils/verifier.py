@@ -83,6 +83,15 @@ try:
 except Exception as ex:
     erreurs.append(f"vidéos 3D : {type(ex).__name__}: {ex}")
 
+# 7) Rien de privé dans ce dépôt public (la prospection vit dans lmf-prive)
+for nom in ("prospection.json", "prospects_claude.json"):
+    if os.path.exists(os.path.join(RACINE, "data", nom)):
+        erreurs.append(f"data/{nom} ne doit JAMAIS être ici (dépôt public) : sa place est dans le dépôt privé lmf-prive")
+for chemin in glob.glob(os.path.join(RACINE, "data", "veille", "*")):
+    texte = open(chemin, encoding="utf-8").read()
+    if '"prospection":' in texte or "## Prospection" in texte or "## Audit automatique" in texte:
+        erreurs.append(f"{os.path.relpath(chemin, RACINE)} contient de la prospection : seulement dans lmf-prive")
+
 if erreurs:
     print("❌ PROBLÈMES :\n- " + "\n- ".join(erreurs))
     sys.exit(1)

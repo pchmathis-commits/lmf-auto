@@ -15,6 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Données privées (dépôt lmf-prive)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: pchmathis-commits/lmf-prive
+          token: ${{ secrets.PROSPECTION_TOKEN }}
+          path: prive
       - run: |
           date -u > .derniere-activite
           git config user.name "lmf-bot"

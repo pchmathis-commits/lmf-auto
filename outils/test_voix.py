@@ -16,7 +16,7 @@ TEXTE = os.environ.get("TEXTE") or (
 
 with tempfile.TemporaryDirectory() as d:
     mp3, debuts, _ = F.generer_voix(TEXTE, d)
-    chat = json.load(open(os.path.join(F.RACINE, "data", "prospection.json"), encoding="utf-8")).get("telegram_chat")
+    chat = __import__("lmf.prive", fromlist=["x"]).telegram_chat()
     with open(mp3, "rb") as f:
         r = requests.post(f"https://api.telegram.org/bot{C.TELEGRAM_TOKEN}/sendAudio",
                           data={"chat_id": chat, "title": "Test voix Nicolas (v3, français forcé)",

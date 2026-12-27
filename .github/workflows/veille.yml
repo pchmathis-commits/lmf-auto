@@ -19,6 +19,13 @@ jobs:
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+      - name: Données privées (dépôt lmf-prive)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: pchmathis-commits/lmf-prive
+          token: ${{ secrets.PROSPECTION_TOKEN }}
+          path: prive
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,10 +36,14 @@ jobs:
         run: |
           git config user.name "lmf-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/veille data/prospection.json 2>/dev/null || exit 0
+          git add data/veille 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git commit -q -m "Rapport hebdo"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+
+      - name: Enregistrer le suivi privé
+        if: always()
+        run: bash outils/sauver_prive.sh "Rapport hebdo"
 
       - name: Alerte Telegram en cas d'échec
         if: failure()

@@ -323,7 +323,7 @@ def _carrousel_banque(sheet):
             return f"trop proche d'un sujet récent (« {proche} »)"
         marque = contenu.cite_une_marque_prospectee(s["sujet"] + " " + s.get("faits", "")[:400])
         if marque:
-            return f"parle de {marque}, contactée en prospection (pas de post gratuit)"
+            return "parle d'une marque contactée en prospection (pas de post gratuit)"
         return None
     if sujet and _refus(sujet):
         print(f"Sujet tendance écarté : {_refus(sujet)}")

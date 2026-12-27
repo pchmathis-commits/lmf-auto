@@ -8,6 +8,7 @@ from urllib.parse import quote
 import requests
 
 from . import config as C
+from . import prive
 from . import gemini
 
 STYLE = """Tu écris pour Le Média Français, un compte Instagram de 210 000 abonnés (plus de 70 % de 18-34 ans)
@@ -340,13 +341,10 @@ def trop_proche(sujet, titres, n=120):
 def marques_prospectees():
     """Organisations contactées ou à contacter en prospection : jamais de post gratuit sur elles."""
     noms = []
-    base = os.path.join(os.path.dirname(__file__), "..", "data")
     for fichier, cle in (("prospection.json", "contacts"), ("prospects_claude.json", "prospects")):
-        try:
-            with open(os.path.join(base, fichier), encoding="utf-8") as f:
-                noms += [x.get("organisation", "") for x in json.load(f).get(cle, [])]
-        except (OSError, ValueError, AttributeError):
-            pass
+        noms += [x.get("organisation", "") for x in prive.lire(fichier).get(cle, [])]
+    if not noms:
+        print("⚠️ Liste des prospects inaccessible : le contrôle « pas de post gratuit » ne peut pas se faire.")
     vus, propres = set(), []
     for n in noms:
         n = re.sub(r"\s*\(.*?\)", "", n or "").strip()
