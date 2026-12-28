@@ -88,6 +88,13 @@
    "statut": "pret",
    "concept": "dedans",
    "test": "même question que la Bastille sur un lieu plus connu : la première image part du prisonnier et recule jusqu'au Mont entier"
+  },
+  {
+   "id": "opera",
+   "titre": "Opéra Garnier : le lac secret, sous la scène",
+   "statut": "pret",
+   "concept": "secret",
+   "test": "même promesse que l'appartement de la tour Eiffel, mais le retournement est un paradoxe : vers 15 s, l'architecte remet exprès l'eau qu'il a pompée"
   }
  ]
 }
