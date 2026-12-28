@@ -82,9 +82,12 @@
   {
    "id": "pegoud",
    "titre": "Il abandonne son avion en plein vol : Pégoud, 1913",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "exploit",
-   "test": "l'exploit commence là où l'histoire devrait finir : vers 15 s, l'avion vide devient le héros et sa trajectoire se dessine en rouge"
+   "test": "l'exploit commence là où l'histoire devrait finir : vers 15 s, l'avion vide devient le héros et sa trajectoire se dessine en rouge",
+   "publie_le": "2026-12-28",
+   "lien": "https://youtube.com/shorts/l60cucRI0Yc",
+   "rang": 8
   },
   {
    "id": "colombat",
