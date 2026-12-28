@@ -1127,8 +1127,8 @@ def generer_du_jour(e, jour=None, apercus=True):
     retenus, essais = [], 0
     # mails déjà préparés pour ce jour (ex. le quota est passé de 5 à 10 en cours de journée) : on complète
     deja = sum(1 for c in e["contacts"] if str(c.get("id", "")).startswith(jour.isoformat()))
-    objectif = max(0, C.MAILS_PAR_JOUR - deja)
-    heures = list(C.HEURES_ENVOI)[deja: C.MAILS_PAR_JOUR]
+    objectif = max(0, C.mails_du_jour(jour) - deja)
+    heures = list(C.heures_du_jour(jour))[deja: C.mails_du_jour(jour)]
     quotas = quotas_du_jour()
     debut = time.time()
 
@@ -1155,6 +1155,8 @@ def generer_du_jour(e, jour=None, apercus=True):
         d = domaine_base(urlparse(site if "//" in site else "https://" + site).netloc) if site else ""
         if not adresse or not p.get("corps") or not p.get("organisation"):
             continue
+        if p.get("famille") == "equity" and jour.isoformat() < C.EQUITY_DES_LE:
+            continue   # reste dans la file pour plus tard
         agence = p.get("famille") == "agence"   # agences de talents : plusieurs interlocuteurs par agence (dédoublonné par adresse)
         if adresse in {x.get("email") for x in e["contacts"]}:
             continue
@@ -1250,11 +1252,11 @@ def generer_du_jour(e, jour=None, apercus=True):
         e["jours_generes"].append(jour.isoformat())
     e.setdefault("jours_completes", []).append(jour.isoformat())
     cause = None
-    if deja + len(retenus) < C.MAILS_PAR_JOUR:
+    if deja + len(retenus) < C.mails_du_jour(jour):
         cause = ("la file préparée par Claude est épuisée" if essais == 99
                  else "pas assez d'adresses fiables trouvées")
         if apercus:
-            dire(e, f"ℹ️ {jour.strftime('%d/%m')} : {deja + len(retenus)} mail(s) prêt(s) sur {C.MAILS_PAR_JOUR} : {cause}.")
+            dire(e, f"ℹ️ {jour.strftime('%d/%m')} : {deja + len(retenus)} mail(s) prêt(s) sur {C.mails_du_jour(jour)} : {cause}.")
     e["derniere_preparation"] = {"jour": jour.isoformat(), "cause": cause}
     return retenus
 
@@ -1323,7 +1325,7 @@ def relancer(e):
     m = maintenant()
     if m.weekday() >= 5 or not (9 <= m.hour < 17) or jour_off():
         return
-    reste = C.RELANCES_PAR_JOUR - sum((c.get("relance_le") or "")[:10] == m.date().isoformat() for c in e["contacts"])
+    reste = C.relances_du_jour(m.date()) - sum((c.get("relance_le") or "")[:10] == m.date().isoformat() for c in e["contacts"])
     for c in sorted(e["contacts"], key=lambda x: x.get("envoye_le") or ""):
         if reste <= 0:
             break
@@ -1415,7 +1417,7 @@ def tick():
         aujourd = m.date().isoformat()
         prets = sum(1 for c in e["contacts"] if str(c.get("id", "")).startswith(aujourd))
         a_faire = (aujourd not in e["jours_generes"]
-                   or (prets < C.MAILS_PAR_JOUR and aujourd not in e.get("jours_completes", [])))
+                   or (prets < C.mails_du_jour(m.date()) and aujourd not in e.get("jours_completes", [])))
         if C.PROSPECTION_ACTIVE and e["active"] and m.weekday() < 5 and 8 <= m.hour < 14 and a_faire and not jour_off():
             try:
                 if generer_du_jour(e, apercus=False):

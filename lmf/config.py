@@ -122,12 +122,32 @@ PARIS_COLLAB_JOURS = [2]          # mercredi : le post Paris est publié en coll
 
 # --- Prospection (mails de partenariat) -----------------------------------
 PROSPECTION_ACTIVE = True
-JOURS_SANS_PROSPECTION = ["2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31",
-                          "2027-01-01"]   # pause demandée par Mathis (23/12 et 27/12) : reprise toute seule le lundi 4 janvier
+JOURS_SANS_PROSPECTION = ["2026-12-24", "2026-12-25", "2027-01-01"]
+# Reprise à moitié du 28/12 au 4/01 (mails et relances), rythme normal le mardi 5 janvier (Mathis, 28/12)
+DEMI_RYTHME = ("2026-12-28", "2027-01-04")
+EQUITY_DES_LE = "2027-01-05"               # pas de media for equity avant cette date (Mathis, 28/12)
 MAILS_PAR_JOUR = 30                       # 20 partenariats média + 10 offre « com IA » Pendragon (19/12)
 HEURES_ENVOI = ["08:35", "08:50", "09:05", "09:20", "09:35", "09:50", "10:05", "10:20", "10:35", "10:50", "11:05", "11:20", "11:35", "11:50", "13:50", "14:05", "14:20", "14:35", "14:50", "15:05", "15:20", "15:35", "15:50", "16:05", "16:20", "16:35", "16:50", "17:05", "17:20", "17:35"]  # partent au passage suivant de l'horloge
 RELANCE_APRES_JOURS = 7                   # une seule relance si pas de réponse
 RELANCES_PAR_JOUR = 15                   # au plus, les plus anciennes d'abord (évite un paquet de relances après une pause)
+
+
+def demi_rythme(jour):
+    return DEMI_RYTHME[0] <= jour.isoformat() <= DEMI_RYTHME[1]
+
+
+def mails_du_jour(jour):
+    return MAILS_PAR_JOUR // 2 if demi_rythme(jour) else MAILS_PAR_JOUR
+
+
+def heures_du_jour(jour):
+    return HEURES_ENVOI[::2] if demi_rythme(jour) else HEURES_ENVOI
+
+
+def relances_du_jour(jour):
+    return RELANCES_PAR_JOUR // 2 if demi_rythme(jour) else RELANCES_PAR_JOUR
+
+
 # Offre « com IA » de Pendragon (famille "com" dans la file de prospection) — tarifs fixés par Mathis le 19/12
 OFFRE_COM = """Pendragon installe chez une entreprise le même système d'IA que celui qui fait tourner Le Média Français
 (300 000 abonnés, 5 posts par jour publiés automatiquement) : posts réseaux sociaux et actualités rédigés à partir des
