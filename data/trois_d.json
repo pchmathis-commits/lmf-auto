@@ -71,9 +71,13 @@
   {
    "id": "fosse",
    "titre": "Et si on plongeait la tour Eiffel dans l'océan ?",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "etsi",
-   "test": "un compteur (3e, 12e, 26e, 33e tour) qui donne envie de voir la fin"
+   "test": "un compteur (3e, 12e, 26e, 33e tour) qui donne envie de voir la fin",
+   "reel": "https://www.instagram.com/reel/DhfkUCwuvwZ/",
+   "publie_le": "2026-12-28",
+   "lien": "https://youtube.com/shorts/UYY6jQt9ez8",
+   "rang": 7
   },
   {
    "id": "pegoud",
