@@ -95,6 +95,13 @@
    "statut": "pret",
    "concept": "secret",
    "test": "même promesse que l'appartement de la tour Eiffel, mais le retournement est un paradoxe : vers 15 s, l'architecte remet exprès l'eau qu'il a pompée"
+  },
+  {
+   "id": "pile",
+   "titre": "Et si les Français montaient les uns sur les autres ?",
+   "statut": "pret",
+   "concept": "etsi",
+   "test": "le spectateur est le pion rouge tout en haut du début à la fin (« tu dépasses… »), et la dernière image reboucle sur la première avec un choix : en bas ou en haut ?"
   }
  ]
 }

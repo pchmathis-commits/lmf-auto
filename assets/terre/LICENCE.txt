@@ -1,0 +1,2 @@
+terre.jpg : carte du monde simplifiée, dessinée pour Le Média Français à partir des contours Natural Earth (domaine public, naturalearthdata.com),
+lus dans le paquet world-atlas (licence ISC, Michael Bostock). Couleurs schématiques.

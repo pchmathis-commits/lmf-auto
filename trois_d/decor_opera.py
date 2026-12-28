@@ -4,7 +4,7 @@ Grandes proportions réelles, détails schématiques."""
 import math
 import random
 
-from .base import entre, pi
+from .base import pi
 
 SCENE, PLAFOND_CUVE = 7.0, -3.0        # plancher de la scène, dessus des voûtes
 DESSOUS = (-3.0, -1.0, 1.0, 3.0, 5.0)  # les cinq niveaux entre la cuve et la scène
@@ -309,7 +309,6 @@ def rame(B):
 
 def pompe(B):
     """Pompe à vapeur schématique : (corps, volant). Volant : origine à son axe (0, -.75, 1.5), tourne avec rotation_euler.y."""
-    m = matieres(B)
     o = B.mailles("pompe")
     rivet = B.matiere("chaudiere", (.10, .13, .12), .4, metal=.7)
     o.boite(-2.2, 2.2, -.9, .9, 0, .3, B.BOIS)
