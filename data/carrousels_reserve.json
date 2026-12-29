@@ -979,7 +979,7 @@
      "rouges": [
       "1 180 ennemis"
      ],
-     "image": "chasseur alpin 1916"
+     "image": "Poilu"
     },
     "slides": [
      {
@@ -987,7 +987,7 @@
       "rouges": [
        "Albert Roche"
       ],
-      "image": "Diables bleus"
+      "image": "Réauville"
      },
      {
       "texte": "L'armée le juge trop chétif et ne veut pas de lui. Il insiste.",
@@ -1001,28 +1001,28 @@
       "rouges": [
        "chasseurs alpins"
       ],
-      "image": "chasseurs alpins 1914"
+      "image": "Diables bleus"
      },
      {
       "texte": "Au Chemin des Dames, accusé à tort, il est conduit devant le peloton d'exécution.",
       "rouges": [
        "peloton d'exécution"
       ],
-      "image": "French trench 1917"
+      "image": "Chemin des Dames"
      },
      {
       "texte": "Un message du capitaine qu'il venait de sauver arrive juste à temps.",
       "rouges": [
        "juste à temps"
       ],
-      "image": "poilus tranchée"
+      "image": "Tranchée"
      },
      {
       "texte": "En 1918, à Strasbourg, Foch le présente à la foule : « le premier soldat de France ».",
       "rouges": [
        "premier soldat de France"
       ],
-      "image": "Foch Strasbourg 1918"
+      "image": "Ferdinand Foch"
      }
     ],
     "question_finale": {
@@ -1033,7 +1033,44 @@
     },
     "legende": "Blessé neuf fois, Albert Roche aurait fait 1 180 prisonniers pendant la Grande Guerre. Il est pourtant resté simple soldat de deuxième classe.\n\nTu connaissais son nom ? 👇",
     "hashtags": "#AlbertRoche #ChasseursAlpins #GrandeGuerre #Héros #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Poilu",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/En_Champagne%2C_poilus_r%C3%A9organisant_une_tranch%C3%A9e_%22boche%22_qui_vient_d%27%C3%AAtre_prise_-_btv1b9044267h.jpg/3840px-En_Champagne%2C_poilus_r%C3%A9organisant_une_tranch%C3%A9e_%22boche%22_qui_vient_d%27%C3%AAtre_prise_-_btv1b9044267h.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Agence de presse Meurisse. Agence photographique (commandita / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Réauville",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/R%C3%A9auville_-_%C3%A9glise.JPG/1920px-R%C3%A9auville_-_%C3%A9glise.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Marianne Casamance / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Conscription en France",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Groupe_de_conscrits%2C_1er_tiers_du_20e_si%C3%A8cle%2C_Val-d%27Iz%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean Hervagault / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Diables bleus",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/M%C3%A9morial_des_Diables_Bleus_%281914-1918%29_Grenoble.jpg/3840px-M%C3%A9morial_des_Diables_Bleus_%281914-1918%29_Grenoble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Wisi eu / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Chemin des Dames",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Chemin_des_Dames_-_IMG_3136.jpg/1920px-Chemin_des_Dames_-_IMG_3136.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Poudou99 / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Tranchée",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Poilus_descendant_aux_tranch%C3%A9es_-_btv1b6933429g.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Agence Rol / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Ferdinand Foch",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Strasbourg%2C_le_mar%C3%A9chal_Foch_saluant_la_statue_de_Kl%C3%A9ber%2C_27_novembre_1918%2C_par_Pierre_Petit-G%C3%A9rard.jpg/3840px-Strasbourg%2C_le_mar%C3%A9chal_Foch_saluant_la_statue_de_Kl%C3%A9ber%2C_27_novembre_1918%2C_par_Pierre_Petit-G%C3%A9rard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Pierre Petit-Gérard (1852-1933) / Public domain (Wikimedia Commons)"
+    }
+   ]
   },
   {
    "fiche": {
@@ -1374,7 +1411,7 @@
       "rouges": [
        "Moïse de Camondo"
       ],
-      "image": "Farman F.40"
+      "image": "Hôtel particulier"
      },
      {
       "texte": "Il y réunit des trésors du XVIIIe siècle. Tout est destiné à son fils, Nissim.",
@@ -1402,14 +1439,14 @@
       "rouges": [
        "le nom de son fils"
       ],
-      "image": "Musée Nissim de Camondo salon intérieur"
+      "image": "Office (pièce)"
      },
      {
       "texte": "Le musée ouvre en 1936. La maison est toujours dans l'état voulu par le père.",
       "rouges": [
        "toujours dans l'état"
       ],
-      "image": "Musée Nissim de Camondo salle à manger"
+      "image": "Rue de Monceau"
      }
     ],
     "question_finale": {
@@ -1420,7 +1457,44 @@
     },
     "legende": "Moïse de Camondo meurt en 1935. Pendant la guerre, sa fille Béatrice, son gendre et ses deux petits-enfants sont déportés et assassinés à Auschwitz. Il ne reste de la famille que cette maison.\n\nTu connaissais leur histoire ? 👇",
     "hashtags": "#Camondo #Paris #ParcMonceau #Patrimoine #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Musée Nissim-de-Camondo",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Paris_%2875008%29_H%C3%B4tel_Mo%C3%AFse_de_Camondo_05.JPG/1920px-Paris_%2875008%29_H%C3%B4tel_Mo%C3%AFse_de_Camondo_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "GO69 / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Hôtel particulier",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mus%C3%A9e_Nissim_de_Camondo_-_exterior.jpg/3840px-Mus%C3%A9e_Nissim_de_Camondo_-_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Daderot / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Nissim de Camondo",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Le_lieutenant_pilote_aviateur_Nissim_de_Camondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "divers / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Dorand AR",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dorand_AR.1_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Air Service, United States Army / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Parc Monceau",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Parc_Monceau_20060812_35.jpg/1920px-Parc_Monceau_20060812_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Guillaume Jacquet / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Office (pièce)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Paris_%2875008%29_Mus%C3%A9e_Nissim_de_Camondo_Office_de_la_Salle_%C3%A0_Manger_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "GO69 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Rue de Monceau",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/F9414_Paris_8e_rue_de_Monceau_n95_rwk.jpg/3840px-F9414_Paris_8e_rue_de_Monceau_n95_rwk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Mbzt / CC BY 4.0 (Wikimedia Commons)"
+    }
+   ]
   },
   {
    "fiche": {
