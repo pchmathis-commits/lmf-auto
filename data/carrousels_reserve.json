@@ -979,7 +979,7 @@
      "rouges": [
       "1 180 ennemis"
      ],
-     "image": "Albert Séverin Roche"
+     "image": "chasseur alpin 1916"
     },
     "slides": [
      {
@@ -987,7 +987,7 @@
       "rouges": [
        "Albert Roche"
       ],
-      "image": "Réauville"
+      "image": "Diables bleus"
      },
      {
       "texte": "L'armée le juge trop chétif et ne veut pas de lui. Il insiste.",
@@ -1001,21 +1001,21 @@
       "rouges": [
        "chasseurs alpins"
       ],
-      "image": "chasseurs alpins 1915 tranchée"
+      "image": "chasseurs alpins 1914"
      },
      {
       "texte": "Au Chemin des Dames, accusé à tort, il est conduit devant le peloton d'exécution.",
       "rouges": [
        "peloton d'exécution"
       ],
-      "image": "Chemin des Dames 1917 soldats"
+      "image": "French trench 1917"
      },
      {
       "texte": "Un message du capitaine qu'il venait de sauver arrive juste à temps.",
       "rouges": [
        "juste à temps"
       ],
-      "image": "agent de liaison tranchée 1917"
+      "image": "poilus tranchée"
      },
      {
       "texte": "En 1918, à Strasbourg, Foch le présente à la foule : « le premier soldat de France ».",
@@ -1102,7 +1102,44 @@
     },
     "legende": "Environ 30 kilos d'or, cachés par un secrétaire du roi. En 1949, la justice a partagé le trésor entre les ouvriers, la Ville de Paris et les héritiers.\n\nToi, tu aurais prévenu la police ? 👇",
     "hashtags": "#Trésor #Paris #RueMouffetard #LouisXV #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Atget rue Mouffetard",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cour%2C_73_rue_Mouffetard%2C_5%C3%A8me_arrondissement%2C_Paris._PH31542%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Atget, Eugène (Jean Eugène Auguste Atget, dit) (Libourne, 12 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "rue Mouffetard 1900",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Atget_-_Rue_Mouffetard._1899%2C_1.1969.4162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Eugène Atget / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "louis d'or trésor pièces",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Vieille_cour%2C_108_rue_Mouffetard%2C_5%C3%A8me_arrondissement%2C_Paris._PH35606_%282_of_2%29.jpg/3840px-Vieille_cour%2C_108_rue_Mouffetard%2C_5%C3%A8me_arrondissement%2C_Paris._PH35606_%282_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Atget, Eugène (Jean Eugène Auguste Atget, dit) (Libourne, 12 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Louis XV",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/France_1717_2_Louis_d%E2%80%99or_%28Louis_XV%29.jpg/3840px-France_1717_2_Louis_d%E2%80%99or_%28Louis_XV%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Kingdom of France (coin), National Numismatic Collection (im / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "testament manuscrit 18e siècle notaire",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Entr%C3%A9e_de_l%27%C3%A9glise_et_du_cimeti%C3%A8re_Saint-M%C3%A9dard%2C_41_rue_Daubanton%2C_5%C3%A8me_arrondissement%2C_Paris%2C_PH3694.jpg/3840px-Entr%C3%A9e_de_l%27%C3%A9glise_et_du_cimeti%C3%A8re_Saint-M%C3%A9dard%2C_41_rue_Daubanton%2C_5%C3%A8me_arrondissement%2C_Paris%2C_PH3694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Atget, Eugène (Jean Eugène Auguste Atget, dit) (Libourne, 12 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "rue Mouffetard Atget cour",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/St_Medard_%28Eglise_%28Ve%29%2C_PH6701.jpg/3840px-St_Medard_%28Eglise_%28Ve%29%2C_PH6701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Atget, Eugène (Jean Eugène Auguste Atget, dit) (Libourne, 12 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Église Saint-Médard de Paris",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Atget_-_Ancien_Bal_du_Vieux_Ch%C3%A8ne._Rue_Mouffetard_69._1900%2C_1.1969.4730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Eugène Atget / Public domain (Wikimedia Commons)"
+    }
+   ]
   },
   {
    "fiche": {
@@ -1337,7 +1374,7 @@
       "rouges": [
        "Moïse de Camondo"
       ],
-      "image": "Moïse de Camondo"
+      "image": "Farman F.40"
      },
      {
       "texte": "Il y réunit des trésors du XVIIIe siècle. Tout est destiné à son fils, Nissim.",
@@ -1351,7 +1388,7 @@
       "rouges": [
        "combat aérien"
       ],
-      "image": "biplan Farman 1917 escadrille"
+      "image": "Dorand AR"
      },
      {
       "texte": "Son père décide de tout donner à la France, avec un testament très précis.",
