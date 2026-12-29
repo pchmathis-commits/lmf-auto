@@ -335,8 +335,13 @@ def _telegram(methode, fichier=None, **data):
         print("Telegram :", type(ex).__name__)
 
 
+REEL_INSTAGRAM = False     # coupé par Mathis le 29/12 : la 3D ne sort plus sur l'Instagram du média, YouTube continue
+
+
 def _reel_instagram(ep, video, episodes):
     """Une vidéo 3D par jour aussi en Reel Instagram (Mathis, 26/12). Un échec ici ne bloque jamais YouTube."""
+    if not REEL_INSTAGRAM:
+        return None
     if any(x.get("publie_le") == _aujourdhui() and x.get("reel") for x in episodes):
         return None
     try:
