@@ -979,7 +979,7 @@
      "rouges": [
       "1 180 ennemis"
      ],
-     "image": "Albert Roche (soldat)"
+     "image": "Albert Séverin Roche"
     },
     "slides": [
      {
@@ -1001,28 +1001,28 @@
       "rouges": [
        "chasseurs alpins"
       ],
-      "image": "Chasseurs alpins"
+      "image": "chasseurs alpins 1915 tranchée"
      },
      {
       "texte": "Au Chemin des Dames, accusé à tort, il est conduit devant le peloton d'exécution.",
       "rouges": [
        "peloton d'exécution"
       ],
-      "image": "Chemin des Dames"
+      "image": "Chemin des Dames 1917 soldats"
      },
      {
       "texte": "Un message du capitaine qu'il venait de sauver arrive juste à temps.",
       "rouges": [
        "juste à temps"
       ],
-      "image": "Estafette"
+      "image": "agent de liaison tranchée 1917"
      },
      {
       "texte": "En 1918, à Strasbourg, Foch le présente à la foule : « le premier soldat de France ».",
       "rouges": [
        "premier soldat de France"
       ],
-      "image": "Ferdinand Foch"
+      "image": "Foch Strasbourg 1918"
      }
     ],
     "question_finale": {
@@ -1048,7 +1048,7 @@
      "rouges": [
       "3 000 pièces d'or"
      ],
-     "image": "Rue Mouffetard"
+     "image": "Atget rue Mouffetard"
     },
     "slides": [
      {
@@ -1056,14 +1056,14 @@
       "rouges": [
        "rue Mouffetard"
       ],
-      "image": "Quartier du Val-de-Grâce"
+      "image": "rue Mouffetard 1900"
      },
      {
       "texte": "Des rouleaux sortent d'un mur. Ils donnent des pièces à leurs enfants pour jouer.",
       "rouges": [
        "leurs enfants pour jouer"
       ],
-      "image": "Louis d'or"
+      "image": "louis d'or trésor pièces"
      },
      {
       "texte": "L'un d'eux montre une pièce à un bijoutier : c'est de l'or, frappé sous Louis XV.",
@@ -1077,14 +1077,14 @@
       "rouges": [
        "testament"
       ],
-      "image": "Testament"
+      "image": "testament manuscrit 18e siècle notaire"
      },
      {
       "texte": "Il est mort avant de lui révéler la cachette. Elle n'a jamais rien reçu.",
       "rouges": [
        "jamais rien reçu"
       ],
-      "image": "Cimetière Saint-Médard"
+      "image": "rue Mouffetard Atget cour"
      },
      {
       "texte": "Deux siècles plus tard, la justice retrouve plus de 80 de ses héritiers.",
@@ -1277,7 +1277,44 @@
     },
     "legende": "Le « roi des corsaires » rentre à Saint-Malo riche et célèbre. Sa vie a aussi sa part sombre : jeune marin, il a navigué sur des navires de traite.\n\nTu connaissais cet abordage ? 👇",
     "hashtags": "#Surcouf #SaintMalo #Corsaire #Marine #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Prise du Kent par la Confiance",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Combat_naval_-_l%27abordage_du_Kent_de_Garneray_%281836%29_mus%C3%A9e_de_La_Roche-sur-Yon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Robert Surcouf",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Saint-Malo_-_Surcouf_et_le_Fort_National_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Eusebius / CC BY 3.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Confiance (1799)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Confiance_vs_Kent-P6280108.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Baptiste Henri Durand-Brager / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "East Indiaman",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Confiance_vs_Kent-P6280107.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Baptiste Henri Durand-Brager / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Abordage",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Abordage_et_prise_de_la_fr%C3%A9gate_Embuscade_par_la_corvette_Bayonnaise_en_1798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Louis-Philippe Crépin (1752-1851) / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Ambroise Louis Garneray",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Confiance_vs_Kent-P6280103.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Ambroise Louis Garneray / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Port-Louis",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mauritius_port_louis.jpg/1920px-Mauritius_port_louis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Arne Müseler / CC BY-SA 3.0 de / Wikimedia Commons"
+    }
+   ]
   },
   {
    "fiche": {
@@ -1314,7 +1351,7 @@
       "rouges": [
        "combat aérien"
       ],
-      "image": "Aviation pendant la Première Guerre mondiale"
+      "image": "biplan Farman 1917 escadrille"
      },
      {
       "texte": "Son père décide de tout donner à la France, avec un testament très précis.",
@@ -1328,14 +1365,14 @@
       "rouges": [
        "le nom de son fils"
       ],
-      "image": "Hôtel particulier"
+      "image": "Musée Nissim de Camondo salon intérieur"
      },
      {
       "texte": "Le musée ouvre en 1936. La maison est toujours dans l'état voulu par le père.",
       "rouges": [
        "toujours dans l'état"
       ],
-      "image": "Rue de Monceau"
+      "image": "Musée Nissim de Camondo salle à manger"
      }
     ],
     "question_finale": {
@@ -1628,7 +1665,44 @@
     },
     "legende": "Une plaque rend hommage au Vaillant au fort de Vaux. Les Français ont repris le fort le 3 novembre 1916.\n\nTu connaissais le dernier pigeon de Verdun ? 👇",
     "hashtags": "#Verdun #FortDeVaux #LeVaillant #GrandeGuerre #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Le Vaillant (pigeon)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Postduif01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Ken123 / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Fort de Vaux",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Fort_de_Vaux_-_ext%C3%A9rieur.JPG/1920px-Fort_de_Vaux_-_ext%C3%A9rieur.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "historicair 01:45, 15 October 2006 (UTC) / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Sylvain Eugène Raynal",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sylvain_Eug%C3%A8ne_Raynal_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Georges Devred / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Bataille de Verdun",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bataille_de_Verdun_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Collection DocAnciens/docpix.fr / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Pigeon voyageur",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Lille_-_Monument_Hommage_aux_Pigeon_Voyageur_%2824748293870%29.jpg/3840px-Lille_-_Monument_Hommage_aux_Pigeon_Voyageur_%2824748293870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Fort Vaux",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fort_Vaux_Aussenansicht_Sandsack_M%C3%A4rz_1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Guillaume de Prusse (1882-1951)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Recueil._Portraits_de_Fr%C3%A9d%C3%A9ric_Guillaume_de_Hohenzollern%2C_Kronprinz_d%27Allemagne_%281882-1951%29_-_btv1b8529846d_%2808_of_17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Wikimedia Commons / Public domain (Wikimedia Commons)"
+    }
+   ]
   },
   {
    "fiche": {
