@@ -968,63 +968,199 @@
   },
   {
    "fiche": {
-    "sujet": "Les Misérables, le triomphe de Londres et Broadway, est une comédie musicale née à Paris en 1980",
-    "famille": "La France dans la culture pop",
-    "sources": "theconversation.com (Les Misérables at 30 : Palais des sports 1980, Barbican 8 octobre 1985, 70 millions de spectateurs, 40 pays) ; sydneyoperahouse.com (Boublil et Schönberg, critiques catastrophiques à Londres)"
+    "sujet": "Albert Roche, refusé car trop chétif, « premier soldat de France » en 1918",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "Musée des Troupes de montagne (Soldats de France n°17, 2021 : 1 180 prisonniers, condamnation sauvée par une estafette) ; theatrum-belli.com ; Wikipédia (Albert Roche)"
    },
    "c": {
-    "nom_sujet": "Les Misérables nés à Paris",
+    "nom_sujet": "Albert Roche",
     "couverture": {
-     "texte": "Ce triomphe de Londres et Broadway est né à Paris",
+     "texte": "Refusé par l'armée, il capture 1 180 ennemis",
      "rouges": [
-      "né à Paris"
+      "1 180 ennemis"
      ],
-     "image": "Les Misérables (comédie musicale)"
+     "image": "Albert Roche (soldat)"
     },
     "slides": [
      {
-      "texte": "Le roman de Victor Hugo devient une comédie musicale grâce à deux Français.",
+      "texte": "Albert Roche naît en 1895 à Réauville, un petit village de la Drôme.",
       "rouges": [
-       "deux Français"
+       "Albert Roche"
       ],
-      "image": "Victor Hugo"
+      "image": "Réauville"
      },
      {
-      "texte": "Alain Boublil écrit les paroles, Claude-Michel Schönberg compose la musique.",
+      "texte": "L'armée le juge trop chétif et ne veut pas de lui. Il insiste.",
       "rouges": [
-       "Alain Boublil",
-       "Claude-Michel Schönberg"
+       "trop chétif"
       ],
-      "image": "Alain Boublil"
+      "image": "Conscription en France"
      },
      {
-      "texte": "En 1980, le spectacle tient trois mois au Palais des sports de Paris.",
+      "texte": "Il finit chez les chasseurs alpins, au 27e bataillon.",
       "rouges": [
-       "1980",
-       "trois mois"
+       "chasseurs alpins"
       ],
-      "image": "Palais des sports de Paris"
+      "image": "Chasseurs alpins"
      },
      {
-      "texte": "Le producteur britannique Cameron Mackintosh l'adapte en anglais.",
+      "texte": "Au Chemin des Dames, accusé à tort, il est conduit devant le peloton d'exécution.",
       "rouges": [
-       "Cameron Mackintosh"
+       "peloton d'exécution"
       ],
-      "image": "Cameron Mackintosh"
+      "image": "Chemin des Dames"
      },
      {
-      "texte": "Il ouvre à Londres le 8 octobre 1985. La critique est catastrophique.",
+      "texte": "Un message du capitaine qu'il venait de sauver arrive juste à temps.",
       "rouges": [
-       "8 octobre 1985"
+       "juste à temps"
       ],
-      "image": "Barbican Centre"
+      "image": "Estafette"
      },
      {
-      "texte": "Depuis, plus de 70 millions de spectateurs l'ont vu, dans plus de 40 pays.",
+      "texte": "En 1918, à Strasbourg, Foch le présente à la foule : « le premier soldat de France ».",
       "rouges": [
-       "70 millions"
+       "premier soldat de France"
       ],
-      "image": "Claude-Michel Schönberg"
+      "image": "Ferdinand Foch"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais son nom ?",
+     "rouges": [
+      "nom"
+     ]
+    },
+    "legende": "Blessé neuf fois, Albert Roche aurait fait 1 180 prisonniers pendant la Grande Guerre. Il est pourtant resté simple soldat de deuxième classe.\n\nTu connaissais son nom ? 👇",
+    "hashtags": "#AlbertRoche #ChasseursAlpins #GrandeGuerre #Héros #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le trésor de la rue Mouffetard : plus de 3 000 pièces d'or de Louis XV trouvées dans un mur en 1938, avec un testament",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "coinsweekly.com (3 210 louis, 258 doubles louis, 87 demi-louis ; 83 descendants) ; pariszigzag.fr ; breizh-info.com (16/10/2026) ; Sabine Bourgey, Le Trésor de la rue Mouffetard"
+   },
+   "c": {
+    "nom_sujet": "Trésor de la rue Mouffetard",
+    "couverture": {
+     "texte": "Derrière ce mur de Paris dormaient 3 000 pièces d'or",
+     "rouges": [
+      "3 000 pièces d'or"
+     ],
+     "image": "Rue Mouffetard"
+    },
+    "slides": [
+     {
+      "texte": "Mai 1938 : des ouvriers démolissent un immeuble rue Mouffetard, à Paris.",
+      "rouges": [
+       "rue Mouffetard"
+      ],
+      "image": "Quartier du Val-de-Grâce"
+     },
+     {
+      "texte": "Des rouleaux sortent d'un mur. Ils donnent des pièces à leurs enfants pour jouer.",
+      "rouges": [
+       "leurs enfants pour jouer"
+      ],
+      "image": "Louis d'or"
+     },
+     {
+      "texte": "L'un d'eux montre une pièce à un bijoutier : c'est de l'or, frappé sous Louis XV.",
+      "rouges": [
+       "Louis XV"
+      ],
+      "image": "Louis XV"
+     },
+     {
+      "texte": "Un testament est caché avec : Louis Nivelle léguait tout à sa fille.",
+      "rouges": [
+       "testament"
+      ],
+      "image": "Testament"
+     },
+     {
+      "texte": "Il est mort avant de lui révéler la cachette. Elle n'a jamais rien reçu.",
+      "rouges": [
+       "jamais rien reçu"
+      ],
+      "image": "Cimetière Saint-Médard"
+     },
+     {
+      "texte": "Deux siècles plus tard, la justice retrouve plus de 80 de ses héritiers.",
+      "rouges": [
+       "plus de 80 de ses héritiers"
+      ],
+      "image": "Église Saint-Médard de Paris"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu aurais prévenu la police ?",
+     "rouges": [
+      "prévenu"
+     ]
+    },
+    "legende": "Environ 30 kilos d'or, cachés par un secrétaire du roi. En 1949, la justice a partagé le trésor entre les ouvriers, la Ville de Paris et les héritiers.\n\nToi, tu aurais prévenu la police ? 👇",
+    "hashtags": "#Trésor #Paris #RueMouffetard #LouisXV #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Joseph Meister, 9 ans, premier humain vacciné contre la rage par Louis Pasteur le 6 juillet 1885, et le mot pasteurisation",
+    "famille": "Le héros français méconnu derrière un objet célèbre",
+    "sources": "pasteur.fr (histoire de la première vaccination contre la rage : Joseph Meister, 9 ans, alsacien, mordu 14 fois en juillet 1885, Dr Grancher ; Institut Pasteur inauguré le 14 novembre 1888) ; allodocteurs.fr (examen par Pasteur le 6 juillet 1885, 13 injections en 10 jours, Meister engagé comme gardien de l'Institut) ; universalis.fr (pasteurisation, du nom de Louis Pasteur)"
+   },
+   "c": {
+    "nom_sujet": "Joseph Meister",
+    "couverture": {
+     "texte": "Mordu 14 fois, cet enfant de 9 ans était condamné",
+     "rouges": [
+      "14 fois"
+     ],
+     "image": "Joseph Meister"
+    },
+    "slides": [
+     {
+      "texte": "Juillet 1885, en Alsace : Joseph Meister, 9 ans, est mordu par un chien enragé.",
+      "rouges": [
+       "Joseph Meister"
+      ],
+      "image": "Alsace"
+     },
+     {
+      "texte": "À l'époque, la rage déclarée tue presque toujours. Sa mère l'emmène à Paris.",
+      "rouges": [
+       "rage"
+      ],
+      "image": "Rage (maladie)"
+     },
+     {
+      "texte": "Le 6 juillet 1885, le chimiste Louis Pasteur décide de tenter son vaccin.",
+      "rouges": [
+       "Louis Pasteur"
+      ],
+      "image": "Louis Pasteur"
+     },
+     {
+      "texte": "Le docteur Grancher lui fait 13 injections en 10 jours. L'enfant survit.",
+      "rouges": [
+       "13 injections"
+      ],
+      "image": "Jacques-Joseph Grancher"
+     },
+     {
+      "texte": "Devenu adulte, Joseph Meister sera gardien de l'Institut Pasteur, à Paris.",
+      "rouges": [
+       "gardien"
+      ],
+      "image": "Institut Pasteur"
+     },
+     {
+      "texte": "Et le nom de Pasteur est devenu un mot : la pasteurisation.",
+      "rouges": [
+       "pasteurisation"
+      ],
+      "image": "Pasteurisation"
      }
     ],
     "question_finale": {
@@ -1033,44 +1169,288 @@
       "savais"
      ]
     },
-    "legende": "Avant Londres et Broadway, Les Misérables a été créé en français, au Palais des sports de Paris en 1980, par Alain Boublil et Claude-Michel Schönberg. Plus de 70 millions de spectateurs l'ont vu depuis.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#LesMisérables #VictorHugo #ComédieMusicale #HistoireDeFrance #LeMediaFrancais"
+    "legende": "Pasteur n'était pas médecin : c'est le docteur Grancher qui fait les injections. Joseph Meister survit, et le vaccin contre la rage fait le tour du monde. Le nom de Pasteur, lui, est entré dans la langue avec la pasteurisation.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LouisPasteur #JosephMeister #Rage #Vaccin #HistoireDeFrance"
    },
    "photos": [
     {
-     "requete": "Les Misérables (comédie musicale)",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Portrait_of_Victor_Hugo_by_August_Rodin_%28IMGP2684a%29_crphsc3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Alexey V. Kurochkin / CC BY 4.0 (Wikimedia Commons)"
+     "requete": "Joseph Meister",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Poster_advertising_the_dangers_of_rabies_Wellcome_L0070332.jpg/3840px-Poster_advertising_the_dangers_of_rabies_Wellcome_L0070332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Wikimedia Commons / CC BY 4.0 (Wikimedia Commons)"
     },
     {
-     "requete": "Victor Hugo",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Étienne Carjat / Public domain / Wikimedia Commons"
+     "requete": "Alsace",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Blick_ins_M%C3%BCnstertal_140707.JPG/1920px-Blick_ins_M%C3%BCnstertal_140707.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Neptuna / CC BY-SA 3.0 / Wikimedia Commons"
     },
     {
-     "requete": "Alain Boublil",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Claude-Michel_Sch%C3%B6nberg_on_Gadi_Elkon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Gadi Elkon / CC BY-SA 3.0 / Wikimedia Commons"
+     "requete": "Rage (maladie)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rabies_Virus_092824.jpg/3840px-Rabies_Virus_092824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "NIAID / CC BY 2.0 (Wikimedia Commons)"
     },
     {
-     "requete": "Palais des sports de Paris",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Palais_des_Sports_de_Paris.jpg/1920px-Palais_des_Sports_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Airair / CC BY-SA 3.0 / Wikimedia Commons"
+     "requete": "Louis Pasteur",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Albert Edelfelt / Public domain (Wikimedia Commons)"
     },
     {
-     "requete": "Cameron Mackintosh",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sir_Cameron_Mackintosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Eva Rinaldi / CC BY-SA 2.0 / Wikimedia Commons"
+     "requete": "Jacques-Joseph Grancher",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Jacques-Joseph_Grancher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain / Wikimedia Commons"
     },
     {
-     "requete": "Barbican Centre",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Barbican_Centre_tower.jpg/1920px-Barbican_Centre_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "JRennocks / CC BY 4.0 (Wikimedia Commons)"
+     "requete": "Institut Pasteur",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Institut_Pasteur%2C_Paris_28_November_2016.jpg/1920px-Institut_Pasteur%2C_Paris_28_November_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Guilhem Vellut from Paris, France / CC BY 2.0 / Wikimedia Commons"
     },
     {
-     "requete": "Claude-Michel Schönberg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Queen%27s_Theatre_by_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Rifleman_82 / Public domain (Wikimedia Commons)"
+     "requete": "Pasteurisation",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/60s_Pama_pasteurizer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Gebo Cermex / CC BY-SA 3.0 / Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Surcouf et 150 hommes capturent le Kent et son équipage de près de 450 hommes, le 7 octobre 1800",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "napoleon.org (Confiance 364 t et 20 pièces, Kent 1 200 t, 7 octobre 1800, golfe du Bengale) ; cheminsdememoire.gouv.fr (Cols bleus, Surcouf) ; Wikipédia (Robert Surcouf : Légion d'honneur)"
+   },
+   "c": {
+    "nom_sujet": "Surcouf et le Kent",
+    "couverture": {
+     "texte": "150 corsaires attaquent un navire de 450 hommes",
+     "rouges": [
+      "150 corsaires"
+     ],
+     "image": "Prise du Kent par la Confiance"
+    },
+    "slides": [
+     {
+      "texte": "Robert Surcouf naît à Saint-Malo. À 13 ans, il est déjà en mer.",
+      "rouges": [
+       "Robert Surcouf"
+      ],
+      "image": "Robert Surcouf"
+     },
+     {
+      "texte": "En 1800, il chasse les navires anglais dans l'océan Indien, à bord de la Confiance.",
+      "rouges": [
+       "la Confiance"
+      ],
+      "image": "Confiance (1799)"
+     },
+     {
+      "texte": "Le 7 octobre, il croise le Kent, trois fois plus gros. Près de 450 hommes à bord.",
+      "rouges": [
+       "450 hommes"
+      ],
+      "image": "East Indiaman"
+     },
+     {
+      "texte": "Au canon, il perdrait. Alors il se colle au géant et lance l'abordage.",
+      "rouges": [
+       "l'abordage"
+      ],
+      "image": "Abordage"
+     },
+     {
+      "texte": "Il attaque par l'arrière et capture les officiers. Le géant se rend.",
+      "rouges": [
+       "Le géant se rend"
+      ],
+      "image": "Ambroise Louis Garneray"
+     },
+     {
+      "texte": "Il ramène le Kent à l'île de France, l'actuelle île Maurice. Il a 26 ans.",
+      "rouges": [
+       "26 ans"
+      ],
+      "image": "Port-Louis"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Le « roi des corsaires » rentre à Saint-Malo riche et célèbre. Sa vie a aussi sa part sombre : jeune marin, il a navigué sur des navires de traite.\n\nTu connaissais cet abordage ? 👇",
+    "hashtags": "#Surcouf #SaintMalo #Corsaire #Marine #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Moïse de Camondo lègue son palais parisien à condition que rien ne bouge, en mémoire de son fils mort en 1917",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "madparis.fr (présentation du musée, Moïse de Camondo, dépliant Nissim et la Grande Guerre) ; revue In Situ n°29 (respect du testament) ; universalis.fr (musée Nissim de Camondo)"
+   },
+   "c": {
+    "nom_sujet": "Nissim de Camondo",
+    "couverture": {
+     "texte": "Ce père a légué son palais à une condition",
+     "rouges": [
+      "une condition"
+     ],
+     "image": "Musée Nissim-de-Camondo"
+    },
+    "slides": [
+     {
+      "texte": "Moïse de Camondo, banquier, fait bâtir un palais au bord du parc Monceau.",
+      "rouges": [
+       "Moïse de Camondo"
+      ],
+      "image": "Moïse de Camondo"
+     },
+     {
+      "texte": "Il y réunit des trésors du XVIIIe siècle. Tout est destiné à son fils, Nissim.",
+      "rouges": [
+       "son fils, Nissim"
+      ],
+      "image": "Nissim de Camondo"
+     },
+     {
+      "texte": "En 1917, Nissim, pilote de guerre, est tué dans un combat aérien.",
+      "rouges": [
+       "combat aérien"
+      ],
+      "image": "Aviation pendant la Première Guerre mondiale"
+     },
+     {
+      "texte": "Son père décide de tout donner à la France, avec un testament très précis.",
+      "rouges": [
+       "tout donner à la France"
+      ],
+      "image": "Parc Monceau"
+     },
+     {
+      "texte": "La maison doit porter le nom de son fils et rester comme il l'a laissée.",
+      "rouges": [
+       "le nom de son fils"
+      ],
+      "image": "Hôtel particulier"
+     },
+     {
+      "texte": "Le musée ouvre en 1936. La maison est toujours dans l'état voulu par le père.",
+      "rouges": [
+       "toujours dans l'état"
+      ],
+      "image": "Rue de Monceau"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais leur histoire ?",
+     "rouges": [
+      "histoire"
+     ]
+    },
+    "legende": "Moïse de Camondo meurt en 1935. Pendant la guerre, sa fille Béatrice, son gendre et ses deux petits-enfants sont déportés et assassinés à Auschwitz. Il ne reste de la famille que cette maison.\n\nTu connaissais leur histoire ? 👇",
+    "hashtags": "#Camondo #Paris #ParcMonceau #Patrimoine #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le canon de 75 modèle 1897 et son frein oléopneumatique, développé et gardé dans le plus grand secret",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "musee-armee.fr (fiche objet : canon de 75 conçu par Deport, Sainte-Claire Deville et Rimailho, frein oléopneumatique, recul du tube de 1,20 m sans dépointage, 20 coups par minute en théorie, batailles de la Marne) ; warfarehistorynetwork.com (développement dans le plus grand secret, officiers d'artillerie interdits de voir le piston du frein au démontage)"
+   },
+   "c": {
+    "nom_sujet": "Canon de 75",
+    "couverture": {
+     "texte": "Ses propres artilleurs n'avaient pas le droit de voir ça",
+     "rouges": [
+      "pas le droit"
+     ],
+     "image": "Atelier de construction de Puteaux"
+    },
+    "slides": [
+     {
+      "texte": "En 1897, la France se dote d'une arme révolutionnaire : le canon de 75.",
+      "rouges": [
+       "canon de 75"
+      ],
+      "image": "Canon de 75 modèle 1897"
+     },
+     {
+      "texte": "Son atout : un frein oléopneumatique. Le tube recule de 1,20 m puis revient en place.",
+      "rouges": [
+       "frein oléopneumatique"
+      ],
+      "image": "Artillerie de campagne"
+     },
+     {
+      "texte": "Il est mis au point par Deport, Sainte-Claire Deville et Rimailho, dans le plus grand secret.",
+      "rouges": [
+       "Deport"
+      ],
+      "image": "Joseph-Albert Deport"
+     },
+     {
+      "texte": "Les officiers d'artillerie n'ont pas le droit de voir le piston du frein.",
+      "rouges": [
+       "piston"
+      ],
+      "image": "Émile Rimailho"
+     },
+     {
+      "texte": "Comme il ne bouge plus, il peut tirer jusqu'à 20 coups par minute.",
+      "rouges": [
+       "20 coups par minute"
+      ],
+      "image": "Artillerie"
+     },
+     {
+      "texte": "En 1914, il fait des ravages pendant la bataille de la Marne.",
+      "rouges": [
+       "bataille de la Marne"
+      ],
+      "image": "Première bataille de la Marne"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Avant le 75, chaque tir faisait reculer le canon, qu'il fallait repointer. Le frein mis au point à Puteaux change tout, et la France le garde jalousement. En 1914, des milliers de « 75 » sont en ligne.\n\nTu connaissais l'histoire du 75 ? 👇",
+    "hashtags": "#Canon75 #Artillerie #Armee #1914 #HistoireDeFrance"
+   },
+   "photos": [
+    {
+     "requete": "Atelier de construction de Puteaux",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Canon_75_culasse.jpg/3840px-Canon_75_culasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Jebulon / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Canon de 75 modèle 1897",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canon_de_75_front.jpg/1920px-Canon_de_75_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "PHGCOM / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Artillerie de campagne",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Joseph-Albert Deport",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg/1920px-Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Sandstein / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Émile Rimailho",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Le_Colonel_Rimailho_fait_visiter_l%27usine_de_Saint-Chamond_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Agence de presse Meurisse / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Artillerie",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Première bataille de la Marne",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg/1920px-Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "vasse nicolas,antoine from Tarbes, FRANCE / CC BY 2.0 / Wikimedia Commons"
     }
    ]
   },
@@ -1178,6 +1558,290 @@
      "requete": "Panthéon (Paris)",
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Panth%C3%A9on%2C_Paris_25_March_2012.jpg/1920px-Panth%C3%A9on%2C_Paris_25_March_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credit": "Camille Gévaudan / CC BY-SA 3.0 / Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le commandant Raynal au fort de Vaux, juin 1916 : le Vaillant, dernier pigeon de Verdun",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "cheminsdememoire.gouv.fr (Sylvain Raynal) ; memorial-verdun.fr (fort de Vaux, siège du 2 au 7 juin 1916, repris le 3 novembre 1916) ; Wikipédia (Le Vaillant)"
+   },
+   "c": {
+    "nom_sujet": "Fort de Vaux",
+    "couverture": {
+     "texte": "Encerclé à Verdun, il lâche son dernier pigeon",
+     "rouges": [
+      "dernier pigeon"
+     ],
+     "image": "Le Vaillant (pigeon)"
+    },
+    "slides": [
+     {
+      "texte": "Juin 1916, près de Verdun : le fort de Vaux est encerclé par les Allemands.",
+      "rouges": [
+       "fort de Vaux"
+      ],
+      "image": "Fort de Vaux"
+     },
+     {
+      "texte": "Le commandant Raynal, déjà blessé à la guerre, s'est porté volontaire pour le défendre.",
+      "rouges": [
+       "commandant Raynal"
+      ],
+      "image": "Sylvain Eugène Raynal"
+     },
+     {
+      "texte": "On se bat jusque dans les couloirs, au milieu des gaz.",
+      "rouges": [
+       "dans les couloirs"
+      ],
+      "image": "Bataille de Verdun"
+     },
+     {
+      "texte": "Le 4 juin, il n'y a plus d'eau. Raynal envoie son dernier pigeon, le Vaillant.",
+      "rouges": [
+       "plus d'eau"
+      ],
+      "image": "Pigeon voyageur"
+     },
+     {
+      "texte": "L'oiseau, gazé, livre son message et meurt. Le 7 juin, le fort se rend.",
+      "rouges": [
+       "livre son message"
+      ],
+      "image": "Fort Vaux"
+     },
+     {
+      "texte": "Le fils de l'empereur allemand reçoit Raynal et salue son courage.",
+      "rouges": [
+       "salue son courage"
+      ],
+      "image": "Guillaume de Prusse (1882-1951)"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Une plaque rend hommage au Vaillant au fort de Vaux. Les Français ont repris le fort le 3 novembre 1916.\n\nTu connaissais le dernier pigeon de Verdun ? 👇",
+    "hashtags": "#Verdun #FortDeVaux #LeVaillant #GrandeGuerre #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le legs Caillebotte : 67 tableaux impressionnistes offerts à l'État, qui n'en accepte que 40 (1894-1897)",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "universalis.fr (Gustave Caillebotte : premier testament le 3 novembre 1876 à 28 ans, mort en février 1894, Renoir exécuteur testamentaire, 67 tableaux offerts, 40 acceptés, salle ouverte au musée du Luxembourg le 9 février 1897, Manet, Monet, Renoir, Pissarro, Sisley, Cézanne, pastels de Degas)"
+   },
+   "c": {
+    "nom_sujet": "Gustave Caillebotte",
+    "couverture": {
+     "texte": "L'État n'a accepté que 40 des 67 tableaux offerts",
+     "rouges": [
+      "40",
+      "67"
+     ],
+     "image": "Les Raboteurs de parquet"
+    },
+    "slides": [
+     {
+      "texte": "Gustave Caillebotte, peintre et riche héritier, achète les toiles de ses amis impressionnistes.",
+      "rouges": [
+       "Gustave Caillebotte"
+      ],
+      "image": "Gustave Caillebotte"
+     },
+     {
+      "texte": "Le 3 novembre 1876, à 28 ans, il rédige son testament : sa collection ira à l'État.",
+      "rouges": [
+       "3 novembre 1876"
+      ],
+      "image": "Impressionnisme"
+     },
+     {
+      "texte": "Il meurt en février 1894. Son exécuteur testamentaire s'appelle Auguste Renoir.",
+      "rouges": [
+       "Auguste Renoir"
+      ],
+      "image": "Auguste Renoir"
+     },
+     {
+      "texte": "Monet, Degas, Cézanne, Pissarro, Sisley, Manet : 67 tableaux sont offerts.",
+      "rouges": [
+       "67 tableaux"
+      ],
+      "image": "Claude Monet"
+     },
+     {
+      "texte": "L'administration hésite, puis n'en accepte que 40, exposés au Luxembourg dès 1897.",
+      "rouges": [
+       "40"
+      ],
+      "image": "Musée du Luxembourg"
+     },
+     {
+      "texte": "Aujourd'hui, ces chefs-d'œuvre font la fierté du musée d'Orsay.",
+      "rouges": [
+       "musée d'Orsay"
+      ],
+      "image": "Musée d'Orsay"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Caillebotte avait tout prévu dès 28 ans : sa collection devait entrer au musée. Mais en 1894, la peinture impressionniste choque encore, et l'État négocie pendant des années avant d'accepter une partie seulement du cadeau.\n\nQu'aurais-tu fait à la place de l'État ? 👇",
+    "hashtags": "#Caillebotte #Impressionnisme #MuseeDOrsay #Heritage #HistoireDeFrance"
+   },
+   "photos": [
+    {
+     "requete": "Les Raboteurs de parquet",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/1920px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Gustave Caillebotte / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Gustave Caillebotte",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Martial_Caillebotte_-_Gustave_Caillebotte_et_Berg%C3%A8re_sur_la_place_du_Caroussel%2C_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Martial Caillebotte / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Impressionnisme",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg/1920px-Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Pierre-Auguste Renoir / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Auguste Renoir",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Renoir%2C_Pierre-Auguste%2C_by_Dornac%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Dornac / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Claude Monet",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1920px-Claude_Monet_1899_Nadar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Nadar / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Musée du Luxembourg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mus%C3%A9e_Luxembourg_Paris_1.jpg/3840px-Mus%C3%A9e_Luxembourg_Paris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Chabe01 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Musée d'Orsay",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/MuseeOrsay_20070324.jpg/3840px-MuseeOrsay_20070324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Benh / CC BY 2.5 (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Les Misérables, le triomphe de Londres et Broadway, est une comédie musicale née à Paris en 1980",
+    "famille": "La France dans la culture pop",
+    "sources": "theconversation.com (Les Misérables at 30 : Palais des sports 1980, Barbican 8 octobre 1985, 70 millions de spectateurs, 40 pays) ; sydneyoperahouse.com (Boublil et Schönberg, critiques catastrophiques à Londres)"
+   },
+   "c": {
+    "nom_sujet": "Les Misérables nés à Paris",
+    "couverture": {
+     "texte": "Ce triomphe de Londres et Broadway est né à Paris",
+     "rouges": [
+      "né à Paris"
+     ],
+     "image": "Les Misérables (comédie musicale)"
+    },
+    "slides": [
+     {
+      "texte": "Le roman de Victor Hugo devient une comédie musicale grâce à deux Français.",
+      "rouges": [
+       "deux Français"
+      ],
+      "image": "Victor Hugo"
+     },
+     {
+      "texte": "Alain Boublil écrit les paroles, Claude-Michel Schönberg compose la musique.",
+      "rouges": [
+       "Alain Boublil",
+       "Claude-Michel Schönberg"
+      ],
+      "image": "Alain Boublil"
+     },
+     {
+      "texte": "En 1980, le spectacle tient trois mois au Palais des sports de Paris.",
+      "rouges": [
+       "1980",
+       "trois mois"
+      ],
+      "image": "Palais des sports de Paris"
+     },
+     {
+      "texte": "Le producteur britannique Cameron Mackintosh l'adapte en anglais.",
+      "rouges": [
+       "Cameron Mackintosh"
+      ],
+      "image": "Cameron Mackintosh"
+     },
+     {
+      "texte": "Il ouvre à Londres le 8 octobre 1985. La critique est catastrophique.",
+      "rouges": [
+       "8 octobre 1985"
+      ],
+      "image": "Barbican Centre"
+     },
+     {
+      "texte": "Depuis, plus de 70 millions de spectateurs l'ont vu, dans plus de 40 pays.",
+      "rouges": [
+       "70 millions"
+      ],
+      "image": "Claude-Michel Schönberg"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Avant Londres et Broadway, Les Misérables a été créé en français, au Palais des sports de Paris en 1980, par Alain Boublil et Claude-Michel Schönberg. Plus de 70 millions de spectateurs l'ont vu depuis.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LesMisérables #VictorHugo #ComédieMusicale #HistoireDeFrance #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Les Misérables (comédie musicale)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Portrait_of_Victor_Hugo_by_August_Rodin_%28IMGP2684a%29_crphsc3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Alexey V. Kurochkin / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Victor Hugo",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Étienne Carjat / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Alain Boublil",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Claude-Michel_Sch%C3%B6nberg_on_Gadi_Elkon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Gadi Elkon / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Palais des sports de Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Palais_des_Sports_de_Paris.jpg/1920px-Palais_des_Sports_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Airair / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Cameron Mackintosh",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sir_Cameron_Mackintosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Eva Rinaldi / CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Barbican Centre",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Barbican_Centre_tower.jpg/1920px-Barbican_Centre_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "JRennocks / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Claude-Michel Schönberg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Queen%27s_Theatre_by_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Rifleman_82 / Public domain (Wikimedia Commons)"
     }
    ]
   },
@@ -1603,431 +2267,6 @@
      "requete": "Couvent des Célestins de Paris",
      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/LeonVCouventDesCelestins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credit": "Louis Boudan / Public domain / Wikimedia Commons"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Bazeilles, 1er septembre 1870 : la maison de la dernière cartouche défendue par l'infanterie de marine du commandant Lambert",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "le-souvenir-francais.fr (historique de la Maison de la dernière cartouche : 1er septembre 1870, Division bleue, près de 120 soldats, commandant Arsène Lambert blessé au pied, plus de deux heures et demie de tirs jusqu'à épuisement des munitions, Bavarois, tableau d'Alphonse de Neuville au Salon de 1873, musée inauguré en 1901, fête des troupes de marine depuis 1951) ; info.gouv.fr (commémoration des combats de Bazeilles)"
-   },
-   "c": {
-    "nom_sujet": "Bazeilles",
-    "couverture": {
-     "texte": "Ces 120 marsouins ont tiré jusqu'à leur dernière cartouche",
-     "rouges": [
-      "120 marsouins"
-     ],
-     "image": "Guerre franco-allemande de 1870"
-    },
-    "slides": [
-     {
-      "texte": "1er septembre 1870, à Bazeilles, près de Sedan : l'armée française est encerclée.",
-      "rouges": [
-       "Bazeilles"
-      ],
-      "image": "Bazeilles"
-     },
-     {
-      "texte": "La « Division bleue », l'infanterie de marine, défend le village maison par maison.",
-      "rouges": [
-       "Division bleue"
-      ],
-      "image": "Bataille de Bazeilles"
-     },
-     {
-      "texte": "Dans une auberge, près de 120 soldats tiennent tête aux Bavarois.",
-      "rouges": [
-       "120 soldats"
-      ],
-      "image": "Maison de la Dernière Cartouche"
-     },
-     {
-      "texte": "Le commandant Arsène Lambert, blessé au pied, dirige la défense depuis l'étage.",
-      "rouges": [
-       "Arsène Lambert"
-      ],
-      "image": "Arsène Lambert"
-     },
-     {
-      "texte": "Ils tirent plus de deux heures et demie, jusqu'à épuisement des munitions.",
-      "rouges": [
-       "épuisement des munitions"
-      ],
-      "image": "Troupes de marine"
-     },
-     {
-      "texte": "En 1873, Alphonse de Neuville l'immortalise dans un tableau : Les Dernières Cartouches.",
-      "rouges": [
-       "Les Dernières Cartouches"
-      ],
-      "image": "Les Dernières Cartouches"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "À court de munitions, les marsouins de Bazeilles finissent par se rendre, et l'officier bavarois protège leur sortie. Leur auberge est aujourd'hui un musée, et chaque année les troupes de marine fêtent Bazeilles.\n\nTu connaissais l'histoire de la dernière cartouche ? 👇",
-    "hashtags": "#Bazeilles #TroupesDeMarine #Marsouins #1870 #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Guerre franco-allemande de 1870",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Battle-Mars-Le-Tour-large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Bazeilles",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Perspective_rue_Gambetta_995.JPG/1920px-Perspective_rue_Gambetta_995.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "G.Garitan / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Bataille de Bazeilles",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Fran%C3%A7ois_Lafon_-_Bazeilles_%281870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Original artwork by François Lafon (1846-1890)\nPhotogravure  / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Maison de la Dernière Cartouche",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Derni%C3%A8re_cartouche_996.JPG/1920px-Derni%C3%A8re_cartouche_996.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "G.Garitan / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Arsène Lambert",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Le_g%C3%A9n%C3%A9ral_Lambert_-L%27instantan%C3%A9%2C_suppl%C3%A9ment_de_La_revue_hebdomadaire_26_janvier_1901-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Henri MOREAU / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Troupes de marine",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Moncelle01091870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "AnonymousUnknown author / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Les Dernières Cartouches",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Alphonse-Marie-Adolphe_de_Neuville_-_Les_derni%C3%A8res_cartouches_%281873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Alphonse de Neuville / Public domain / Wikimedia Commons"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Le legs Caillebotte : 67 tableaux impressionnistes offerts à l'État, qui n'en accepte que 40 (1894-1897)",
-    "famille": "Argent, héritages et fortunes",
-    "sources": "universalis.fr (Gustave Caillebotte : premier testament le 3 novembre 1876 à 28 ans, mort en février 1894, Renoir exécuteur testamentaire, 67 tableaux offerts, 40 acceptés, salle ouverte au musée du Luxembourg le 9 février 1897, Manet, Monet, Renoir, Pissarro, Sisley, Cézanne, pastels de Degas)"
-   },
-   "c": {
-    "nom_sujet": "Gustave Caillebotte",
-    "couverture": {
-     "texte": "L'État n'a accepté que 40 des 67 tableaux offerts",
-     "rouges": [
-      "40",
-      "67"
-     ],
-     "image": "Les Raboteurs de parquet"
-    },
-    "slides": [
-     {
-      "texte": "Gustave Caillebotte, peintre et riche héritier, achète les toiles de ses amis impressionnistes.",
-      "rouges": [
-       "Gustave Caillebotte"
-      ],
-      "image": "Gustave Caillebotte"
-     },
-     {
-      "texte": "Le 3 novembre 1876, à 28 ans, il rédige son testament : sa collection ira à l'État.",
-      "rouges": [
-       "3 novembre 1876"
-      ],
-      "image": "Impressionnisme"
-     },
-     {
-      "texte": "Il meurt en février 1894. Son exécuteur testamentaire s'appelle Auguste Renoir.",
-      "rouges": [
-       "Auguste Renoir"
-      ],
-      "image": "Auguste Renoir"
-     },
-     {
-      "texte": "Monet, Degas, Cézanne, Pissarro, Sisley, Manet : 67 tableaux sont offerts.",
-      "rouges": [
-       "67 tableaux"
-      ],
-      "image": "Claude Monet"
-     },
-     {
-      "texte": "L'administration hésite, puis n'en accepte que 40, exposés au Luxembourg dès 1897.",
-      "rouges": [
-       "40"
-      ],
-      "image": "Musée du Luxembourg"
-     },
-     {
-      "texte": "Aujourd'hui, ces chefs-d'œuvre font la fierté du musée d'Orsay.",
-      "rouges": [
-       "musée d'Orsay"
-      ],
-      "image": "Musée d'Orsay"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Caillebotte avait tout prévu dès 28 ans : sa collection devait entrer au musée. Mais en 1894, la peinture impressionniste choque encore, et l'État négocie pendant des années avant d'accepter une partie seulement du cadeau.\n\nQu'aurais-tu fait à la place de l'État ? 👇",
-    "hashtags": "#Caillebotte #Impressionnisme #MuseeDOrsay #Heritage #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Les Raboteurs de parquet",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/1920px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Gustave Caillebotte / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Gustave Caillebotte",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Martial_Caillebotte_-_Gustave_Caillebotte_et_Berg%C3%A8re_sur_la_place_du_Caroussel%2C_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Martial Caillebotte / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Impressionnisme",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg/1920px-Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Pierre-Auguste Renoir / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Auguste Renoir",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Renoir%2C_Pierre-Auguste%2C_by_Dornac%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Dornac / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Claude Monet",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1920px-Claude_Monet_1899_Nadar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Nadar / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Musée du Luxembourg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mus%C3%A9e_Luxembourg_Paris_1.jpg/3840px-Mus%C3%A9e_Luxembourg_Paris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Chabe01 / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Musée d'Orsay",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/MuseeOrsay_20070324.jpg/3840px-MuseeOrsay_20070324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Benh / CC BY 2.5 (Wikimedia Commons)"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Joseph Meister, 9 ans, premier humain vacciné contre la rage par Louis Pasteur le 6 juillet 1885, et le mot pasteurisation",
-    "famille": "Le héros français méconnu derrière un objet célèbre",
-    "sources": "pasteur.fr (histoire de la première vaccination contre la rage : Joseph Meister, 9 ans, alsacien, mordu 14 fois en juillet 1885, Dr Grancher ; Institut Pasteur inauguré le 14 novembre 1888) ; allodocteurs.fr (examen par Pasteur le 6 juillet 1885, 13 injections en 10 jours, Meister engagé comme gardien de l'Institut) ; universalis.fr (pasteurisation, du nom de Louis Pasteur)"
-   },
-   "c": {
-    "nom_sujet": "Joseph Meister",
-    "couverture": {
-     "texte": "Mordu 14 fois, cet enfant de 9 ans était condamné",
-     "rouges": [
-      "14 fois"
-     ],
-     "image": "Joseph Meister"
-    },
-    "slides": [
-     {
-      "texte": "Juillet 1885, en Alsace : Joseph Meister, 9 ans, est mordu par un chien enragé.",
-      "rouges": [
-       "Joseph Meister"
-      ],
-      "image": "Alsace"
-     },
-     {
-      "texte": "À l'époque, la rage déclarée tue presque toujours. Sa mère l'emmène à Paris.",
-      "rouges": [
-       "rage"
-      ],
-      "image": "Rage (maladie)"
-     },
-     {
-      "texte": "Le 6 juillet 1885, le chimiste Louis Pasteur décide de tenter son vaccin.",
-      "rouges": [
-       "Louis Pasteur"
-      ],
-      "image": "Louis Pasteur"
-     },
-     {
-      "texte": "Le docteur Grancher lui fait 13 injections en 10 jours. L'enfant survit.",
-      "rouges": [
-       "13 injections"
-      ],
-      "image": "Jacques-Joseph Grancher"
-     },
-     {
-      "texte": "Devenu adulte, Joseph Meister sera gardien de l'Institut Pasteur, à Paris.",
-      "rouges": [
-       "gardien"
-      ],
-      "image": "Institut Pasteur"
-     },
-     {
-      "texte": "Et le nom de Pasteur est devenu un mot : la pasteurisation.",
-      "rouges": [
-       "pasteurisation"
-      ],
-      "image": "Pasteurisation"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Pasteur n'était pas médecin : c'est le docteur Grancher qui fait les injections. Joseph Meister survit, et le vaccin contre la rage fait le tour du monde. Le nom de Pasteur, lui, est entré dans la langue avec la pasteurisation.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#LouisPasteur #JosephMeister #Rage #Vaccin #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Joseph Meister",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Poster_advertising_the_dangers_of_rabies_Wellcome_L0070332.jpg/3840px-Poster_advertising_the_dangers_of_rabies_Wellcome_L0070332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Wikimedia Commons / CC BY 4.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Alsace",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Blick_ins_M%C3%BCnstertal_140707.JPG/1920px-Blick_ins_M%C3%BCnstertal_140707.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Neptuna / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Rage (maladie)",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rabies_Virus_092824.jpg/3840px-Rabies_Virus_092824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "NIAID / CC BY 2.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Louis Pasteur",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Albert Edelfelt / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Jacques-Joseph Grancher",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Jacques-Joseph_Grancher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Unknown authorUnknown author / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Institut Pasteur",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Institut_Pasteur%2C_Paris_28_November_2016.jpg/1920px-Institut_Pasteur%2C_Paris_28_November_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Guilhem Vellut from Paris, France / CC BY 2.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Pasteurisation",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/60s_Pama_pasteurizer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Gebo Cermex / CC BY-SA 3.0 / Wikimedia Commons"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Le canon de 75 modèle 1897 et son frein oléopneumatique, développé et gardé dans le plus grand secret",
-    "famille": "Armée, défense et souveraineté",
-    "sources": "musee-armee.fr (fiche objet : canon de 75 conçu par Deport, Sainte-Claire Deville et Rimailho, frein oléopneumatique, recul du tube de 1,20 m sans dépointage, 20 coups par minute en théorie, batailles de la Marne) ; warfarehistorynetwork.com (développement dans le plus grand secret, officiers d'artillerie interdits de voir le piston du frein au démontage)"
-   },
-   "c": {
-    "nom_sujet": "Canon de 75",
-    "couverture": {
-     "texte": "Ses propres artilleurs n'avaient pas le droit de voir ça",
-     "rouges": [
-      "pas le droit"
-     ],
-     "image": "Atelier de construction de Puteaux"
-    },
-    "slides": [
-     {
-      "texte": "En 1897, la France se dote d'une arme révolutionnaire : le canon de 75.",
-      "rouges": [
-       "canon de 75"
-      ],
-      "image": "Canon de 75 modèle 1897"
-     },
-     {
-      "texte": "Son atout : un frein oléopneumatique. Le tube recule de 1,20 m puis revient en place.",
-      "rouges": [
-       "frein oléopneumatique"
-      ],
-      "image": "Artillerie de campagne"
-     },
-     {
-      "texte": "Il est mis au point par Deport, Sainte-Claire Deville et Rimailho, dans le plus grand secret.",
-      "rouges": [
-       "Deport"
-      ],
-      "image": "Joseph-Albert Deport"
-     },
-     {
-      "texte": "Les officiers d'artillerie n'ont pas le droit de voir le piston du frein.",
-      "rouges": [
-       "piston"
-      ],
-      "image": "Émile Rimailho"
-     },
-     {
-      "texte": "Comme il ne bouge plus, il peut tirer jusqu'à 20 coups par minute.",
-      "rouges": [
-       "20 coups par minute"
-      ],
-      "image": "Artillerie"
-     },
-     {
-      "texte": "En 1914, il fait des ravages pendant la bataille de la Marne.",
-      "rouges": [
-       "bataille de la Marne"
-      ],
-      "image": "Première bataille de la Marne"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Avant le 75, chaque tir faisait reculer le canon, qu'il fallait repointer. Le frein mis au point à Puteaux change tout, et la France le garde jalousement. En 1914, des milliers de « 75 » sont en ligne.\n\nTu connaissais l'histoire du 75 ? 👇",
-    "hashtags": "#Canon75 #Artillerie #Armee #1914 #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Atelier de construction de Puteaux",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Canon_75_culasse.jpg/3840px-Canon_75_culasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Jebulon / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Canon de 75 modèle 1897",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canon_de_75_front.jpg/1920px-Canon_de_75_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "PHGCOM / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Artillerie de campagne",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Joseph-Albert Deport",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg/1920px-Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Sandstein / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Émile Rimailho",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Le_Colonel_Rimailho_fait_visiter_l%27usine_de_Saint-Chamond_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Agence de presse Meurisse / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Artillerie",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Première bataille de la Marne",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg/1920px-Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "vasse nicolas,antoine from Tarbes, FRANCE / CC BY 2.0 / Wikimedia Commons"
     }
    ]
   }

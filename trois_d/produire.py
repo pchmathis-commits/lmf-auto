@@ -74,6 +74,9 @@ CONCEPTS = ["dedans", "secret", "etsi", "exploit"]     # deux par jour, dans cet
 def choisir(episodes=None, heure=None):
     """Prochain épisode prêt, en suivant la rotation des concepts. « deja » si le quota est atteint :
     une vidéo avant 16 h 30 (heure de Paris), deux dans la journée."""
+    from zoneinfo import ZoneInfo
+    if not 10 <= dt.datetime.now(ZoneInfo("Europe/Paris")).hour < 20:
+        return "deja"      # le départ de secours de GitHub peut arriver en pleine nuit (29/12 : Reel sorti à 3 h)
     e = etat()["episodes"] if episodes is None else episodes
     paris = dt.datetime.now(ZoneInfo("Europe/Paris"))
     minutes = paris.hour * 60 + paris.minute if heure is None else heure
