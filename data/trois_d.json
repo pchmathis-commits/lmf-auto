@@ -103,9 +103,12 @@
   {
    "id": "opera",
    "titre": "Opéra Garnier : le lac secret, sous la scène",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "secret",
-   "test": "même promesse que l'appartement de la tour Eiffel, mais le retournement est un paradoxe : vers 15 s, l'architecte remet exprès l'eau qu'il a pompée"
+   "test": "même promesse que l'appartement de la tour Eiffel, mais le retournement est un paradoxe : vers 15 s, l'architecte remet exprès l'eau qu'il a pompée",
+   "publie_le": "2026-12-29",
+   "lien": "https://youtube.com/shorts/ublXDQwQwRg",
+   "rang": 10
   },
   {
    "id": "pile",
