@@ -1392,646 +1392,6 @@
   },
   {
    "fiche": {
-    "sujet": "Moïse de Camondo lègue son palais parisien à condition que rien ne bouge, en mémoire de son fils mort en 1917",
-    "famille": "Argent, héritages et fortunes",
-    "sources": "madparis.fr (présentation du musée, Moïse de Camondo, dépliant Nissim et la Grande Guerre) ; revue In Situ n°29 (respect du testament) ; universalis.fr (musée Nissim de Camondo)"
-   },
-   "c": {
-    "nom_sujet": "Nissim de Camondo",
-    "couverture": {
-     "texte": "Ce père a légué son palais à une condition",
-     "rouges": [
-      "une condition"
-     ],
-     "image": "Musée Nissim-de-Camondo"
-    },
-    "slides": [
-     {
-      "texte": "Moïse de Camondo, banquier, fait bâtir un palais au bord du parc Monceau.",
-      "rouges": [
-       "Moïse de Camondo"
-      ],
-      "image": "Hôtel particulier"
-     },
-     {
-      "texte": "Il y réunit des trésors du XVIIIe siècle. Tout est destiné à son fils, Nissim.",
-      "rouges": [
-       "son fils, Nissim"
-      ],
-      "image": "Nissim de Camondo"
-     },
-     {
-      "texte": "En 1917, Nissim, pilote de guerre, est tué dans un combat aérien.",
-      "rouges": [
-       "combat aérien"
-      ],
-      "image": "Dorand AR"
-     },
-     {
-      "texte": "Son père décide de tout donner à la France, avec un testament très précis.",
-      "rouges": [
-       "tout donner à la France"
-      ],
-      "image": "Parc Monceau"
-     },
-     {
-      "texte": "La maison doit porter le nom de son fils et rester comme il l'a laissée.",
-      "rouges": [
-       "le nom de son fils"
-      ],
-      "image": "Office (pièce)"
-     },
-     {
-      "texte": "Le musée ouvre en 1936. La maison est toujours dans l'état voulu par le père.",
-      "rouges": [
-       "toujours dans l'état"
-      ],
-      "image": "Rue de Monceau"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu connaissais leur histoire ?",
-     "rouges": [
-      "histoire"
-     ]
-    },
-    "legende": "Moïse de Camondo meurt en 1935. Pendant la guerre, sa fille Béatrice, son gendre et ses deux petits-enfants sont déportés et assassinés à Auschwitz. Il ne reste de la famille que cette maison.\n\nTu connaissais leur histoire ? 👇",
-    "hashtags": "#Camondo #Paris #ParcMonceau #Patrimoine #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Musée Nissim-de-Camondo",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Paris_%2875008%29_H%C3%B4tel_Mo%C3%AFse_de_Camondo_05.JPG/1920px-Paris_%2875008%29_H%C3%B4tel_Mo%C3%AFse_de_Camondo_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "GO69 / CC BY-SA 4.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Hôtel particulier",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mus%C3%A9e_Nissim_de_Camondo_-_exterior.jpg/3840px-Mus%C3%A9e_Nissim_de_Camondo_-_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Daderot / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Nissim de Camondo",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Le_lieutenant_pilote_aviateur_Nissim_de_Camondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "divers / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Dorand AR",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dorand_AR.1_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Air Service, United States Army / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Parc Monceau",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Parc_Monceau_20060812_35.jpg/1920px-Parc_Monceau_20060812_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Guillaume Jacquet / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Office (pièce)",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Paris_%2875008%29_Mus%C3%A9e_Nissim_de_Camondo_Office_de_la_Salle_%C3%A0_Manger_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "GO69 / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Rue de Monceau",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/F9414_Paris_8e_rue_de_Monceau_n95_rwk.jpg/3840px-F9414_Paris_8e_rue_de_Monceau_n95_rwk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Mbzt / CC BY 4.0 (Wikimedia Commons)"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Le canon de 75 modèle 1897 et son frein oléopneumatique, développé et gardé dans le plus grand secret",
-    "famille": "Armée, défense et souveraineté",
-    "sources": "musee-armee.fr (fiche objet : canon de 75 conçu par Deport, Sainte-Claire Deville et Rimailho, frein oléopneumatique, recul du tube de 1,20 m sans dépointage, 20 coups par minute en théorie, batailles de la Marne) ; warfarehistorynetwork.com (développement dans le plus grand secret, officiers d'artillerie interdits de voir le piston du frein au démontage)"
-   },
-   "c": {
-    "nom_sujet": "Canon de 75",
-    "couverture": {
-     "texte": "Ses propres artilleurs n'avaient pas le droit de voir ça",
-     "rouges": [
-      "pas le droit"
-     ],
-     "image": "Atelier de construction de Puteaux"
-    },
-    "slides": [
-     {
-      "texte": "En 1897, la France se dote d'une arme révolutionnaire : le canon de 75.",
-      "rouges": [
-       "canon de 75"
-      ],
-      "image": "Canon de 75 modèle 1897"
-     },
-     {
-      "texte": "Son atout : un frein oléopneumatique. Le tube recule de 1,20 m puis revient en place.",
-      "rouges": [
-       "frein oléopneumatique"
-      ],
-      "image": "Artillerie de campagne"
-     },
-     {
-      "texte": "Il est mis au point par Deport, Sainte-Claire Deville et Rimailho, dans le plus grand secret.",
-      "rouges": [
-       "Deport"
-      ],
-      "image": "Joseph-Albert Deport"
-     },
-     {
-      "texte": "Les officiers d'artillerie n'ont pas le droit de voir le piston du frein.",
-      "rouges": [
-       "piston"
-      ],
-      "image": "Émile Rimailho"
-     },
-     {
-      "texte": "Comme il ne bouge plus, il peut tirer jusqu'à 20 coups par minute.",
-      "rouges": [
-       "20 coups par minute"
-      ],
-      "image": "Artillerie"
-     },
-     {
-      "texte": "En 1914, il fait des ravages pendant la bataille de la Marne.",
-      "rouges": [
-       "bataille de la Marne"
-      ],
-      "image": "Première bataille de la Marne"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Avant le 75, chaque tir faisait reculer le canon, qu'il fallait repointer. Le frein mis au point à Puteaux change tout, et la France le garde jalousement. En 1914, des milliers de « 75 » sont en ligne.\n\nTu connaissais l'histoire du 75 ? 👇",
-    "hashtags": "#Canon75 #Artillerie #Armee #1914 #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Atelier de construction de Puteaux",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Canon_75_culasse.jpg/3840px-Canon_75_culasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Jebulon / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Canon de 75 modèle 1897",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canon_de_75_front.jpg/1920px-Canon_de_75_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "PHGCOM / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Artillerie de campagne",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Joseph-Albert Deport",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg/1920px-Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Sandstein / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Émile Rimailho",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Le_Colonel_Rimailho_fait_visiter_l%27usine_de_Saint-Chamond_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Agence de presse Meurisse / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Artillerie",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Première bataille de la Marne",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg/1920px-Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "vasse nicolas,antoine from Tarbes, FRANCE / CC BY 2.0 / Wikimedia Commons"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Louis Braille, aveugle à 5 ans, invente à 15 ans l'écriture des aveugles",
-    "famille": "Le héros français méconnu derrière un objet célèbre",
-    "sources": "nationalgeographic.com (Louis Braille : accident à 3 ans, Barbier, système à 15 ans, Panthéon 1952) ; museelouisbraille.com (biographie : Coupvray 1809, Institution royale 1819)"
-   },
-   "c": {
-    "nom_sujet": "Louis Braille",
-    "couverture": {
-     "texte": "Un garçon aveugle de 15 ans a changé le monde",
-     "rouges": [
-      "15 ans"
-     ],
-     "image": "Louis Braille"
-    },
-    "slides": [
-     {
-      "texte": "Né en 1809 à Coupvray, Louis Braille joue dans l'atelier de son père bourrelier.",
-      "rouges": [
-       "Coupvray"
-      ],
-      "image": "Coupvray"
-     },
-     {
-      "texte": "À 3 ans, un outil le blesse à l'œil. À 5 ans, il est aveugle.",
-      "rouges": [
-       "aveugle"
-      ],
-      "image": "Seine-et-Marne"
-     },
-     {
-      "texte": "À 10 ans, il entre à l'Institution royale des jeunes aveugles, à Paris.",
-      "rouges": [
-       "10 ans"
-      ],
-      "image": "Institut national des jeunes aveugles"
-     },
-     {
-      "texte": "Il y découvre l'écriture nocturne de Charles Barbier, un code de points pour l'armée.",
-      "rouges": [
-       "Charles Barbier"
-      ],
-      "image": "Charles Barbier de La Serre"
-     },
-     {
-      "texte": "À 15 ans, il la simplifie : 6 points sur deux colonnes.",
-      "rouges": [
-       "6 points"
-      ],
-      "image": "Braille"
-     },
-     {
-      "texte": "En 1952, cent ans après sa mort, il entre au Panthéon.",
-      "rouges": [
-       "1952",
-       "Panthéon"
-      ],
-      "image": "Panthéon (Paris)"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Aveugle à 5 ans après un accident dans l'atelier de son père, Louis Braille met au point à 15 ans une écriture de 6 points, utilisée aujourd'hui dans le monde entier. Il entre au Panthéon en 1952.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#LouisBraille #Braille #Invention #HistoireDeFrance #LeMediaFrancais"
-   },
-   "photos": [
-    {
-     "requete": "Louis Braille",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Engraving_of_Louis_Braille_by_Henri_Thiriat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Henri Thiriat / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Coupvray",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Coupvray_-_Mairie_%281%29.jpg/1920px-Coupvray_-_Mairie_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Romain D C / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Seine-et-Marne",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CasadeBraille_ferramentaspai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Tiberio Feliz Murias / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Institut national des jeunes aveugles",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Paris_institut_national_des_jeunes_aveugles.jpg/1920px-Paris_institut_national_des_jeunes_aveugles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Ralf.treinen / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Charles Barbier de La Serre",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/L%27artiste._Fronton_des_jeunes_aveugles%2C_1842._Fran%C3%A7ois_Jouffroy_auteur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "François Jouffroy / Louis-Marie Normand / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Braille",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Braille_bilingue_Fr_Nl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Jiròni B. / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Panthéon (Paris)",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Panth%C3%A9on%2C_Paris_25_March_2012.jpg/1920px-Panth%C3%A9on%2C_Paris_25_March_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Camille Gévaudan / CC BY-SA 3.0 / Wikimedia Commons"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Le commandant Raynal au fort de Vaux, juin 1916 : le Vaillant, dernier pigeon de Verdun",
-    "famille": "Héroïsme et unités d'élite",
-    "sources": "cheminsdememoire.gouv.fr (Sylvain Raynal) ; memorial-verdun.fr (fort de Vaux, siège du 2 au 7 juin 1916, repris le 3 novembre 1916) ; Wikipédia (Le Vaillant)"
-   },
-   "c": {
-    "nom_sujet": "Fort de Vaux",
-    "couverture": {
-     "texte": "Encerclé à Verdun, il lâche son dernier pigeon",
-     "rouges": [
-      "dernier pigeon"
-     ],
-     "image": "Le Vaillant (pigeon)"
-    },
-    "slides": [
-     {
-      "texte": "Juin 1916, près de Verdun : le fort de Vaux est encerclé par les Allemands.",
-      "rouges": [
-       "fort de Vaux"
-      ],
-      "image": "Fort de Vaux"
-     },
-     {
-      "texte": "Le commandant Raynal, déjà blessé à la guerre, s'est porté volontaire pour le défendre.",
-      "rouges": [
-       "commandant Raynal"
-      ],
-      "image": "Sylvain Eugène Raynal"
-     },
-     {
-      "texte": "On se bat jusque dans les couloirs, au milieu des gaz.",
-      "rouges": [
-       "dans les couloirs"
-      ],
-      "image": "Bataille de Verdun"
-     },
-     {
-      "texte": "Le 4 juin, il n'y a plus d'eau. Raynal envoie son dernier pigeon, le Vaillant.",
-      "rouges": [
-       "plus d'eau"
-      ],
-      "image": "Pigeon voyageur"
-     },
-     {
-      "texte": "L'oiseau, gazé, livre son message et meurt. Le 7 juin, le fort se rend.",
-      "rouges": [
-       "livre son message"
-      ],
-      "image": "Fort Vaux"
-     },
-     {
-      "texte": "Le fils de l'empereur allemand reçoit Raynal et salue son courage.",
-      "rouges": [
-       "salue son courage"
-      ],
-      "image": "Guillaume de Prusse (1882-1951)"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Une plaque rend hommage au Vaillant au fort de Vaux. Les Français ont repris le fort le 3 novembre 1916.\n\nTu connaissais le dernier pigeon de Verdun ? 👇",
-    "hashtags": "#Verdun #FortDeVaux #LeVaillant #GrandeGuerre #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Le Vaillant (pigeon)",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Postduif01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Ken123 / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Fort de Vaux",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Fort_de_Vaux_-_ext%C3%A9rieur.JPG/1920px-Fort_de_Vaux_-_ext%C3%A9rieur.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "historicair 01:45, 15 October 2006 (UTC) / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Sylvain Eugène Raynal",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sylvain_Eug%C3%A8ne_Raynal_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Georges Devred / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Bataille de Verdun",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bataille_de_Verdun_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Collection DocAnciens/docpix.fr / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Pigeon voyageur",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Lille_-_Monument_Hommage_aux_Pigeon_Voyageur_%2824748293870%29.jpg/3840px-Lille_-_Monument_Hommage_aux_Pigeon_Voyageur_%2824748293870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Fort Vaux",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fort_Vaux_Aussenansicht_Sandsack_M%C3%A4rz_1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Guillaume de Prusse (1882-1951)",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Recueil._Portraits_de_Fr%C3%A9d%C3%A9ric_Guillaume_de_Hohenzollern%2C_Kronprinz_d%27Allemagne_%281882-1951%29_-_btv1b8529846d_%2808_of_17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Wikimedia Commons / Public domain (Wikimedia Commons)"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Le legs Caillebotte : 67 tableaux impressionnistes offerts à l'État, qui n'en accepte que 40 (1894-1897)",
-    "famille": "Argent, héritages et fortunes",
-    "sources": "universalis.fr (Gustave Caillebotte : premier testament le 3 novembre 1876 à 28 ans, mort en février 1894, Renoir exécuteur testamentaire, 67 tableaux offerts, 40 acceptés, salle ouverte au musée du Luxembourg le 9 février 1897, Manet, Monet, Renoir, Pissarro, Sisley, Cézanne, pastels de Degas)"
-   },
-   "c": {
-    "nom_sujet": "Gustave Caillebotte",
-    "couverture": {
-     "texte": "L'État n'a accepté que 40 des 67 tableaux offerts",
-     "rouges": [
-      "40",
-      "67"
-     ],
-     "image": "Les Raboteurs de parquet"
-    },
-    "slides": [
-     {
-      "texte": "Gustave Caillebotte, peintre et riche héritier, achète les toiles de ses amis impressionnistes.",
-      "rouges": [
-       "Gustave Caillebotte"
-      ],
-      "image": "Gustave Caillebotte"
-     },
-     {
-      "texte": "Le 3 novembre 1876, à 28 ans, il rédige son testament : sa collection ira à l'État.",
-      "rouges": [
-       "3 novembre 1876"
-      ],
-      "image": "Impressionnisme"
-     },
-     {
-      "texte": "Il meurt en février 1894. Son exécuteur testamentaire s'appelle Auguste Renoir.",
-      "rouges": [
-       "Auguste Renoir"
-      ],
-      "image": "Auguste Renoir"
-     },
-     {
-      "texte": "Monet, Degas, Cézanne, Pissarro, Sisley, Manet : 67 tableaux sont offerts.",
-      "rouges": [
-       "67 tableaux"
-      ],
-      "image": "Claude Monet"
-     },
-     {
-      "texte": "L'administration hésite, puis n'en accepte que 40, exposés au Luxembourg dès 1897.",
-      "rouges": [
-       "40"
-      ],
-      "image": "Musée du Luxembourg"
-     },
-     {
-      "texte": "Aujourd'hui, ces chefs-d'œuvre font la fierté du musée d'Orsay.",
-      "rouges": [
-       "musée d'Orsay"
-      ],
-      "image": "Musée d'Orsay"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Caillebotte avait tout prévu dès 28 ans : sa collection devait entrer au musée. Mais en 1894, la peinture impressionniste choque encore, et l'État négocie pendant des années avant d'accepter une partie seulement du cadeau.\n\nQu'aurais-tu fait à la place de l'État ? 👇",
-    "hashtags": "#Caillebotte #Impressionnisme #MuseeDOrsay #Heritage #HistoireDeFrance"
-   },
-   "photos": [
-    {
-     "requete": "Les Raboteurs de parquet",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/1920px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Gustave Caillebotte / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Gustave Caillebotte",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Martial_Caillebotte_-_Gustave_Caillebotte_et_Berg%C3%A8re_sur_la_place_du_Caroussel%2C_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Martial Caillebotte / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Impressionnisme",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg/1920px-Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Pierre-Auguste Renoir / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Auguste Renoir",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Renoir%2C_Pierre-Auguste%2C_by_Dornac%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Dornac / Public domain (Wikimedia Commons)"
-    },
-    {
-     "requete": "Claude Monet",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1920px-Claude_Monet_1899_Nadar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Nadar / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Musée du Luxembourg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mus%C3%A9e_Luxembourg_Paris_1.jpg/3840px-Mus%C3%A9e_Luxembourg_Paris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Chabe01 / CC0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Musée d'Orsay",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/MuseeOrsay_20070324.jpg/3840px-MuseeOrsay_20070324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Benh / CC BY 2.5 (Wikimedia Commons)"
-    }
-   ]
-  },
-  {
-   "fiche": {
-    "sujet": "Les Misérables, le triomphe de Londres et Broadway, est une comédie musicale née à Paris en 1980",
-    "famille": "La France dans la culture pop",
-    "sources": "theconversation.com (Les Misérables at 30 : Palais des sports 1980, Barbican 8 octobre 1985, 70 millions de spectateurs, 40 pays) ; sydneyoperahouse.com (Boublil et Schönberg, critiques catastrophiques à Londres)"
-   },
-   "c": {
-    "nom_sujet": "Les Misérables nés à Paris",
-    "couverture": {
-     "texte": "Ce triomphe de Londres et Broadway est né à Paris",
-     "rouges": [
-      "né à Paris"
-     ],
-     "image": "Les Misérables (comédie musicale)"
-    },
-    "slides": [
-     {
-      "texte": "Le roman de Victor Hugo devient une comédie musicale grâce à deux Français.",
-      "rouges": [
-       "deux Français"
-      ],
-      "image": "Victor Hugo"
-     },
-     {
-      "texte": "Alain Boublil écrit les paroles, Claude-Michel Schönberg compose la musique.",
-      "rouges": [
-       "Alain Boublil",
-       "Claude-Michel Schönberg"
-      ],
-      "image": "Alain Boublil"
-     },
-     {
-      "texte": "En 1980, le spectacle tient trois mois au Palais des sports de Paris.",
-      "rouges": [
-       "1980",
-       "trois mois"
-      ],
-      "image": "Palais des sports de Paris"
-     },
-     {
-      "texte": "Le producteur britannique Cameron Mackintosh l'adapte en anglais.",
-      "rouges": [
-       "Cameron Mackintosh"
-      ],
-      "image": "Cameron Mackintosh"
-     },
-     {
-      "texte": "Il ouvre à Londres le 8 octobre 1985. La critique est catastrophique.",
-      "rouges": [
-       "8 octobre 1985"
-      ],
-      "image": "Barbican Centre"
-     },
-     {
-      "texte": "Depuis, plus de 70 millions de spectateurs l'ont vu, dans plus de 40 pays.",
-      "rouges": [
-       "70 millions"
-      ],
-      "image": "Claude-Michel Schönberg"
-     }
-    ],
-    "question_finale": {
-     "texte": "Tu le savais ?",
-     "rouges": [
-      "savais"
-     ]
-    },
-    "legende": "Avant Londres et Broadway, Les Misérables a été créé en français, au Palais des sports de Paris en 1980, par Alain Boublil et Claude-Michel Schönberg. Plus de 70 millions de spectateurs l'ont vu depuis.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
-    "hashtags": "#LesMisérables #VictorHugo #ComédieMusicale #HistoireDeFrance #LeMediaFrancais"
-   },
-   "photos": [
-    {
-     "requete": "Les Misérables (comédie musicale)",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Portrait_of_Victor_Hugo_by_August_Rodin_%28IMGP2684a%29_crphsc3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Alexey V. Kurochkin / CC BY 4.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Victor Hugo",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Étienne Carjat / Public domain / Wikimedia Commons"
-    },
-    {
-     "requete": "Alain Boublil",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Claude-Michel_Sch%C3%B6nberg_on_Gadi_Elkon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Gadi Elkon / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Palais des sports de Paris",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Palais_des_Sports_de_Paris.jpg/1920px-Palais_des_Sports_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "Airair / CC BY-SA 3.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Cameron Mackintosh",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sir_Cameron_Mackintosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Eva Rinaldi / CC BY-SA 2.0 / Wikimedia Commons"
-    },
-    {
-     "requete": "Barbican Centre",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Barbican_Centre_tower.jpg/1920px-Barbican_Centre_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credit": "JRennocks / CC BY 4.0 (Wikimedia Commons)"
-    },
-    {
-     "requete": "Claude-Michel Schönberg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Queen%27s_Theatre_by_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credit": "Rifleman_82 / Public domain (Wikimedia Commons)"
-    }
-   ]
-  },
-  {
-   "fiche": {
     "sujet": "Jacques de Molay, dernier grand maître des Templiers, brûlé à Paris en 1314 et la légende de sa malédiction",
     "famille": "Moyen Âge et mystères",
     "sources": "fr.wikipedia.org/wiki/Jacques_de_Molay (arrestations : 138 frères à Paris ; bûcher en mars 1314 sur l'île aux Juifs ; la malédiction est une légende, formulée au XVIe siècle et popularisée par Les Rois maudits) ; letribunaldunet.fr (arrestation le vendredi 13 octobre 1307 ; mort de Clément V le 20 avril 1314 et de Philippe le Bel le 29 novembre 1314) ; jurist.org (13 octobre 1307)"
@@ -2245,6 +1605,1130 @@
   },
   {
    "fiche": {
+    "sujet": "Camerone, 30 avril 1863 : 65 légionnaires du capitaine Danjou tiennent près de onze heures face à environ 2 000 soldats mexicains",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "en.wikipedia.org/wiki/Battle_of_Camarón (65 hommes dont 3 officiers, environ 2 000 Mexicains selon le texte, jusqu'à 3 300 selon l'infobox, près de onze heures, serment sur la main de bois, charge finale de cinq hommes avec le lieutenant Maudet vers 18 h, main de bois au musée d'Aubagne, Camerone Day le 30 avril) ; cheminsdememoire.gouv.fr/en/camaron-30-april-1863 ; herodote.net (30 avril 1863)"
+   },
+   "c": {
+    "nom_sujet": "Camerone",
+    "couverture": {
+     "texte": "65 légionnaires face à 2 000 soldats pendant onze heures",
+     "rouges": [
+      "65 légionnaires",
+      "2 000 soldats"
+     ],
+     "image": "Bataille de Camerone"
+    },
+    "slides": [
+     {
+      "texte": "Le 30 avril 1863, au Mexique, une compagnie de la Légion étrangère escorte un convoi.",
+      "rouges": [
+       "Légion étrangère"
+      ],
+      "image": "Expédition du Mexique"
+     },
+     {
+      "texte": "Ils sont 65, menés par le capitaine Jean Danjou, qui porte une main de bois.",
+      "rouges": [
+       "Jean Danjou"
+      ],
+      "image": "Jean Danjou"
+     },
+     {
+      "texte": "Encerclés par environ 2 000 Mexicains, ils se retranchent dans une hacienda.",
+      "rouges": [
+       "2 000 Mexicains"
+      ],
+      "image": "Camarón de Tejeda"
+     },
+     {
+      "texte": "Danjou leur fait jurer sur sa main de bois de ne jamais se rendre.",
+      "rouges": [
+       "jurer"
+      ],
+      "image": "Légion étrangère"
+     },
+     {
+      "texte": "Après près de onze heures, cinq hommes sans munitions chargent à la baïonnette.",
+      "rouges": [
+       "cinq hommes"
+      ],
+      "image": "Clément Maudet"
+     },
+     {
+      "texte": "Chaque 30 avril, la Légion sort la main de bois de Danjou, à Aubagne.",
+      "rouges": [
+       "main de bois"
+      ],
+      "image": "Musée de la Légion étrangère"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais Camerone ?",
+     "rouges": [
+      "Camerone"
+     ]
+    },
+    "legende": "Le 30 avril 1863, 65 légionnaires tiennent près de onze heures face à environ 2 000 soldats mexicains (certaines estimations vont jusqu'à 3 000). Danjou est tué pendant le combat, et la charge finale du lieutenant Maudet est devenue la légende de la Légion. Depuis, Camerone est sa fête la plus sacrée.\n\nTu connaissais l'histoire de la main de bois ? 👇",
+    "hashtags": "#Camerone #LegionEtrangere #Danjou #HistoireDeFrance #Mexique"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le testament de Victor Hugo : 50 000 francs aux pauvres, le corbillard des pauvres et le refus de toute église ; plus d'un million de personnes à ses funérailles",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "parlons-politique.fr (mort le 22 mai 1885, testament du 2 août 1883 confié à Auguste Vacquerie, 50 000 francs aux pauvres, corbillard des pauvres, refus des oraisons, exposition sous l'Arc de triomphe, décret du 27 mai 1885 sous Jules Grévy rendant le Panthéon laïque) ; herodote.net (1er juin 1885 : « Je donne cinquante mille francs aux pauvres. Je désire être porté au cimetière dans leur corbillard », plus d'un million de personnes) ; rfgenealogie.com (exposition « Victor Hugo. Le Testament », Archives nationales)"
+   },
+   "c": {
+    "nom_sujet": "Testament de Victor Hugo",
+    "couverture": {
+     "texte": "Son testament offrait 50 000 francs aux pauvres, sous condition",
+     "rouges": [
+      "50 000 francs"
+     ],
+     "image": "Funérailles de Victor Hugo"
+    },
+    "slides": [
+     {
+      "texte": "Le 22 mai 1885, Victor Hugo meurt à Paris, à 83 ans.",
+      "rouges": [
+       "Victor Hugo"
+      ],
+      "image": "Victor Hugo"
+     },
+     {
+      "texte": "Son testament, confié à Auguste Vacquerie, donne 50 000 francs aux pauvres.",
+      "rouges": [
+       "50 000 francs"
+      ],
+      "image": "Auguste Vacquerie"
+     },
+     {
+      "texte": "Sa condition : partir au cimetière dans le corbillard des pauvres, sans aucune église.",
+      "rouges": [
+       "corbillard des pauvres"
+      ],
+      "image": "Corbillard"
+     },
+     {
+      "texte": "Son cercueil est d'abord exposé une nuit sous l'Arc de triomphe, voilé de noir.",
+      "rouges": [
+       "Arc de triomphe"
+      ],
+      "image": "Arc de triomphe de l'Étoile"
+     },
+     {
+      "texte": "Le 1er juin 1885, plus d'un million de personnes suivent ce corbillard jusqu'au Panthéon.",
+      "rouges": [
+       "plus d'un million"
+      ],
+      "image": "Panthéon (Paris)"
+     },
+     {
+      "texte": "Pour l'accueillir, le gouvernement de Jules Grévy retire le Panthéon au culte.",
+      "rouges": [
+       "retire le Panthéon au culte"
+      ],
+      "image": "Jules Grévy"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "« Je donne cinquante mille francs aux pauvres. Je désire être porté au cimetière dans leur corbillard. » L'écrivain le plus célèbre de France a voulu partir comme les plus pauvres. Paris lui a offert les plus grandes funérailles de son histoire.\n\nTu connaissais son testament ? 👇",
+    "hashtags": "#VictorHugo #Pantheon #Paris #Testament #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le Grand Chiffre des Rossignol, code de Louis XIV resté illisible jusqu'à Étienne Bazeries vers 1893",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "en.wikipedia.org/wiki/Great_Cipher (Antoine et Bonaventure Rossignol, 587 nombres pour des syllabes, utilisé sous des formes modifiées jusqu'en 1811, cassé par Bazeries vers 1893 en environ trois ans, hypothèse du Masque de fer et de Bulonde non confirmée) ; en.wikipedia.org/wiki/Rossignols (Réalmont 1626, message des assiégés révélant le manque de munitions, ville rendue, Richelieu) ; ancient-origins.net (Great Cipher)"
+   },
+   "c": {
+    "nom_sujet": "Grand Chiffre",
+    "couverture": {
+     "texte": "Le code secret de Louis XIV a résisté deux siècles",
+     "rouges": [
+      "deux siècles"
+     ],
+     "image": "Louis XIV"
+    },
+    "slides": [
+     {
+      "texte": "En 1626, Antoine Rossignol déchiffre un message des protestants assiégés à Réalmont.",
+      "rouges": [
+       "Antoine Rossignol"
+      ],
+      "image": "Réalmont"
+     },
+     {
+      "texte": "Le message dit qu'ils manquent de munitions. La ville se rend.",
+      "rouges": [
+       "manquent de munitions"
+      ],
+      "image": "Siège de Réalmont"
+     },
+     {
+      "texte": "Repéré par Richelieu, Rossignol devient le casseur de codes du roi.",
+      "rouges": [
+       "casseur de codes"
+      ],
+      "image": "Armand Jean du Plessis de Richelieu"
+     },
+     {
+      "texte": "Avec son fils Bonaventure, il crée le Grand Chiffre : 587 nombres pour des syllabes.",
+      "rouges": [
+       "Grand Chiffre"
+      ],
+      "image": "Grand Chiffre"
+     },
+     {
+      "texte": "Vers 1893, le commandant Étienne Bazeries le casse après environ trois ans d'efforts.",
+      "rouges": [
+       "Étienne Bazeries"
+      ],
+      "image": "Étienne Bazeries"
+     },
+     {
+      "texte": "Il croit y lire le secret du Masque de fer. L'hypothèse n'a jamais été prouvée.",
+      "rouges": [
+       "Masque de fer"
+      ],
+      "image": "Homme au masque de fer"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Après la mort des Rossignol, plus personne ne savait lire le Grand Chiffre : des lettres de Louis XIV sont restées illisibles jusqu'à la fin du XIXe siècle. Pour le Masque de fer, Bazeries a avancé le nom du général Vivien de Bulonde, une piste que les historiens jugent fragile.\n\nTu aurais réussi à le casser ? 👇",
+    "hashtags": "#LouisXIV #GrandChiffre #Cryptographie #Rossignol #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Alain Mimoun, la jambe gauche déchirée à Monte Cassino en 1944, refuse l'amputation puis devient champion olympique du marathon en 1956",
+    "famille": "La France face au monde",
+    "sources": "worldathletics.org/heritage/news/alain-mimoun-1956-olympic-marathon-melbourne-70 (28 janvier 1944, obus à Monte Cassino, médecin américain voulant amputer, chirurgien français, argent 10 000 m 1948, deux argents 1952, 1er décembre 1956, 35 ans, premier marathon, 2 h 25, 1 min 32 d'avance, Zátopek sixième après une opération) ; defense.gouv.fr (héros de la France libre : Alain Mimoun) ; olympedia.org/athletes/68407"
+   },
+   "c": {
+    "nom_sujet": "Alain Mimoun",
+    "couverture": {
+     "texte": "On voulait lui couper la jambe. Il devient champion olympique",
+     "rouges": [
+      "couper la jambe"
+     ],
+     "image": "Alain Mimoun"
+    },
+    "slides": [
+     {
+      "texte": "Le 28 janvier 1944, à Monte Cassino, un obus déchire la jambe gauche d'Alain Mimoun.",
+      "rouges": [
+       "Alain Mimoun"
+      ],
+      "image": "Bataille du Mont-Cassin"
+     },
+     {
+      "texte": "Un médecin américain veut l'amputer. Il refuse : un chirurgien français sauve sa jambe.",
+      "rouges": [
+       "Il refuse"
+      ],
+      "image": "Abbaye du Mont-Cassin"
+     },
+     {
+      "texte": "En 1948 à Londres, il prend l'argent sur 10 000 m derrière Emil Zátopek.",
+      "rouges": [
+       "Emil Zátopek"
+      ],
+      "image": "Emil Zátopek"
+     },
+     {
+      "texte": "En 1952 à Helsinki, encore deux médailles d'argent derrière le Tchèque.",
+      "rouges": [
+       "deux médailles d'argent"
+      ],
+      "image": "Jeux olympiques d'été de 1952"
+     },
+     {
+      "texte": "Le 1er décembre 1956 à Melbourne, à 35 ans, il court son premier marathon.",
+      "rouges": [
+       "premier marathon"
+      ],
+      "image": "Jeux olympiques d'été de 1956"
+     },
+     {
+      "texte": "Il gagne avec 1 min 32 d'avance. Zátopek, opéré peu avant, finit sixième.",
+      "rouges": [
+       "1 min 32"
+      ],
+      "image": "Melbourne Cricket Ground"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais son nom ?",
+     "rouges": [
+      "son nom"
+     ]
+    },
+    "legende": "Blessé à Monte Cassino avec la France libre, Alain Mimoun a gardé sa jambe parce qu'il a refusé l'amputation. Douze ans plus tard, il bat enfin Emil Zátopek et devient champion olympique du marathon, pour sa toute première course sur la distance.\n\nTu connaissais Alain Mimoun ? 👇",
+    "hashtags": "#AlainMimoun #Marathon #JeuxOlympiques #Melbourne1956 #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le canon de 75 modèle 1897 et son frein oléopneumatique, développé et gardé dans le plus grand secret",
+    "famille": "Armée, défense et souveraineté",
+    "sources": "musee-armee.fr (fiche objet : canon de 75 conçu par Deport, Sainte-Claire Deville et Rimailho, frein oléopneumatique, recul du tube de 1,20 m sans dépointage, 20 coups par minute en théorie, batailles de la Marne) ; warfarehistorynetwork.com (développement dans le plus grand secret, officiers d'artillerie interdits de voir le piston du frein au démontage)"
+   },
+   "c": {
+    "nom_sujet": "Canon de 75",
+    "couverture": {
+     "texte": "Ses propres artilleurs n'avaient pas le droit de voir ça",
+     "rouges": [
+      "pas le droit"
+     ],
+     "image": "Atelier de construction de Puteaux"
+    },
+    "slides": [
+     {
+      "texte": "En 1897, la France se dote d'une arme révolutionnaire : le canon de 75.",
+      "rouges": [
+       "canon de 75"
+      ],
+      "image": "Canon de 75 modèle 1897"
+     },
+     {
+      "texte": "Son atout : un frein oléopneumatique. Le tube recule de 1,20 m puis revient en place.",
+      "rouges": [
+       "frein oléopneumatique"
+      ],
+      "image": "Artillerie de campagne"
+     },
+     {
+      "texte": "Il est mis au point par Deport, Sainte-Claire Deville et Rimailho, dans le plus grand secret.",
+      "rouges": [
+       "Deport"
+      ],
+      "image": "Joseph-Albert Deport"
+     },
+     {
+      "texte": "Les officiers d'artillerie n'ont pas le droit de voir le piston du frein.",
+      "rouges": [
+       "piston"
+      ],
+      "image": "Émile Rimailho"
+     },
+     {
+      "texte": "Comme il ne bouge plus, il peut tirer jusqu'à 20 coups par minute.",
+      "rouges": [
+       "20 coups par minute"
+      ],
+      "image": "Artillerie"
+     },
+     {
+      "texte": "En 1914, il fait des ravages pendant la bataille de la Marne.",
+      "rouges": [
+       "bataille de la Marne"
+      ],
+      "image": "Première bataille de la Marne"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Avant le 75, chaque tir faisait reculer le canon, qu'il fallait repointer. Le frein mis au point à Puteaux change tout, et la France le garde jalousement. En 1914, des milliers de « 75 » sont en ligne.\n\nTu connaissais l'histoire du 75 ? 👇",
+    "hashtags": "#Canon75 #Artillerie #Armee #1914 #HistoireDeFrance"
+   },
+   "photos": [
+    {
+     "requete": "Atelier de construction de Puteaux",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Canon_75_culasse.jpg/3840px-Canon_75_culasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Jebulon / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Canon de 75 modèle 1897",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Canon_de_75_front.jpg/1920px-Canon_de_75_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "PHGCOM / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Artillerie de campagne",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Joseph-Albert Deport",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg/1920px-Le_lieutenant-colonel_Joseph_Albert_Deport_-_Paul_Jobert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Sandstein / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Émile Rimailho",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Le_Colonel_Rimailho_fait_visiter_l%27usine_de_Saint-Chamond_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Agence de presse Meurisse / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Artillerie",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/0_Canon_de_75_mm_mod%C3%A8le_1897_-_Mus%C3%A9e_de_l%27arm%C3%A9e_%C3%A0_Paris_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jean-Pol GRANDMONT / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Première bataille de la Marne",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg/1920px-Anonymes_1914-18-_Bataille_de_la_Marne_-_Septembre_1914%2C_Plateau_d%27Etrepilly_aux_abords_du_cimeti%C3%A8re-charge_%C3%A0_la_baionnette._%288127371954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "vasse nicolas,antoine from Tarbes, FRANCE / CC BY 2.0 / Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Moïse de Camondo lègue son palais parisien à condition que rien ne bouge, en mémoire de son fils mort en 1917",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "madparis.fr (présentation du musée, Moïse de Camondo, dépliant Nissim et la Grande Guerre) ; revue In Situ n°29 (respect du testament) ; universalis.fr (musée Nissim de Camondo)"
+   },
+   "c": {
+    "nom_sujet": "Nissim de Camondo",
+    "couverture": {
+     "texte": "Ce père a légué son palais à une condition",
+     "rouges": [
+      "une condition"
+     ],
+     "image": "Musée Nissim-de-Camondo"
+    },
+    "slides": [
+     {
+      "texte": "Moïse de Camondo, banquier, fait bâtir un palais au bord du parc Monceau.",
+      "rouges": [
+       "Moïse de Camondo"
+      ],
+      "image": "Hôtel particulier"
+     },
+     {
+      "texte": "Il y réunit des trésors du XVIIIe siècle. Tout est destiné à son fils, Nissim.",
+      "rouges": [
+       "son fils, Nissim"
+      ],
+      "image": "Nissim de Camondo"
+     },
+     {
+      "texte": "En 1917, Nissim, pilote de guerre, est tué dans un combat aérien.",
+      "rouges": [
+       "combat aérien"
+      ],
+      "image": "Dorand AR"
+     },
+     {
+      "texte": "Son père décide de tout donner à la France, avec un testament très précis.",
+      "rouges": [
+       "tout donner à la France"
+      ],
+      "image": "Parc Monceau"
+     },
+     {
+      "texte": "La maison doit porter le nom de son fils et rester comme il l'a laissée.",
+      "rouges": [
+       "le nom de son fils"
+      ],
+      "image": "Office (pièce)"
+     },
+     {
+      "texte": "Le musée ouvre en 1936. La maison est toujours dans l'état voulu par le père.",
+      "rouges": [
+       "toujours dans l'état"
+      ],
+      "image": "Rue de Monceau"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu connaissais leur histoire ?",
+     "rouges": [
+      "histoire"
+     ]
+    },
+    "legende": "Moïse de Camondo meurt en 1935. Pendant la guerre, sa fille Béatrice, son gendre et ses deux petits-enfants sont déportés et assassinés à Auschwitz. Il ne reste de la famille que cette maison.\n\nTu connaissais leur histoire ? 👇",
+    "hashtags": "#Camondo #Paris #ParcMonceau #Patrimoine #HistoireDeFrance"
+   },
+   "photos": [
+    {
+     "requete": "Musée Nissim-de-Camondo",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Paris_%2875008%29_H%C3%B4tel_Mo%C3%AFse_de_Camondo_05.JPG/1920px-Paris_%2875008%29_H%C3%B4tel_Mo%C3%AFse_de_Camondo_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "GO69 / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Hôtel particulier",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mus%C3%A9e_Nissim_de_Camondo_-_exterior.jpg/3840px-Mus%C3%A9e_Nissim_de_Camondo_-_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Daderot / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Nissim de Camondo",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Le_lieutenant_pilote_aviateur_Nissim_de_Camondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "divers / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Dorand AR",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dorand_AR.1_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Air Service, United States Army / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Parc Monceau",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Parc_Monceau_20060812_35.jpg/1920px-Parc_Monceau_20060812_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Guillaume Jacquet / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Office (pièce)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Paris_%2875008%29_Mus%C3%A9e_Nissim_de_Camondo_Office_de_la_Salle_%C3%A0_Manger_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "GO69 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Rue de Monceau",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/F9414_Paris_8e_rue_de_Monceau_n95_rwk.jpg/3840px-F9414_Paris_8e_rue_de_Monceau_n95_rwk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Mbzt / CC BY 4.0 (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Louis Blériot, blessé au pied et sans instruments, traverse la Manche en avion le 25 juillet 1909 et gagne le prix du Daily Mail",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "irsem.fr (25 juillet 1909 Louis Blériot : blessure lors d'un meeting, prix de 25 000 francs-or d'Alfred Harmsworth, échec de Latham le 19 juillet, atterrissage guidé par Charles Fontaine et son drapeau tricolore) ; ebsco.com research starters (départ des Baraques près de Calais, 1 000 livres, moteur Anzani de 25 chevaux, aucun instrument, brume, 37 minutes) ; migflug.com (pied gravement brûlé)"
+   },
+   "c": {
+    "nom_sujet": "Louis Blériot",
+    "couverture": {
+     "texte": "Blessé au pied, il traverse la mer sans aucun instrument",
+     "rouges": [
+      "sans aucun instrument"
+     ],
+     "image": "Louis Blériot"
+    },
+    "slides": [
+     {
+      "texte": "Le Daily Mail promet 1 000 livres au premier avion qui traversera la Manche.",
+      "rouges": [
+       "1 000 livres"
+      ],
+      "image": "Manche (mer)"
+     },
+     {
+      "texte": "Le 19 juillet 1909, Hubert Latham tente sa chance. Son moteur lâche : il amerrit.",
+      "rouges": [
+       "Hubert Latham"
+      ],
+      "image": "Hubert Latham"
+     },
+     {
+      "texte": "Le 25 juillet à l'aube, Louis Blériot, blessé au pied, décolle près de Calais.",
+      "rouges": [
+       "Louis Blériot"
+      ],
+      "image": "Blériot XI"
+     },
+     {
+      "texte": "Moteur Anzani de 25 chevaux, aucun instrument : dans la brume, il vole à l'aveugle.",
+      "rouges": [
+       "25 chevaux"
+      ],
+      "image": "Alessandro Anzani"
+     },
+     {
+      "texte": "Il se pose à Douvres, guidé par un journaliste qui agite un drapeau tricolore.",
+      "rouges": [
+       "drapeau tricolore"
+      ],
+      "image": "Douvres"
+     },
+     {
+      "texte": "Environ 37 minutes de vol : l'Angleterre n'est plus tout à fait une île.",
+      "rouges": [
+       "37 minutes"
+      ],
+      "image": "Falaises blanches de Douvres"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu l'aurais tenté ?",
+     "rouges": [
+      "tenté"
+     ]
+    },
+    "legende": "Le 25 juillet 1909, Louis Blériot devient le premier à traverser la Manche en avion, sur son Blériot XI. Il atterrit brutalement près de Douvres et casse son train d'atterrissage, mais il remporte le prix du Daily Mail et la gloire mondiale.\n\nTu connaissais cet exploit ? 👇",
+    "hashtags": "#Bleriot #Aviation #Manche #Exploit #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Henri Becquerel découvre la radioactivité en 1896 parce que le ciel couvert de Paris l'oblige à ranger ses plaques dans un tiroir",
+    "famille": "La France face au monde",
+    "sources": "aps.org/apsnews/2008/02/becquerel-discovers-radioactivity (fin février 1896 ciel couvert à Paris, sels d'uranium et plaques rangés dans un tiroir, plaques développées le 1er mars, image nette, Nobel 1903 partagé avec les Curie) ; academie-sciences.fr (Balian, histoire des découvertes) ; universalis.fr (Antoine Henri Becquerel)"
+   },
+   "c": {
+    "nom_sujet": "Henri Becquerel",
+    "couverture": {
+     "texte": "Quelques jours sans soleil lui ont valu un prix Nobel",
+     "rouges": [
+      "prix Nobel"
+     ],
+     "image": "Henri Becquerel"
+    },
+    "slides": [
+     {
+      "texte": "En février 1896, à Paris, Henri Becquerel expose des sels d'uranium au soleil.",
+      "rouges": [
+       "Henri Becquerel"
+      ],
+      "image": "Uranium"
+     },
+     {
+      "texte": "Il pense que le soleil les fait briller et noircir des plaques photographiques.",
+      "rouges": [
+       "plaques photographiques"
+      ],
+      "image": "Plaque photographique"
+     },
+     {
+      "texte": "Fin février, le ciel reste couvert. Il range tout dans un tiroir.",
+      "rouges": [
+       "tiroir"
+      ],
+      "image": "Phosphorescence"
+     },
+     {
+      "texte": "Le 1er mars, il développe quand même les plaques : l'image est nette.",
+      "rouges": [
+       "l'image est nette"
+      ],
+      "image": "Radioactivité"
+     },
+     {
+      "texte": "Sans soleil, l'uranium émet seul un rayonnement invisible : la radioactivité.",
+      "rouges": [
+       "radioactivité"
+      ],
+      "image": "Rayonnement ionisant"
+     },
+     {
+      "texte": "En 1903, il partage le prix Nobel de physique avec Pierre et Marie Curie.",
+      "rouges": [
+       "Pierre et Marie Curie"
+      ],
+      "image": "Marie Curie"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Un ciel gris, un tiroir, et la curiosité de développer des plaques « ratées » : c'est ainsi qu'Henri Becquerel découvre en 1896 que l'uranium rayonne tout seul. Son nom est devenu l'unité de mesure de la radioactivité, le becquerel.\n\nTu connaissais cette découverte par hasard ? 👇",
+    "hashtags": "#Becquerel #Radioactivite #PrixNobel #Science #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
+    "sujet": "Le commandant Raynal au fort de Vaux, juin 1916 : le Vaillant, dernier pigeon de Verdun",
+    "famille": "Héroïsme et unités d'élite",
+    "sources": "cheminsdememoire.gouv.fr (Sylvain Raynal) ; memorial-verdun.fr (fort de Vaux, siège du 2 au 7 juin 1916, repris le 3 novembre 1916) ; Wikipédia (Le Vaillant)"
+   },
+   "c": {
+    "nom_sujet": "Fort de Vaux",
+    "couverture": {
+     "texte": "Encerclé à Verdun, il lâche son dernier pigeon",
+     "rouges": [
+      "dernier pigeon"
+     ],
+     "image": "Le Vaillant (pigeon)"
+    },
+    "slides": [
+     {
+      "texte": "Juin 1916, près de Verdun : le fort de Vaux est encerclé par les Allemands.",
+      "rouges": [
+       "fort de Vaux"
+      ],
+      "image": "Fort de Vaux"
+     },
+     {
+      "texte": "Le commandant Raynal, déjà blessé à la guerre, s'est porté volontaire pour le défendre.",
+      "rouges": [
+       "commandant Raynal"
+      ],
+      "image": "Sylvain Eugène Raynal"
+     },
+     {
+      "texte": "On se bat jusque dans les couloirs, au milieu des gaz.",
+      "rouges": [
+       "dans les couloirs"
+      ],
+      "image": "Bataille de Verdun"
+     },
+     {
+      "texte": "Le 4 juin, il n'y a plus d'eau. Raynal envoie son dernier pigeon, le Vaillant.",
+      "rouges": [
+       "plus d'eau"
+      ],
+      "image": "Pigeon voyageur"
+     },
+     {
+      "texte": "L'oiseau, gazé, livre son message et meurt. Le 7 juin, le fort se rend.",
+      "rouges": [
+       "livre son message"
+      ],
+      "image": "Fort Vaux"
+     },
+     {
+      "texte": "Le fils de l'empereur allemand reçoit Raynal et salue son courage.",
+      "rouges": [
+       "salue son courage"
+      ],
+      "image": "Guillaume de Prusse (1882-1951)"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Une plaque rend hommage au Vaillant au fort de Vaux. Les Français ont repris le fort le 3 novembre 1916.\n\nTu connaissais le dernier pigeon de Verdun ? 👇",
+    "hashtags": "#Verdun #FortDeVaux #LeVaillant #GrandeGuerre #HistoireDeFrance"
+   },
+   "photos": [
+    {
+     "requete": "Le Vaillant (pigeon)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Postduif01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Ken123 / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Fort de Vaux",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Fort_de_Vaux_-_ext%C3%A9rieur.JPG/1920px-Fort_de_Vaux_-_ext%C3%A9rieur.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "historicair 01:45, 15 October 2006 (UTC) / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Sylvain Eugène Raynal",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sylvain_Eug%C3%A8ne_Raynal_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Georges Devred / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Bataille de Verdun",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Bataille_de_Verdun_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Collection DocAnciens/docpix.fr / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Pigeon voyageur",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Lille_-_Monument_Hommage_aux_Pigeon_Voyageur_%2824748293870%29.jpg/3840px-Lille_-_Monument_Hommage_aux_Pigeon_Voyageur_%2824748293870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Fort Vaux",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Fort_Vaux_Aussenansicht_Sandsack_M%C3%A4rz_1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Guillaume de Prusse (1882-1951)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Recueil._Portraits_de_Fr%C3%A9d%C3%A9ric_Guillaume_de_Hohenzollern%2C_Kronprinz_d%27Allemagne_%281882-1951%29_-_btv1b8529846d_%2808_of_17%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Wikimedia Commons / Public domain (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Louis Braille, aveugle à 5 ans, invente à 15 ans l'écriture des aveugles",
+    "famille": "Le héros français méconnu derrière un objet célèbre",
+    "sources": "nationalgeographic.com (Louis Braille : accident à 3 ans, Barbier, système à 15 ans, Panthéon 1952) ; museelouisbraille.com (biographie : Coupvray 1809, Institution royale 1819)"
+   },
+   "c": {
+    "nom_sujet": "Louis Braille",
+    "couverture": {
+     "texte": "Un garçon aveugle de 15 ans a changé le monde",
+     "rouges": [
+      "15 ans"
+     ],
+     "image": "Louis Braille"
+    },
+    "slides": [
+     {
+      "texte": "Né en 1809 à Coupvray, Louis Braille joue dans l'atelier de son père bourrelier.",
+      "rouges": [
+       "Coupvray"
+      ],
+      "image": "Coupvray"
+     },
+     {
+      "texte": "À 3 ans, un outil le blesse à l'œil. À 5 ans, il est aveugle.",
+      "rouges": [
+       "aveugle"
+      ],
+      "image": "Seine-et-Marne"
+     },
+     {
+      "texte": "À 10 ans, il entre à l'Institution royale des jeunes aveugles, à Paris.",
+      "rouges": [
+       "10 ans"
+      ],
+      "image": "Institut national des jeunes aveugles"
+     },
+     {
+      "texte": "Il y découvre l'écriture nocturne de Charles Barbier, un code de points pour l'armée.",
+      "rouges": [
+       "Charles Barbier"
+      ],
+      "image": "Charles Barbier de La Serre"
+     },
+     {
+      "texte": "À 15 ans, il la simplifie : 6 points sur deux colonnes.",
+      "rouges": [
+       "6 points"
+      ],
+      "image": "Braille"
+     },
+     {
+      "texte": "En 1952, cent ans après sa mort, il entre au Panthéon.",
+      "rouges": [
+       "1952",
+       "Panthéon"
+      ],
+      "image": "Panthéon (Paris)"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Aveugle à 5 ans après un accident dans l'atelier de son père, Louis Braille met au point à 15 ans une écriture de 6 points, utilisée aujourd'hui dans le monde entier. Il entre au Panthéon en 1952.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LouisBraille #Braille #Invention #HistoireDeFrance #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Louis Braille",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Engraving_of_Louis_Braille_by_Henri_Thiriat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Henri Thiriat / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Coupvray",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Coupvray_-_Mairie_%281%29.jpg/1920px-Coupvray_-_Mairie_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Romain D C / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Seine-et-Marne",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CasadeBraille_ferramentaspai.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Tiberio Feliz Murias / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Institut national des jeunes aveugles",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Paris_institut_national_des_jeunes_aveugles.jpg/1920px-Paris_institut_national_des_jeunes_aveugles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Ralf.treinen / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Charles Barbier de La Serre",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/L%27artiste._Fronton_des_jeunes_aveugles%2C_1842._Fran%C3%A7ois_Jouffroy_auteur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "François Jouffroy / Louis-Marie Normand / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Braille",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Braille_bilingue_Fr_Nl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jiròni B. / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Panthéon (Paris)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Panth%C3%A9on%2C_Paris_25_March_2012.jpg/1920px-Panth%C3%A9on%2C_Paris_25_March_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Camille Gévaudan / CC BY-SA 3.0 / Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le legs Caillebotte : 67 tableaux impressionnistes offerts à l'État, qui n'en accepte que 40 (1894-1897)",
+    "famille": "Argent, héritages et fortunes",
+    "sources": "universalis.fr (Gustave Caillebotte : premier testament le 3 novembre 1876 à 28 ans, mort en février 1894, Renoir exécuteur testamentaire, 67 tableaux offerts, 40 acceptés, salle ouverte au musée du Luxembourg le 9 février 1897, Manet, Monet, Renoir, Pissarro, Sisley, Cézanne, pastels de Degas)"
+   },
+   "c": {
+    "nom_sujet": "Gustave Caillebotte",
+    "couverture": {
+     "texte": "L'État n'a accepté que 40 des 67 tableaux offerts",
+     "rouges": [
+      "40",
+      "67"
+     ],
+     "image": "Les Raboteurs de parquet"
+    },
+    "slides": [
+     {
+      "texte": "Gustave Caillebotte, peintre et riche héritier, achète les toiles de ses amis impressionnistes.",
+      "rouges": [
+       "Gustave Caillebotte"
+      ],
+      "image": "Gustave Caillebotte"
+     },
+     {
+      "texte": "Le 3 novembre 1876, à 28 ans, il lègue par testament sa collection à l'État.",
+      "rouges": [
+       "3 novembre 1876"
+      ],
+      "image": "Impressionnisme"
+     },
+     {
+      "texte": "Il meurt en février 1894. Son exécuteur testamentaire s'appelle Auguste Renoir.",
+      "rouges": [
+       "Auguste Renoir"
+      ],
+      "image": "Auguste Renoir"
+     },
+     {
+      "texte": "Monet, Degas, Cézanne, Pissarro, Sisley, Manet : 67 tableaux sont offerts.",
+      "rouges": [
+       "67 tableaux"
+      ],
+      "image": "Claude Monet"
+     },
+     {
+      "texte": "L'administration hésite, puis n'en accepte que 40, exposés au Luxembourg dès 1897.",
+      "rouges": [
+       "40"
+      ],
+      "image": "Musée du Luxembourg"
+     },
+     {
+      "texte": "Aujourd'hui, ces chefs-d'œuvre font la fierté du musée d'Orsay.",
+      "rouges": [
+       "musée d'Orsay"
+      ],
+      "image": "Musée d'Orsay"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Caillebotte avait tout prévu dès 28 ans : sa collection devait entrer au musée. Mais en 1894, la peinture impressionniste choque encore, et l'État négocie pendant des années avant d'accepter une partie seulement du cadeau.\n\nQu'aurais-tu fait à la place de l'État ? 👇",
+    "hashtags": "#Caillebotte #Impressionnisme #MuseeDOrsay #Heritage #HistoireDeFrance"
+   },
+   "photos": [
+    {
+     "requete": "Les Raboteurs de parquet",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/1920px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Gustave Caillebotte / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Gustave Caillebotte",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Martial_Caillebotte_-_Gustave_Caillebotte_et_Berg%C3%A8re_sur_la_place_du_Caroussel%2C_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Martial Caillebotte / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Impressionnisme",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg/1920px-Pierre-Auguste_Renoir%2C_Le_Moulin_de_la_Galette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Pierre-Auguste Renoir / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Auguste Renoir",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Renoir%2C_Pierre-Auguste%2C_by_Dornac%2C_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Dornac / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Claude Monet",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1920px-Claude_Monet_1899_Nadar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Nadar / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Musée du Luxembourg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mus%C3%A9e_Luxembourg_Paris_1.jpg/3840px-Mus%C3%A9e_Luxembourg_Paris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Chabe01 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Musée d'Orsay",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/MuseeOrsay_20070324.jpg/3840px-MuseeOrsay_20070324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Benh / CC BY 2.5 (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Les Misérables, le triomphe de Londres et Broadway, est une comédie musicale née à Paris en 1980",
+    "famille": "La France dans la culture pop",
+    "sources": "theconversation.com (Les Misérables at 30 : Palais des sports 1980, Barbican 8 octobre 1985, 70 millions de spectateurs, 40 pays) ; sydneyoperahouse.com (Boublil et Schönberg, critiques catastrophiques à Londres)"
+   },
+   "c": {
+    "nom_sujet": "Les Misérables nés à Paris",
+    "couverture": {
+     "texte": "Ce triomphe de Londres et Broadway est né à Paris",
+     "rouges": [
+      "né à Paris"
+     ],
+     "image": "Les Misérables (comédie musicale)"
+    },
+    "slides": [
+     {
+      "texte": "Le roman de Victor Hugo devient une comédie musicale grâce à deux Français.",
+      "rouges": [
+       "deux Français"
+      ],
+      "image": "Victor Hugo"
+     },
+     {
+      "texte": "Alain Boublil écrit les paroles, Claude-Michel Schönberg compose la musique.",
+      "rouges": [
+       "Alain Boublil",
+       "Claude-Michel Schönberg"
+      ],
+      "image": "Alain Boublil"
+     },
+     {
+      "texte": "En 1980, le spectacle tient trois mois au Palais des sports de Paris.",
+      "rouges": [
+       "1980",
+       "trois mois"
+      ],
+      "image": "Palais des sports de Paris"
+     },
+     {
+      "texte": "Le producteur britannique Cameron Mackintosh l'adapte en anglais.",
+      "rouges": [
+       "Cameron Mackintosh"
+      ],
+      "image": "Cameron Mackintosh"
+     },
+     {
+      "texte": "Il ouvre à Londres le 8 octobre 1985. La critique est catastrophique.",
+      "rouges": [
+       "8 octobre 1985"
+      ],
+      "image": "Barbican Centre"
+     },
+     {
+      "texte": "Depuis, plus de 70 millions de spectateurs l'ont vu, dans plus de 40 pays.",
+      "rouges": [
+       "70 millions"
+      ],
+      "image": "Claude-Michel Schönberg"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Avant Londres et Broadway, Les Misérables a été créé en français, au Palais des sports de Paris en 1980, par Alain Boublil et Claude-Michel Schönberg. Plus de 70 millions de spectateurs l'ont vu depuis.\n\nEnvoie-le à quelqu'un qui pense connaître la France par cœur 👇",
+    "hashtags": "#LesMisérables #VictorHugo #ComédieMusicale #HistoireDeFrance #LeMediaFrancais"
+   },
+   "photos": [
+    {
+     "requete": "Les Misérables (comédie musicale)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Portrait_of_Victor_Hugo_by_August_Rodin_%28IMGP2684a%29_crphsc3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Alexey V. Kurochkin / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Victor Hugo",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Étienne Carjat / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Alain Boublil",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Claude-Michel_Sch%C3%B6nberg_on_Gadi_Elkon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Gadi Elkon / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Palais des sports de Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Palais_des_Sports_de_Paris.jpg/1920px-Palais_des_Sports_de_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Airair / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Cameron Mackintosh",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sir_Cameron_Mackintosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Eva Rinaldi / CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Barbican Centre",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Barbican_Centre_tower.jpg/1920px-Barbican_Centre_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "JRennocks / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Claude-Michel Schönberg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Queen%27s_Theatre_by_Day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Rifleman_82 / Public domain (Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Bertrand du Guesclin, jugé laid et privé de chevalerie par ses parents, devient connétable de France ; son corps est partagé entre quatre lieux",
+    "famille": "Moyen Âge et mystères",
+    "sources": "areq.net/lang/fr/Bertrand_du_Guesclin.html (copie de l'article Wikipédia : aîné de dix enfants, jugé laid, maltraité et privé de formation chevaleresque, tournoi de Rennes du 4 juin 1337 avec l'équipement d'un cousin, refus d'affronter son père, connétable le 2 octobre 1370, mort le 13 juillet 1380 devant Châteauneuf-de-Randon, entrailles au Puy, chairs à Montferrand, cœur à Dinan, squelette à Saint-Denis) ; fr.vikidia.org (aîné de dix enfants, trouvé laid) ; en.wikipedia.org/wiki/Bertrand_du_Guesclin (connétable 2 octobre 1370, mort 13 juillet 1380). L'épisode du tournoi vient de la chronique de Cuvelier : présenté comme une tradition."
+   },
+   "c": {
+    "nom_sujet": "Bertrand du Guesclin",
+    "couverture": {
+     "texte": "Ses parents le trouvaient trop laid pour devenir chevalier",
+     "rouges": [
+      "trop laid"
+     ],
+     "image": "Bertrand du Guesclin"
+    },
+    "slides": [
+     {
+      "texte": "Vers 1320, à Broons en Bretagne, naît Bertrand du Guesclin, aîné de dix enfants.",
+      "rouges": [
+       "Bertrand du Guesclin"
+      ],
+      "image": "Broons"
+     },
+     {
+      "texte": "Jugé laid et brutal, il est maltraité et privé de formation de chevalier.",
+      "rouges": [
+       "privé de formation"
+      ],
+      "image": "Chevalerie"
+     },
+     {
+      "texte": "En 1337, selon la tradition, il entre masqué au tournoi de Rennes, armé par un cousin.",
+      "rouges": [
+       "masqué"
+      ],
+      "image": "Tournoi (Moyen Âge)"
+     },
+     {
+      "texte": "Il bat plusieurs chevaliers et refuse d'affronter son père, qui finit par le reconnaître.",
+      "rouges": [
+       "son père"
+      ],
+      "image": "Joute"
+     },
+     {
+      "texte": "Le 2 octobre 1370, Charles V fait de lui le connétable, chef des armées du roi.",
+      "rouges": [
+       "connétable"
+      ],
+      "image": "Charles V (roi de France)"
+     },
+     {
+      "texte": "Mort en 1380, son corps est partagé : Le Puy, Montferrand, Dinan et Saint-Denis.",
+      "rouges": [
+       "partagé"
+      ],
+      "image": "Basilique Saint-Denis"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "L'enfant que sa famille trouvait trop laid est devenu le chef des armées de Charles V. À sa mort, ses entrailles, ses chairs, son cœur et son squelette ont été répartis entre quatre lieux, et le roi l'a fait inhumer à Saint-Denis, parmi les rois. L'épisode du tournoi de Rennes vient des chroniques de l'époque.\n\nTu connaissais Du Guesclin ? 👇",
+    "hashtags": "#DuGuesclin #MoyenAge #Bretagne #CharlesV #HistoireDeFrance"
+   }
+  },
+  {
+   "fiche": {
     "sujet": "La rançon de Jean II le Bon, capturé à Poitiers en 1356 : 3 millions d'écus d'or et la naissance du franc le 5 décembre 1360",
     "famille": "Moyen Âge et mystères",
     "sources": "fr.vikidia.org/wiki/Jean_II_le_Bon (capturé à Poitiers en 1356, rançon d'environ 3 millions d'écus d'or, traité de Brétigny 1360, évasion de Louis d'Anjou en 1363, mort à Londres le 8 avril 1364) ; connexionfrance.com (franc annoncé à Compiègne le 5 décembre 1360 pour payer la rançon, 3 millions d'écus) ; fr.wikipedia.org/wiki/Franc_à_cheval (3,88 g d'or fin, valeur d'une livre tournois) ; fr.wikipedia.org/wiki/Jean_II_le_Bon (environ 4 ans de captivité, tour de Londres en 1360)"
@@ -2454,6 +2938,75 @@
      "credit": "Louis Boudan / Public domain / Wikimedia Commons"
     }
    ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le combat des Trente, 26 mars 1351 : 30 combattants de Beaumanoir contre 30 de Bemborough, entre Josselin et Ploërmel",
+    "famille": "Moyen Âge et mystères",
+    "sources": "en.wikipedia.org/wiki/Combat_of_the_Thirty (26 mars 1351, chêne de Mi-Voie entre Josselin et Ploërmel, Jean de Beaumanoir contre Robert Bemborough, 20 Anglais dont Robert Knolles et Hugh Calveley, 6 Allemands et 4 Bretons, « Bois ton sang, Beaumanoir » attribué à Geoffroy du Bois, percée à cheval de Guillaume de Montauban, victoire franco-bretonne, obélisque de 1819, récit de Froissart) ; herodote.net (27 mars 1351) ; medievalists.net (combat of the thirty)"
+   },
+   "c": {
+    "nom_sujet": "Combat des Trente",
+    "couverture": {
+     "texte": "30 contre 30 : un duel à mort entre chevaliers",
+     "rouges": [
+      "30 contre 30"
+     ],
+     "image": "Combat des Trente"
+    },
+    "slides": [
+     {
+      "texte": "Le 26 mars 1351, la Bretagne est déchirée par une guerre de succession.",
+      "rouges": [
+       "26 mars 1351"
+      ],
+      "image": "Guerre de Succession de Bretagne"
+     },
+     {
+      "texte": "Jean de Beaumanoir, qui tient Josselin, défie Robert Bemborough, maître de Ploërmel.",
+      "rouges": [
+       "Jean de Beaumanoir"
+      ],
+      "image": "Château de Josselin"
+     },
+     {
+      "texte": "Chaque camp aligne 30 combattants, au chêne de Mi-Voie, entre les deux villes.",
+      "rouges": [
+       "chêne de Mi-Voie"
+      ],
+      "image": "Ploërmel"
+     },
+     {
+      "texte": "En face : 20 Anglais, 6 Allemands et 4 Bretons, dont Robert Knolles.",
+      "rouges": [
+       "6 Allemands"
+      ],
+      "image": "Robert Knolles"
+     },
+     {
+      "texte": "Blessé, Beaumanoir réclame à boire. On lui répond : « Bois ton sang, Beaumanoir ! »",
+      "rouges": [
+       "Bois ton sang"
+      ],
+      "image": "Jean de Beaumanoir"
+     },
+     {
+      "texte": "Guillaume de Montauban brise la ligne à cheval : le camp anglais se rend.",
+      "rouges": [
+       "Guillaume de Montauban"
+      ],
+      "image": "Guillac (Morbihan)"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "Le combat des Trente est resté un symbole de la chevalerie : le chroniqueur Froissart compare ses combattants à des Roland et des Olivier. Un obélisque, élevé en 1819, marque encore le lieu entre Josselin et Ploërmel. La célèbre réplique « Bois ton sang » vient de la tradition.\n\nDe quel camp aurais-tu été ? 👇",
+    "hashtags": "#CombatDesTrente #MoyenAge #Bretagne #Chevalerie #HistoireDeFrance"
+   }
   }
  ]
 }
