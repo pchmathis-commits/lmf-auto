@@ -113,9 +113,12 @@
   {
    "id": "pile",
    "titre": "Et si les Français montaient les uns sur les autres ?",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "etsi",
-   "test": "le spectateur est le pion rouge tout en haut du début à la fin (« tu dépasses… »), et la dernière image reboucle sur la première avec un choix : en bas ou en haut ?"
+   "test": "le spectateur est le pion rouge tout en haut du début à la fin (« tu dépasses… »), et la dernière image reboucle sur la première avec un choix : en bas ou en haut ?",
+   "publie_le": "2026-12-30",
+   "lien": "https://youtube.com/shorts/XaF6RRbLDSE",
+   "rang": 11
   },
   {
    "id": "blondin",
