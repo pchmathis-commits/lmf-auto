@@ -1671,7 +1671,16 @@
     },
     "legende": "Le 30 avril 1863, 65 légionnaires tiennent près de onze heures face à environ 2 000 soldats mexicains (certaines estimations vont jusqu'à 3 000). Danjou est tué pendant le combat, et la charge finale du lieutenant Maudet est devenue la légende de la Légion. Depuis, Camerone est sa fête la plus sacrée.\n\nTu connaissais l'histoire de la main de bois ? 👇",
     "hashtags": "#Camerone #LegionEtrangere #Danjou #HistoireDeFrance #Mexique"
-   }
+   },
+   "recherche": [
+    "Bataille de Camerone",
+    "Expédition du Mexique",
+    "Capitaine Danjou",
+    "Camarón de Tejeda",
+    "Légion étrangère",
+    "Camerone 1863",
+    "Musée de la Légion étrangère"
+   ]
   },
   {
    "fiche": {
@@ -1740,7 +1749,44 @@
     },
     "legende": "« Je donne cinquante mille francs aux pauvres. Je désire être porté au cimetière dans leur corbillard. » L'écrivain le plus célèbre de France a voulu partir comme les plus pauvres. Paris lui a offert les plus grandes funérailles de son histoire.\n\nTu connaissais son testament ? 👇",
     "hashtags": "#VictorHugo #Pantheon #Paris #Testament #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Funérailles de Victor Hugo",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/1er_juin_1885_-_Enterrement_Victor_Hugo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "AnonymousUnknown author / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Victor Hugo",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/1920px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Étienne Carjat / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Auguste Vacquerie",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Auguste_Vacquerie_01.jpg/1920px-Auguste_Vacquerie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Nadar / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Corbillard",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Corbillard_hippomobile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Jebulon / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Arc de triomphe de l'Étoile",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Auguste_Lep%C3%A8re_after_Henri_Louis_Scott%2C_Fun%C3%A9railles_de_Victor_Hugo._La_Veill%C3%A9e%2C_1885%2C_NGA_138617.jpg/3840px-Auguste_Lep%C3%A8re_after_Henri_Louis_Scott%2C_Fun%C3%A9railles_de_Victor_Hugo._La_Veill%C3%A9e%2C_1885%2C_NGA_138617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Auguste Lepère after Henri Louis Scott / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Panthéon (Paris)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Lachenal%2C_Edmond_-_Les_fun%C3%A9railles_de_Victor_Hugo%2C_le_cort%C3%A8ge_rue_Soufflot_-_770_-_Maison_de_Victor_Hugo.jpg/3840px-Lachenal%2C_Edmond_-_Les_fun%C3%A9railles_de_Victor_Hugo%2C_le_cort%C3%A8ge_rue_Soufflot_-_770_-_Maison_de_Victor_Hugo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Edmond Lachenal / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Jules Grévy",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Fran%C3%A7ois_Paul_Jules_Gr%C3%A9vy%2C_Vanity_Fair%2C_1879-07-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Théobald Chartran / Public domain (Wikimedia Commons)"
+    }
+   ]
   },
   {
    "fiche": {
@@ -1809,7 +1855,44 @@
     },
     "legende": "Après la mort des Rossignol, plus personne ne savait lire le Grand Chiffre : des lettres de Louis XIV sont restées illisibles jusqu'à la fin du XIXe siècle. Pour le Masque de fer, Bazeries a avancé le nom du général Vivien de Bulonde, une piste que les historiens jugent fragile.\n\nTu aurais réussi à le casser ? 👇",
     "hashtags": "#LouisXIV #GrandChiffre #Cryptographie #Rossignol #HistoireDeFrance"
-   }
+   },
+   "photos": [
+    {
+     "requete": "Louis XIV",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Louis_XIV_of_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Hyacinthe Rigaud / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Réalmont",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Aerial-photo-R%C3%A9almont.jpg/1920px-Aerial-photo-R%C3%A9almont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Duch.seb / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Siège de Réalmont",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gouvernement_de_R%C3%A9almont_-_btv1b10661176g.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Tassin, Christophe. Auteur du texte / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Armand Jean du Plessis de Richelieu",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cardinal_de_Richelieu.jpg/1920px-Cardinal_de_Richelieu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Philippe de Champaigne / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Grand Chiffre",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Great_Cipher.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Étienne Bazeries",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Les_Chiffres_Secrets_Devoiles%2C_by_Etienne_Bazeries%2C_1901%2C_with_illustration_of_Bazeries%27s_Cylindrical_Cryptograph_-_National_Cryptologic_Museum_-_DSC07723.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Daderot / CC0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Homme au masque de fer",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Man_in_the_Iron_Masque_crop.jpg/1920px-Man_in_the_Iron_Masque_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "AnonymousUnknown author / Public domain / Wikimedia Commons"
+    }
+   ]
   },
   {
    "fiche": {
@@ -1878,7 +1961,16 @@
     },
     "legende": "Blessé à Monte Cassino avec la France libre, Alain Mimoun a gardé sa jambe parce qu'il a refusé l'amputation. Douze ans plus tard, il bat enfin Emil Zátopek et devient champion olympique du marathon, pour sa toute première course sur la distance.\n\nTu connaissais Alain Mimoun ? 👇",
     "hashtags": "#AlainMimoun #Marathon #JeuxOlympiques #Melbourne1956 #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Alain Mimoun 1956",
+    "Bataille du Mont-Cassin",
+    "Abbaye du Mont-Cassin",
+    "Emil Zátopek",
+    "Jeux olympiques d'été de 1952",
+    "1956 Olympic marathon",
+    "Melbourne Cricket Ground"
+   ]
   },
   {
    "fiche": {
@@ -2159,7 +2251,16 @@
     },
     "legende": "Le 25 juillet 1909, Louis Blériot devient le premier à traverser la Manche en avion, sur son Blériot XI. Il atterrit brutalement près de Douvres et casse son train d'atterrissage, mais il remporte le prix du Daily Mail et la gloire mondiale.\n\nTu connaissais cet exploit ? 👇",
     "hashtags": "#Bleriot #Aviation #Manche #Exploit #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Louis Blériot",
+    "English Channel satellite",
+    "Hubert Latham",
+    "Blériot XI",
+    "Alessandro Anzani",
+    "Douvres",
+    "Falaises blanches de Douvres"
+   ]
   },
   {
    "fiche": {
@@ -2228,7 +2329,16 @@
     },
     "legende": "Un ciel gris, un tiroir, et la curiosité de développer des plaques « ratées » : c'est ainsi qu'Henri Becquerel découvre en 1896 que l'uranium rayonne tout seul. Son nom est devenu l'unité de mesure de la radioactivité, le becquerel.\n\nTu connaissais cette découverte par hasard ? 👇",
     "hashtags": "#Becquerel #Radioactivite #PrixNobel #Science #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Henri Becquerel",
+    "Uranium",
+    "Plaque photographique",
+    "Phosphorescence",
+    "Becquerel plate uranium",
+    "Uranium glass",
+    "Pierre et Marie Curie"
+   ]
   },
   {
    "fiche": {
@@ -2725,7 +2835,16 @@
     },
     "legende": "L'enfant que sa famille trouvait trop laid est devenu le chef des armées de Charles V. À sa mort, ses entrailles, ses chairs, son cœur et son squelette ont été répartis entre quatre lieux, et le roi l'a fait inhumer à Saint-Denis, parmi les rois. L'épisode du tournoi de Rennes vient des chroniques de l'époque.\n\nTu connaissais Du Guesclin ? 👇",
     "hashtags": "#DuGuesclin #MoyenAge #Bretagne #CharlesV #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Statue Bertrand du Guesclin",
+    "Broons",
+    "Chevalerie",
+    "Tournoi (Moyen Âge)",
+    "Joute équestre",
+    "Charles V (roi de France)",
+    "Basilique Saint-Denis"
+   ]
   },
   {
    "fiche": {
@@ -3006,7 +3125,16 @@
     },
     "legende": "Le combat des Trente est resté un symbole de la chevalerie : le chroniqueur Froissart compare ses combattants à des Roland et des Olivier. Un obélisque, élevé en 1819, marque encore le lieu entre Josselin et Ploërmel. La célèbre réplique « Bois ton sang » vient de la tradition.\n\nDe quel camp aurais-tu été ? 👇",
     "hashtags": "#CombatDesTrente #MoyenAge #Bretagne #Chevalerie #HistoireDeFrance"
-   }
+   },
+   "recherche": [
+    "Combat des Trente",
+    "Guerre de Succession de Bretagne",
+    "Château de Josselin",
+    "Ploërmel église",
+    "Sir Robert Knolles",
+    "Combat des Trente Penguilly",
+    "Colonne des Trente"
+   ]
   }
  ]
 }
