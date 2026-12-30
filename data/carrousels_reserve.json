@@ -2414,14 +2414,42 @@
     "legende": "Un ciel gris, un tiroir, et la curiosité de développer des plaques « ratées » : c'est ainsi qu'Henri Becquerel découvre en 1896 que l'uranium rayonne tout seul. Son nom est devenu l'unité de mesure de la radioactivité, le becquerel.\n\nTu connaissais cette découverte par hasard ? 👇",
     "hashtags": "#Becquerel #Radioactivite #PrixNobel #Science #HistoireDeFrance"
    },
-   "recherche": [
-    "Henri Becquerel",
-    "Uranium",
-    "Plaque photographique",
-    "Phosphorescence",
-    "Becquerel plate uranium",
-    "Uranium glass",
-    "Marie Curie 1903"
+   "photos": [
+    {
+     "requete": "Henri Becquerel",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Becquerel%2C_Henri_%281852-1908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Library of Congress / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Uranium",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/HEUraniumC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unspecified / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Plaque photographique",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Archivage_SIAr-852_2020_Plaques-verre.jpg/1920px-Archivage_SIAr-852_2020_Plaques-verre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Service intercommunal d'archivage / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Phosphorescence",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Zentralbibliothek_Z%C3%BCrich_-_Aufn_D_Sm_Winterthur_-_991041319119705501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Robert Breitinger / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Radioactivité",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Paul_Nadar_-_Henri_Becquerel.jpg/1920px-Paul_Nadar_-_Henri_Becquerel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Paul Nadar / Adam Cuerden / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Rayonnement ionisant",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Uranium_glass.jpg/3840px-Uranium_glass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Beeblaine / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Marie Curie",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pierre_Curie_%281859-1906%29_en_Marie_Curie_%281867-1934%29_in_hun_laboratorium_in_de_Hogeschool_voor%2C_SFA001020723.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)"
+    }
    ]
   },
   {
@@ -3238,14 +3266,42 @@
     "legende": "Le combat des Trente est resté un symbole de la chevalerie : le chroniqueur Froissart compare ses combattants à des Roland et des Olivier. Un obélisque, élevé en 1819, marque encore le lieu entre Josselin et Ploërmel. La célèbre réplique « Bois ton sang » vient de la tradition.\n\nDe quel camp aurais-tu été ? 👇",
     "hashtags": "#CombatDesTrente #MoyenAge #Bretagne #Chevalerie #HistoireDeFrance"
    },
-   "recherche": [
-    "Combat des Trente",
-    "Guerre de Succession de Bretagne",
-    "Château de Josselin",
-    "Combat des Trente miniature",
-    "Hugh Calveley",
-    "Combat des Trente tapisserie",
-    "Colonne des Trente"
+   "photos": [
+    {
+     "requete": "Combat des Trente",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Le_Combat_des_Trente_%281857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Octave Penguilly L'Haridon / Public domain / Wikimedia Commons"
+    },
+    {
+     "requete": "Guerre de Succession de Bretagne",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Reddition_de_Marguerite_de_Clisson_%281420%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Pierre Le Baud / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Château de Josselin",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Josselin_Ch%C3%A2teau.jpg/1920px-Josselin_Ch%C3%A2teau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "JLPC / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Ploërmel",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Combat_des_Trente_%28Le_Baud%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Pierre Le Baud / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Robert Knolles",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Edouard_Toudouze_Le_Combat_des_Trente_1906.JPG/1280px-Edouard_Toudouze_Le_Combat_des_Trente_1906.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Voir description / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Jean de Beaumanoir",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Ch%C3%A2teau_de_Josselin_-_Josselin%2C_France_-_August_20%2C_2018_10.jpg/3840px-Ch%C3%A2teau_de_Josselin_-_Josselin%2C_France_-_August_20%2C_2018_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Giorgio Galeotti / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Guillac (Morbihan)",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Colonne_des_Trente_4968.JPG/1920px-Colonne_des_Trente_4968.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "XIIIfromTOKYO / CC BY-SA 3.0 / Wikimedia Commons"
+    }
    ]
   }
  ]
