@@ -123,9 +123,12 @@
   {
    "id": "blondin",
    "titre": "Niagara : il traverse sur une corde, un homme sur le dos",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "exploit",
-   "test": "le danger se partage : deux vies sur la corde dès la première image, et une escalade de défis de plus en plus fous avant l'accident (vers 20 s)"
+   "test": "le danger se partage : deux vies sur la corde dès la première image, et une escalade de défis de plus en plus fous avant l'accident (vers 20 s)",
+   "publie_le": "2026-12-30",
+   "lien": "https://youtube.com/shorts/ZAuXnzOwyTA",
+   "rang": 12
   },
   {
    "id": "armen",
