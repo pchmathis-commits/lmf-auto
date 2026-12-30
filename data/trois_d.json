@@ -137,6 +137,13 @@
    "statut": "pret",
    "concept": "secret",
    "test": "décline notre meilleure vidéo (l'appartement de la tour Eiffel : un secret tout en haut) avec un objet qu'on suit : montré à 1 s, perdu vers 13 s, retrouvé vers 17 s"
+  },
+  {
+   "id": "fonte",
+   "titre": "Et si on faisait fondre la tour Eiffel ?",
+   "statut": "pret",
+   "concept": "etsi",
+   "test": "une attente créée exprès (« tu imagines un lac ? ») puis cassée à 7 s, et une histoire vraie en preuve (l'escroc de 1925) ; la dernière image reboucle sur la première"
   }
  ]
 }
