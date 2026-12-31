@@ -143,9 +143,12 @@
   {
    "id": "coq",
    "titre": "Notre-Dame : le trésor caché dans le coq, à 96 mètres",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "secret",
-   "test": "décline notre meilleure vidéo (l'appartement de la tour Eiffel : un secret tout en haut) avec un objet qu'on suit : montré à 1 s, perdu vers 13 s, retrouvé vers 17 s"
+   "test": "décline notre meilleure vidéo (l'appartement de la tour Eiffel : un secret tout en haut) avec un objet qu'on suit : montré à 1 s, perdu vers 13 s, retrouvé vers 17 s",
+   "publie_le": "2026-12-31",
+   "lien": "https://youtube.com/shorts/9s5zaCtN-aA",
+   "rang": 14
   },
   {
    "id": "fonte",
