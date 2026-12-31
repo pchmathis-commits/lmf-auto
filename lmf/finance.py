@@ -3,7 +3,7 @@
 Commande : python -m lmf.main finance <creneau>   (une vidéo par jour : hors_serie en semaine = finance de marché liée à l'actu, serie le week-end)
 1. script (Gemini) : scènes → phrases {voix (nombres en lettres), ecran (chiffres)} + visuel qui se construit ;
    ~185 mots pour tomber entre 1 min 01 et 1 min 05 sans remplissage ;
-2. voix ElevenLabs « Nicolas » (réglage expressif choisi par Mathis, vitesse calibrée) ; jamais payée deux fois ;
+2. voix ElevenLabs « Nicolas - Audiobook Narrator », débit naturel, vrais silences, relue automatiquement (Whisper) ;
 3. montage (lmf/finance_rendu.py) : sous-titres karaoké calés sur la voix, schémas, bruitages, SANS musique ;
 4. envoi sur Telegram : la vidéo, la légende à coller, le commentaire à épingler.
 """
@@ -22,21 +22,24 @@ import numpy as np
 import requests
 
 from . import config as C
+from . import controle_voix
 from . import finance_rendu as R
 from . import gemini
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ETAT = os.path.join(RACINE, "data", "finance.json")
 DUREE_MIN, DUREE_MAX, DUREE_CIBLE = 61.3, 64.6, 62.8
-MOTS_MIN, MOTS_MAX = 176, 196
+MOTS_MIN, MOTS_MAX = 158, 178      # moins de mots : la place des silences
 MOTS_PAR_S = 2.99          # mesuré sur Nicolas (151 mots → 50,4 s) ; recalibré après chaque vidéo
-VOIX = os.environ.get("FINANCE_VOIX", "Nicolas")
-MODELE_TTS = os.environ.get("FINANCE_MODELE_TTS", "eleven_multilingual_v2")   # « voix 4 » choisie par Mathis le 27/12
+# « Nicolas - Audiobook Narrator » : la plus proche de la vidéo virale parmi 1 255 voix (31/12), un identifiant ou un nom
+VOIX = os.environ.get("FINANCE_VOIX", "EIe4oLyymVX7lKVYli9m")
+MODELE_TTS = os.environ.get("FINANCE_MODELE_TTS", "eleven_multilingual_v2")   # comme les anciennes vidéos
 MODELE_SECOURS = "eleven_multilingual_v2" if MODELE_TTS == "eleven_v3" else "eleven_v3"   # si le premier refuse la requête
-REGLAGES = {   # voix 4 : plus expressive (style 0,4, stabilité 0,35)
-    "eleven_multilingual_v2": {"stability": 0.35, "similarity_boost": 0.75, "style": 0.4, "use_speaker_boost": True},
+REGLAGES = {   # style à 0 et stabilité 0,5 : l'ancien réglage (0,35 / 0,4) inventait des syllabes sur une minute
+    "eleven_multilingual_v2": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True},
     "eleven_v3": {"stability": 0.5, "similarity_boost": 0.75},
 }
+ABIMES_MAX = 0.05   # au-delà de 5 % de mots abîmés : seconde prise, puis alerte sur Telegram
 MARGE = 0.10   # 10 % du quota mensuel jamais dépensés
 
 
@@ -67,7 +70,10 @@ MODÈLE DE QUALITÉ (épisode démembrement, celui qui a le mieux marché) :
 Les familles riches font autrement. Elles coupent les parts en deux. D'un côté l'usufruit : les revenus, les dividendes.
 Tu le gardes. De l'autre, la nue-propriété : la valeur des parts. Tu la donnes à tes enfants. À 55 ans, la loi dit que
 la nue-propriété ne vaut que 50 % des parts… »
-→ une idée par phrase, un exemple concret avec un personnage (« tu »), des chiffres qui claquent, un retournement.
+RYTHME À IMITER (épisode holding, plus de 500 000 vues) : une phrase d'explication, puis une phrase TRÈS courte qui tombe.
+« Avec une holding, on change le chemin. » « Et là, une règle change tout. » « Le groupe grossit. »
+« Mais attention : l'impôt n'est pas supprimé. Il est repoussé. »
+→ alterne vraiment longues et courtes ; après chaque chiffre fort, la phrase s'arrête ; une idée par phrase, un exemple concret avec un personnage (« tu »), des chiffres qui claquent, un retournement.
 
 STRUCTURE (6 à 8 scènes) :
 1. Accroche choc dès la 1re seconde (situation concrète + chiffre énorme).
@@ -78,7 +84,7 @@ STRUCTURE (6 à 8 scènes) :
 6. Verdict pour / contre.
 7. Fin : {fin}
 
-LONGUEUR : la voix entière fait ENTRE 180 ET 192 MOTS (c'est ce qui donne 1 min 02). Impératif.
+LONGUEUR : la voix entière fait ENTRE 162 ET 174 MOTS (1 min 02 avec les silences). Impératif.
 
 Chaque scène = {{"titre": "...", "phrases": [{{"voix": "...", "ecran": "..."}}, ...], "visuel": {{...}}}}
 - titre : 2 à 5 mots, grand titre en haut, UN mot entouré [+mot] (vert, positif) ou [-mot] (rouge, négatif).
@@ -87,8 +93,13 @@ Chaque scène = {{"titre": "...", "phrases": [{{"voix": "...", "ecran": "..."}},
   (« deux cent treize mille euros », « trente et un virgule quatre pour cent »). Sigles : seulement ceux qui s'épellent,
   avec des points (« L.B.O. », « E.T.F. ») ; jamais un mot courant épelé. Pas de parenthèses, pas d'abréviation,
   apostrophes normales (« c'est », « s'effondre »).
+  Mots simples à prononcer uniquement : « petits écarts » et pas « micro-écarts », « dépassés » et pas « obsolètes ».
 - ecran : EXACTEMENT la même phrase, mots dans le même ordre, mais nombres en chiffres (« 213 000 € », « 31,4 % »)
   et 1 ou 2 mots-clés entourés [+mot] ou [-mot]. Rien d'autre ne change.
+
+EXACTITUDE : la banque centrale américaine s'appelle « la Fed » (la B.C.E. est l'européenne). Chaque chiffre affiché dans
+un visuel est dit dans la voix de la même scène, avec le même sens (une perte n'est jamais affichée comme un gain).
+Très grands montants à l'écran en mots : « 1 000 milliards $ », « 3,6 milliards $ », jamais douze zéros.
 
 VISUELS (champ "sur" = un mot EXACT de la voix de la scène : l'élément apparaît quand ce mot est prononcé) :
 - {{"type":"schema","noeuds":[{{"id":"toi","label":"TOI","sous":"55 ans","icone":"personne","sur":"holding"}},
@@ -186,6 +197,12 @@ def valide(s):
     return ""
 
 
+def _ecran_fidele(ph):
+    """Les sous-titres disent exactement ce que dit la voix (nombres mis à part)."""
+    from .controle_voix import comparer
+    return comparer(ph["voix"], R.sans_marques(ph.get("ecran") or ""))[0] <= 0.08
+
+
 def ecrire(sujet, e):
     C.CLE_2_EN_PREMIER = True   # la 2e clé Gemini d'abord : le quota du Média Français reste aux posts
     prompt = _prompt(sujet, e)
@@ -199,7 +216,7 @@ def ecrire(sujet, e):
         if MOTS_MIN <= n <= MOTS_MAX and not err:
             break
         s = gemini.json_(f"""Ce script de vidéo a un problème : {err or f"{n} mots de voix"}. Réécris-le pour qu'il ait 6 à 8
-scènes et que la voix fasse ENTRE 182 ET 190 MOTS au total (ajoute ou retire des phrases courtes, garde le sens,
+scènes et que la voix fasse ENTRE 162 ET 174 MOTS au total (ajoute ou retire des phrases courtes, garde le sens,
 garde les champs, garde « ecran » identique à « voix » avec les nombres en chiffres). Réponds uniquement avec le JSON complet.
 {json.dumps(s, ensure_ascii=False)}""", temperature=0.3)
     if valide(s):
@@ -207,8 +224,22 @@ garde les champs, garde « ecran » identique à « voix » avec les nombres en 
     for sc in s["scenes"]:
         for ph in sc["phrases"]:
             ph["voix"] = texte_pour_voix(en_lettres(ph["voix"]))
-            if not ph.get("ecran"):
-                ph["ecran"] = ph["voix"]
+    phrases = [ph for sc in s["scenes"] for ph in sc["phrases"]]
+    faux = [i for i, ph in enumerate(phrases) if not _ecran_fidele(ph)]
+    if faux:
+        try:
+            rep = gemini.json_("""Pour chaque phrase « voix », écris « ecran » : EXACTEMENT les mêmes mots dans le même ordre, sauf
+les nombres, écrits en chiffres (« 213 000 € », « 31,4 % », « 3,6 milliards $ »), et 1 mot-clé entouré [+mot] ou [-mot].
+Réponds en JSON : {"ecrans": ["...", ...]} dans le même ordre.
+""" + json.dumps([phrases[i]["voix"] for i in faux], ensure_ascii=False), temperature=0.1)
+            for i, t in zip(faux, rep["ecrans"]):
+                phrases[i]["ecran"] = t
+        except (gemini.ErreurGemini, KeyError, TypeError) as ex:
+            print("Sous-titres non réécrits :", ex)
+        for i in faux:
+            if not _ecran_fidele(phrases[i]):
+                phrases[i]["ecran"] = phrases[i]["voix"]     # toujours juste, nombres en lettres
+        print(f"Sous-titres réalignés sur la voix : {len(faux)} phrases")
     print(f"Script : {nb_mots(s)} mots, {len(s['scenes'])} scènes")
     return s
 
@@ -223,7 +254,7 @@ def en_lettres(t):
         from num2words import num2words
     except ImportError:
         return t
-    t = t.replace("M€", " millions d'euros").replace("k€", " mille euros").replace("€", " euros").replace("%", " pour cent")
+    t = t.replace("M€", " millions d'euros").replace("k€", " mille euros").replace("€", " euros").replace("$", " dollars").replace("%", " pour cent")
 
     def rempl(m):
         brut = m.group(0).replace("\u202f", "").replace(" ", "")
@@ -233,6 +264,7 @@ def en_lettres(t):
         return num2words(int(brut), lang="fr")
     t = re.sub(r"\d[\d\u202f ]*(?:,\d+)?", lambda m: rempl(m) + " ", t)
     t = re.sub(r"(millions?|milliards?) euros", r"\1 d'euros", re.sub(r" {2,}", " ", t))
+    t = re.sub(r"(millions?|milliards?) dollars", r"\1 de dollars", t)
     return t.replace(" ,", ",").replace(" .", ".")
 
 
@@ -262,6 +294,8 @@ def assez_de_credits(nb_car, creneau):
 
 
 def voix_id():
+    if re.fullmatch(r"[A-Za-z0-9]{20}", VOIX):
+        return VOIX
     r = _eleven("/v1/voices")
     r.raise_for_status()
     for v in r.json().get("voices", []):
@@ -279,7 +313,7 @@ def texte_pour_voix(texte):
 
 
 def generer_voix(texte, dossier, vitesse=1.0):
-    """Voix Nicolas, réglage « 4 » choisi à l'oreille par Mathis (27/12) : multilingual_v2, plus de ton qu'eleven_v3.
+    """Voix de synthèse avec les temps de chaque lettre.
     Un refus (4xx) ne coûte aucun crédit : on retombe alors sur eleven_v3 en français forcé."""
     essais = []
     for modele in (MODELE_TTS, MODELE_SECOURS):
@@ -330,6 +364,57 @@ def vers_wav(mp3, wav, tempo=1.0):
 
 
 # --------------------------------------------------------------------------- bruitages
+def respirer(wav, script, texte, debuts, fins, cible=DUREE_CIBLE):
+    """Ajoute de vrais silences entre les phrases (plus longs entre deux scènes), coupés au creux du son.
+    Leur longueur s'adapte pour finir entre 1:01 et 1:05 : on ne presse ni n'étire plus la voix. Retourne (debuts, fins, durée)."""
+    with wave.open(wav) as w:
+        sr = w.getframerate()
+        son = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).copy()
+    coupes, pos = [], 0
+    for i, sc in enumerate(script["scenes"]):
+        for j, ph in enumerate(sc["phrases"]):
+            v = ph["voix"].strip()
+            d = texte.find(v, pos)
+            if d < 0:
+                continue
+            if d > 0:
+                coupes.append((d, 1.7 if j == 0 else 1.0))
+            pos = d + len(v)
+    if not coupes:
+        return debuts, fins, len(son) / sr
+    unite = max(0.10, min(0.42, (cible - 0.5 - len(son) / sr) / sum(p for _, p in coupes)))
+    morceaux, avant, ajouts = [], 0, []
+    for car, poids in coupes:
+        a, b = fins[max(0, car - 2)], debuts[min(car, len(debuts) - 1)]     # fin du dernier signe … début du mot suivant
+        a, b = max(avant, int((min(a, b) - 0.06) * sr)), int((max(a, b) + 0.02) * sr)
+        pas, coupe = int(0.01 * sr), b
+        if b - a > 2 * pas:
+            blocs = [np.abs(son[k:k + pas].astype(np.float32)).mean() for k in range(a, b - pas, pas)]
+            coupe = a + pas * int(np.argmin(blocs)) + pas // 2
+        fondu = min(int(0.008 * sr), max(1, coupe - avant))
+        m = son[avant:coupe].astype(np.float32)
+        m[-fondu:] *= np.linspace(1, 0, fondu)
+        silence = int(unite * poids * sr)
+        morceaux += [m, np.zeros(silence, dtype=np.float32)]
+        ajouts.append((car, silence / sr))
+        avant = coupe
+    morceaux.append(son[avant:].astype(np.float32))
+    tout = np.concatenate(morceaux).astype(np.int16)
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(tout.tobytes())
+    decale, n, k = 0.0, 0, []
+    for c in range(len(debuts)):
+        while n < len(ajouts) and ajouts[n][0] <= c:
+            decale += ajouts[n][1]
+            n += 1
+        k.append(decale)
+    print(f"Silences ajoutés : {sum(x for _, x in ajouts):.1f} s en {len(ajouts)} pauses")
+    return [d + x for d, x in zip(debuts, k)], [f + x for f, x in zip(fins, k)], len(tout) / sr
+
+
 def bruitages(evenements, duree, sr=44100):
     piste = np.zeros(int((duree + 1) * sr), dtype=np.float32)
     rng = np.random.default_rng(3)
@@ -404,6 +489,9 @@ def envoyer_telegram(video, script, sujet, restant, limite):
     message(json={"chat_id": chat, "text": "📋 Légende à coller :\n\n" + legende}, timeout=30)
     message(json={"chat_id": chat, "text": "📌 Commentaire à épingler :\n\n"
                                                 + script.get("commentaire", "").strip()}, timeout=30)
+    if sujet.get("alerte_voix"):
+        message(json={"chat_id": chat, "text": "⚠️ Écoute avant de poster, mots peut-être mal dits :\n"
+                                               + "\n".join(sujet["alerte_voix"])}, timeout=30)
     sources = "\n".join(script.get("sources", [])[:4])
     message(json={"chat_id": chat, "disable_web_page_preview": True,
                                                 "text": f"ℹ️ Ajoute la musique dans TikTok puis poste.\nCrédits ElevenLabs restants : "
@@ -467,9 +555,20 @@ def produire(creneau):
         P.dire(P.charger(), f"⏸️ Vidéo finance ({creneau}) sautée : il reste {restant} crédits ElevenLabs sur {limite}, "
                             f"je garde la marge de sécurité.")
         return
-    vitesse = vitesse_pour(nb_mots(script), e)
+    vitesse = 1.0     # débit naturel : la durée se règle avec les silences
     with tempfile.TemporaryDirectory() as dossier:
         mp3, debuts, fins = generer_voix(texte, dossier, vitesse)
+        controle = controle_voix.controler(mp3, texte)
+        if controle and controle[0] > ABIMES_MAX and assez_de_credits(len(texte), creneau)[0]:
+            print("Trop de mots abîmés : seconde prise.")
+            autre = os.path.join(dossier, "prise2")
+            os.makedirs(autre)
+            prise2 = generer_voix(texte, autre, vitesse)
+            controle2 = controle_voix.controler(prise2[0], texte)
+            if controle2 and controle2[0] < controle[0]:
+                (mp3, debuts, fins), controle = prise2, controle2
+        if controle and controle[0] > ABIMES_MAX:
+            sujet["alerte_voix"] = [f"« {a or '…'} » → « {b or 'rien'} »" for a, b in controle[1][:6]]
         sujet["vitesse"] = vitesse
         _mettre_de_cote(creneau, sujet, script, mp3, debuts, fins)
         produire_video(creneau, e, sujet, script, mp3, debuts, fins, vitesse)
@@ -488,13 +587,13 @@ def produire_video(creneau, e, sujet, script, mp3, debuts, fins, vitesse=1.0):
             mesure = nb_mots(script) / brute * vitesse
             e["mots_par_s"] = round(0.5 * e.get("mots_par_s", MOTS_PAR_S) + 0.5 * mesure, 3)
         tempo = 1.0
-        if brute < DUREE_MIN - 0.4:
-            tempo = max(0.92, brute / (DUREE_MIN - 0.2))     # légèrement ralentie, jamais de vide à meubler
-        elif brute > DUREE_MAX - 0.4:
-            tempo = min(1.08, brute / (DUREE_MAX - 0.6))
-        duree_voix = vers_wav(mp3, wav, tempo) if tempo != 1.0 else brute
+        if brute > DUREE_MAX - 3:
+            tempo = min(1.08, brute / (DUREE_MAX - 3.4))     # garde au moins 3 s de silences
+        # les débuts et fins ci-dessous sont déjà à la bonne échelle : « caler » reçoit donc un tempo de 1
+        vers_wav(mp3, wav, tempo)
+        debuts, fins, duree_voix = respirer(wav, script, texte, [x / tempo for x in debuts], [x / tempo for x in fins])
         duree = min(max(DUREE_MIN, duree_voix + 0.5), max(DUREE_MAX, duree_voix + 0.3))
-        R.caler(script, texte, debuts, fins, tempo)
+        R.caler(script, texte, debuts, fins)
         video = os.path.join(dossier, "image.mp4")
         sons = R.rendre(script, sujet.get("gauche") or (sujet.get("serie") or "LA FINANCE EXPLIQUÉE")[:24],
                         sujet.get("label", ""), duree, video)

@@ -48,7 +48,8 @@ def norm(mot):
 def segments(texte):
     """« un [+mot] clé » → [(« un », None), (« mot », VERT), (« clé », None)]."""
     out = []
-    for m in re.finditer(r"\[([+-])([^\]]+)\]|(\S+)", texte or ""):
+    texte = re.sub(r"([^\s\[\]]+)\[([+-])", r"[\2\1", texte or "")     # « l'[-imprévu] » → « [-l'imprévu] »
+    for m in re.finditer(r"\[([+-])([^\]]+)\]|(\S+)", texte):
         if m.group(3):
             out.append((m.group(3), None))
         else:
@@ -402,6 +403,8 @@ def elements(sc):
                 suffixe = re.sub(r"^[\s\d  ,.\-−+]+", "", affiche)
                 txt = f"{cur:,.0f}".replace(",", " ") + (" " + suffixe if suffixe else "")
             f = police(190 if len(affiche) <= 7 else (140 if len(affiche) <= 10 else 104), 900)
+            while f.size > 50 and f.getlength(affiche) > W - 110:      # jamais coupé sur les bords
+                f = police(f.size - 6, 900)
             choc = 6 * math.sin(tt * 70) * max(0, 1 - (tt - ta) / 0.3) if coul == ROUGE and ta > 0 else 0
             d.text((W / 2 + choc + 4, 812), txt, font=f, fill=(0, 0, 0), anchor="mm")
             d.text((W / 2 + choc, 806), txt, font=f, fill=coul, anchor="mm")
