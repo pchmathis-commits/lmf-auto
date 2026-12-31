@@ -203,6 +203,15 @@ def _ecran_fidele(ph):
     return comparer(ph["voix"], R.sans_marques(ph.get("ecran") or ""))[0] <= 0.08
 
 
+def _forme(s):
+    """Gemini renvoie parfois une liste au lieu de l'objet demandé."""
+    if isinstance(s, list):
+        if len(s) == 1 and isinstance(s[0], dict) and s[0].get("scenes"):
+            return s[0]
+        return {"scenes": [x for x in s if isinstance(x, dict)]}
+    return s if isinstance(s, dict) else {}
+
+
 def ecrire(sujet, e):
     C.CLE_2_EN_PREMIER = True   # la 2e clé Gemini d'abord : le quota du Média Français reste aux posts
     prompt = _prompt(sujet, e)
@@ -211,14 +220,17 @@ def ecrire(sujet, e):
     except gemini.ErreurGemini as ex:
         print(f"Recherche Google saturée ({ex}) : script écrit sans recherche.")
         s = gemini.json_(prompt, temperature=0.6)
+    s = _forme(s)
     for _ in range(3):   # réécritures gratuites (Gemini) tant que la longueur n'est pas bonne
         n, err = nb_mots(s), valide(s)
         if MOTS_MIN <= n <= MOTS_MAX and not err:
             break
-        s = gemini.json_(f"""Ce script de vidéo a un problème : {err or f"{n} mots de voix"}. Réécris-le pour qu'il ait 6 à 8
+        neuf = gemini.json_(f"""Ce script de vidéo a un problème : {err or f"{n} mots de voix"}. Réécris-le pour qu'il ait 6 à 8
 scènes et que la voix fasse ENTRE 162 ET 174 MOTS au total (ajoute ou retire des phrases courtes, garde le sens,
 garde les champs, garde « ecran » identique à « voix » avec les nombres en chiffres). Réponds uniquement avec le JSON complet.
 {json.dumps(s, ensure_ascii=False)}""", temperature=0.3)
+        neuf = _forme(neuf)
+        s = {**s, **neuf} if neuf.get("scenes") else s     # légende et sources gardées si la réécriture les oublie
     if valide(s):
         raise RuntimeError("script invalide : " + valide(s))
     for sc in s["scenes"]:
@@ -232,7 +244,7 @@ garde les champs, garde « ecran » identique à « voix » avec les nombres en 
 les nombres, écrits en chiffres (« 213 000 € », « 31,4 % », « 3,6 milliards $ »), et 1 mot-clé entouré [+mot] ou [-mot].
 Réponds en JSON : {"ecrans": ["...", ...]} dans le même ordre.
 """ + json.dumps([phrases[i]["voix"] for i in faux], ensure_ascii=False), temperature=0.1)
-            for i, t in zip(faux, rep["ecrans"]):
+            for i, t in zip(faux, rep["ecrans"] if isinstance(rep, dict) else rep):
                 phrases[i]["ecran"] = t
         except (gemini.ErreurGemini, KeyError, TypeError) as ex:
             print("Sous-titres non réécrits :", ex)
