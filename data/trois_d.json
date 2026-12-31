@@ -150,6 +150,13 @@
    "statut": "pret",
    "concept": "etsi",
    "test": "une attente créée exprès (« tu imagines un lac ? ») puis cassée à 7 s, et une histoire vraie en preuve (l'escroc de 1925) ; la dernière image reboucle sur la première"
+  },
+  {
+   "id": "dirigeable",
+   "titre": "30 minutes pour contourner la tour Eiffel : il y arrive ?",
+   "statut": "pret",
+   "concept": "exploit",
+   "test": "un compte à rebours visible (montre géante, 30 minutes) sur le lieu de notre meilleure vidéo, deux échecs avant la réussite, et une seconde chute après la victoire (« refusé ! »)"
   }
  ]
 }
