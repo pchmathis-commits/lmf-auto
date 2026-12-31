@@ -23,8 +23,9 @@ CANDIDATES = [   # nom, voice_id, propriétaire dans la bibliothèque
     ("Nicolas Petit - Deep Narrator", "2AGrjHJgmTgUqzy68M9W", "503a10b22ad444d808b24a0e3e365c945996c112b6b937d3114b24cbc7b9ea47"),
     ("Nicolas - Narrator", "aQROLel5sQbj1vuIVi6B", None)]
 V2, V3 = "eleven_multilingual_v2", "eleven_v3"
-VARIANTES = [("v2 stable", {"model_id": V2, "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True}}),
-             ("v3", {"model_id": V3, "language_code": "fr", "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}})]
+STABLE = {"model_id": V2, "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True}}
+VOIX4 = {"model_id": V2, "voice_settings": {"stability": 0.35, "similarity_boost": 0.75, "style": 0.4, "use_speaker_boost": True}}
+VARIANTES = [("stable 1", STABLE), ("stable 2", STABLE), ("voix 4", VOIX4)]
 
 with open("spk.onnx", "wb") as f:
     f.write(requests.get(URL, timeout=120).content)
@@ -39,17 +40,14 @@ def empreinte(mp3):
     st.accept_waveform(16000, np.frombuffer(brut, dtype=np.float32).copy())
     st.input_finished()
     v = np.array(X.compute(st))
-    return v / np.linalg.norm(v), len(brut) / 64000
+    import librosa
+    y = np.frombuffer(brut, dtype=np.float32)
+    f0 = librosa.pyin(y, fmin=60, fmax=250, sr=16000, frame_length=1024, hop_length=160)[0]
+    return v / np.linalg.norm(v), len(brut) / 64000, float(np.nanmedian(f0))
 
 
 os.makedirs("essais_voix", exist_ok=True)
-miennes = {v["voice_id"] for v in F._eleven("/v1/voices").json()["voices"]}
-for nom, ident, proprio in CANDIDATES:
-    if ident not in miennes and proprio:
-        r = F._eleven(f"/v1/voices/add/{proprio}/{ident}", methode="POST", json={"new_name": nom})
-        print("RESULTAT ajout", nom, r.status_code, "" if r.ok else r.text[:200])
-        if r.ok:
-            ident = r.json().get("voice_id", ident)
+for nom, ident, _ in CANDIDATES:
     for var, corps in VARIANTES:
         r = F._eleven(f"/v1/text-to-speech/{ident}", methode="POST", timeout=240, json={"text": TEXTE, **corps})
         if not r.ok:
@@ -58,8 +56,8 @@ for nom, ident, proprio in CANDIDATES:
         chemin = f"essais_voix/{nom.replace(' ', '_')}_{var.replace(' ', '_')}.mp3"
         with open(chemin, "wb") as f:
             f.write(r.content)
-        e, d = empreinte(chemin)
+        e, d, h = empreinte(chemin)
         c = K.controler(chemin, TEXTE)
-        print(f"RESULTAT {nom} | {var} | virale {float(e @ REF['a']):.2f} | robot {float(e @ REF['b']):.2f} | {d:.1f} s | "
-              f"abîmés {100 * c[0]:.1f} % {c[1]}" if c else f"RESULTAT {nom} | {var} | virale {float(e @ REF['a']):.2f}")
+        print(f"RESULTAT {nom} | {var} | passage {float(e @ REF['passage']):.3f} | virale {float(e @ REF['a']):.3f} | "
+              f"robot {float(e @ REF['b']):.3f} | {h:.0f} Hz | {d:.1f} s | {c}")
 print("RESULTAT crédits", F.credits()[:2])

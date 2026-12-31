@@ -40,7 +40,13 @@ def transcrire(fichier):
     if _MODELE is None:
         from faster_whisper import WhisperModel
         _MODELE = WhisperModel("small", device="cpu", compute_type="int8")
-    morceaux, _ = _MODELE.transcribe(fichier, language="fr", beam_size=5, condition_on_previous_text=False)
+    import subprocess
+
+    import imageio_ffmpeg
+    import numpy as np
+    brut = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-loglevel", "error", "-i", fichier, "-ac", "1", "-ar", "16000",
+                           "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    morceaux, _ = _MODELE.transcribe(np.frombuffer(brut, dtype=np.float32), language="fr", beam_size=5, condition_on_previous_text=False)
     return " ".join(m.text.strip() for m in morceaux)
 
 
