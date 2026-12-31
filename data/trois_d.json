@@ -157,6 +157,13 @@
    "statut": "pret",
    "concept": "exploit",
    "test": "un compte à rebours visible (montre géante, 30 minutes) sur le lieu de notre meilleure vidéo, deux échecs avant la réussite, et une seconde chute après la victoire (« refusé ! »)"
+  },
+  {
+   "id": "gaillard",
+   "titre": "Château-Gaillard est imprenable : tu entres par où ?",
+   "statut": "pret",
+   "concept": "dedans",
+   "test": "on retourne la question d'évasion (entrer au lieu de sortir), quatre façons d'attaquer de plus en plus surprenantes, et une légende drôle vers 11 s aussitôt démentie par un chroniqueur"
   }
  ]
 }
