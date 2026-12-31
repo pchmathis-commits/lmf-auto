@@ -33,7 +33,7 @@ jobs:
       - run: pip install requests pillow numpy num2words imageio-ffmpeg
       - run: python outils/liste_voix.py
       - if: github.event.inputs.liste == 'oui'
-        run: pip install -q sherpa-onnx && python outils/retrouver_voix.py
+        run: pip install -q sherpa-onnx faster-whisper && python outils/retrouver_voix.py
       - if: github.event.inputs.liste != 'oui'
         run: python outils/test_voix.py
       - uses: actions/upload-artifact@v4
