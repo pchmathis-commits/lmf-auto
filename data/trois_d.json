@@ -133,9 +133,12 @@
   {
    "id": "armen",
    "titre": "Le phare d'Ar-Men brûle, tu es en haut : comment tu sors ?",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "dedans",
-   "test": "deux dangers à la fois (feu dedans, tempête dehors) et un héros qu'on retient (la jambe de bois), puis un second retournement : pour s'en sortir, il faut rentrer"
+   "test": "deux dangers à la fois (feu dedans, tempête dehors) et un héros qu'on retient (la jambe de bois), puis un second retournement : pour s'en sortir, il faut rentrer",
+   "publie_le": "2026-12-31",
+   "lien": "https://youtube.com/shorts/7ANlnXEhWz4",
+   "rang": 13
   },
   {
    "id": "coq",
