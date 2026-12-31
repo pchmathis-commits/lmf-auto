@@ -3,7 +3,7 @@
 Commande : python -m lmf.main finance <creneau>   (une vidéo par jour : hors_serie en semaine = finance de marché liée à l'actu, serie le week-end)
 1. script (Gemini) : scènes → phrases {voix (nombres en lettres), ecran (chiffres)} + visuel qui se construit ;
    ~185 mots pour tomber entre 1 min 01 et 1 min 05 sans remplissage ;
-2. voix ElevenLabs « Nicolas - Audiobook Narrator », débit naturel, vrais silences, relue automatiquement (Whisper) ;
+2. voix ElevenLabs « Nicolas - Narrator », débit naturel, vrais silences, relue automatiquement (Whisper) ;
 3. montage (lmf/finance_rendu.py) : sous-titres karaoké calés sur la voix, schémas, bruitages, SANS musique ;
 4. envoi sur Telegram : la vidéo, la légende à coller, le commentaire à épingler.
 """
@@ -31,8 +31,8 @@ ETAT = os.path.join(RACINE, "data", "finance.json")
 DUREE_MIN, DUREE_MAX, DUREE_CIBLE = 61.3, 64.6, 62.8
 MOTS_MIN, MOTS_MAX = 158, 178      # moins de mots : la place des silences
 MOTS_PAR_S = 2.99          # mesuré sur Nicolas (151 mots → 50,4 s) ; recalibré après chaque vidéo
-# « Nicolas - Audiobook Narrator » : la plus proche de la vidéo virale parmi 1 255 voix (31/12), un identifiant ou un nom
-VOIX = os.environ.get("FINANCE_VOIX", "EIe4oLyymVX7lKVYli9m")
+# « Nicolas - Narrator » : la voix que Mathis utilisait dans ses vidéos (confirmé le 31/12). Un identifiant ou un nom.
+VOIX = os.environ.get("FINANCE_VOIX", "aQROLel5sQbj1vuIVi6B")
 MODELE_TTS = os.environ.get("FINANCE_MODELE_TTS", "eleven_multilingual_v2")   # comme les anciennes vidéos
 MODELE_SECOURS = "eleven_multilingual_v2" if MODELE_TTS == "eleven_v3" else "eleven_v3"   # si le premier refuse la requête
 REGLAGES = {   # style à 0 et stabilité 0,5 : l'ancien réglage (0,35 / 0,4) inventait des syllabes sur une minute
@@ -541,7 +541,7 @@ def _mettre_de_cote(creneau, sujet, script, mp3, debuts, fins):
 
 
 def _vider_attente():
-    for n in ("voix.mp3", "script.json"):
+    for n in ("voix.mp3", "script.json", "pret.json"):
         try:
             os.remove(os.path.join(ATTENTE, n))
         except OSError:
@@ -556,9 +556,18 @@ def produire(creneau):
         produire_video(creneau, e, attente["sujet"], attente["script"], os.path.join(ATTENTE, "voix.mp3"),
                        attente["debuts"], attente["fins"], attente["sujet"].get("vitesse", 1.0))
         return
-    sujet = choisir_sujet(creneau, e)
-    print(f"Sujet : {sujet['sujet']} ({sujet.get('label')})")
-    script = ecrire(sujet, e)
+    try:        # script déjà écrit (par Claude) : aucun besoin de Gemini
+        with open(os.path.join(ATTENTE, "pret.json"), encoding="utf-8") as f:
+            pret = json.load(f)
+    except (OSError, ValueError):
+        pret = {}
+    if pret.get("creneau") == creneau:
+        sujet, script = pret["sujet"], pret["script"]
+        print(f"Sujet : {sujet['sujet']} (script prêt, {nb_mots(script)} mots)")
+    else:
+        sujet = choisir_sujet(creneau, e)
+        print(f"Sujet : {sujet['sujet']} ({sujet.get('label')})")
+        script = ecrire(sujet, e)
     texte = texte_voix(script)
     ok, restant, limite = assez_de_credits(len(texte), creneau)
     if not ok:
