@@ -11,18 +11,18 @@ EPISODE = {
     "titre": "Il passe sous l'Arc de Triomphe… en avion, en 1919",
     "accroche": [("EN AVION", 1), ("SOUS L'ARC DE TRIOMPHE", 0)],
     "phrases": [
-        {"voix": "Charles Godefroy fonce droit sur l'Arc de Triomphe… en avion !", "plan": 0, "rouge": ["fonce", "avion"]},
+        {"voix": "Charles Godefroy fonce sur l'Arc de Triomphe… en avion !", "plan": 0, "rouge": ["fonce", "avion"]},
         {"voix": "Au défilé de la Victoire, les pilotes doivent marcher. À pied !", "plan": 1, "rouge": ["pilotes", "pied"]},
-        {"voix": "Alors lui, il veut voler… sous l'arche.", "plan": 2, "rouge": ["sous", "arche"]},
+        {"voix": "Alors il veut voler… sous l'arche.", "plan": 2, "rouge": ["sous", "arche"]},
         {"voix": "Il s'entraîne sous un pont.", "plan": 3, "rouge": ["pont"]},
         {"voix": "Le 7 août, il tourne deux fois autour de l'Arc.", "plan": 4, "rouge": ["7", "août", "deux", "fois"]},
         {"voix": "Il plonge. Et là… un tramway !", "plan": 5, "rouge": ["plonge", "tramway"]},
         {"voix": "Il le frôle : les passagers se jettent au sol !", "plan": 6, "rouge": ["frôle", "sol"]},
         {"voix": "Moins de 3 mètres de chaque côté…", "plan": 7, "rouge": ["3", "mètres"]},
         {"voix": "Il passe ! Deux caméras filment.", "plan": 8, "rouge": ["passe"]},
-        {"voix": "La police interdit le film. Lui ? Un simple avertissement.", "plan": 9, "rouge": ["interdit", "avertissement"]},
+        {"voix": "La police interdit le film. Lui ? Un avertissement.", "plan": 9, "rouge": ["interdit", "avertissement"]},
         {"voix": "Mais il promet à sa famille d'arrêter.", "plan": 10, "rouge": ["promet", "arrêter"]},
-        {"voix": "Toi, tu aurais tenu ta promesse ?", "plan": 11, "rouge": ["tenu", "promesse"]},
+        {"voix": "Toi, tu aurais tenu promesse ?", "plan": 11, "rouge": ["tenu", "promesse"]},
     ],
     "description": "Le 14 juillet 1919, pour le défilé de la Victoire, les aviateurs doivent passer à pied. Certains le vivent comme un affront. "
                    "Charles Godefroy, environ 500 heures de vol, s'entraîne sous un pont à Miramas, puis décolle de Villacoublay le 7 août 1919, au petit matin. "
