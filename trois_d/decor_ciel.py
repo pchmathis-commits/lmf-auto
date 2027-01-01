@@ -196,3 +196,95 @@ def village(B, x, y, graine=7, n=16):
     o.face([(x + 9, y + 4.4, 9), (x - 9, y + 4.4, 9), (x - 9, y, 14), (x + 9, y, 14)], None, B.TOIT)
     o.face([(x + 9, y - 4, 9), (x + 9, y + 4, 9), (x + 9, y, 14)], None, B.PIERRE)
     return o.fin()
+
+
+def biplan_v(B, demi=4.5):
+    """Petit biplan de 1917-1919 à mâts en V : 2 x demi mètres d'envergure, environ 6 m de long, nez vers +x, train compris (roues à z = -1.45).
+    Renvoie (avion, hélice) ; l'hélice est accrochée et tourne avec rotation_euler.x. Poste de pilotage en x = -1.15."""
+    toile = B.matiere("toile_v", (.72, .65, .50), .75)
+    nerv = B.matiere("nervure_v", (.50, .42, .29), .8)
+    bois = B.mats.get("bois_clair") or B.matiere("bois_clair", (.50, .27, .11), .7)
+    alu = B.matiere("capot", (.62, .63, .66), .28, metal=1)
+    o = B.mailles("biplan_v")
+    o.tube([(-4.35, .10), (-3.2, .36), (-2.0, .66), (-.9, .90), (0, 1), (.65, 1)], .52, m=toile, seg=22)
+    o.tube([(.62, 1.05), (.70, 1.10), (1.2, 1.10), (1.40, .98), (1.50, .72), (1.50, .30)], .52, m=alu, seg=26)
+    for x in (.64, .98):
+        o.tube([(x, 1.115), (x + .03, 1.115)], .52, m=B.NOIR, seg=26)
+    for x in (-3.2, -2.6, -2.0, -1.5):                       # couples visibles sous la toile
+        r = .52 * (.36 + (x + 3.2) / 1.2 * .30 if x < -2 else .66 + (x + 2) / 1.1 * .24)
+        o.tube([(x - .015, 1), (x + .015, 1)], r + .006, m=nerv, seg=22)
+    o.anneau(-1.15, 0, .27, .36, .36, .50, 0, 2 * pi, B.BOIS, seg=22)
+    o.anneau(-1.15, 0, 0, .28, .36, .42, 0, 2 * pi, B.NOIR, seg=22)
+    o.boite(-.72, -.69, -.17, .17, .46, .72, B.matiere("parebrise", (.35, .45, .55), .1))
+
+    def aile(xc, corde, env, z, diedre, y0):
+        profil = [(.5, .02), (.38, .10), (.12, .13), (-.2, .09), (-.5, 0)]
+        ys = [(y0, 1), (env * .78, 1), (env * .90, .96), (env * .97, .80), (env, .45)]
+
+        def P(t, h, y, k, s):
+            return (xc + .08 + (t - .08) * corde * k, s * y, z + h * corde * .8 * k + diedre * y)
+        for s in (-1, 1):
+            for (ya, ka), (yb, kb) in zip(ys, ys[1:]):
+                for (ta, ha), (tb, hb) in zip(profil, profil[1:]):
+                    f = [P(ta, ha, ya, ka, s), P(tb, hb, ya, ka, s), P(tb, hb, yb, kb, s), P(ta, ha, yb, kb, s)]
+                    o.face(f if s > 0 else f[::-1], None, toile)
+                f = [P(.5, 0, ya, ka, s), P(.5, 0, yb, kb, s), P(-.5, -.01, yb, kb, s), P(-.5, -.01, ya, ka, s)]
+                o.face(f if s > 0 else f[::-1], None, toile)
+            n = int((env * .9 - y0) / .36)
+            for i in range(n + 1):
+                y = y0 + .36 * i
+                for (ta, ha), (tb, hb) in zip(profil, profil[1:]):
+                    poutre(o, P(ta, ha + .012, y, 1, s), P(tb, hb + .012, y, 1, s), .016, nerv)
+            for r0, r1, m, e in ((0, .15, B.MARINE, .012), (.15, .31, B.IVOIRE, .009), (.31, .46, B.ROUGE, .006)):   # cocardes
+                y = env * .74
+                zz = z + diedre * y
+                k = 26
+                for i in range(k):
+                    a, b = 2 * pi * i / k, 2 * pi * (i + 1) / k
+                    for h, d in ((.13 * corde * .8 + e + .02, 1), (-.02 - e, -1)):
+                        q = lambda r, t: (xc + r * corde * .95 * math.cos(t), s * y + r * corde * .95 * math.sin(t), zz + h)
+                        f = [q(r1, a), q(r1, b), q(r0, b), q(r0, a)] if r0 else [q(r1, a), q(r1, b), q(0, 0)]
+                        o.face(f if d > 0 else f[::-1], None, m)
+    aile(.15, 1.25, demi, 1.12, .012, 0)
+    aile(.0, .80, demi * .93, -.34, .03, .42)
+    for s in (-1, 1):                                        # mâts en V, cabane, haubans
+        y = demi * .66
+        for x in (-.35, .60):
+            poutre(o, (0, s * y * .97, -.22), (x, s * y, 1.14), .055, bois)
+            poutre(o, (x, s * .34, .40), (x * .8, s * .30, 1.14), .045, bois)
+        for x in (-.3, .55):
+            poutre(o, (x, s * .3, 1.12), (0, s * y * .97, -.24), .012, B.NOIR)
+            poutre(o, (x, s * y, 1.14), (.1, s * .45, -.32), .012, B.NOIR)
+        for x in (.15, .95):                                 # train
+            poutre(o, (x, s * .36, -.36), (.62, s * .74, -1.12), .05, bois)
+        cx, cy, cz, r, n = .62, s * .86, -1.12, .33, 24
+        for i in range(n):
+            a, b = 2 * pi * i / n, 2 * pi * (i + 1) / n
+            p, q = (cx + r * math.cos(a), cy, cz + r * math.sin(a)), (cx + r * math.cos(b), cy, cz + r * math.sin(b))
+            poutre(o, p, q, .085, B.NOIR)
+            for d in (-.045, .045):
+                f = [(cx, cy + d * 1.6, cz), (p[0], cy + d, p[2]), (q[0], cy + d, q[2])]
+                o.face(f if d < 0 else f[::-1], None, toile)
+    poutre(o, (.62, -.9, -1.12), (.62, .9, -1.12), .05, B.ACIER)
+    plan = [(-3.35, .05), (-3.55, .75), (-3.95, 1.25), (-4.35, 1.38), (-4.62, 1.15), (-4.62, .05)]   # empennage
+    for z, sens in ((.16, 1), (.11, -1)):
+        f = [(x, y, z) for x, y in plan] + [(x, -y, z) for x, y in plan[::-1]]
+        o.face(f[::-1] if sens > 0 else f, None, toile)
+    poutre(o, (-4.02, -1.2, .14), (-4.02, 1.2, .14), .04, nerv)
+    bord = [(-4.22, -.20, .78), (-4.45, -.26, .95), (-4.68, -.22, .92), (-4.90, -.08, .72)]                         # gouverne bleu, blanc, rouge
+    for (xa, a0, a1), (xb, b0, b1), m in zip(bord, bord[1:], (B.MARINE, B.IVOIRE, B.ROUGE)):
+        for y, sens in ((-.03, 1), (.03, -1)):
+            f = [(xa, y, a0 + .1), (xa, y, a1 + .1), (xb, y, b1 + .1), (xb, y, b0 + .1)]
+            o.face(f[::-1] if sens < 0 else f, None, m)
+    poutre(o, (-3.7, 0, -.05), (-4.15, 0, -.55), .05, bois)
+    corps = o.fin()
+    o = B.mailles("helice_v")
+    for s in (-1, 1):
+        for z0, z1, w0, w1, m in ((.08, .45, .07, .13, bois), (.45, .95, .13, .12, bois), (.95, 1.2, .12, .05, B.LAITON)):
+            for x, sens in ((0, 1), (.05, -1)):
+                f = [(x, -w0, s * z0), (x, w0, s * z0), (x, w1, s * z1), (x, -w1, s * z1)]
+                o.face(f if s * sens < 0 else f[::-1], None, m)
+    o.tube([(-.06, 1), (.08, 1), (.16, .4)], .13, m=B.LAITON, seg=14)
+    h = o.fin()
+    h.parent, h.location = corps, (1.56, 0, 0)
+    return corps, h
