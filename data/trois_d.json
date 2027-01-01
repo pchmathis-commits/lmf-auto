@@ -163,9 +163,12 @@
   {
    "id": "dirigeable",
    "titre": "30 minutes pour contourner la tour Eiffel : il y arrive ?",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "exploit",
-   "test": "un compte à rebours visible (montre géante, 30 minutes) sur le lieu de notre meilleure vidéo, deux échecs avant la réussite, et une seconde chute après la victoire (« refusé ! »)"
+   "test": "un compte à rebours visible (montre géante, 30 minutes) sur le lieu de notre meilleure vidéo, deux échecs avant la réussite, et une seconde chute après la victoire (« refusé ! »)",
+   "publie_le": "2027-01-01",
+   "lien": "https://youtube.com/shorts/5BjOBgUqyhw",
+   "rang": 16
   },
   {
    "id": "gaillard",
