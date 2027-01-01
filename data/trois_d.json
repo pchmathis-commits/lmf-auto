@@ -153,9 +153,12 @@
   {
    "id": "fonte",
    "titre": "Et si on faisait fondre la tour Eiffel ?",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "etsi",
-   "test": "une attente créée exprès (« tu imagines un lac ? ») puis cassée à 7 s, et une histoire vraie en preuve (l'escroc de 1925) ; la dernière image reboucle sur la première"
+   "test": "une attente créée exprès (« tu imagines un lac ? ») puis cassée à 7 s, et une histoire vraie en preuve (l'escroc de 1925) ; la dernière image reboucle sur la première",
+   "publie_le": "2027-01-01",
+   "lien": "https://youtube.com/shorts/2lUSd1-R7Lk",
+   "rang": 15
   },
   {
    "id": "dirigeable",
