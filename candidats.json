@@ -1,0 +1,1124 @@
+[
+ {
+  "n": 31,
+  "sujet": "Le 30 juin 1973, le Concorde 001 suit l'ombre de la Lune pendant 74 minutes au-dessus du Sahara",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "Concorde 001",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/F-WTSS_LBG_MUSEE_DE_L%27AIR_%2827372268923%29.jpg/1920px-F-WTSS_LBG_MUSEE_DE_L%27AIR_%2827372268923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "ERIC  SALARD from PARIS, FRANCE / CC BY-SA 2.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1275
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Concorde_001_%2811738006964%29.jpg/3840px-Concorde_001_%2811738006964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde 001 (11738006964).jpg",
+      "taille": [
+       3840,
+       1303
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Concorde_001_%2811735639573%29.jpg/3840px-Concorde_001_%2811735639573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde 001 (11735639573).jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Concorde_001_%2811735459835%29.jpg/1920px-Concorde_001_%2811735459835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde 001 (11735459835).jpg",
+      "taille": [
+       1920,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Concorde_001_%2811736193486%29.jpg/3840px-Concorde_001_%2811736193486%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde 001 (11736193486).jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Concorde_001_%2811736130056%29.jpg/3840px-Concorde_001_%2811736130056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde 001 (11736130056).jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Concorde_001_%2811735798094%29.jpg/3840px-Concorde_001_%2811735798094%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde 001 (11735798094).jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Solar eclipse 1973",
+    "candidats": []
+   },
+   {
+    "requete": "Observatoire de Paris",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Observatoire_de_Paris.JPG/1920px-Observatoire_de_Paris.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pline / CC BY-SA 3.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1279
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Concorde cockpit",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Concorde_cockpit_%2814158801030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "NH53 / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde cockpit (14158801030).jpg",
+      "taille": [
+       3000,
+       4000
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Concorde_Cockpit_%285781652886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "David Merrett from Daventry, England / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde Cockpit (5781652886).jpg",
+      "taille": [
+       1424,
+       2144
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/British_Airways_Concorde_G-BOAD_Cockpit_%283619301368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Rob Young from United Kingdom / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "British Airways Concorde G-BOAD Cockpit (3619301368).jpg",
+      "taille": [
+       2000,
+       3008
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "André Turcat",
+    "candidats": []
+   },
+   {
+    "requete": "Concorde take-off",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Concorde%2C_Heathrow_1987_-_Flickr_-_PhillipC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Phillip Capper / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Concorde, Heathrow 1987 - Flickr - PhillipC.jpg",
+      "taille": [
+       1625,
+       875
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Solar corona",
+    "candidats": []
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "sujet": "L'affaire Farewell : la taupe du KGB confiée à la France, révélée par Mitterrand à Reagan le 19 juillet 1981",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "Lubyanka",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Lubyanka_CDM_view_from_Panoramic_view_point_05-2015_img03.jpg/1920px-Lubyanka_CDM_view_from_Panoramic_view_point_05-2015_img03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "A.Savin / CC BY-SA 3.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1200
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Lubyanka KGB",
+    "candidats": []
+   },
+   {
+    "requete": "Ambassade de Russie Paris",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Paris_-_Ambassade_de_Russie_%2829823223470%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2829823223470%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (29823223470).jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Paris_-_Ambassade_de_Russie_%2827645451350%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827645451350%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (27645451350).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Paris_-_Ambassade_de_Russie_%2827645445480%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827645445480%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (27645445480).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Paris_-_Ambassade_de_Russie_%2827923783265%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827923783265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (27923783265).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Paris_-_Ambassade_de_Russie_%2827310702643%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827310702643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (27310702643).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Paris_-_Ambassade_de_Russie_%2827889466946%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827889466946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (27889466946).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Paris_-_Ambassade_de_Russie_%2827822135752%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827822135752%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (27822135752).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Paris_-_Ambassade_de_Russie_%2827311791344%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827311791344%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Paris - Ambassade de Russie (27311791344).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Direction de la surveillance du territoire",
+    "candidats": []
+   },
+   {
+    "requete": "KGB badge",
+    "candidats": []
+   },
+   {
+    "requete": "Ronald Reagan François Mitterrand",
+    "candidats": []
+   },
+   {
+    "requete": "Quai d'Orsay ministère",
+    "candidats": []
+   }
+  ]
+ },
+ {
+  "n": 33,
+  "sujet": "Le 13 janvier 2013, quatre Rafale volent 9 h 35 de Saint-Dizier à N'Djamena en passant par Gao",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "Rafale",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rafale_-_RIAT_2009_%283751416421%29.jpg/1920px-Rafale_-_RIAT_2009_%283751416421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tim Felce (Airwolfhound) / CC BY-SA 2.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1280
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Dassault_Rafale_on_flying_display_at_Paris_Air_Show_2025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Dassault Rafale on flying display at Paris Air Show 2025 (1).jpg",
+      "taille": [
+       2223,
+       1482
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Dassault_Rafale_on_flying_display_at_Paris_Air_Show_2025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Dassault Rafale on flying display at Paris Air Show 2025 (5).jpg",
+      "taille": [
+       1958,
+       1306
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Dassault_Rafale_arrives_for_the_first_time_in_Croatia.jpg/3840px-Dassault_Rafale_arrives_for_the_first_time_in_Croatia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MORH/ T. Brandt / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Dassault Rafale arrives for the first time in Croatia.jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Dassault_Rafale_arrives_for_the_first_time_in_Croatia_to_enter_service.jpg/3840px-Dassault_Rafale_arrives_for_the_first_time_in_Croatia_to_enter_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "MORH/ T. Brandt / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Dassault Rafale arrives for the first time in Croatia to enter service.jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dassault_Rafale_on_flying_display_at_Paris_Air_Show_2025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Dassault Rafale on flying display at Paris Air Show 2025 (4).jpg",
+      "taille": [
+       1617,
+       1078
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rafale_B.jpg/3840px-Rafale_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Tonio spots / CC0 (Wikimedia Commons)",
+      "titre": "Rafale B.jpg",
+      "taille": [
+       3840,
+       2356
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Dassault_Rafale_on_flying_display_at_Paris_Air_Show_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ibex73 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Dassault Rafale on flying display at Paris Air Show 2025 (2).jpg",
+      "taille": [
+       2355,
+       1570
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Opération Serval",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Mirage_2000D_133-JC_operation_Serval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Captain Jason Smith, USAF / Public domain (Wikimedia Commons)",
+      "titre": "Mirage 2000D 133-JC operation Serval.jpg",
+      "taille": [
+       3210,
+       2387
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Brigade_Serval_Bastille_Day_2013_Paris_t104752.jpg/3840px-Brigade_Serval_Bastille_Day_2013_Paris_t104752.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Brigade Serval Bastille Day 2013 Paris t104752.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Brigade_Serval_Bastille_Day_2013_Paris_t104826.jpg/3840px-Brigade_Serval_Bastille_Day_2013_Paris_t104826.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Brigade Serval Bastille Day 2013 Paris t104826.jpg",
+      "taille": [
+       3840,
+       2564
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brigade_Serval_Bastille_Day_2013_Paris_t104800.jpg/3840px-Brigade_Serval_Bastille_Day_2013_Paris_t104800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Brigade Serval Bastille Day 2013 Paris t104800.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Brigade_Serval_Bastille_Day_2013_Paris_t104815_%28cropped_to_5th_RHC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Brigade Serval Bastille Day 2013 Paris t104815 (cropped to 5th RHC).jpg",
+      "taille": [
+       1591,
+       2934
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Brigade_Serval_Bastille_Day_2013_Paris_t104815.jpg/3840px-Brigade_Serval_Bastille_Day_2013_Paris_t104815.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)",
+      "titre": "Brigade Serval Bastille Day 2013 Paris t104815.jpg",
+      "taille": [
+       3840,
+       2563
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mirage_2000D_133-XR_operation_Serval.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Capt. Jason Smith / Public domain (Wikimedia Commons)",
+      "titre": "Mirage 2000D 133-XR operation Serval.jpg",
+      "taille": [
+       3838,
+       2495
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Saint-Dizier Rafale",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "U.S. Air Force photo by Staff Sgt. Alexander Cook / Public domain (Wikimedia Commons)",
+      "titre": "U S Air Force F-35As and French Rafales perform formation flight over France (6650286).jpg",
+      "taille": [
+       3048,
+       2177
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650287%29.jpg/3840px-U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Alexander Cook / Public domain (Wikimedia Commons)",
+      "titre": "U S Air Force F-35As and French Rafales perform formation flight over France (6650287).jpg",
+      "taille": [
+       3840,
+       2640
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650328%29.jpg/3840px-U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Alexander Cook / Public domain (Wikimedia Commons)",
+      "titre": "U S Air Force F-35As and French Rafales perform formation flight over France (6650328).jpg",
+      "taille": [
+       3840,
+       2586
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650329%29.jpg/3840px-U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650329%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Alexander Cook / Public domain (Wikimedia Commons)",
+      "titre": "U S Air Force F-35As and French Rafales perform formation flight over France (6650329).jpg",
+      "taille": [
+       3840,
+       2743
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650288%29.jpg/3840px-U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286650288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Alexander Cook / Public domain (Wikimedia Commons)",
+      "titre": "U S Air Force F-35As and French Rafales perform formation flight over France (6650288).jpg",
+      "taille": [
+       3840,
+       2743
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/U_S_Air_Force_F-35As_and_French_Rafales_perform_formation_flight_over_France_%286955884%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "U.S. Air Force photo by Staff Sgt. Alexander Cook / Public domain (Wikimedia Commons)",
+      "titre": "U S Air Force F-35As and French Rafales perform formation flight over France (6955884).jpg",
+      "taille": [
+       3000,
+       1875
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Gao",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Gao%2C_Qifeng%3B_The_Roar_of_the_Night%3B_Dated_1916.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Gao Qifeng / Public domain (Wikimedia Commons)",
+      "titre": "Gao, Qifeng; The Roar of the Night; Dated 1916.jpg",
+      "taille": [
+       3110,
+       6499
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Mike_Gao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Gaozenghao / CC0 (Wikimedia Commons)",
+      "titre": "Mike Gao.jpg",
+      "taille": [
+       3455,
+       3455
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Rafale refueling",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/KC-135_AR_French_Rafale_%287223977%29.jpg/3840px-KC-135_AR_French_Rafale_%287223977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Ashley Sokolov / Public domain (Wikimedia Commons)",
+      "titre": "KC-135 AR French Rafale (7223977).jpg",
+      "taille": [
+       3840,
+       2555
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/KC-135_AR_French_Rafale_%287223972%29.jpg/3840px-KC-135_AR_French_Rafale_%287223972%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Ashley Sokolov / Public domain (Wikimedia Commons)",
+      "titre": "KC-135 AR French Rafale (7223972).jpg",
+      "taille": [
+       3840,
+       2555
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/KC-135_AR_French_Rafale_%287223976%29.jpg/3840px-KC-135_AR_French_Rafale_%287223976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Ashley Sokolov / Public domain (Wikimedia Commons)",
+      "titre": "KC-135 AR French Rafale (7223976).jpg",
+      "taille": [
+       3840,
+       2555
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/KC-135_AR_French_Rafale_%287223974%29.jpg/3840px-KC-135_AR_French_Rafale_%287223974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Ashley Sokolov / Public domain (Wikimedia Commons)",
+      "titre": "KC-135 AR French Rafale (7223974).jpg",
+      "taille": [
+       3840,
+       2555
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/KC-135_AR_French_Rafale_%287223978%29.jpg/3840px-KC-135_AR_French_Rafale_%287223978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Ashley Sokolov / Public domain (Wikimedia Commons)",
+      "titre": "KC-135 AR French Rafale (7223978).jpg",
+      "taille": [
+       3840,
+       2555
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Rafale_receives_fuel_from_a_KC-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "U.S. Air Force photo by Senior Airman Tyler Woodward / Public domain (Wikimedia Commons)",
+      "titre": "Rafale receives fuel from a KC-10.jpg",
+      "taille": [
+       2984,
+       1986
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/KC-135_AR_French_Rafale_%287223979%29.jpg/3840px-KC-135_AR_French_Rafale_%287223979%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "U.S. Air Force photo by Staff Sgt. Ashley Sokolov / Public domain (Wikimedia Commons)",
+      "titre": "KC-135 AR French Rafale (7223979).jpg",
+      "taille": [
+       3840,
+       2555
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/French_air_force_Dassault_Rafale_refuels_from_a_U.S._Air_Force_KC-10_Extender.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Joshua A. Hoskins / Public domain (Wikimedia Commons)",
+      "titre": "French air force Dassault Rafale refuels from a U.S. Air Force KC-10 Extender.jpg",
+      "taille": [
+       2464,
+       1384
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Rafale bombs",
+    "candidats": []
+   },
+   {
+    "requete": "N'Djamena airport",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Landing_at_Hassan_Djammous_airport%2C_N%27Djamena%2C_Chad_%2812930587964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ken Doerr from Chester, UK / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Landing at Hassan Djammous airport, N'Djamena, Chad (12930587964).jpg",
+      "taille": [
+       3264,
+       2448
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Final_approach_to_Hassan_Djammous_airport%2C_N%27Djamena%2C_Chad._Ethiopian_Airways_from_Addis_Ababa_%2812930368645%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Ken Doerr from Chester, UK / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Final approach to Hassan Djammous airport, N'Djamena, Chad. Ethiopian Airways from Addis Ababa (12930368645).jpg",
+      "taille": [
+       2448,
+       3264
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Le_ministre_de_la_justice_Youssouf_Abassalah_et_l%27ambassadeur_d%27Alg%C3%A9rie_au_Tchad_Birouk_Zinedine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "André Kodmadjingar (VOA) / Public domain (Wikimedia Commons)",
+      "titre": "Le ministre de la justice Youssouf Abassalah et l'ambassadeur d'Algérie au Tchad Birouk Zinedine.jpg",
+      "taille": [
+       3264,
+       1836
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Un_avion_Algerian_Air_force_ram%C3%A8ne_d%27Alg%C3%A9rie_%C3%A0_N%E2%80%99Djamena_103_immigrants_tchadiens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "André Kodmadjingar (VOA) / Public domain (Wikimedia Commons)",
+      "titre": "Un avion Algerian Air force ramène d'Algérie à N’Djamena 103 immigrants tchadiens.jpg",
+      "taille": [
+       3264,
+       1836
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Air_France_A330-203%2C_F-GZCJ%2C_MSN_503_%2811_2002%29%2C_as_AF_559_N%27Djamena_%28NDJ%29_-_Paris_%28CDG%29%2C_Flight_time_5_18_%2843845201781%29.jpg/3840px-Air_France_A330-203%2C_F-GZCJ%2C_MSN_503_%2811_2002%29%2C_as_AF_559_N%27Djamena_%28NDJ%29_-_Paris_%28CDG%29%2C_Flight_time_5_18_%2843845201781%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Charles from Port Chester, New York / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Air France A330-203, F-GZCJ, MSN 503 (11 2002), as AF 559 N'Djamena (NDJ) - Paris (CDG), Flight time 5 18 (43845201781).jpg",
+      "taille": [
+       3840,
+       2266
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "sujet": "Le raid d'Ouadi Doum, 16 février 1986 : onze Jaguar français neutralisent une base libyenne au Tchad",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "SEPECAT Jaguar",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/French_Jaguar_A_of_EC_1-7_Provence_in_flight_over_the_Adriatic_Sea%2C_8_April_2003_%28DF-SD-05-05511%29.jpg/1920px-French_Jaguar_A_of_EC_1-7_Provence_in_flight_over_the_Adriatic_Sea%2C_8_April_2003_%28DF-SD-05-05511%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "TSGT Mike Buytas, USAF photo DF-SD-05-05511 / Public domain / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1440
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Gaddafi",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Moamer_el_Gadafi_%28cropped%29.jpg/1920px-Moamer_el_Gadafi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Stevan Kragujević / CC BY-SA 3.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       2457
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Muammar_al-Gaddafi_at_the_AU_summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class J / Public domain (Wikimedia Commons)",
+      "titre": "Muammar al-Gaddafi at the AU summit.jpg",
+      "taille": [
+       2832,
+       4256
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Muammar_al-Gaddafi_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Hamza Turkia, © European Union, 2010 / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Muammar al-Gaddafi in 2010.jpg",
+      "taille": [
+       3674,
+       2487
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Ennedi",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/The_Ennedi_Massif_in_Northern_Chad_%28iss072e404551%29.jpg/3840px-The_Ennedi_Massif_in_Northern_Chad_%28iss072e404551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA Johnson Space Center / Public domain (Wikimedia Commons)",
+      "titre": "The Ennedi Massif in Northern Chad (iss072e404551).jpg",
+      "taille": [
+       3840,
+       5760
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Camels_in_the_Labyrinthe_%28Maze%29_sandstone_area_of_the_Ennedi%2C_Chad_%2842405451704%29.jpg/3840px-Camels_in_the_Labyrinthe_%28Maze%29_sandstone_area_of_the_Ennedi%2C_Chad_%2842405451704%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Valerian Guillot from Cambridge, United Kingdom / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Camels in the Labyrinthe (Maze) sandstone area of the Ennedi, Chad (42405451704).jpg",
+      "taille": [
+       3840,
+       2559
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Jaguar A French",
+    "candidats": []
+   },
+   {
+    "requete": "Mirage F1",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ecuadorian_Air_Force_Dassault_Mirage_F1E.jpg/1920px-Ecuadorian_Air_Force_Dassault_Mirage_F1E.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "TSgt. Lou Hernandez, USAF / Public domain / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1241
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Jaguar armée de l'air",
+    "candidats": []
+   },
+   {
+    "requete": "N'Djamena",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Place_de_la_nation4_%28Tchad%29.jpg/1920px-Place_de_la_nation4_%28Tchad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Yacoub / CC BY-SA 4.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1440
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 35,
+  "sujet": "Le 26 novembre 1965, la fusée Diamant met en orbite Astérix : la France devient la troisième puissance spatiale",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "Astérix (satellite)",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Asterix_Musee_du_Bourget_P1020341.JPG/1920px-Asterix_Musee_du_Bourget_P1020341.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Pline / CC BY-SA 3.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1501
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/1965_Events_montage_16-grid_version.jpg/3840px-1965_Events_montage_16-grid_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "From a variety of images credited above. / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "1965 Events montage 16-grid version.jpg",
+      "taille": [
+       3840,
+       3492
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Sputnik",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sputnik_1_Exploded_View_3F9A6199_%2836924864550%29_modified.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Музей Космонавтики from Россия, cropped, color correct, and  / CC0 (Wikimedia Commons)",
+      "titre": "Sputnik 1 Exploded View 3F9A6199 (36924864550) modified.png",
+      "taille": [
+       2943,
+       2309
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Sputnik_propaganda_PCI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Aldo Savina / Public domain (Wikimedia Commons)",
+      "titre": "Sputnik propaganda PCI.jpg",
+      "taille": [
+       1500,
+       1132
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Charles de Gaulle",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/General_Charles_de_Gaulle_in_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "The National Archives UK / No restrictions / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       750,
+       996
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Diamant A",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Diamant_P6230215.JPG/1920px-Diamant_P6230215.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Captainm 23:55, 24 June 2007 (UTC) / CC BY-SA 3.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1440
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Diamant_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "San Diego Air &amp; Space Museum / Public domain (Wikimedia Commons)",
+      "titre": "Diamant A.jpg",
+      "taille": [
+       2000,
+       2601
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Hammaguir",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/GEMINI-TITAN_%28GT%29-XII_-_EXPERIMENT_S-51_%28SO51%29_-_DAYTIME_SODIUM_CLOUD_PHOTOGRAPHY_-_GOGGLES_-_MSC_%28s66-09378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "NASA Johnson Space Center / N/A / Public domain (Wikimedia Commons)",
+      "titre": "GEMINI-TITAN (GT)-XII - EXPERIMENT S-51 (SO51) - DAYTIME SODIUM CLOUD PHOTOGRAPHY - GOGGLES - MSC (s66-09378).jpg",
+      "taille": [
+       3136,
+       2541
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Diamant fusée musée",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Spanish-made_Rapier_by_Diego_de_%C3%87aias_c.1540%2C_Mus%C3%A9e_de_l%27Arm%C3%A9e%2C_Paris.jpg/3840px-Spanish-made_Rapier_by_Diego_de_%C3%87aias_c.1540%2C_Mus%C3%A9e_de_l%27Arm%C3%A9e%2C_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Julian Lupyan / Public domain (Wikimedia Commons)",
+      "titre": "Spanish-made Rapier by Diego de Çaias c.1540, Musée de l'Armée, Paris.jpg",
+      "taille": [
+       3840,
+       4890
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pendentif%2C_ODUT1941%283%29.jpg/3840px-Pendentif%2C_ODUT1941%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Falize, Alexis (en 1811 - en 1898), bijoutier - Joaillier / CC0 (Wikimedia Commons)",
+      "titre": "Pendentif, ODUT1941(3).jpg",
+      "taille": [
+       3840,
+       5120
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pendentif%2C_ODUT1941%284%29.jpg/3840px-Pendentif%2C_ODUT1941%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Falize, Alexis (en 1811 - en 1898), bijoutier - Joaillier / CC0 (Wikimedia Commons)",
+      "titre": "Pendentif, ODUT1941(4).jpg",
+      "taille": [
+       3840,
+       5120
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pendentif%2C_ODUT1941.jpg/3840px-Pendentif%2C_ODUT1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Falize, Alexis (en 1811 - en 1898), bijoutier - Joaillier / CC0 (Wikimedia Commons)",
+      "titre": "Pendentif, ODUT1941.jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Pendentif%2C_ODUT1941%282%29.jpg/3840px-Pendentif%2C_ODUT1941%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Falize, Alexis (en 1811 - en 1898), bijoutier - Joaillier / CC0 (Wikimedia Commons)",
+      "titre": "Pendentif, ODUT1941(2).jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Ep%C3%A9e_du_comte_de_Paris%2C_OM3242%2806%29.jpg/3840px-Ep%C3%A9e_du_comte_de_Paris%2C_OM3242%2806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lepage, Henri, bijoutier - Joaillier / CC0 (Wikimedia Commons)",
+      "titre": "Epée du comte de Paris, OM3242(06).jpg",
+      "taille": [
+       3840,
+       5118
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ep%C3%A9e_du_comte_de_Paris%2C_OM3242%2808%29.jpg/3840px-Ep%C3%A9e_du_comte_de_Paris%2C_OM3242%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Lepage, Henri, bijoutier - Joaillier / CC0 (Wikimedia Commons)",
+      "titre": "Epée du comte de Paris, OM3242(08).jpg",
+      "taille": [
+       3840,
+       5118
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "International Space Station Earth",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/STS-135_final_flyaround_of_ISS_1.jpg/3840px-STS-135_final_flyaround_of_ISS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA / Public domain (Wikimedia Commons)",
+      "titre": "STS-135 final flyaround of ISS 1.jpg",
+      "taille": [
+       3840,
+       2555
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29_%28cropped%29.jpg/3840px-Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_%2842828603210%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA/Goddard Space Flight Center / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Dramatic Views of Hurricane Florence from the International Space Station From 9 12 (42828603210) (cropped).jpg",
+      "taille": [
+       3840,
+       2627
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/ISS_March_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "National Aeronautics and Space Administration / Public domain (Wikimedia Commons)",
+      "titre": "ISS March 2009.jpg",
+      "taille": [
+       2464,
+       1856
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Gigantic_jet_photographed_by_Nichole_Ayers_on_the_International_Space_Station%2C_some_edits.jpg/3840px-Gigantic_jet_photographed_by_Nichole_Ayers_on_the_International_Space_Station%2C_some_edits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA/Nichole Ayers / Public domain (Wikimedia Commons)",
+      "titre": "Gigantic jet photographed by Nichole Ayers on the International Space Station, some edits.jpg",
+      "taille": [
+       3840,
+       2560
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg/3840px-Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA/Tracy Caldwell Dyson / Public domain (Wikimedia Commons)",
+      "titre": "Tracy Caldwell Dyson in Cupola ISS.jpg",
+      "taille": [
+       3840,
+       2550
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/International_Space_Station_star_trails_-_JSC2012E039800.jpg/3840px-International_Space_Station_star_trails_-_JSC2012E039800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "NASA/Don Pettit / Public domain (Wikimedia Commons)",
+      "titre": "International Space Station star trails - JSC2012E039800.jpg",
+      "taille": [
+       3840,
+       2556
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/STS-130_EVA3_Nicholas_Patrick_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "NASA / Public domain (Wikimedia Commons)",
+      "titre": "STS-130 EVA3 Nicholas Patrick 1.jpg",
+      "taille": [
+       3072,
+       2040
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/ISS_Aug2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "NASA / Public domain (Wikimedia Commons)",
+      "titre": "ISS Aug2005.jpg",
+      "taille": [
+       2932,
+       1980
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 36,
+  "sujet": "Félicette, chatte parisienne, premier chat dans l'espace le 18 octobre 1963",
+  "utilise": false,
+  "slides": [
+   {
+    "requete": "Félicette",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Felicette_carte_commemorative_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Centre d'Enseignement et de Recherches de Médecine Aéronauti / Public domain / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1920,
+       1080
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Laika",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Laika_in_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Музей космонавтики / Главархив Москвы / CC BY 4.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1600,
+       1106
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/%D0%9B%D0%B0%D0%B9%D0%BA%D0%B0_%28%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0-%D0%BA%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%291.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "unknown - likely Soviet space program / Public domain (Wikimedia Commons)",
+      "titre": "Лайка (собака-космонавт)1.jpg",
+      "taille": [
+       2000,
+       1459
+      ]
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B8_%D0%9B%D0%B0%D0%B9%D0%BA%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Флорист / CC BY 4.0 (Wikimedia Commons)",
+      "titre": "Модель собаки Лайки.jpg",
+      "taille": [
+       3008,
+       2000
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Carrollton_Burthe_St_Laika_Dumpster%2C_New_Orleans.jpg/3840px-Carrollton_Burthe_St_Laika_Dumpster%2C_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Infrogmation of New Orleans / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Carrollton Burthe St Laika Dumpster, New Orleans.jpg",
+      "taille": [
+       3840,
+       2880
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Véronique (rocket)",
+    "candidats": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/V%C3%A9ronique_rocket_habitat_%40_Mus%C3%A9e_du_Service_de_Sant%C3%A9_des_Arm%C3%A9es_%40_Val-de-Gr%C3%A2ce_%40_Paris_%2832732123665%29.jpg/1920px-V%C3%A9ronique_rocket_habitat_%40_Mus%C3%A9e_du_Service_de_Sant%C3%A9_des_Arm%C3%A9es_%40_Val-de-Gr%C3%A2ce_%40_Paris_%2832732123665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Guilhem Vellut from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Véronique rocket habitat @ Musée du Service de Santé des Armées @ Val-de-Grâce @ Paris (32732123665).jpg",
+      "taille": [
+       1920,
+       2880
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Felicette carte commemorative",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Felicette_carte_commemorative_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Centre d'Enseignement et de Recherches de Médecine Aéronauti / Public domain (Wikimedia Commons)",
+      "titre": "Felicette carte commemorative 1963.jpg",
+      "taille": [
+       1920,
+       1080
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Véronique fusée",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fus%C3%A9es_sondes_Rubis_Belier_Centaure_Dragon_Veronique_Musee_du_Bourget_P1010474.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "Pline / CC BY-SA 3.0 / Wikimedia Commons",
+      "titre": "WIKI",
+      "taille": [
+       1602,
+       3376
+      ]
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/V%C3%A9ronique_rocket_habitat_%40_Mus%C3%A9e_du_Service_de_Sant%C3%A9_des_Arm%C3%A9es_%40_Val-de-Gr%C3%A2ce_%40_Paris_%2832732123665%29.jpg/1920px-V%C3%A9ronique_rocket_habitat_%40_Mus%C3%A9e_du_Service_de_Sant%C3%A9_des_Arm%C3%A9es_%40_Val-de-Gr%C3%A2ce_%40_Paris_%2832732123665%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "Guilhem Vellut from Paris, France / CC BY 2.0 (Wikimedia Commons)",
+      "titre": "Véronique rocket habitat @ Musée du Service de Santé des Armées @ Val-de-Grâce @ Paris (32732123665).jpg",
+      "taille": [
+       1920,
+       2880
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Hammaguir launch",
+    "candidats": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/GEMINI-TITAN_%28GT%29-XII_-_EXPERIMENT_S-51_%28SO51%29_-_DAYTIME_SODIUM_CLOUD_PHOTOGRAPHY_-_GOGGLES_-_MSC_%28s66-09378%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "credit": "NASA Johnson Space Center / N/A / Public domain (Wikimedia Commons)",
+      "titre": "GEMINI-TITAN (GT)-XII - EXPERIMENT S-51 (SO51) - DAYTIME SODIUM CLOUD PHOTOGRAPHY - GOGGLES - MSC (s66-09378).jpg",
+      "taille": [
+       3136,
+       2541
+      ]
+     }
+    ]
+   },
+   {
+    "requete": "Félicette statue",
+    "candidats": []
+   }
+  ]
+ }
+]
