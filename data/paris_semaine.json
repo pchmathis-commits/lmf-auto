@@ -1,5 +1,5 @@
 {
-  "semaine": "2026-12-12 au 2027-01-03",
+  "semaine": "2026-12-12 au 2027-01-10",
   "note": "Rétabli le 12/12 : le fichier avait été remplacé par les poids de familles du Média Français.",
   "posts": [
     {
@@ -1483,6 +1483,440 @@
       },
       "legende": "Plantée en 1933, la vigne de Montmartre donne chaque année le Clos Montmartre, vendu au profit des œuvres sociales de la Butte 🍇\n\nEnvoie ce post à quelqu'un qui aime le vin 👇",
       "hashtags": "#paris #histoiredeparis #montmartre #vigne #patrimoine"
+    },
+    {
+      "date": "2027-01-04",
+      "couverture": {
+        "texte": "Place de la Concorde se dresse un monument de plus de 3 000 ans",
+        "rouges": [
+          "3 000 ans"
+        ],
+        "image": "Obélisque de Louxor"
+      },
+      "slides": [
+        {
+          "texte": "Cet obélisque a été taillé en Égypte au XIIIe siècle avant notre ère.",
+          "rouges": [
+            "XIIIe siècle"
+          ],
+          "image": "Temple de Louxor"
+        },
+        {
+          "texte": "Ses quatre faces couvertes de hiéroglyphes célèbrent le pharaon Ramsès II.",
+          "rouges": [
+            "Ramsès II"
+          ],
+          "image": "Ramsès II"
+        },
+        {
+          "texte": "En 1829, le vice-roi d'Égypte Méhémet Ali l'offre à la France.",
+          "rouges": [
+            "Méhémet Ali"
+          ],
+          "image": "Méhémet Ali"
+        },
+        {
+          "texte": "Un navire, le Louxor, est construit spécialement pour le transporter.",
+          "rouges": [
+            "le Louxor"
+          ],
+          "image": "Nil"
+        },
+        {
+          "texte": "Le 25 octobre 1836, environ 200 000 personnes assistent à son érection.",
+          "rouges": [
+            "25 octobre 1836"
+          ],
+          "image": "Place de la Concorde"
+        },
+        {
+          "texte": "Son sommet doré, un pyramidion de 3,60 m, n'a été posé qu'en 1998.",
+          "rouges": [
+            "1998"
+          ],
+          "image": "Pyramidion"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu savais qu'il venait de Louxor ?",
+        "rouges": [
+          "Louxor"
+        ]
+      },
+      "legende": "23 mètres, 222 tonnes et plus de 3 000 ans : l'obélisque de la Concorde est le plus vieux monument de Paris 🇪🇬🇫🇷\n\nEnvoie ce post à quelqu'un qui passe tous les jours devant 👇",
+      "hashtags": "#paris #histoiredeparis #concorde #obelisque #patrimoine"
+    },
+    {
+      "date": "2027-01-05",
+      "couverture": {
+        "texte": "La plus grosse cloche de France sonne à Montmartre",
+        "rouges": [
+          "plus grosse cloche"
+        ],
+        "image": "Basilique du Sacré-Cœur de Montmartre"
+      },
+      "slides": [
+        {
+          "texte": "Elle s'appelle la Savoyarde et pèse 18 835 kg.",
+          "rouges": [
+            "18 835 kg"
+          ],
+          "image": "Cloche"
+        },
+        {
+          "texte": "Son battant, à lui seul, pèse 850 kg.",
+          "rouges": [
+            "850 kg"
+          ],
+          "image": "Campanile"
+        },
+        {
+          "texte": "Elle est fondue le 13 mai 1891 par la fonderie Paccard.",
+          "rouges": [
+            "13 mai 1891"
+          ],
+          "image": "Fonderie Paccard"
+        },
+        {
+          "texte": "La fonderie se trouve alors à Annecy-le-Vieux, en Haute-Savoie.",
+          "rouges": [
+            "Annecy-le-Vieux"
+          ],
+          "image": "Annecy-le-Vieux"
+        },
+        {
+          "texte": "C'est un cadeau de la Savoie, à l'initiative de l'archevêque de Chambéry.",
+          "rouges": [
+            "Savoie"
+          ],
+          "image": "Chambéry"
+        },
+        {
+          "texte": "Elle est livrée en 1898, à l'achèvement du campanile de la basilique.",
+          "rouges": [
+            "1898"
+          ],
+          "image": "Montmartre"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu l'as déjà entendue sonner ?",
+        "rouges": [
+          "sonner"
+        ]
+      },
+      "legende": "Près de 19 tonnes de bronze au sommet de la butte : la Savoyarde reste la plus grosse cloche de France 🔔\n\nEnvoie ce post à quelqu'un qui habite Montmartre 👇",
+      "hashtags": "#paris #histoiredeparis #montmartre #sacrecoeur #patrimoine"
+    },
+    {
+      "date": "2027-01-06",
+      "couverture": {
+        "texte": "Un boulet de canon est resté planté dans ce mur",
+        "rouges": [
+          "boulet de canon"
+        ],
+        "image": "Hôtel de Sens"
+      },
+      "slides": [
+        {
+          "texte": "Sa construction commence en 1475 et s'achève en 1519.",
+          "rouges": [
+            "1475"
+          ],
+          "image": "Marais (quartier parisien)"
+        },
+        {
+          "texte": "Il est bâti pour Tristan de Salazar, archevêque de Sens.",
+          "rouges": [
+            "Tristan de Salazar"
+          ],
+          "image": "Cathédrale Saint-Étienne de Sens"
+        },
+        {
+          "texte": "La reine Margot, Marguerite de Valois, y a résidé.",
+          "rouges": [
+            "reine Margot"
+          ],
+          "image": "Marguerite de Valois"
+        },
+        {
+          "texte": "Le 28 juillet 1830, Paris se soulève contre Charles X.",
+          "rouges": [
+            "28 juillet 1830"
+          ],
+          "image": "Charles X"
+        },
+        {
+          "texte": "Un boulet tiré pendant ces Trois Glorieuses est toujours là, la date gravée dessous.",
+          "rouges": [
+            "Trois Glorieuses"
+          ],
+          "image": "Trois Glorieuses"
+        },
+        {
+          "texte": "Depuis 1961, l'hôtel abrite la bibliothèque Forney.",
+          "rouges": [
+            "1961"
+          ],
+          "image": "Bibliothèque Forney"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu l'avais déjà remarqué ?",
+        "rouges": [
+          "remarqué"
+        ]
+      },
+      "legende": "Lève les yeux près de la tourelle d'angle de l'hôtel de Sens : un boulet de juillet 1830 y est encore incrusté 💥\n\nEnvoie ce post à quelqu'un qui aime le Marais 👇",
+      "hashtags": "#paris #histoiredeparis #marais #hoteldesens #patrimoine"
+    },
+    {
+      "date": "2027-01-07",
+      "couverture": {
+        "texte": "Sur ce mur parisien, « je t'aime » est écrit 311 fois",
+        "rouges": [
+          "311 fois"
+        ],
+        "image": "Mur des je t'aime"
+      },
+      "slides": [
+        {
+          "texte": "Il se cache dans le square Jehan-Rictus, place des Abbesses.",
+          "rouges": [
+            "square Jehan-Rictus"
+          ],
+          "image": "Square Jehan-Rictus"
+        },
+        {
+          "texte": "Il est inauguré en 2000 avec un lâcher de colombes blanches.",
+          "rouges": [
+            "2000"
+          ],
+          "image": "Place des Abbesses"
+        },
+        {
+          "texte": "L'idée vient de Frédéric Baron, un pianiste de Montmartre.",
+          "rouges": [
+            "Frédéric Baron"
+          ],
+          "image": "18e arrondissement de Paris"
+        },
+        {
+          "texte": "Pendant sept ans, il fait écrire « je t'aime » à des gens du monde entier.",
+          "rouges": [
+            "sept ans"
+          ],
+          "image": "Calligraphie"
+        },
+        {
+          "texte": "La calligraphe Claire Kito assemble 612 carreaux de lave émaillée.",
+          "rouges": [
+            "612 carreaux"
+          ],
+          "image": "Lave émaillée"
+        },
+        {
+          "texte": "Environ 250 langues y figurent, avec un cœur rouge éclaté en morceaux.",
+          "rouges": [
+            "250 langues"
+          ],
+          "image": "Cœur (symbole)"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu sais dire « je t'aime » en combien de langues ?",
+        "rouges": [
+          "combien de langues"
+        ]
+      },
+      "legende": "38 m² de carreaux bleus et 311 « je t'aime » : le mur des Abbesses est né d'une collecte de sept ans 💙\n\nEnvoie ce post à la personne à qui tu le dirais 👇",
+      "hashtags": "#paris #histoiredeparis #montmartre #jetaime #patrimoine"
+    },
+    {
+      "date": "2027-01-08",
+      "couverture": {
+        "texte": "Cette fontaine de Paris a déménagé deux fois",
+        "rouges": [
+          "deux fois"
+        ],
+        "image": "Fontaine des Innocents"
+      },
+      "slides": [
+        {
+          "texte": "Elle est déjà debout le 16 juin 1549, pour l'entrée du roi Henri II.",
+          "rouges": [
+            "16 juin 1549"
+          ],
+          "image": "Henri II (roi de France)"
+        },
+        {
+          "texte": "Ses nymphes sont sculptées par Jean Goujon.",
+          "rouges": [
+            "Jean Goujon"
+          ],
+          "image": "Jean Goujon"
+        },
+        {
+          "texte": "Elle donne alors sur la rue Saint-Denis et la rue aux Fers.",
+          "rouges": [
+            "rue Saint-Denis"
+          ],
+          "image": "Rue Saint-Denis (Paris)"
+        },
+        {
+          "texte": "En 1785, on décide de fermer le cimetière des Innocents voisin.",
+          "rouges": [
+            "1785"
+          ],
+          "image": "Cimetière des Innocents"
+        },
+        {
+          "texte": "Démontée puis remontée, elle gagne une quatrième face sculptée par Pajou.",
+          "rouges": [
+            "quatrième face"
+          ],
+          "image": "Augustin Pajou"
+        },
+        {
+          "texte": "Elle bouge encore avec les Halles de Baltard, dans un square de Davioud.",
+          "rouges": [
+            "Halles de Baltard"
+          ],
+          "image": "Halles de Paris"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu passes souvent devant ?",
+        "rouges": [
+          "devant"
+        ]
+      },
+      "legende": "L'une des plus anciennes fontaines de Paris a changé deux fois de place depuis 1549 ⛲\n\nEnvoie ce post à quelqu'un qui donne rendez-vous aux Halles 👇",
+      "hashtags": "#paris #histoiredeparis #leshalles #fontaine #patrimoine"
+    },
+    {
+      "date": "2027-01-09",
+      "couverture": {
+        "texte": "Cette tour gothique a survécu à son église",
+        "rouges": [
+          "survécu"
+        ],
+        "image": "Tour Saint-Jacques"
+      },
+      "slides": [
+        {
+          "texte": "Ce clocher est bâti de 1509 à 1523, en gothique flamboyant.",
+          "rouges": [
+            "1509 à 1523"
+          ],
+          "image": "Gothique flamboyant"
+        },
+        {
+          "texte": "Il appartient à l'église Saint-Jacques-de-la-Boucherie.",
+          "rouges": [
+            "Saint-Jacques-de-la-Boucherie"
+          ],
+          "image": "Église Saint-Jacques-de-la-Boucherie"
+        },
+        {
+          "texte": "En 1797, l'église est vendue pour ses pierres, à condition d'épargner la tour.",
+          "rouges": [
+            "épargner la tour"
+          ],
+          "image": "Révolution française"
+        },
+        {
+          "texte": "Blaise Pascal y mène des expériences sur la pression de l'air.",
+          "rouges": [
+            "pression de l'air"
+          ],
+          "image": "Blaise Pascal"
+        },
+        {
+          "texte": "Elle marque le départ de la via Turonensis vers Compostelle.",
+          "rouges": [
+            "via Turonensis"
+          ],
+          "image": "Via Turonensis"
+        },
+        {
+          "texte": "Son sommet, à environ 54 m, se gagne par quelque 300 marches.",
+          "rouges": [
+            "300 marches"
+          ],
+          "image": "Square de la Tour-Saint-Jacques"
+        }
+      ],
+      "question_finale": {
+        "texte": "Tu savais qu'une église se tenait là ?",
+        "rouges": [
+          "église"
+        ]
+      },
+      "legende": "Seul reste de Saint-Jacques-de-la-Boucherie, la tour a été sauvée quand l'église a été vendue pour ses pierres en 1797 ⛪\n\nEnvoie ce post à quelqu'un qui a fait Compostelle 👇",
+      "hashtags": "#paris #histoiredeparis #toursaintjacques #compostelle #patrimoine"
+    },
+    {
+      "date": "2027-01-10",
+      "couverture": {
+        "texte": "Un tsar a posé la première pierre de ce pont parisien",
+        "rouges": [
+          "tsar"
+        ],
+        "image": "Pont Alexandre-III"
+      },
+      "slides": [
+        {
+          "texte": "En 1896, le tsar Nicolas II pose la première pierre.",
+          "rouges": [
+            "Nicolas II"
+          ],
+          "image": "Nicolas II"
+        },
+        {
+          "texte": "Le pont porte le nom de son père, le tsar Alexandre III.",
+          "rouges": [
+            "Alexandre III"
+          ],
+          "image": "Alexandre III (empereur de Russie)"
+        },
+        {
+          "texte": "Il doit symboliser l'amitié née de l'alliance franco-russe.",
+          "rouges": [
+            "alliance franco-russe"
+          ],
+          "image": "Alliance franco-russe"
+        },
+        {
+          "texte": "Une seule arche de 107,50 m franchit la Seine.",
+          "rouges": [
+            "107,50 m"
+          ],
+          "image": "Seine"
+        },
+        {
+          "texte": "Il devait rester bas pour ne pas cacher les Invalides depuis les Champs-Élysées.",
+          "rouges": [
+            "Invalides"
+          ],
+          "image": "Hôtel des Invalides"
+        },
+        {
+          "texte": "Il est inauguré le 14 avril 1900 pour l'Exposition universelle.",
+          "rouges": [
+            "14 avril 1900"
+          ],
+          "image": "Exposition universelle de 1900"
+        }
+      ],
+      "question_finale": {
+        "texte": "C'est ton pont préféré à Paris ?",
+        "rouges": [
+          "pont préféré"
+        ]
+      },
+      "legende": "Une arche unique de 107,50 m, des nymphes de la Neva et de la Seine : le pont Alexandre-III célèbre l'amitié franco-russe depuis 1900 🌉\n\nEnvoie ce post à quelqu'un qui adore Paris 👇",
+      "hashtags": "#paris #histoiredeparis #pontalexandre3 #seine #patrimoine"
     }
   ],
   "sources": [
@@ -1497,6 +1931,13 @@
     "Wikipédia FR : Passage des Panoramas ; autre source : visitparisregion.com, parisjetaime.com",
     "Wikipédia : Place des Vosges, Maison de Victor Hugo ; Wikipédia : Cimetière du Père-Lachaise ; napoleon.org (Cimetière du Père-Lachaise : 1804, 49 concessions en 1806, transferts de 1817)",
     "Wikipédia : Arènes de Lutèce ; Wikipédia : Pont des Arts ; louvre.fr (Une pyramide pour symbole : Pei 1983, 29 mars 1989, 21 m)",
-    "Wikipédia : La Ruche (cité d'artistes) ; pariszigzag.fr (La Ruche, 1895, pavillon des vins d'Eiffel, inscrite en 1972) ; Wikipédia : Vigne de Montmartre ; paris.fr (la vigne de Montmartre, 1933, fête des vendanges depuis 1934)"
+    "Wikipédia : La Ruche (cité d'artistes) ; pariszigzag.fr (La Ruche, 1895, pavillon des vins d'Eiffel, inscrite en 1972) ; Wikipédia : Vigne de Montmartre ; paris.fr (la vigne de Montmartre, 1933, fête des vendanges depuis 1934)",
+    "culture.gouv.fr (DRAC Île-de-France, L'Obélisque de Louxor fait peau neuve : XIIIe s. av. J.-C., 23 m, 222 t, Ramsès II, offert en 1829 par Méhémet Ali, navire Louxor, érigé le 25/10/1836 devant 200 000 personnes, pyramidion de 3,60 m posé en 1998)",
+    "paccard.com (La Savoyarde : 18 835 kg, battant 850 kg, fondue le 13/05/1891 à Annecy-le-Vieux, don de la Savoie à l'initiative de l'archevêque de Chambéry, livrée en 1898, plus grosse cloche de France)",
+    "sortiraparis.com et pariszigzag.fr (Hôtel de Sens : 1475-1519, Tristan de Salazar, reine Margot, boulet du 28/07/1830 avec date gravée, bibliothèque Forney depuis 1961)",
+    "paris.fr (Le mur des Je t'aime, 25 ans d'amour en 250 langues : 2000, Frédéric Baron, Claire Kito, 612 carreaux de lave émaillée, 38 m², 311 je t'aime, square Jehan-Rictus)",
+    "paris.fr (Cinq secrets sur la fontaine des Innocents : 16/06/1549, Jean Goujon, rue Saint-Denis et rue aux Fers, cimetière fermé en 1785, quatrième face de Pajou, déplacée avec les Halles de Baltard, square de Davioud)",
+    "paris.fr (Six choses à savoir sur la tour Saint-Jacques : 1509-1523, vendue en 1797 à condition d'épargner la tour, Pascal, via Turonensis, environ 54 m, environ 300 marches)",
+    "techno-science.net (Pont Alexandre-III : première pierre par Nicolas II en 1896, alliance franco-russe, arche de 107,50 m, vue sur les Invalides, inauguré le 14/04/1900)"
   ]
 }
