@@ -190,6 +190,13 @@
    "statut": "pret",
    "concept": "exploit",
    "test": "décline Pégoud (notre meilleur exploit : un avion, un fou) sur le monument le plus connu : caméra juste derrière le pilote dès la première image, obstacle imprévu vers 16 s (le tramway), question sur sa promesse"
+  },
+  {
+   "id": "glace",
+   "titre": "Et si toute la glace fondait ? La tour Eiffel en barque",
+   "statut": "pret",
+   "concept": "etsi",
+   "test": "une question que chacun peut trancher pour sa propre ville (« sauvée, ou noyée ? »), préparée par quatre monuments à moitié engloutis et un retournement à 17 s (la banquise n'y est pour rien : deux verres d'eau le montrent)"
   }
  ]
 }
