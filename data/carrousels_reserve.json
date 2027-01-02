@@ -3372,15 +3372,42 @@
     "legende": "En 1973, des astronomes ont vécu 74 minutes de nuit en plein jour, à bord du prototype du Concorde. L'appareil est aujourd'hui exposé au musée de l'Air et de l'Espace, au Bourget.\n\nTu serais monté à bord ? 👇",
     "hashtags": "#Concorde #Eclipse #Aviation #Histoire #France"
    },
-   "attente": true,
-   "recherche": [
-    "Concorde 001",
-    "Solar eclipse 1973",
-    "Observatoire de Paris",
-    "Concorde cockpit",
-    "André Turcat",
-    "Concorde take-off",
-    "Solar corona"
+   "photos": [
+    {
+     "requete": "Concorde 001",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Concorde_001_F-WTSS_%2811735520035%29.jpg/3840px-Concorde_001_F-WTSS_%2811735520035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Solar eclipse of June 30, 1973",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg/3840px-Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "NASA / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Pierre Léna",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Pierre_Lena.jpg/1920px-Pierre_Lena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Gabriella Clare Marino / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Concorde 001",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/F-WTSS_Concorde_001_nose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "kitmasterbloke / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "André Turcat",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/F-OBIP_Shorts_S-25_Sandringham_F-WTSS_Concorde_prototype_001_%287159413339%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "happy days photos and art / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Concorde en vol",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Concorde_001_F-WTSS_%2811736262786%29.jpg/3840px-Concorde_001_F-WTSS_%2811736262786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Clemens Vasters from Viersen, Germany, Germany / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Couronne solaire",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2024_Total_Solar_Eclipse_Corona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Brucewaters / CC BY 4.0 (Wikimedia Commons)"
+    }
    ]
   },
   {
@@ -3451,15 +3478,42 @@
     "legende": "En 1981, l'une des plus grandes affaires d'espionnage de la guerre froide est française. Vladimir Vetrov, alias Farewell, a livré au contre-espionnage français la liste des agents chargés de voler les technologies de l'Ouest. L'histoire a inspiré un film en 2009.\n\nTu connaissais cette affaire ? 👇",
     "hashtags": "#Farewell #KGB #Espionnage #GuerreFroide #HistoireDeFrance"
    },
-   "attente": true,
-   "recherche": [
-    "Lubyanka",
-    "Lubyanka KGB",
-    "Ambassade de Russie Paris",
-    "Direction de la surveillance du territoire",
-    "KGB badge",
-    "Ronald Reagan François Mitterrand",
-    "Quai d'Orsay ministère"
+   "photos": [
+    {
+     "requete": "KGB",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/KGB_House_Main.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Kopchiowski O.P. / CC BY 2.5 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Lubyanka",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/KGB-Lubyanka-1983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "en:User:Not home / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Ambassade soviétique Paris",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Paris_-_Ambassade_de_Russie_%2827923783265%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827923783265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "DST",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Paris_-_Ambassade_de_Russie_%2827311777464%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827311777464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "KGB",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/KGB_note%2C_1979%2C_Sakharov_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "КГБ СССР/Генеральная прокуратура СССР / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Mitterrand Reagan",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Fran%C3%A7ois_Mitterrand_visiting_the_Synexpo_fair_of_Li%C3%A8ge_%281983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Christian Lambiotte /  European Communities, 1983 / EC - Aud / CC BY 4.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Ministère des Affaires étrangères",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Paris_-_Ambassade_de_Russie_%2827645445480%29.jpg/3840px-Paris_-_Ambassade_de_Russie_%2827645445480%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "Fred Romero from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    }
    ]
   },
   {
@@ -3530,15 +3584,42 @@
     "legende": "En 2013, quatre Rafale ont quitté la Haute-Marne un dimanche, traversé la Méditerranée et le Sahara, puis atterri au Tchad sans revenir en France. Cinq ravitaillements en vol ont été nécessaires.\n\nTu tiendrais 9 h 35 dans un cockpit ? 👇",
     "hashtags": "#Rafale #ArmeeDeLAir #Serval #Aviation #France"
    },
-   "attente": true,
-   "recherche": [
-    "Rafale",
-    "Opération Serval",
-    "Saint-Dizier Rafale",
-    "Gao",
-    "Rafale refueling",
-    "Rafale bombs",
-    "N'Djamena airport"
+   "photos": [
+    {
+     "requete": "Dassault Rafale",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/French_air_force_Dassault_Rafale_refuels_from_a_U.S._Air_Force_KC-10_Extender.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Joshua A. Hoskins / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Opération Serval",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Brigade_Serval_Bastille_Day_2013_Paris_t104815_%28cropped_to_5th_RHC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Marie-Lan Nguyen / CC BY 2.5 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Base aérienne 113 Saint-Dizier",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/French_Air_Force_Dassault_Rafale_awaits_takeoff_from_Andersen_during_Northern_Edge_23-2.jpg/3840px-French_Air_Force_Dassault_Rafale_awaits_takeoff_from_Andersen_during_Northern_Edge_23-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "U.S. Air Force photo by Staff Sgt. Hannah Strobel / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Gao",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Tombeau_dAskia_in_Gao_by_David_Sessoms.jpg/1920px-Tombeau_dAskia_in_Gao_by_David_Sessoms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "David Sessoms from Fribourg, Switzerland / CC BY-SA 2.0 / Wikimedia Commons"
+    },
+    {
+     "requete": "Rafale ravitaillement en vol",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Atlantic_Trident_25-_100th_ARW_refuels_French_Air_and_Space_Force_Rafales_%289133562%29.jpg/3840px-Atlantic_Trident_25-_100th_ARW_refuels_French_Air_and_Space_Force_Rafales_%289133562%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "U.S. Air Force photo by Senior Airman Christopher Campbell / Public domain (Wikimedia Commons)"
+    },
+    {
+     "requete": "Dassault Rafale",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Dassault_Rafale_%2816425191208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credit": "Bikash Das from bangalore, india / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "requete": "Rafale N'Djamena",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/BTF_23-2-_Friendly_Integration_%287692233%29.jpg/3840px-BTF_23-2-_Friendly_Integration_%287692233%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credit": "U.S. Air Force 5BW-PA by Senior Airman Zachary Wright / Public domain (Wikimedia Commons)"
+    }
    ]
   },
   {
