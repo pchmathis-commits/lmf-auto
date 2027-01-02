@@ -197,6 +197,13 @@
    "statut": "pret",
    "concept": "etsi",
    "test": "une question que chacun peut trancher pour sa propre ville (« sauvée, ou noyée ? »), préparée par quatre monuments à moitié engloutis et un retournement à 17 s (la banquise n'y est pour rien : deux verres d'eau le montrent)"
+  },
+  {
+   "id": "catacombes",
+   "titre": "Perdu dans les catacombes de Paris : gauche ou droite ?",
+   "statut": "pret",
+   "concept": "dedans",
+   "test": "un choix à deux options dès la première image (gauche ou droite ?), la bonne réponse gravée sous la poussière et révélée vers 15 s, puis redemandée à la fin sur la même image"
   }
  ]
 }
