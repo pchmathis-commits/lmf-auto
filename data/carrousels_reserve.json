@@ -3374,13 +3374,13 @@
    },
    "attente": true,
    "recherche": [
-    "Concorde 001 Le Bourget",
-    "Solar eclipse 30 June 1973",
-    "Pierre Léna",
-    "Concorde 001 F-WTSS",
+    "Concorde 001",
+    "Solar eclipse 1973",
+    "Observatoire de Paris",
+    "Concorde cockpit",
     "André Turcat",
-    "Concorde in flight",
-    "Solar corona eclipse"
+    "Concorde take-off",
+    "Solar corona"
    ]
   },
   {
@@ -3453,13 +3453,13 @@
    },
    "attente": true,
    "recherche": [
-    "KGB emblem",
-    "Lubyanka Building",
-    "Embassy of Russia in Paris",
-    "Vladimir Vetrov",
-    "KGB headquarters Moscow",
-    "Mitterrand Reagan 1981 Ottawa summit",
-    "Mitterrand 1983"
+    "Lubyanka",
+    "Lubyanka KGB",
+    "Ambassade de Russie Paris",
+    "Direction de la surveillance du territoire",
+    "KGB badge",
+    "Ronald Reagan François Mitterrand",
+    "Quai d'Orsay ministère"
    ]
   },
   {
@@ -3532,13 +3532,13 @@
    },
    "attente": true,
    "recherche": [
-    "Dassault Rafale French Air Force",
+    "Rafale",
     "Opération Serval",
-    "Base aérienne 113 Saint-Dizier Rafale",
-    "Gao Mali",
-    "Rafale aerial refueling C-135",
-    "Dassault Rafale bombs",
-    "Rafale N'Djamena"
+    "Saint-Dizier Rafale",
+    "Gao",
+    "Rafale refueling",
+    "Rafale bombs",
+    "N'Djamena airport"
    ]
   },
   {
@@ -3611,13 +3611,13 @@
    },
    "attente": true,
    "recherche": [
-    "SEPECAT Jaguar French Air Force",
-    "Muammar Gaddafi 1980s",
-    "Ennedi Borkou Chad desert",
-    "SEPECAT Jaguar A Armée de l'air desert camouflage",
-    "Mirage F1 French Air Force",
-    "Jaguar A 11e escadre de chasse",
-    "Operation Epervier Chad"
+    "SEPECAT Jaguar",
+    "Gaddafi",
+    "Ennedi",
+    "Jaguar A French",
+    "Mirage F1",
+    "Jaguar armée de l'air",
+    "N'Djamena"
    ]
   },
   {
@@ -3690,13 +3690,13 @@
    },
    "attente": true,
    "recherche": [
-    "Astérix satellite A-1",
-    "Sputnik 1",
-    "Charles de Gaulle 1965",
-    "Diamant rocket Le Bourget",
+    "Astérix (satellite)",
+    "Sputnik",
+    "Charles de Gaulle",
+    "Diamant A",
     "Hammaguir",
-    "Astérix A-1 satellite musée de l'air",
-    "Earth orbit satellite view"
+    "Diamant fusée musée",
+    "International Space Station Earth"
    ]
   },
   {
@@ -3769,13 +3769,13 @@
    },
    "attente": true,
    "recherche": [
-    "Félicette cat space",
-    "Laika dog space",
-    "Félicette C341",
-    "Félicette commemorative",
-    "Véronique rocket",
-    "Hammaguir Véronique",
-    "Félicette statue Strasbourg"
+    "Félicette",
+    "Laika",
+    "Véronique (rocket)",
+    "Felicette carte commemorative",
+    "Véronique fusée",
+    "Hammaguir launch",
+    "Félicette statue"
    ]
   }
  ]

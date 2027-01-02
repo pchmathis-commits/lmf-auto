@@ -49,7 +49,7 @@ for n, r in enumerate(reserve):
     if r.get("photos"):   # photos déjà choisies
         continue
     reqs = r.get("recherche") or [r["c"]["couverture"]["image"]] + [s["image"] for s in r["c"]["slides"]]
-    with cf.ThreadPoolExecutor(2) as ex:
+    with cf.ThreadPoolExecutor(1) as ex:     # un à la fois : Wikimedia freine au-delà
         lignes = list(ex.map(propositions, reqs))
     pl = Image.new("RGB", (N * (L + 6), len(reqs) * (H + 26)), "white")
     d = ImageDraw.Draw(pl)
