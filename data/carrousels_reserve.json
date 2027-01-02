@@ -3303,6 +3303,480 @@
      "credit": "XIIIfromTOKYO / CC BY-SA 3.0 / Wikimedia Commons"
     }
    ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le 30 juin 1973, le Concorde 001 suit l'ombre de la Lune pendant 74 minutes au-dessus du Sahara",
+    "famille": "La France moderne",
+    "sources": "en.wikipedia.org/wiki/1973_Concorde_eclipse_flight ; espacepourlavie.ca (13/06/2023) ; Springer, P. Léna, Racing the Moon's Shadow with Concorde 001 ; Nature 246 (1973)"
+   },
+   "c": {
+    "nom_sujet": "Concorde et l'éclipse",
+    "couverture": {
+     "texte": "Le Concorde a poursuivi une éclipse pendant 74 minutes",
+     "rouges": [
+      "74 minutes"
+     ],
+     "image": "Concorde 001"
+    },
+    "slides": [
+     {
+      "texte": "Le 30 juin 1973, une éclipse totale de Soleil traverse l'Afrique.",
+      "rouges": [
+       "30 juin 1973"
+      ],
+      "image": "Solar eclipse of June 30, 1973"
+     },
+     {
+      "texte": "Au sol, la nuit ne dure que 7 minutes. L'astronome Pierre Léna en veut dix fois plus.",
+      "rouges": [
+       "7 minutes"
+      ],
+      "image": "Pierre Léna"
+     },
+     {
+      "texte": "Son idée : suivre l'ombre de la Lune à bord du prototype du Concorde.",
+      "rouges": [
+       "suivre l'ombre"
+      ],
+      "image": "Concorde 001"
+     },
+     {
+      "texte": "Un déjeuner à Toulouse lui suffit pour convaincre le pilote d'essai André Turcat.",
+      "rouges": [
+       "André Turcat"
+      ],
+      "image": "André Turcat"
+     },
+     {
+      "texte": "Le Concorde part des Canaries et file à Mach 2, à 17 000 mètres d'altitude.",
+      "rouges": [
+       "Mach 2"
+      ],
+      "image": "Concorde en vol"
+     },
+     {
+      "texte": "À bord, les savants observent la couronne du Soleil pendant 74 minutes. Un record.",
+      "rouges": [
+       "Un record"
+      ],
+      "image": "Couronne solaire"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1973, des astronomes ont vécu 74 minutes de nuit en plein jour, à bord du prototype du Concorde. L'appareil est aujourd'hui exposé au musée de l'Air et de l'Espace, au Bourget.\n\nTu serais monté à bord ? 👇",
+    "hashtags": "#Concorde #Eclipse #Aviation #Histoire #France"
+   },
+   "attente": true,
+   "recherche": [
+    "Concorde 001 Le Bourget",
+    "Solar eclipse 30 June 1973",
+    "Pierre Léna",
+    "Concorde 001 F-WTSS",
+    "André Turcat",
+    "Concorde in flight",
+    "Solar corona eclipse"
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "L'affaire Farewell : la taupe du KGB confiée à la France, révélée par Mitterrand à Reagan le 19 juillet 1981",
+    "famille": "La France moderne",
+    "sources": "en.wikipedia.org/wiki/Vladimir_Vetrov ; en.wikipedia.org/wiki/Farewell_Dossier ; cia.gov, The Farewell Dossier (Studies in Intelligence, 1996)"
+   },
+   "c": {
+    "nom_sujet": "Affaire Farewell",
+    "couverture": {
+     "texte": "La France avait une taupe au cœur du KGB",
+     "rouges": [
+      "taupe"
+     ],
+     "image": "KGB"
+    },
+    "slides": [
+     {
+      "texte": "En 1981, le lieutenant-colonel Vladimir Vetrov travaille au KGB, à Moscou.",
+      "rouges": [
+       "Vladimir Vetrov"
+      ],
+      "image": "Lubyanka"
+     },
+     {
+      "texte": "Il a vécu à Paris et choisit de trahir au profit de la France, pas des Américains.",
+      "rouges": [
+       "la France"
+      ],
+      "image": "Ambassade soviétique Paris"
+     },
+     {
+      "texte": "Le contre-espionnage français, la DST, lui donne un nom de code : Farewell.",
+      "rouges": [
+       "Farewell"
+      ],
+      "image": "DST"
+     },
+     {
+      "texte": "En un an, il livre près de 4 000 documents secrets et 250 noms d'officiers.",
+      "rouges": [
+       "4 000 documents"
+      ],
+      "image": "KGB"
+     },
+     {
+      "texte": "Le 19 juillet 1981, à Ottawa, Mitterrand révèle la source à Ronald Reagan.",
+      "rouges": [
+       "Ronald Reagan"
+      ],
+      "image": "Mitterrand Reagan"
+     },
+     {
+      "texte": "En 1983, la France expulse 47 Soviétiques. Vetrov est exécuté en 1985.",
+      "rouges": [
+       "47 Soviétiques"
+      ],
+      "image": "Ministère des Affaires étrangères"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1981, l'une des plus grandes affaires d'espionnage de la guerre froide est française. Vladimir Vetrov, alias Farewell, a livré au contre-espionnage français la liste des agents chargés de voler les technologies de l'Ouest. L'histoire a inspiré un film en 2009.\n\nTu connaissais cette affaire ? 👇",
+    "hashtags": "#Farewell #KGB #Espionnage #GuerreFroide #HistoireDeFrance"
+   },
+   "attente": true,
+   "recherche": [
+    "KGB emblem",
+    "Lubyanka Building",
+    "Embassy of Russia in Paris",
+    "Vladimir Vetrov",
+    "KGB headquarters Moscow",
+    "Mitterrand Reagan 1981 Ottawa summit",
+    "Mitterrand 1983"
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le 13 janvier 2013, quatre Rafale volent 9 h 35 de Saint-Dizier à N'Djamena en passant par Gao",
+    "famille": "La France moderne",
+    "sources": "en.wikipedia.org/wiki/Bombardment_of_Gao ; lessentieldeleco.fr (9 h 35, cinq ravitaillements) ; afrik.com (9 h 35, cinq points de ravitaillement) ; Armée de l'air, rétrospective 2013 ; bibliotheques-numeriques.defense.gouv.fr (« Les Rafale mènent leur plus long raid »)"
+   },
+   "c": {
+    "nom_sujet": "Raid des Rafale",
+    "couverture": {
+     "texte": "4 Rafale, 9 h 35 de vol : le raid parti de la Haute-Marne",
+     "rouges": [
+      "9 h 35 de vol"
+     ],
+     "image": "Dassault Rafale"
+    },
+    "slides": [
+     {
+      "texte": "Le 11 janvier 2013, la France lance l'opération Serval pour stopper les djihadistes au Mali.",
+      "rouges": [
+       "opération Serval"
+      ],
+      "image": "Opération Serval"
+     },
+     {
+      "texte": "Deux jours plus tard, quatre Rafale décollent de Saint-Dizier, en Haute-Marne.",
+      "rouges": [
+       "Saint-Dizier"
+      ],
+      "image": "Base aérienne 113 Saint-Dizier"
+     },
+     {
+      "texte": "Leur cible est à Gao, au nord du Mali, de l'autre côté du Sahara.",
+      "rouges": [
+       "Gao"
+      ],
+      "image": "Gao"
+     },
+     {
+      "texte": "Pour tenir, les pilotes ravitaillent cinq fois en plein vol.",
+      "rouges": [
+       "cinq fois"
+      ],
+      "image": "Rafale ravitaillement en vol"
+     },
+     {
+      "texte": "Ils frappent des camps et des dépôts, puis mettent le cap sur le Tchad.",
+      "rouges": [
+       "cap sur le Tchad"
+      ],
+      "image": "Dassault Rafale"
+     },
+     {
+      "texte": "Ils se posent à N'Djamena après 9 h 35 : le plus long raid du Rafale à cette date.",
+      "rouges": [
+       "9 h 35"
+      ],
+      "image": "Rafale N'Djamena"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 2013, quatre Rafale ont quitté la Haute-Marne un dimanche, traversé la Méditerranée et le Sahara, puis atterri au Tchad sans revenir en France. Cinq ravitaillements en vol ont été nécessaires.\n\nTu tiendrais 9 h 35 dans un cockpit ? 👇",
+    "hashtags": "#Rafale #ArmeeDeLAir #Serval #Aviation #France"
+   },
+   "attente": true,
+   "recherche": [
+    "Dassault Rafale French Air Force",
+    "Opération Serval",
+    "Base aérienne 113 Saint-Dizier Rafale",
+    "Gao Mali",
+    "Rafale aerial refueling C-135",
+    "Dassault Rafale bombs",
+    "Rafale N'Djamena"
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le raid d'Ouadi Doum, 16 février 1986 : onze Jaguar français neutralisent une base libyenne au Tchad",
+    "famille": "La France moderne",
+    "sources": "en.wikipedia.org/wiki/Ouadi_Doum_airstrike ; migflug.com (Ouadi Doum raids) ; universalis.fr (10-19 février 1986)"
+   },
+   "c": {
+    "nom_sujet": "Raid d'Ouadi Doum",
+    "couverture": {
+     "texte": "11 Jaguar français contre la base secrète de Kadhafi",
+     "rouges": [
+      "11 Jaguar"
+     ],
+     "image": "SEPECAT Jaguar"
+    },
+    "slides": [
+     {
+      "texte": "En 1986, le Tchad est coupé en deux. Au nord, Kadhafi a fait bâtir une piste en plein désert.",
+      "rouges": [
+       "Kadhafi"
+      ],
+      "image": "Mouammar Kadhafi"
+     },
+     {
+      "texte": "Depuis Ouadi Doum, ses avions peuvent menacer la capitale, N'Djamena.",
+      "rouges": [
+       "Ouadi Doum"
+      ],
+      "image": "Désert du Tchad"
+     },
+     {
+      "texte": "Le 16 février, 11 Jaguar français décollent de Bangui, en Centrafrique.",
+      "rouges": [
+       "11 Jaguar"
+      ],
+      "image": "SEPECAT Jaguar"
+     },
+     {
+      "texte": "Quatre Mirage F1 les escortent. Des avions ravitailleurs les attendent en route.",
+      "rouges": [
+       "Mirage F1"
+      ],
+      "image": "Dassault Mirage F1"
+     },
+     {
+      "texte": "Ils font un seul passage et larguent des bombes conçues pour briser le béton.",
+      "rouges": [
+       "un seul passage"
+      ],
+      "image": "Jaguar armée de l'air"
+     },
+     {
+      "texte": "La piste est inutilisable. Aucun avion français n'est perdu.",
+      "rouges": [
+       "Aucun avion français"
+      ],
+      "image": "Opération Épervier"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En février 1986, le raid d'Ouadi Doum ouvre l'opération Épervier, qui durera jusqu'en 2014. Le lendemain, un bombardier libyen a riposté sur l'aéroport de N'Djamena. La base a été prise par l'armée tchadienne en mars 1987.\n\nTu avais déjà entendu parler de ce raid ? 👇",
+    "hashtags": "#Jaguar #ArmeeDeLAir #Tchad #Epervier #HistoireMilitaire"
+   },
+   "attente": true,
+   "recherche": [
+    "SEPECAT Jaguar French Air Force",
+    "Muammar Gaddafi 1980s",
+    "Ennedi Borkou Chad desert",
+    "SEPECAT Jaguar A Armée de l'air desert camouflage",
+    "Mirage F1 French Air Force",
+    "Jaguar A 11e escadre de chasse",
+    "Operation Epervier Chad"
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Le 26 novembre 1965, la fusée Diamant met en orbite Astérix : la France devient la troisième puissance spatiale",
+    "famille": "La France moderne",
+    "sources": "cnes.fr (60 ans de Diamant et Astérix, 26/11/2025) ; cite-espace.com ; universalis.fr (CNES) ; techno-science.net (Astérix satellite)"
+   },
+   "c": {
+    "nom_sujet": "Satellite Astérix",
+    "couverture": {
+     "texte": "Astérix tourne autour de la Terre depuis 1965",
+     "rouges": [
+      "Astérix"
+     ],
+     "image": "Astérix satellite"
+    },
+    "slides": [
+     {
+      "texte": "Au début des années 1960, seuls les Soviétiques et les Américains savent lancer un satellite.",
+      "rouges": [
+       "seuls"
+      ],
+      "image": "Spoutnik 1"
+     },
+     {
+      "texte": "De Gaulle veut que la France y arrive seule, avec sa propre fusée.",
+      "rouges": [
+       "sa propre fusée"
+      ],
+      "image": "Charles de Gaulle"
+     },
+     {
+      "texte": "Elle s'appelle Diamant : 19 mètres de haut, née d'un programme militaire.",
+      "rouges": [
+       "Diamant"
+      ],
+      "image": "Diamant (fusée)"
+     },
+     {
+      "texte": "Le 26 novembre 1965, elle décolle d'Hammaguir, en plein Sahara algérien.",
+      "rouges": [
+       "26 novembre 1965"
+      ],
+      "image": "Hammaguir"
+     },
+     {
+      "texte": "À son bord, un satellite de 42 kilos, surnommé Astérix comme le Gaulois.",
+      "rouges": [
+       "42 kilos"
+      ],
+      "image": "Astérix satellite"
+     },
+     {
+      "texte": "La France devient la 3e puissance spatiale. Astérix est toujours en orbite.",
+      "rouges": [
+       "3e puissance spatiale"
+      ],
+      "image": "Satellite orbite Terre"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1965, la France a rejoint le club très fermé des pays capables de lancer seuls un satellite, derrière l'URSS et les États-Unis. Officiellement nommé A-1, il est resté célèbre sous le nom d'Astérix, et il tourne encore au-dessus de nos têtes.\n\nTu savais qu'il était toujours là-haut ? 👇",
+    "hashtags": "#Espace #CNES #Asterix #Fusee #France"
+   },
+   "attente": true,
+   "recherche": [
+    "Astérix satellite A-1",
+    "Sputnik 1",
+    "Charles de Gaulle 1965",
+    "Diamant rocket Le Bourget",
+    "Hammaguir",
+    "Astérix A-1 satellite musée de l'air",
+    "Earth orbit satellite view"
+   ]
+  },
+  {
+   "fiche": {
+    "sujet": "Félicette, chatte parisienne, premier chat dans l'espace le 18 octobre 1963",
+    "famille": "La France moderne",
+    "sources": "guinnessworldrecords.com (First cat in space) ; en.wikipedia.org/wiki/Félicette ; futura-sciences.com (27/01/2020)"
+   },
+   "c": {
+    "nom_sujet": "Félicette",
+    "couverture": {
+     "texte": "Le seul chat revenu vivant de l'espace était parisien",
+     "rouges": [
+      "parisien"
+     ],
+     "image": "Félicette"
+    },
+    "slides": [
+     {
+      "texte": "En 1963, les Russes ont envoyé des chiens, les Américains un singe. La France choisit un chat.",
+      "rouges": [
+       "un chat"
+      ],
+      "image": "Laïka"
+     },
+     {
+      "texte": "Plusieurs chattes sont entraînées comme des astronautes, en caisson et en centrifugeuse.",
+      "rouges": [
+       "comme des astronautes"
+      ],
+      "image": "Félicette"
+     },
+     {
+      "texte": "La plus calme est retenue. Elle est noire et blanche, et pèse 2,5 kilos.",
+      "rouges": [
+       "La plus calme"
+      ],
+      "image": "Félicette"
+     },
+     {
+      "texte": "Le 18 octobre 1963, une fusée Véronique l'emporte depuis le Sahara.",
+      "rouges": [
+       "fusée Véronique"
+      ],
+      "image": "Véronique (fusée)"
+     },
+     {
+      "texte": "Elle dépasse 150 kilomètres d'altitude, puis redescend en parachute, vivante.",
+      "rouges": [
+       "150 kilomètres"
+      ],
+      "image": "Hammaguir"
+     },
+     {
+      "texte": "Oubliée pendant 50 ans, elle a enfin sa statue à Strasbourg depuis 2019.",
+      "rouges": [
+       "sa statue"
+      ],
+      "image": "Statue de Félicette"
+     }
+    ],
+    "question_finale": {
+     "texte": "Tu le savais ?",
+     "rouges": [
+      "savais"
+     ]
+    },
+    "legende": "En 1963, Félicette est devenue le premier chat dans l'espace, et le seul à en être revenu vivant. Elle a malheureusement été euthanasiée deux mois plus tard pour être étudiée. Un financement participatif lui a offert une statue à l'université internationale de l'espace, à Strasbourg.\n\nTu connaissais son histoire ? 👇",
+    "hashtags": "#Felicette #Espace #Chat #Histoire #France"
+   },
+   "attente": true,
+   "recherche": [
+    "Félicette cat space",
+    "Laika dog space",
+    "Félicette C341",
+    "Félicette commemorative",
+    "Véronique rocket",
+    "Hammaguir Véronique",
+    "Félicette statue Strasbourg"
+   ]
   }
  ]
 }

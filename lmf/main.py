@@ -484,9 +484,11 @@ def commande_carrousel_reserve():
     with open(RESERVE, encoding="utf-8") as f:
         reserve = json.load(f)["carrousels"]
     titres = {t.strip().lower() for t in sheet.titres_sujets()}
-    m = _quand()
-    medieval = m.weekday() in C.JOURS_MOYEN_AGE and m.hour >= 16      # ces soirs-là d'abord ; les autres fois en dernier
-    reserve.sort(key=lambda r: str(r["fiche"].get("famille", "")).startswith("Moyen Âge") != medieval)
+    # Audit du 2/01/2027 : les faits d'après 1946 font 5 fois plus de vues que le Moyen Âge → d'abord eux, le Moyen Âge en dernier
+    def rang(r):
+        famille = str(r["fiche"].get("famille", ""))
+        return 0 if famille.startswith("La France moderne") else 2 if famille.startswith("Moyen Âge") else 1
+    reserve = sorted((r for r in reserve if not r.get("attente")), key=rang)     # « attente » : photos pas encore choisies
     for r in reserve:
         fiche = dict(r["fiche"], ecrit_par_claude=True)
         if fiche["sujet"].strip().lower() in titres:
