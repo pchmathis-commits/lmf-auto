@@ -125,7 +125,7 @@ PROSPECTION_ACTIVE = True
 JOURS_SANS_PROSPECTION = ["2026-12-24", "2026-12-25", "2027-01-01"]
 # Reprise à moitié du 28/12 au 4/01 (mails et relances), rythme normal le mardi 5 janvier (Mathis, 28/12)
 DEMI_RYTHME = ("2026-12-28", "2027-01-04")
-EQUITY_DES_LE = "2027-01-05"               # pas de media for equity avant cette date (Mathis, 28/12)
+EQUITY_DES_LE = "2027-01-04"               # premier jour du media for equity (Mathis, confirmé le 2/01)
 MAILS_PAR_JOUR = 30                       # 20 partenariats média + 10 offre « com IA » Pendragon (19/12)
 HEURES_ENVOI = ["08:35", "08:50", "09:05", "09:20", "09:35", "09:50", "10:05", "10:20", "10:35", "10:50", "11:05", "11:20", "11:35", "11:50", "13:50", "14:05", "14:20", "14:35", "14:50", "15:05", "15:20", "15:35", "15:50", "16:05", "16:20", "16:35", "16:50", "17:05", "17:20", "17:35"]  # partent au passage suivant de l'horloge
 RELANCE_APRES_JOURS = 7                   # une seule relance si pas de réponse
