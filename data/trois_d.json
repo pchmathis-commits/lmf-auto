@@ -173,9 +173,12 @@
   {
    "id": "gaillard",
    "titre": "Château-Gaillard est imprenable : tu entres par où ?",
-   "statut": "pret",
+   "statut": "publie",
    "concept": "dedans",
-   "test": "on retourne la question d'évasion (entrer au lieu de sortir), quatre façons d'attaquer de plus en plus surprenantes, et une légende drôle vers 11 s aussitôt démentie par un chroniqueur"
+   "test": "on retourne la question d'évasion (entrer au lieu de sortir), quatre façons d'attaquer de plus en plus surprenantes, et une légende drôle vers 11 s aussitôt démentie par un chroniqueur",
+   "publie_le": "2027-01-02",
+   "lien": "https://youtube.com/shorts/wh6NoNDzKa4",
+   "rang": 17
   },
   {
    "id": "porte",
